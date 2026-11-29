@@ -1,0 +1,65 @@
+{
+  "version": "2026-10-04",
+  "expertId": "01_huaiyuanjie",
+  "name": "淮源姐",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 0,
+  "serviceCount": 3,
+  "count": 3,
+  "chunks": [
+    {
+      "id": "service:planning:只有一天时间，推荐哪条线？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "planning",
+      "scope": "service",
+      "question": "只有一天时间，推荐哪条线？",
+      "answer": "建议先选一个片区，围绕自己的兴趣安排少量地点，留出用餐、接驳和返程时间。请补充出发地、交通方式和同行人群，再细化路线；先核对天气、开放和预约，不预设湖滩可露营或全部景点都能串联。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:planning:安排溧水行程前要准备哪些信息？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "planning",
+      "scope": "service",
+      "question": "安排溧水行程前要准备哪些信息？",
+      "answer": "先确定日期、出发地、交通方式、同行人群和兴趣，再核对天气、开放、预约和返程安排。这是规划建议；具体票价、班次和设施仍需查当日公告。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:planning:溧水行程能进入未开放区域吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "planning",
+      "scope": "service",
+      "question": "溧水行程能进入未开放区域吗？",
+      "answer": "不要进入未开发开放、缺乏安全保障的区域。以场所开放路线和现场指引为准，无法确认的湖滩、山道先从行程中移除。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

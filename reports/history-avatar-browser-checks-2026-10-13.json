@@ -1,0 +1,51 @@
+{
+  "account": [
+    {
+      "minButtonHeight": 44,
+      "overflow": false,
+      "width": 360
+    },
+    {
+      "minButtonHeight": 44,
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "minButtonHeight": 44,
+      "overflow": false,
+      "width": 768
+    },
+    {
+      "minButtonHeight": 44,
+      "overflow": false,
+      "width": 1440
+    }
+  ],
+  "guide": [
+    {
+      "historyHeight": 44,
+      "oldBanner": false,
+      "overflow": false,
+      "page": "guide",
+      "width": 768
+    },
+    {
+      "historyHeight": 44,
+      "oldBanner": false,
+      "overflow": false,
+      "page": "guide",
+      "width": 1440
+    }
+  ],
+  "historyDialog": {
+    "width": 360,
+    "scrollable": true,
+    "focusRestored": true,
+    "bodyLockRestored": true
+  },
+  "avatarPicker": {
+    "width": 390,
+    "selectionAndCancel": true
+  },
+  "scope": "本地真实Guide页、只读账号/历史演示。真实Supabase功能另见公网和预发布HTTP记录。"
+}

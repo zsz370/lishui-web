@@ -1,0 +1,19 @@
+{
+  "scope": "entrance-only; existing site restored; no deployment",
+  "preview": "http://127.0.0.1:15199/?entrancePreview=1",
+  "responsiveChecks": [
+    { "width": 1440, "height": 1000, "horizontalOverflow": false, "enterHeight": 54, "skipHeight": 44 },
+    { "width": 768, "height": 1024, "horizontalOverflow": false, "enterHeight": 54, "skipHeight": 44 },
+    { "width": 390, "height": 844, "horizontalOverflow": false, "enterHeight": 52, "skipHeight": 44 },
+    { "width": 360, "height": 800, "horizontalOverflow": false, "enterHeight": 52, "skipHeight": 44 }
+  ],
+  "keyboard": { "initialFocus": "进入溧水", "tabFocus": "跳过开场", "escapeSkips": true, "entryFocusAfterAnimationFrame": "home-title" },
+  "animatedEntry": { "leavingClassObserved": true, "transitionSeconds": 0.75 },
+  "returnVisit": { "dialogCountAfterReload": 0 },
+  "directNode": { "path": "/nodes/n_tsq", "dialogCount": 0 },
+  "imageFailure": { "failedLeaves": 2, "skipWorked": true },
+  "productionBuildPreview": { "port": 15200, "coverLoaded": true, "entryWorked": true },
+  "restoredHome": { "proposedDesignRoots": 0, "headline": "山水之间遇见美溧", "screenshot": "entrance-2026-10-11/current-home-after-entry-1440.jpg" },
+  "motionAndStorage": "Reduced motion and denied storage covered by policy tests; physical mobile OS settings were not changed.",
+  "viewportResetAfterChecks": true
+}

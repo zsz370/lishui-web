@@ -1,0 +1,98 @@
+{
+  "createdOn": "2026-10-10",
+  "provider": "SiliconFlow",
+  "samples": [
+    {
+      "id": "01-welcome-standard",
+      "title": "欢迎语 · 原始anna",
+      "text": "你好，欢迎来到溧水！我是淮源姐，很高兴陪你走这一程。想先看山水，还是尝尝当地滋味？从你喜欢的地方开始，咱们慢慢逛。",
+      "style": "",
+      "status": "generated",
+      "model": "FunAudioLLM/CosyVoice2-0.5B",
+      "voice": "FunAudioLLM/CosyVoice2-0.5B:anna",
+      "speed": 1,
+      "format": "mp3",
+      "sampleRate": 44100,
+      "inputBytes": 171,
+      "bytes": 196465,
+      "elapsedMs": 1515,
+      "sha256": "eaec70bd0001b86ecbdb23e58557a275daf852fd08399b0cf87d362eeb5b8024"
+    },
+    {
+      "id": "02-welcome-guide",
+      "title": "欢迎语 · 亲切导游表达",
+      "text": "你好，欢迎来到溧水！我是淮源姐，很高兴陪你走这一程。想先看山水，还是尝尝当地滋味？从你喜欢的地方开始，咱们慢慢逛。",
+      "style": "请用自然、亲切的普通话讲述，像一位沉稳的女导游在与游客交流。停顿自然，不用播音腔，不夸张。<|endofprompt|>",
+      "status": "generated",
+      "model": "FunAudioLLM/CosyVoice2-0.5B",
+      "voice": "FunAudioLLM/CosyVoice2-0.5B:anna",
+      "speed": 1,
+      "format": "mp3",
+      "sampleRate": 44100,
+      "inputBytes": 321,
+      "bytes": 219453,
+      "elapsedMs": 1302,
+      "sha256": "1d07adaa91a3dcb4173f4e77fb08861c99ad706bbf5ebcc74394f38d748b4467"
+    },
+    {
+      "id": "03-reviewed-tour",
+      "title": "天生桥连续讲解 · 已审原文",
+      "text": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关。\n\n这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色。\n\n可以听一段关于开河的流传故事：南京大学转载的新华日报文章记述，人们传说开凿胭脂河时用火烧石，两岸山石因此呈红色，河便有了“胭脂”这个名字。同文的科学解释另指出岩土红色与铁元素氧化有关，不能把故事当作已证实的地质成因。以上为有出处的传说叙述，尚无独立史料确证。\n\n南京大学转载报道说明，明初开凿胭脂河与南京的粮食、物资运输有关：它把江南水路与南京联系起来，减少绕行长江的风险。可以把天生桥放在开河与漕运的背景中认识；历史通航不代表景区今天有固定游船班次。",
+      "style": "请用自然、亲切的普通话讲述，像一位沉稳的女导游在与游客交流。停顿自然，不用播音腔，不夸张。<|endofprompt|>",
+      "evidenceIds": [
+        "n_tsq:天生桥是天然的还是人工的？",
+        "n_tsq:胭脂河的水为什么是红的？",
+        "n_tsq:胭脂河名字有什么传说？",
+        "n_tsq:胭脂河开凿与漕运有什么关系？"
+      ],
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        },
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        },
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        },
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "status": "generated",
+      "model": "FunAudioLLM/CosyVoice2-0.5B",
+      "voice": "FunAudioLLM/CosyVoice2-0.5B:anna",
+      "speed": 1,
+      "format": "mp3",
+      "sampleRate": 44100,
+      "inputBytes": 1209,
+      "bytes": 1028622,
+      "elapsedMs": 5392,
+      "sha256": "ab88b26d235c4a83e356f78d401e8669cd73b16b9f35575516e874a1fd04edfc"
+    },
+    {
+      "id": "04-place-names",
+      "title": "地名与人名读音测试",
+      "text": "溧水。天生桥。胭脂河。无想山。石臼湖。傅家边。韩熙载。周邦彦。",
+      "style": "",
+      "status": "generated",
+      "model": "FunAudioLLM/CosyVoice2-0.5B",
+      "voice": "FunAudioLLM/CosyVoice2-0.5B:anna",
+      "speed": 1,
+      "format": "mp3",
+      "sampleRate": 44100,
+      "inputBytes": 93,
+      "bytes": 134190,
+      "elapsedMs": 946,
+      "sha256": "875a2cf1dec3453014b6f29a5e2f2f999c54fe51eee45ea5ac481d0fdcc9b5e4"
+    }
+  ]
+}

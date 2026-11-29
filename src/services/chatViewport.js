@@ -4,3 +4,14 @@ export function keyboardViewport({ layoutHeight, height, offsetTop = 0, focused 
   return { active:Boolean(focused && mobile && Math.abs(scale-1)<.05 && inset>100), inset, height:Math.round(height), top:Math.round(offsetTop) };
 }
 export const nearMessageEnd = element => element.scrollHeight-element.scrollTop-element.clientHeight < 80;
+
+// Decide from the reader's last position before new tokens change the height.
+export function messageScrollUpdate(element, { pinned, force = false, hasMessages = true }) {
+  const end = Math.max(0, element.scrollHeight - element.clientHeight);
+  const follow = force || pinned || !hasMessages;
+  return {
+    top: follow ? end : Math.max(0, Math.min(element.scrollTop, end)),
+    pinned: follow,
+    showLatest: hasMessages && !follow,
+  };
+}

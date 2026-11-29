@@ -35,7 +35,7 @@ test('八类工具与地方知识由同一导游处理，显式地点和纯翻�
 test('待核问题不调用生成或搜索；非时效已审命中不能被模型切成未审摘录',async()=>{
   let calls=0;
   const held=await createChat({search:async()=>{calls++;return [];},generate:async()=>{calls++;return ''; }},fakeKnowledge)(validateChat({nodeId:'c_syg',question:'来首溧水童谣？'}));
-  assert.match(held.content,/尚未核准/);assert.equal(calls,0);
+  assert.match(held.content,/没有可靠资料支持/);assert.equal(calls,0);
   const knowledge={retrieve:async()=>[{question:'韩熙载是谁',answer:'南唐人物，不支持改名故事',kind:'fact',score:.6,sources:[{label:'已审证据',url:'https://example.org/reviewed'}]}]};
   const result=await createChat({search:async()=>[{excerpt:'未审故事',url:'https://example.org/web',label:'网页'}],generate:async()=>'{"selectedIds":["W1"]}'},knowledge)(validateChat({nodeId:'n_wx',question:'韩熙载在无想山的文化线索是什么？'}));
   assert.equal(result.kind,'unavailable');assert.doesNotMatch(result.content,/未审故事/);

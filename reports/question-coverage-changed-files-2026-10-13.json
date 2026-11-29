@@ -1,0 +1,11 @@
+[
+  "src/services/conversationContext.js",
+  "src/services/itineraryIntent.js",
+  "src/services/itineraryRecommendation.js",
+  "src/services/questionClauses.js",
+  "src/services/questionTasks.js",
+  "server/chat.mjs",
+  "server/questionTasks.mjs",
+  "scripts/question-coverage.test.mjs",
+  "scripts/review-feedback.test.mjs"
+]

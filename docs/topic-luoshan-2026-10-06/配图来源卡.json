@@ -1,0 +1,29 @@
+{
+  "id": "c_ldl",
+  "name": "骆山大龙",
+  "category": "民俗",
+  "sourceType": "团队提供资料，非团队现场采录证明",
+  "display": {
+    "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-luoshan-dragon.png",
+    "bytes": 659677,
+    "sha256": "551268ffbb3369918e126eb6390243b1d5ad5719f493607cc39b51fcbf1f99a5"
+  },
+  "source": {
+    "path": "E:\\数媒\\03_原始资料\\图片素材\\骆山大龙.png",
+    "bytes": 659677,
+    "sha256": "551268ffbb3369918e126eb6390243b1d5ad5719f493607cc39b51fcbf1f99a5"
+  },
+  "photographer": null,
+  "captureDate": null,
+  "captureLocation": null,
+  "sources": [
+    {
+      "label": "中国非遗网：龙舞（骆山大龙）",
+      "url": "https://www.ihchina.cn/project_details/12838"
+    },
+    {
+      "label": "溧水区政府：民俗风情",
+      "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+    }
+  ]
+}

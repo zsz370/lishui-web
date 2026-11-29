@@ -14,5 +14,11 @@
 .export-full-text label { display: block; font-size: 13px; margin: 20px 0 10px; }
 .export-full-text textarea { width: 100%; resize: vertical; font-size: 14px; line-height: 1.8; padding: 15px; border: 1px solid #c6d3bc; background: #f3f5eb; color: #344d36; }
 .itinerary-export :focus-visible { outline: 2px solid #3c593c; outline-offset: 4px; }
+.itinerary-export h2 { scroll-margin-top:90px; }
 .export-error { color: #7c452d; }
-@media (max-width: 600px) { .itinerary-export { padding: 20px 12px; } .export-controls { gap: 15px; } }
+@media (max-width: 600px) {
+  .itinerary-export { padding:20px 12px; }
+  .export-controls { display:grid; grid-template-columns:1fr 1fr; align-items:end; gap:10px; }
+  .export-controls select { width:100%; }
+  .app-shell.travel-redesign .export-controls .experience-button { min-width:0; font-size:13px; padding:10px 8px; gap:6px; white-space:nowrap; }
+}

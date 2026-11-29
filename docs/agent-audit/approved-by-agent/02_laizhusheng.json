@@ -1,0 +1,88 @@
+{
+  "version": "2026-10-04",
+  "expertId": "02_laizhusheng",
+  "name": "濑渚生",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 4,
+  "serviceCount": 0,
+  "count": 4,
+  "chunks": [
+    {
+      "id": "n_zy:周园值得去吗？",
+      "expertId": "02_laizhusheng",
+      "nodeId": "n_zy",
+      "scope": "node",
+      "question": "周园值得去吗？",
+      "answer": "区政府介绍，周园以佛教文化和徽派建筑为主题，展示石雕、木雕、古床及古典家具等文化艺术品。若对建筑和收藏感兴趣，可把这些作为参观线索。具体展陈、开放、票价和预约仍需向园方核对。",
+      "keys": [
+        "值得",
+        "藏品",
+        "收藏",
+        "建筑"
+      ],
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_djs:大金山国防园有哪些学习主题？",
+      "expertId": "02_laizhusheng",
+      "nodeId": "n_djs",
+      "scope": "node",
+      "question": "大金山国防园有哪些学习主题？",
+      "answer": "南京市体育局2023年介绍列有党史国史教育馆、国防教育馆、雷锋文化馆、普法教育馆和生命安全体验馆等。可以按主题了解展陈；这份介绍不证明各馆当天全部开放。",
+      "kind": "fact",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_djs:大金山的展馆参观和训练体验一样吗？",
+      "expertId": "02_laizhusheng",
+      "nodeId": "n_djs",
+      "scope": "node",
+      "question": "大金山的展馆参观和训练体验一样吗？",
+      "answer": "2023年官方介绍分别列出教育展馆和军事拓展、消防救援等体验项目。参观与实践是不同安排；项目是否开放、适龄条件和团体预约须向园区逐项确认，不能由介绍推定人人都能参加。",
+      "kind": "fact",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_djs:大金山国防园在哪里，周边有什么环境？",
+      "expertId": "02_laizhusheng",
+      "nodeId": "n_djs",
+      "scope": "node",
+      "question": "大金山国防园在哪里，周边有什么环境？",
+      "answer": "南京市体育局2023年介绍，大金山国防园位于南京南郊、溧水之东，与东屏湖相邻。可结合山湖环境认识国防园；具体入口、路线和当天可进入的区域需另行确认。",
+      "kind": "fact",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

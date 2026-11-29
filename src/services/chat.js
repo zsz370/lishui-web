@@ -15,7 +15,7 @@ import { casualReply, conversationIntent, casualFallback } from './casualConvers
 import { isItineraryRecommendation, prepareRecommendation, recommendationReply } from './itineraryRecommendation.js';
 import { requestHistory } from './conversationContext.js';
 
-export async function ask({ nodeId, question, expertId, serviceId, history, preferences, signal, onProgress, onAnswer }) {
+export async function ask({ nodeId, question, expertId, serviceId, history, preferences, conversationState, conversationId, turnId, signal, onProgress, onAnswer }) {
   signal?.throwIfAborted();
   question = String(question || '').trim();
   const plan = planChat({ question, nodeId, expertId, serviceId, history });
@@ -32,8 +32,9 @@ export async function ask({ nodeId, question, expertId, serviceId, history, pref
   if (backendEnabled) {
     return enhanceGuideReply(await apiChatStream({ nodeId, question, expertId,
       serviceId: mentioned ? undefined : serviceId, preferences,
+      conversationState,conversationId,turnId,
       history: requestHistory(history,{question,nodeId,serviceId,preferences}).map(({ role, content }) => ({ role, content: content.slice(0, 4000) })),
-    }, { signal, onProgress, onAnswer }),node?.id);
+    }, { signal, onProgress, onAnswer }),node?.id,question);
   }
   if (isItineraryRecommendation({question, nodeId, serviceId, history, preferences})) return recommendationReply(prepareRecommendation({question, nodeId, serviceId, history, preferences}));
   const discovery = !plan.literalTranslation && discoveryAdvice(question, plan);
@@ -44,7 +45,7 @@ export async function ask({ nodeId, question, expertId, serviceId, history, pref
   const held = !plan.literalTranslation && queryPendingQA(node?.id, question);
   if (held) return {
     kind: 'unavailable', speaker: getPersona(getNode(held.nodeId).expert),
-    content: `这个问题的具体结论尚未核准。${held.reason} 可先查看已审的地方文化介绍，出行条件请向景区或主办方确认。`,
+    content: '这项内容还没有可靠资料支持，我不会随意编一段。可以先看看这里的风物介绍，或选一个有资料的故事继续聊。',
     source: '资料待核，未作为事实回答',
   };
   const foundation = queryServiceQA(question);

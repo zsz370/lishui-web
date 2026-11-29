@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-10-13T09:44:36.899Z",
+  "base": "https://lsguide.cn",
+  "testAccount": "qahistory0202c062",
+  "scope": "真实Supabase专用测试账号；只操作新增测试会话，最后置于可恢复回收站。密码与Cookie仅在内存。",
+  "checks": [
+    {
+      "name": "真实会话答复已保存",
+      "passed": true
+    },
+    {
+      "name": "完成轮次更新版本",
+      "passed": true
+    },
+    {
+      "name": "前端实际删除服务使用新版本成功",
+      "passed": true
+    },
+    {
+      "name": "删除后正常列表隐藏，回收站可见",
+      "passed": true
+    },
+    {
+      "name": "删除保留完整原始会话与签名",
+      "passed": true
+    },
+    {
+      "name": "已删除会话拒绝新增轮次",
+      "passed": true
+    },
+    {
+      "name": "旧版本恢复被拒绝",
+      "passed": true
+    },
+    {
+      "name": "另一真实账号无法读取或恢复",
+      "passed": true
+    },
+    {
+      "name": "回收站恢复并返回正常列表",
+      "passed": true
+    },
+    {
+      "name": "恢复后原文、对话状态与签名不变",
+      "passed": true
+    },
+    {
+      "name": "恢复后可以继续聊天并保存",
+      "passed": true
+    }
+  ]
+}

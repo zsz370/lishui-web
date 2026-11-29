@@ -1,0 +1,1163 @@
+{
+  "checkedAt": "2026-10-13T05:40:30.592Z",
+  "base": "http://127.0.0.1:8787",
+  "scope": "真实模型与工具、顺序SSE请求；匿名多轮复用前端状态机制。自动检查与人工审阅分开。",
+  "results": [
+    {
+      "id": "stay-input",
+      "category": "住宿缺条件",
+      "chain": "stay",
+      "question": "溧水有没有评分高一点的品牌酒店推荐？",
+      "kind": [
+        "needs_input",
+        "stay",
+        "guide"
+      ],
+      "keywords": [
+        "入住"
+      ],
+      "durationMs": 25,
+      "firstProgressMs": 25,
+      "firstAnswerMs": 25,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "needs_input",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "可以比较溧水城区、乡村和山居，结合想去的地点选择接驳方便的片区。\n请补充入住日期和退房日期，我继续找酒店。",
+        "serviceId": "stay",
+        "choiceGroups": [
+          {
+            "id": "stay-date",
+            "prompt": "哪天入住？也可以另填日期。",
+            "custom": "stay-date",
+            "choices": [
+              {
+                "label": "明天住一晚",
+                "question": "明天入住，住一晚",
+                "preferences": {
+                  "checkInDate": "2026-10-14",
+                  "checkOutDate": "2026-10-15"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "后天住一晚",
+                "question": "后天入住，住一晚",
+                "preferences": {
+                  "checkInDate": "2026-10-15",
+                  "checkOutDate": "2026-10-16"
+                },
+                "planPatch": {}
+              }
+            ]
+          },
+          {
+            "id": "companions",
+            "prompt": "几位同行？也可以说明成人、儿童人数。",
+            "choices": [
+              {
+                "label": "1人",
+                "question": "1人出行，继续找住宿",
+                "preferences": {
+                  "companions": "1人"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "2人",
+                "question": "2人出行，继续找住宿",
+                "preferences": {
+                  "companions": "2人"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "3人以上",
+                "question": "3人以上出行，继续找住宿",
+                "preferences": {
+                  "companions": "3人以上"
+                },
+                "planPatch": {}
+              }
+            ]
+          },
+          {
+            "id": "stay-budget",
+            "prompt": "每晚预算多少？这里只选预算，还不是报价。",
+            "custom": "stay-budget",
+            "choices": [
+              {
+                "label": "300元以内",
+                "question": "住宿每晚300元以内",
+                "preferences": {
+                  "budget": "300"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "600元以内",
+                "question": "住宿每晚600元以内",
+                "preferences": {
+                  "budget": "600"
+                },
+                "planPatch": {}
+              }
+            ]
+          }
+        ],
+        "sources": [],
+        "links": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "needs_input",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": []
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "needs_input",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:40:23.073Z",
+              "checkedAt": "2026-10-13T05:40:23.073Z",
+              "durationMs": 0
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "needs_input",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "可以比较溧水城区、乡村和山居，结合想去的地点选择接驳方便的片区。\n请补充入住日期和退房日期，我继续找酒店。",
+            "serviceId": "stay",
+            "choiceGroups": [
+              {
+                "id": "stay-date",
+                "prompt": "哪天入住？也可以另填日期。",
+                "custom": "stay-date",
+                "choices": [
+                  {
+                    "label": "明天住一晚",
+                    "question": "明天入住，住一晚",
+                    "preferences": {
+                      "checkInDate": "2026-10-14",
+                      "checkOutDate": "2026-10-15"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "后天住一晚",
+                    "question": "后天入住，住一晚",
+                    "preferences": {
+                      "checkInDate": "2026-10-15",
+                      "checkOutDate": "2026-10-16"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              },
+              {
+                "id": "companions",
+                "prompt": "几位同行？也可以说明成人、儿童人数。",
+                "choices": [
+                  {
+                    "label": "1人",
+                    "question": "1人出行，继续找住宿",
+                    "preferences": {
+                      "companions": "1人"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "2人",
+                    "question": "2人出行，继续找住宿",
+                    "preferences": {
+                      "companions": "2人"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "3人以上",
+                    "question": "3人以上出行，继续找住宿",
+                    "preferences": {
+                      "companions": "3人以上"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              },
+              {
+                "id": "stay-budget",
+                "prompt": "每晚预算多少？这里只选预算，还不是报价。",
+                "custom": "stay-budget",
+                "choices": [
+                  {
+                    "label": "300元以内",
+                    "question": "住宿每晚300元以内",
+                    "preferences": {
+                      "budget": "300"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "600元以内",
+                    "question": "住宿每晚600元以内",
+                    "preferences": {
+                      "budget": "600"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              }
+            ],
+            "sources": [],
+            "links": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "needs_input",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": []
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "needs_input",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:40:23.073Z",
+                  "checkedAt": "2026-10-13T05:40:23.073Z",
+                  "durationMs": 0
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "57653519-4a15-4ab6-8a0b-844c7e203063",
+          "durationMs": 1,
+          "operations": []
+        }
+      },
+      "events": [
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "needs_input"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "stay-dates",
+      "category": "住宿日期承接",
+      "chain": "stay",
+      "question": "2026-10-17入住，2026-10-18退房，每晚600以内，想看全季或桔子",
+      "keywords": [
+        "600",
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "kind": [
+        "agent",
+        "stay",
+        "needs_input"
+      ],
+      "durationMs": 1051,
+      "firstProgressMs": 8,
+      "firstAnswerMs": 1051,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "agent",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "2026-10-17入住，2026-10-18退房，每晚预算600元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:40:27.214Z",
+        "serviceId": "stay",
+        "source": "飞猪 FlyAI",
+        "links": [
+          {
+            "label": "桔子南京溧水开发区机场路酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1"
+          },
+          {
+            "label": "桔子南京溧水大学城酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd"
+          }
+        ],
+        "stayData": {
+          "provider": "飞猪 FlyAI",
+          "checkedAt": "2026-10-13T05:40:27.214Z",
+          "query": {
+            "destName": "南京市溧水区",
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeNames": [],
+              "excludeKeywords": []
+            },
+            "maxPrice": 600
+          },
+          "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+          "candidateCount": 2,
+          "ratingUnavailable": true,
+          "hotels": [
+            {
+              "name": "桔子南京溧水开发区机场路酒店",
+              "address": "宝塔北路22号金都华府商业街北端",
+              "price": "¥274",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6736,
+              "longitude": 119.019,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1",
+              "roomInventory": null
+            },
+            {
+              "name": "桔子南京溧水大学城酒店",
+              "address": "碧桂园影湖路111号",
+              "price": "¥236",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6449,
+              "longitude": 118.901,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd",
+              "roomInventory": null
+            }
+          ]
+        },
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd"
+              }
+            ],
+            "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+          }
+        ],
+        "sources": [],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "桔子南京溧水开发区机场路酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1"
+                },
+                {
+                  "label": "桔子南京溧水大学城酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd"
+                }
+              ],
+              "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+              "notes": [
+                "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:40:26.166Z",
+              "checkedAt": "2026-10-13T05:40:27.214Z",
+              "durationMs": 1048
+            }
+          ],
+          "context": {
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "maxPrice": 600,
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-18",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "agent",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "2026-10-17入住，2026-10-18退房，每晚预算600元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:40:27.214Z",
+            "serviceId": "stay",
+            "source": "飞猪 FlyAI",
+            "links": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd"
+              }
+            ],
+            "stayData": {
+              "provider": "飞猪 FlyAI",
+              "checkedAt": "2026-10-13T05:40:27.214Z",
+              "query": {
+                "destName": "南京市溧水区",
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeNames": [],
+                  "excludeKeywords": []
+                },
+                "maxPrice": 600
+              },
+              "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+              "candidateCount": 2,
+              "ratingUnavailable": true,
+              "hotels": [
+                {
+                  "name": "桔子南京溧水开发区机场路酒店",
+                  "address": "宝塔北路22号金都华府商业街北端",
+                  "price": "¥274",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6736,
+                  "longitude": 119.019,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1",
+                  "roomInventory": null
+                },
+                {
+                  "name": "桔子南京溧水大学城酒店",
+                  "address": "碧桂园影湖路111号",
+                  "price": "¥236",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6449,
+                  "longitude": 118.901,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd",
+                  "roomInventory": null
+                }
+              ]
+            },
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "桔子南京溧水开发区机场路酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1"
+                  },
+                  {
+                    "label": "桔子南京溧水大学城酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd"
+                  }
+                ],
+                "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              }
+            ],
+            "sources": [],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "桔子南京溧水开发区机场路酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3Fcnn1"
+                    },
+                    {
+                      "label": "桔子南京溧水大学城酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1X2DNd"
+                    }
+                  ],
+                  "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+                  "notes": [
+                    "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:40:26.166Z",
+                  "checkedAt": "2026-10-13T05:40:27.214Z",
+                  "durationMs": 1048
+                }
+              ],
+              "context": {
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "maxPrice": 600,
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-18",
+                "weatherDateAssumed": false,
+                "location": "lishui",
+                "locationAssumed": true,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "20a22e60-784f-4913-9ef2-3e2318dc3b72",
+          "durationMs": 1049,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "stays",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "stays",
+              "durationMs": 1048,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "stay-budget",
+      "category": "住宿预算修改",
+      "chain": "stay",
+      "question": "每晚预算改成400以内，其他条件不变",
+      "keywords": [
+        "400",
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "kind": [
+        "agent",
+        "stay",
+        "needs_input"
+      ],
+      "durationMs": 1313,
+      "firstProgressMs": 14,
+      "firstAnswerMs": 1313,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "agent",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "2026-10-17入住，2026-10-18退房，每晚预算400元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:40:30.590Z",
+        "serviceId": "stay",
+        "source": "飞猪 FlyAI",
+        "links": [
+          {
+            "label": "桔子南京溧水开发区机场路酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8"
+          },
+          {
+            "label": "桔子南京溧水大学城酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA"
+          }
+        ],
+        "stayData": {
+          "provider": "飞猪 FlyAI",
+          "checkedAt": "2026-10-13T05:40:30.590Z",
+          "query": {
+            "destName": "南京市溧水区",
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeNames": [],
+              "excludeKeywords": []
+            },
+            "maxPrice": 400
+          },
+          "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+          "candidateCount": 2,
+          "ratingUnavailable": true,
+          "hotels": [
+            {
+              "name": "桔子南京溧水开发区机场路酒店",
+              "address": "宝塔北路22号金都华府商业街北端",
+              "price": "¥274",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6736,
+              "longitude": 119.019,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8",
+              "roomInventory": null
+            },
+            {
+              "name": "桔子南京溧水大学城酒店",
+              "address": "碧桂园影湖路111号",
+              "price": "¥236",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6449,
+              "longitude": 118.901,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA",
+              "roomInventory": null
+            }
+          ]
+        },
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA"
+              }
+            ],
+            "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+          }
+        ],
+        "sources": [],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "桔子南京溧水开发区机场路酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8"
+                },
+                {
+                  "label": "桔子南京溧水大学城酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA"
+                }
+              ],
+              "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+              "notes": [
+                "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:40:29.280Z",
+              "checkedAt": "2026-10-13T05:40:30.590Z",
+              "durationMs": 1310
+            }
+          ],
+          "context": {
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "maxPrice": 400,
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-18",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "agent",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "2026-10-17入住，2026-10-18退房，每晚预算400元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:40:30.590Z",
+            "serviceId": "stay",
+            "source": "飞猪 FlyAI",
+            "links": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA"
+              }
+            ],
+            "stayData": {
+              "provider": "飞猪 FlyAI",
+              "checkedAt": "2026-10-13T05:40:30.590Z",
+              "query": {
+                "destName": "南京市溧水区",
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeNames": [],
+                  "excludeKeywords": []
+                },
+                "maxPrice": 400
+              },
+              "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+              "candidateCount": 2,
+              "ratingUnavailable": true,
+              "hotels": [
+                {
+                  "name": "桔子南京溧水开发区机场路酒店",
+                  "address": "宝塔北路22号金都华府商业街北端",
+                  "price": "¥274",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6736,
+                  "longitude": 119.019,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8",
+                  "roomInventory": null
+                },
+                {
+                  "name": "桔子南京溧水大学城酒店",
+                  "address": "碧桂园影湖路111号",
+                  "price": "¥236",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6449,
+                  "longitude": 118.901,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA",
+                  "roomInventory": null
+                }
+              ]
+            },
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "桔子南京溧水开发区机场路酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8"
+                  },
+                  {
+                    "label": "桔子南京溧水大学城酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA"
+                  }
+                ],
+                "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              }
+            ],
+            "sources": [],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "桔子南京溧水开发区机场路酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F3wu7r8"
+                    },
+                    {
+                      "label": "桔子南京溧水大学城酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2JaAiA"
+                    }
+                  ],
+                  "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+                  "notes": [
+                    "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:40:29.280Z",
+                  "checkedAt": "2026-10-13T05:40:30.590Z",
+                  "durationMs": 1310
+                }
+              ],
+              "context": {
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "maxPrice": 400,
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-18",
+                "weatherDateAssumed": false,
+                "location": "lishui",
+                "locationAssumed": true,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "38f81fab-6bc0-4f04-9fa7-f91740322fc6",
+          "durationMs": 1311,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "stays",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "stays",
+              "durationMs": 1310,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    }
+  ]
+}

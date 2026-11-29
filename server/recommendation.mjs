@@ -4,9 +4,16 @@ import { expertForTask } from '../config/agent-system.plan.js';
 import { collectCollaboration } from '../src/services/guideCollaboration.js';
 import { personaSystemPrompt } from '../src/data/agentPersona.js';
 import { recommendationTools } from './recommendationTools.mjs';
+import { reviewRecommendation } from './recommendationReview.mjs';
+import {extractTripContext} from '../src/services/chatContext.js';
+import {recommendationContext} from '../src/services/recommendationContext.js';
 
 export async function answerRecommendation(input, providers, { signal, onProgress = () => {}, onAnswer = () => {}, disableKnowledge = false } = {}) {
   if (disableKnowledge || !isItineraryRecommendation(input)) return null;
+  const conditions=extractTripContext(input),duration=recommendationContext(input);
+  if(conditions.dateAlternatives)return{kind:'needs_input',speaker:host,content:'你提到了两个可选日期。想哪天出发？选好后我按当天排完整行程。',choiceGroups:[{id:'trip-date',prompt:'选择出行日期',choices:conditions.dateAlternatives.map(date=>({label:date,question:date+'出发，帮我安排行程'}))}],sources:[],links:[]};
+  if(conditions.dateConflict){const mismatch=conditions.dateConflict;return{kind:'needs_input',speaker:host,content:`你给的日期覆盖${mismatch.dateDays}天，也提到了${mismatch.durationDays}天。选一个，我按它排。`,choiceGroups:[{id:'trip-duration',prompt:'确认日期与天数',choices:[{label:'按已给日期安排',question:`${mismatch.start}到${mismatch.end}，帮我安排行程`},{label:`按${mismatch.durationDays}天安排`,question:`${mismatch.start}出发，${mismatch.durationDays}天行程怎么安排`}]}],sources:[],links:[]};}
+  if(duration.days>7||duration.nights>=duration.days)return{kind:'needs_input',speaker:host,content:duration.days>7?'这次日期超过七天。可以先排前七天，再接着安排余下的日期。':'游玩天数和住宿晚数没有对上。告诉我实际住几晚，我把出发、游玩和返程接好。',suggest:duration.days>7?[`${conditions.departureDate||''}出发，先排七天行程`]:['两天一夜怎么安排？','三天两夜怎么安排？'],sources:[],links:[]};
   const check = () => signal?.throwIfAborted();
   check();
   const trace = [];
@@ -18,12 +25,14 @@ export async function answerRecommendation(input, providers, { signal, onProgres
     check(); entry.status = 'completed'; entry.checkedAt = new Date().toISOString(); entry.durationMs = Date.parse(entry.checkedAt) - Date.parse(entry.startedAt); onProgress({ ...entry });
   };
   const evidenceTask = start('knowledge', ['knowledge_retrieval']);
-  const prepared = prepareRecommendation(input);
+  let prepared = prepareRecommendation(input);
   complete(evidenceTask);
   const planning = start('planning_summary', ['synthesis'], ['knowledge']);
-  const publish = data => { check(); onAnswer({ taskId: 'planning_summary', speaker: host, verified: true, ...data }); };
+  const emit = data => { check(); onAnswer({ taskId: 'planning_summary', speaker: host, verified: true, ...data }); };
+  const deferred=Boolean(providers.weather||providers.stays||providers.places&&providers.route),draftEvents=[];
+  const publish=data=>{check();if(deferred)draftEvents.push(data);else emit(data);};
   const candidates = new Map(prepared.candidates.map(candidate => [candidate.nodeId, candidate]));
-  const choices = [...prepared.slots];
+  let choices = [...prepared.slots];
   let next = 0, buffer = '', modelCompleted = false;
   publish({ type: 'delta', delta: prepared.header });
   // 模型只选择知识库中的地点编号。每条完整记录先校验，再即时输出对应的已审看点。
@@ -80,25 +89,40 @@ export async function answerRecommendation(input, providers, { signal, onProgres
     candidate ||= candidates.get(slot.nodeId);
     publish({ type: 'delta', delta: recommendationParagraph(choices[next], candidate, prepared) });
   }
-  const result = recommendationReply(prepared, choices);
+  let result = recommendationReply(prepared, choices);
   const ending = result.content.slice(prepared.header.length + choices.map(slot => recommendationParagraph(slot, candidates.get(slot.nodeId), prepared)).join('').length);
   publish({ type: 'delta', delta: ending });
   planning.method = modelCompleted ? 'model_selection' : 'reviewed_knowledge_completion';
-  complete(planning);
   const runTool = async(id,tools,work)=>{
-    const entry=start(id,tools,['planning_summary']);let result;
-    try {result=await work();check();entry.status=result?'completed':'failed';}
+    const entry=start(id,tools,['knowledge']);let result;
+    try {result=await work();check();entry.status=result?.choiceGroups?.length?'needs_input':result?'completed':'failed';}
     catch {check();entry.status='failed';}
     entry.checkedAt=new Date().toISOString();entry.durationMs=Date.parse(entry.checkedAt)-Date.parse(entry.startedAt);onProgress({...entry});return result;
   };
   const extra=await recommendationTools(input,prepared,choices,providers,runTool,{signal});
-  if(extra.content)publish({type:'delta',delta:extra.content});
+  const reviewed=reviewRecommendation(prepared,choices,extra);prepared=reviewed.prepared;choices=reviewed.slots;
+  if(reviewed.changed){
+    result=recommendationReply(prepared,choices);
+    // Tool-observed revisions replace the unreleased draft, so SSE and the card agree.
+    draftEvents.length=0;draftEvents.push({type:'delta',delta:result.content});
+    const active=new Set(choices.filter(slot=>slot.role==='visit').map(slot=>slot.nodeId));
+    for(const item of extra.results)if(item.kind==='transport'){
+      const routes=item.routes.filter(route=>active.has(route.fromNodeId)&&active.has(route.toNodeId));
+      item.discardedRoutes=item.routes.filter(route=>!routes.includes(route));item.routes=routes;
+      item.content=routes.length?'\n保留站点的交通参考\n'+routes.map(route=>`第${route.day}天参考约${route.minutes}分钟、${route.kilometers}公里。`).join('\n'):'';
+    }
+    extra.content=extra.results.map(item=>item.content).join('');
+  }
+  planning.dependsOn=[...new Set(['knowledge',...trace.filter(entry=>entry!==planning&&entry.taskId!=='knowledge').map(entry=>entry.taskId)])];
+  planning.review={adjusted:reviewed.changed,revisions:reviewed.changed?1:0};complete(planning);
+  if(deferred)for(const event of draftEvents)emit(event);
+  if(extra.content)emit({type:'delta',delta:extra.content});
   result.content+=extra.content;
   for(const evidence of extra.results){result.evidenceGroups.push({id:'realtime',title:'实时工具',sources:evidence.sources,note:`${evidence.kind==='weather'?'天气':evidence.kind==='stay'?'住宿':'路线'}来自本次工具返回。`});result.sources.push(...evidence.sources);result.links.push(...evidence.sources);}
   result.sources=[...new Map(result.sources.map(source=>[source.url,source])).values()];
   result.links=[...new Map(result.links.map(link=>[link.url,link])).values()];
   result.toolResults=extra.results;
-  const reply = { ...result, operations: { trace,context:extra.context }, collaboration: collectCollaboration([result], trace) };
+  const reply = { ...result,choiceGroups:extra.results.flatMap(item=>item.choiceGroups||[]), operations: { trace,context:extra.context }, collaboration: collectCollaboration([result], trace) };
   publish({ type: 'complete', reply });
   return reply;
 }

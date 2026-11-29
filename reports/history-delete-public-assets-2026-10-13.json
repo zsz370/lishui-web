@@ -1,0 +1,11 @@
+{
+  "base": "https://lsguide.cn",
+  "assetsMatched": [
+    "/assets/display/hero-lakeside-960.webp",
+    "/assets/index-DvpafsLr.css",
+    "/assets/index-zbwhuBM2.js",
+    "/assets/personas/transparent/01_huaiyuanjie-avatar.webp"
+  ],
+  "guideUsesCurrentAssets": true,
+  "historyCodeIncluded": true
+}

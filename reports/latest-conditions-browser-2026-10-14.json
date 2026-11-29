@@ -1,0 +1,71 @@
+{
+  "url": "http://127.0.0.1:15204/guide",
+  "productionEquivalentBundle": "index-C7qKi9_7.js",
+  "realProviders": true,
+  "guestOnly": true,
+  "queries": [
+    {
+      "question": "明天和后天的天气",
+      "dates": [
+        "2026-10-15",
+        "2026-10-16"
+      ]
+    },
+    {
+      "question": "我要的是接下来三天的天气",
+      "dates": [
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16"
+      ]
+    },
+    {
+      "question": "改成一天，其他不变",
+      "dates": [
+        "2026-10-14"
+      ]
+    },
+    {
+      "question": "明天和后天去溧水怎么安排？",
+      "days": 2,
+      "hasSecondDay": true
+    },
+    {
+      "question": "未来三天的天气",
+      "dates": [
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16"
+      ]
+    },
+    {
+      "question": "改成一天",
+      "dates": [
+        "2026-10-14"
+      ]
+    },
+    {
+      "question": "行程改成三天，其他不变",
+      "days": 3,
+      "hasThirdDay": true
+    },
+    {
+      "question": "天气怎么样",
+      "repeat": 1,
+      "dates": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17"
+      ]
+    },
+    {
+      "question": "天气怎么样",
+      "repeat": 2,
+      "dates": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17"
+      ]
+    }
+  ]
+}

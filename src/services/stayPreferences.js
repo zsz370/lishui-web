@@ -15,9 +15,18 @@ export function hotelSearchIntent(text) {
 }
 export const hotelBudgetUnrestricted = text => /预算(?:不限|灵活)|不限(?:预算|价格)|不设(?:价格|预算)?上限|取消预算|去掉预算|不限制价格/.test(text);
 export const hotelPreferenceFollowUp = text => /^(?:评分|品牌|档次|房价|换一批|换几家|再推荐几家|不住|不考虑|不要刚才)|住好(?:点|一点)|便宜(?:点|一点)|预算(?:不限|灵活)/.test(text);
+export function normalizeHotelState(raw={}) {
+  raw=raw&&typeof raw==='object'?raw:{};
+  const allowed=new Set([...hotelSearchKeywords,'华住']);
+  const result={sort:['comfort','rating','budget','nearby'].includes(raw.sort)?raw.sort:'comfort',keyword:allowed.has(raw.keyword)?raw.keyword:'',excludeKeywords:[...new Set((Array.isArray(raw.excludeKeywords)?raw.excludeKeywords:[]).filter(word=>allowed.has(word)))].slice(0,20),excludeNames:(Array.isArray(raw.excludeNames)?raw.excludeNames:[]).filter(name=>typeof name==='string'&&name.length<=120).slice(0,20)};
+  for(const key of ['minPrice','maxPrice'])if(Number.isFinite(raw[key])&&raw[key]>=0&&raw[key]<=99999)result[key]=raw[key];
+  if(Number.isFinite(raw.minScore)&&raw.minScore>=0&&raw.minScore<=5)result.minScore=raw.minScore;
+  if(raw.budgetCleared===true)result.budgetCleared=true;
+  return result;
+}
 export function extractHotelPreferences(input) {
-  const messages=[...(input.history||[]).filter(item=>item.role==='user').map(item=>item.content),input.question||''];
-  const result={sort:'comfort',keyword:'',excludeNames:[],excludeKeywords:[]};
+  const messages=[...(input.dialogueState?.sequence?[]:input.history||[]).filter(item=>item.role==='user').map(item=>item.content),input.question||''];
+  const result=normalizeHotelState(input.dialogueState?.stay);
   for(const text of messages){
     for(const word of hotelSearchKeywords)if(new RegExp('(?:不要|不住|不考虑|不选|不想(?:住|要)?|排除)[^，。；]{0,3}'+word,'i').test(text)){
       const excluded=['华住','华住会'].includes(word)?'华住':word;
@@ -42,6 +51,7 @@ export function extractHotelPreferences(input) {
   if(/换一批|换几家|其他酒店|别的酒店|再推荐几家|不要刚才/.test(latest)){
     const previous=(input.history||[]).findLast(item=>['expert','assistant'].includes(item.role)&&!item.incomplete&&/^\d+\.\s+.+[：:]/m.test(item.content));
     if(previous)result.excludeNames=[...previous.content.matchAll(/^\d+\.\s+(.+?)[：:]/gm)].map(match=>match[1].trim()).slice(0,20);
+    else if(input.dialogueState?.lastHotels?.length)result.excludeNames=[...input.dialogueState.lastHotels];
   }
   return result;
 }

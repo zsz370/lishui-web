@@ -1,0 +1,228 @@
+{
+  "version": "2026-10-04",
+  "expertId": "04_dalonggu",
+  "name": "大龙姑",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 8,
+  "serviceCount": 0,
+  "count": 8,
+  "chunks": [
+    {
+      "id": "c_ldl:骆山大龙是几级非遗？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_ldl",
+      "scope": "node",
+      "question": "骆山大龙是几级非遗？",
+      "answer": "国家级。中国非遗网列明“龙舞（骆山大龙）”为2008年第二批国家级非遗扩展项目，编号Ⅲ-4，申报地区为江苏省溧水区，保护单位为南京市溧水区文化馆。",
+      "keys": [
+        "几级",
+        "哪一级",
+        "国家级",
+        "非遗"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_ldl:骆山大龙有多大？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_ldl",
+      "scope": "node",
+      "question": "骆山大龙有多大？",
+      "answer": "中国非遗网的项目介绍记载，传统骆山大龙长近百米，龙身24节，参与者约500人，分别承担舞龙、掌旗、掌灯和伴奏等工作。这是传统形制的资料描述，不代表每一场当代演出的规模都完全相同。",
+      "keys": [
+        "多大",
+        "龙身",
+        "多少人",
+        "几节",
+        "24节",
+        "500人"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_ldl:骆山大龙什么时候能看？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_ldl",
+      "scope": "node",
+      "question": "骆山大龙什么时候能看？",
+      "answer": "中国非遗网记载的传统活动时段是农历腊月二十四至次年正月十八。这描述的是传统习俗，并非2026年或下一年度的演出日历；实际能否观看、哪天哪场，请以骆山村、保护单位或主办方当年公布的安排为准。",
+      "keys": [
+        "什么时候",
+        "正月",
+        "档期",
+        "时间",
+        "能看"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_ldl:骆山大龙为什么是断尾的？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_ldl",
+      "scope": "node",
+      "question": "骆山大龙为什么是断尾的？",
+      "answer": "中国非遗网记载了一则民间传说：杨培庵救下断尾小白龙，带回家乡，村民后来按它的样子扎龙。因此断尾是这则故事解释的传统形制。传说与史实需要分开，不能把救龙故事当作真实历史事件。",
+      "keys": [
+        "断尾",
+        "白龙",
+        "传说"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_ldl:溧水一共有多少项非遗？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_ldl",
+      "scope": "node",
+      "question": "溧水一共有多少项非遗？",
+      "answer": "本次尚未取得按同一日期和统计口径汇总的溧水完整现行名录，因此不给当前精确总数。已核对的例子包括国家级骆山大龙，省级洪蓝玉带糕制作技艺、溧水剪纸，以及市级石臼渔歌、洪蓝手抓鸡制作技艺等。总数还需区文旅部门的完整名录核定，不能把不同批次、公示与正式名单直接相加。",
+      "keys": [
+        "多少项",
+        "多少非遗",
+        "几项非遗",
+        "非遗总量",
+        "有多少非遗",
+        "非遗有多少"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        },
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_tj:明觉铁画怎么做的？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_tj",
+      "scope": "node",
+      "question": "明觉铁画怎么做的？",
+      "answer": "明觉铁画以铁为材料，经过锻打、焊接等工序组织成线条与画面，借鉴国画的布局和笔意。可以从铁线的疏密、画面的层次与构图，认识这门手艺。",
+      "keys": [
+        "怎么做",
+        "锻制",
+        "技法",
+        "锻打"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "央广网：中国乡村之声明觉铁画介绍（技法）",
+          "url": "https://country.cnr.cn/xtxq/201406/t20140608_515636533.shtml",
+          "publishedAt": "2014-06-08"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_ljd:陆家大龙有什么特点？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_ljd",
+      "scope": "node",
+      "question": "陆家大龙有什么特点？",
+      "answer": "陆家大龙列入2023年第五批南京市非遗名录，编号NJⅢ-32。南京市农业农村局2025年刊载的报道介绍其为18节板龙，龙身结合竹编、剪纸和木工，内装木制平衡杆。这里说明报道记载的形制，不推定每场表演规模相同；报道的节期安排不能当作今年档期。",
+      "keys": [
+        "特点",
+        "板龙",
+        "18节",
+        "平衡杆"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "南京市农业农村局：陆家大龙形制报道",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202501/t20250126_5066382.html",
+          "publishedAt": "2025-01-26"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "c_lh:溧水剪纸去哪了解？",
+      "expertId": "04_dalonggu",
+      "nodeId": "c_lh",
+      "scope": "node",
+      "question": "溧水剪纸去哪了解？",
+      "answer": "省政府2023年正式名录中，“剪纸（溧水剪纸）”列为省级非遗扩展项目，编号JSⅥ-5，不能继续仅标为区级。南京市教育局报道洪蓝街道社区教育中心曾开设剪纸等非遗课程；这可作为了解渠道，具体地址、当前课程、报名方式与开放安排仍应向中心确认。",
+      "keys": [
+        "哪里",
+        "去哪",
+        "李氏",
+        "非遗",
+        "级别"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        },
+        {
+          "label": "南京市教育局：洪蓝社区教育中心非遗课程",
+          "url": "https://edu.nanjing.gov.cn/xwdt/gqdt/202410/t20241008_4779852.html",
+          "publishedAt": "2024-10-08"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

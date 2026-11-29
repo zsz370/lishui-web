@@ -85,6 +85,14 @@
 .plan-rain-advice button { display: block; }
 .itinerary-experience .itinerary-notice { font-size: 13px; color: #4a663f; }
 .itinerary-experience .itinerary-actions { flex-wrap: wrap; }
+.itinerary-tools { margin-top:20px; max-width:560px; }
+.itinerary-copy { display:inline-flex; justify-content:center; align-items:center; gap:8px; border:1px solid #6b8875; border-radius:4px; }
+.itinerary-secondary-actions { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 16px; margin-top:8px; }
+.itinerary-secondary-actions .account-plan-save { flex:1; }
+.itinerary-more { position:relative; }
+.itinerary-more summary { min-height:44px; padding:10px 0; color:#52664f; cursor:pointer; }
+.itinerary-more>div { position:absolute; right:0; top:100%; z-index:2; min-width:160px; padding:8px 12px; border:1px solid #cad4c2; border-radius:6px; background:#fffdf8; box-shadow:0 6px 16px #203f341a; }
+.itinerary-more button { display:block; width:100%; text-align:left; }
 .itinerary-experience .itinerary-local-note { color: #617355; font-size: 12px; }
 .itinerary-experience .itinerary-local-note.plan-field-error { color: #9b472c; }
 @media (max-width: 900px) { .plan-workspace { grid-template-columns: minmax(0, 1fr); } .plan-review { display: grid; grid-template-columns: 1fr 1fr; } }

@@ -1,5 +1,6 @@
 // 和风经服务端代理；显式关闭后端时才使用公开模型预报。
 import { apiRequest, backendEnabled, offlineDemo } from './api.js';
+import { weekendDates } from './tripConditions.js';
 const BASE_URL = import.meta.env?.VITE_WEATHER_API_BASE_URL || 'https://api.open-meteo.com/v1/forecast';
 export const weatherLocations = {
   lishui: { name: '溧水城区', latitude: 31.65, longitude: 119.02 },
@@ -73,6 +74,8 @@ export function selectWeatherDay(data, question) {
   const requestedDate = iso ? `${iso[1]}-${iso[2].padStart(2, '0')}-${iso[3].padStart(2, '0')}` : short ? `${data.days[0].date.slice(0, 4)}-${short[1].padStart(2, '0')}-${short[2].padStart(2, '0')}` : dayOnly ? `${data.days[0].date.slice(0, 7)}-${dayOnly[1].padStart(2, '0')}` : null;
   if (requestedDate) return data.days.find((day) => day.date === requestedDate) || null;
   if (daysLater) return data.days[Number(daysLater[1])] || null;
+  const weekend=weekendDates(question,data.days[0].date,(date,count)=>new Date(Date.parse(date+'T12:00:00Z')+count*86400000).toISOString().slice(0,10));
+  if(weekend)return data.days.find(day=>day.date===weekend.start)||null;
   if (/下周|下个月|下月|一周后|七天后|下个周末|下星期/.test(question)) return null;
   const weekday = question.match(/(?:周|星期|礼拜)([一二三四五六日天末])/);
   if (weekday) {

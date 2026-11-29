@@ -1,0 +1,14 @@
+{
+  "baseline": "20261014-navigation-fast-a594a74f6f",
+  "files": [
+    "public/assets/guide/voice/anna-v2-welcome-01.mp3",
+    "public/assets/guide/voice/anna-v2-welcome-02.mp3",
+    "public/assets/guide/voice/anna-v2-welcome-03.mp3",
+    "scripts/speech-api.test.mjs",
+    "server/speech.mjs",
+    "src/data/welcomeSpeech.js",
+    "src/pages/Atlas.css",
+    "src/pages/Atlas.jsx",
+    "src/services/annaSpeech.js"
+  ]
+}

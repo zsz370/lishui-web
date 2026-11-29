@@ -1,5 +1,7 @@
 import { guideSpeechActivity } from './guideSpeechActivity.js';
-// The browser supplies a local Chinese voice. Answer text never goes to a TTS endpoint.
+import { createAnnaSpeech } from './annaSpeech.js';
+import { offlineDemo } from './api.js';
+// Offline answers retain explicitly identified device speech. Online playback uses anna.
 export function splitSpeechText(text, limit = 180) {
   const chunks = [];
   let current = '';
@@ -14,7 +16,7 @@ export function splitSpeechText(text, limit = 180) {
   return chunks;
 }
 
-export function createAnswerSpeech({
+export function createLocalAnswerSpeech({
   synthesis = globalThis.speechSynthesis,
   Utterance = globalThis.SpeechSynthesisUtterance,
   onState = () => {},
@@ -101,4 +103,8 @@ export function createAnswerSpeech({
     timer = schedule(() => fail(run, '设备中文声音未就绪，请稍后重试；文字仍可阅读。'), 2000);
   };
   return { play, stop: () => cancel(), dispose: () => { disposed = true; cancel(false); } };
+}
+
+export function createAnswerSpeech(options = {}) {
+  return offlineDemo || options.mode === 'local' ? createLocalAnswerSpeech(options) : createAnnaSpeech(options);
 }

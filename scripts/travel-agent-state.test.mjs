@@ -79,7 +79,7 @@ test('只有国庆标签不调用今日天气或无日期住宿，默认交通�
 test('同名或区外位置不能静默选第一项，没有真实路线就不写分钟和公里',async()=>{
  let called=0;
  const providers=fakeTools({places:async name=>({places:[{name,adcode:'320117',location:'119.01,31.65'},{name,adcode:'320117',location:'119.05,31.68'},{name,adcode:'320106',location:'119.05,31.68'}]}),route:async()=>{called++;}});
- const reply=await createChat(providers,knowledge)(input(question));assert.equal(called,0);assert.equal(reply.kind,'planning');assert.doesNotMatch(reply.content,/约\d+分钟|\d+\.\d公里/);assert(reply.operations.trace.some(task=>task.taskId==='transport'&&task.status==='failed'));
+ const reply=await createChat(providers,knowledge)(input(question));assert.equal(called,0);assert.equal(reply.kind,'planning');assert.doesNotMatch(reply.content,/约\d+分钟|\d+\.\d公里/);assert(reply.operations.trace.some(task=>task.taskId==='transport'&&task.status==='needs_input'));assert(reply.choiceGroups.some(group=>group.choices.length===2));
 });
 
 test('南京市前缀可识别景区本体，停车场、小区和区外同名地点不成为导航端点',async()=>{

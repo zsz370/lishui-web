@@ -1,0 +1,36 @@
+{
+  "homeStatus": 200,
+  "homepageReferencesCurrentBuild": true,
+  "assets": [
+    {
+      "path": "/assets/index-0xMgI3Fv.js",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 472468
+    },
+    {
+      "path": "/assets/index-DjNGjlFg.css",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 158519
+    },
+    {
+      "path": "/assets/registration/police-badge.png",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 1403
+    },
+    {
+      "path": "/assets/EntranceCover-CORJKgg7.js",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 4102
+    },
+    {
+      "path": "/assets/EntranceCover-rl4XAJkT.css",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 4413
+    }
+  ]
+}

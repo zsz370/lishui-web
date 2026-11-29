@@ -1,0 +1,54 @@
+{
+  "base": "https://lsguide.cn",
+  "checkedAt": "2026-10-13T08:28:28Z",
+  "testAccount": "qaavatar077806ad",
+  "scope": "公网专用测试账号；注册、头像更新、退出与重新登录。凭据与Cookie只在内存。",
+  "passed": 6,
+  "requests": [
+    {
+      "operation": "signup",
+      "http": 200,
+      "durationMs": 4871
+    },
+    {
+      "operation": "profile",
+      "http": 200,
+      "durationMs": 2935
+    },
+    {
+      "operation": "session",
+      "http": 200,
+      "durationMs": 2597
+    },
+    {
+      "operation": "logout",
+      "http": 200,
+      "durationMs": 2861
+    },
+    {
+      "operation": "session",
+      "http": 200,
+      "durationMs": 2122
+    },
+    {
+      "operation": "login",
+      "http": 200,
+      "durationMs": 3614
+    },
+    {
+      "operation": "profile",
+      "http": 200,
+      "durationMs": 2577
+    },
+    {
+      "operation": "session",
+      "http": 200,
+      "durationMs": 2467
+    },
+    {
+      "operation": "logout",
+      "http": 200,
+      "durationMs": 2634
+    }
+  ]
+}

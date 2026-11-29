@@ -1,0 +1,30 @@
+{
+  "voice": "anna",
+  "format": "mp3",
+  "segments": [
+    {
+      "id": 1,
+      "text": "你好，欢迎来到溧水！我是淮源姐，很高兴陪你走这一程。",
+      "url": "/assets/guide/voice/anna-v1-welcome-01.mp3",
+      "bytes": 113710,
+      "elapsedMs": 774,
+      "sha256": "47e956049d4ac477493f2324889f5c4b89ec5a02ccde5078dad7200de80d76ff"
+    },
+    {
+      "id": 2,
+      "text": "想先看山水，还是尝尝当地滋味？从你喜欢的地方开始，咱们慢慢逛。",
+      "url": "/assets/guide/voice/anna-v1-welcome-02.mp3",
+      "bytes": 108276,
+      "elapsedMs": 588,
+      "sha256": "a3d5911ce08361560ed2168dfe02fc7a42078ac2e4252efb2e3902ca8439b313"
+    },
+    {
+      "id": 3,
+      "text": "游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。",
+      "url": "/assets/guide/voice/anna-v1-welcome-03.mp3",
+      "bytes": 135025,
+      "elapsedMs": 865,
+      "sha256": "741d4ed794747fa4745075aebbe106d7e7e9f4b20189464672598808ca814eb4"
+    }
+  ]
+}

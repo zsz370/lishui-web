@@ -1,0 +1,205 @@
+{
+  "bookChecks": [
+    {
+      "names": [
+        "无想山",
+        "洪蓝玉带糕",
+        "骆山大龙",
+        "通济街"
+      ],
+      "stage": "山水翻到第二页"
+    },
+    {
+      "names": [
+        "无想山",
+        "洪蓝手抓鸡",
+        "骆山大龙",
+        "通济街"
+      ],
+      "stage": "美食翻到第二页"
+    },
+    {
+      "names": [
+        "无想山",
+        "洪蓝手抓鸡",
+        "明觉铁画锻制技艺",
+        "通济街"
+      ],
+      "stage": "民俗方向键翻页"
+    }
+  ],
+  "catalogCheck": {
+    "books": 0,
+    "cards": 29,
+    "url": "http://127.0.0.1:15197/atlas?view=all"
+  },
+  "searchCheck": {
+    "query": " 陆家大龙 ",
+    "results": [
+      "陆家大龙",
+      "骆山大龙",
+      "何林坊双龙"
+    ]
+  },
+  "homeCheck": {
+    "cultureColumns": "803.469px",
+    "cultureLinks": [
+      "/nodes/c_ldl",
+      "/nodes/c_ldl"
+    ],
+    "overflow": false,
+    "savedTitleLines": 1,
+    "savedTitleWidth": 648.8854370117188,
+    "titles": [
+      "从一处喜欢的地方开始",
+      "选一条主题线路",
+      "走近溧水的龙舞",
+      "先问一个感兴趣的问题",
+      "出发前，确认这些小事",
+      "把喜欢的地方，留给下一程"
+    ]
+  },
+  "narrowChecks": [
+    {
+      "cultureFigures": 1,
+      "lines": 1,
+      "overflow": false,
+      "textWidth": 203.90625,
+      "title": "把喜欢的地方，留给下一程",
+      "titleWidth": 298,
+      "viewport": 393
+    },
+    {
+      "cultureFigures": 1,
+      "lines": 1,
+      "overflow": false,
+      "textWidth": 195.84375,
+      "title": "把喜欢的地方，留给下一程",
+      "titleWidth": 228.6666717529297,
+      "viewport": 320
+    }
+  ],
+  "mobileBook": {
+    "books": [
+      {
+        "copyRight": true,
+        "photoHeight": 180,
+        "title": "天生桥·胭脂河"
+      },
+      {
+        "copyRight": true,
+        "photoHeight": 180,
+        "title": "洪蓝玉带糕"
+      },
+      {
+        "copyRight": true,
+        "photoHeight": 180,
+        "title": "骆山大龙"
+      },
+      {
+        "copyRight": true,
+        "photoHeight": 180,
+        "title": "通济街"
+      }
+    ],
+    "fullLink": "22px",
+    "overflow": false,
+    "paginationSpans": [
+      "block",
+      "block",
+      "block",
+      "block"
+    ]
+  },
+  "lastPageNextEnabled": false,
+  "afterBack": {
+    "names": [
+      "天生桥·胭脂河",
+      "洪蓝玉带糕",
+      "骆山大龙",
+      "海乐城"
+    ],
+    "page": "海乐城第2 / 3页"
+  },
+  "originBook": {
+    "books": [
+      {
+        "copyRight": true,
+        "photoHeight": 260,
+        "title": "天生桥·胭脂河",
+        "width": 1060
+      },
+      {
+        "copyRight": true,
+        "photoHeight": 260,
+        "title": "洪蓝玉带糕",
+        "width": 1060
+      },
+      {
+        "copyRight": true,
+        "photoHeight": 260,
+        "title": "骆山大龙",
+        "width": 1060
+      },
+      {
+        "copyRight": true,
+        "photoHeight": 260,
+        "title": "通济街",
+        "width": 1060
+      }
+    ],
+    "bundle": [
+      "/assets/index-ee3TaPkJ.js"
+    ],
+    "fullLink": {
+      "fontSize": "24px",
+      "url": "/atlas?view=all"
+    },
+    "overflow": false
+  },
+  "originTurn": {
+    "names": [
+      "无想山",
+      "洪蓝玉带糕",
+      "骆山大龙",
+      "通济街"
+    ],
+    "pages": [
+      "无想山第2 / 9页",
+      "洪蓝玉带糕第1 / 7页",
+      "骆山大龙第1 / 10页",
+      "通济街第1 / 3页"
+    ]
+  },
+  "originCatalog": {
+    "count": 29,
+    "url": "http://127.0.0.1:15185/atlas?view=all"
+  },
+  "originHome": {
+    "cultureLinks": [
+      "/nodes/c_ldl",
+      "/nodes/c_ldl"
+    ],
+    "overflow": false,
+    "titleLines": 1,
+    "titles": [
+      "从一处喜欢的地方开始",
+      "选一条主题线路",
+      "走近溧水的龙舞",
+      "先问一个感兴趣的问题",
+      "出发前，确认这些小事",
+      "把喜欢的地方，留给下一程"
+    ]
+  },
+  "originMobile": {
+    "books": 4,
+    "fullLinkSize": "22px",
+    "overflow": false,
+    "photoHeights": [
+      180,
+      180,
+      180,
+      180
+    ]
+  }
+}

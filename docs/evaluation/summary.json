@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-10-04T12:45:08.172Z",
+  "scenarioCount": 30,
+  "repetitions": 3,
+  "model": "Qwen/Qwen3.5-4B",
+  "embedding": "BAAI/bge-m3",
+  "index": {
+    "ready": true,
+    "chunks": 61,
+    "dimensions": 1024,
+    "model": "BAAI/bge-m3",
+    "hash": "74134f20b166304a7616365995186783e611eb78ca426334b7f49130983eb4a2",
+    "builtAt": "2026-10-04T11:49:19.290Z"
+  },
+  "dataHash": "6aafdc9691e865eaadab707b2d33a245d972d613f19adc60d4ca98b2304a975f",
+  "method": "相同已审语料和每题冻结的真实工具/检索快照；模型选择/汇总为真实请求。单角色顺序执行与多角色并行执行同一任务规则。withoutRag禁用已审QA和检索，保留同一联网工具快照。",
+  "limitations": [
+    "工具快照回放不等待原始工具网络耗时，P50/P95仅表示回放加真实模型耗时，不能代表公网端到端性能。",
+    "自动词项/来源/任务检查不是人工语义评分，人工评分字段仍为空。",
+    "两种调度共用工具与规则，是受控架构基线，不代表任意自主单智能体。",
+    "只记录实际token与调用量；未确认单价，不折算货币成本。",
+    "天气等快照对应采集时，不能作为后来出行日承诺。"
+  ],
+  "modes": {
+    "single": {
+      "runs": 90,
+      "automatedPassed": 90,
+      "p50ReplayMs": 559,
+      "p95ReplayMs": 12015,
+      "modelCalls": 57,
+      "reportedTokens": 30888,
+      "toolCalls": 93
+    },
+    "multi": {
+      "runs": 90,
+      "automatedPassed": 90,
+      "p50ReplayMs": 559,
+      "p95ReplayMs": 12015,
+      "modelCalls": 57,
+      "reportedTokens": 29225,
+      "toolCalls": 93
+    },
+    "withoutRag": {
+      "runs": 36,
+      "automatedPassed": 6,
+      "p50ReplayMs": 966,
+      "p95ReplayMs": 10264,
+      "modelCalls": 36,
+      "reportedTokens": 64798,
+      "toolCalls": 36
+    }
+  }
+}

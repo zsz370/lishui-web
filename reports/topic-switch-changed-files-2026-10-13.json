@@ -1,0 +1,12 @@
+[
+  "scripts/topic-switch.test.mjs",
+  "server/calendarAnswer.mjs",
+  "server/chat.mjs",
+  "src/services/answerDepth.js",
+  "src/services/calendarQuestion.js",
+  "src/services/casualConversation.js",
+  "src/services/chatContext.js",
+  "src/services/conversationContext.js",
+  "src/services/dialogueState.js",
+  "src/services/recommendationContext.js"
+]

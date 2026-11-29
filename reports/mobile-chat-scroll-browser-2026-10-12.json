@@ -1,0 +1,150 @@
+{
+  "environment": "Isolated local simulated provider, real SSE and production build",
+  "initialChat": {
+    "clientHeight": 413,
+    "composer": {
+      "bottom": 937.5833358764648,
+      "height": 72.52083587646484,
+      "left": 30.666667938232425,
+      "right": 344.0000114440918,
+      "top": 865.0625,
+      "width": 313.3333435058594,
+      "x": 30.666667938232425,
+      "y": 865.0625
+    },
+    "dialogue": {
+      "bottom": 948.25,
+      "height": 560,
+      "left": 18,
+      "right": 356.66668701171875,
+      "top": 388.25,
+      "width": 338.66668701171875,
+      "x": 18,
+      "y": 388.25
+    },
+    "height": 844,
+    "overflowY": "auto",
+    "overscrollY": "auto",
+    "scrollHeight": 423,
+    "width": 390
+  },
+  "liveFollow": {
+    "end": 12150,
+    "gap": 0.6669921875,
+    "pending": "true",
+    "top": 12149.3330078125
+  },
+  "liveReadStart": {
+    "end": 12389,
+    "pending": "true",
+    "top": 11305.3330078125
+  },
+  "liveReadEnd": {
+    "end": 13611,
+    "pending": "false",
+    "top": 11305.3330078125
+  },
+  "latestVisible": true,
+  "resumed": {
+    "gap": -0.3330078125,
+    "pending": "false"
+  },
+  "resumedWhileStreaming": {
+    "gap": 0.6669921875,
+    "pending": "true"
+  },
+  "finishedFollow": {
+    "gap": 0.666015625,
+    "hasFinalText": true,
+    "pageEnd": 518,
+    "pageTop": 413.3333435058594,
+    "pending": "false"
+  },
+  "layoutChecks": [
+    {
+      "clientHeight": 301,
+      "composerPosition": "static",
+      "dialogueHeight": 448,
+      "gap": 0.666015625,
+      "height": 640,
+      "overflowY": "auto",
+      "overscrollY": "auto",
+      "scrollHeight": 20937,
+      "width": 360
+    },
+    {
+      "clientHeight": 413,
+      "composerPosition": "static",
+      "dialogueHeight": 560,
+      "gap": 0.666015625,
+      "height": 844,
+      "overflowY": "auto",
+      "overscrollY": "auto",
+      "scrollHeight": 20937,
+      "width": 390
+    },
+    {
+      "clientHeight": 486,
+      "composerPosition": "static",
+      "dialogueHeight": 680,
+      "gap": -0.333984375,
+      "height": 1024,
+      "overflowY": "auto",
+      "overscrollY": "auto",
+      "scrollHeight": 17583,
+      "width": 768
+    },
+    {
+      "clientHeight": 431,
+      "composerPosition": "static",
+      "dialogueHeight": 625,
+      "gap": 0,
+      "height": 900,
+      "overflowY": "auto",
+      "overscrollY": "auto",
+      "scrollHeight": 10845,
+      "width": 1440
+    }
+  ],
+  "sentFromOld": {
+    "gap": 0.333984375,
+    "pending": "true"
+  },
+  "cancelled": {
+    "gap": 0.333984375,
+    "pending": "false",
+    "text": "随。\n\n本地滚动验收 · 第36段\n这是一段模拟回答，用来观察消息列表能否随着新文字出现而保持在底部。上滑阅读时应保留位置，点击最新内容后应恢复跟随。\n\n模拟回答已结束。 朗读答复你好淮源姐已停止这次查询，可以调整问题后继续。答复未完成，请重试后参考完整结果。"
+  },
+  "navBefore": {
+    "end": 20801,
+    "top": 19956.666015625
+  },
+  "navAfter": {
+    "end": 20853,
+    "top": 19956.666015625
+  },
+  "finalView": {
+    "composer": {
+      "bottom": 642.2500228881836,
+      "height": 72.52083587646484,
+      "left": 30.666667938232425,
+      "right": 344.0000114440918,
+      "top": 569.7291870117188,
+      "width": 313.3333435058594,
+      "x": 30.666667938232425,
+      "y": 569.7291870117188
+    },
+    "gap": 0.666015625,
+    "pageTop": 295.3333435058594,
+    "rect": {
+      "bottom": 569.7291870117188,
+      "height": 413.4791870117187,
+      "left": 18.666667938232425,
+      "right": 356.0000114440918,
+      "top": 156.25,
+      "width": 337.3333435058594,
+      "x": 18.666667938232425,
+      "y": 156.25
+    }
+  }
+}

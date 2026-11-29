@@ -1,9 +1,10 @@
 import { memo, useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { PaperPlaneRight, ImageSquare, Pause, Play, ArrowUpRight } from '@phosphor-icons/react';
+import { PaperPlaneRight, ImageSquare, Pause, Play } from '@phosphor-icons/react';
 import WelcomeGuide from './WelcomeGuide.jsx';
 import { getPersona, HOST_ID } from '../data/personas.js';
 import { responsiveHero } from '../data/responsiveMedia.js';
+import { useDesignReview } from '../data/designReview.jsx';
 
 const scenes = [
   { id: 'lakeside', name: '湖畔暮色', src: '/assets/images/hero-lakeside.webp', alt: '湖畔弯曲的道路与落日，来自项目溧水风景素材' },
@@ -20,6 +21,7 @@ const nextScene = (current, available) => {
 };
 
 export default memo(function HomeHero({ editorial = false }) {
+  const { entryActive } = useDesignReview();
   const [scene, setScene] = useState(0);
   const [question, setQuestion] = useState('');
   const [failed, setFailed] = useState([]);
@@ -45,10 +47,10 @@ export default memo(function HomeHero({ editorial = false }) {
   useEffect(() => {
     const ready = loaded.filter(index => !failed.includes(index));
     if (failed.includes(scene) && ready.length) { setScene(nextScene(scene, ready)); return undefined; }
-    if (paused || reduced || !visible || ready.length < 2) return undefined;
+    if (entryActive || paused || reduced || !visible || ready.length < 2) return undefined;
     const timer = window.setTimeout(() => setScene(value => nextScene(value, ready)), 5000);
     return () => window.clearTimeout(timer);
-  }, [scene, paused, reduced, visible, loaded, failed, manualTurn]);
+  }, [scene, paused, reduced, visible, loaded, failed, manualTurn, entryActive]);
   const select = index => {
     setScene(index);
     setManualTurn(value => value + 1);
@@ -70,14 +72,14 @@ export default memo(function HomeHero({ editorial = false }) {
     <div className="home-hero-content">
       <div className="home-hero-copy">
         <p className="home-eyebrow">{editorial ? '南京 · 溧水' : '你的溧水旅行向导'}</p>
-        <h1 id="home-title">{editorial ? <>山水之间，<br/>遇见美溧。</> : <>来溧水，<br/>问淮源姐。</>}</h1>
+        <h1 id="home-title">{editorial ? <>山水之间<br/>遇见美溧</> : <>来溧水，<br/>问淮源姐。</>}</h1>
         <p className="home-hero-description">{editorial ? <>在秦淮源头，寻一段山水与烟火。</> : <>山水怎么逛，乡味怎么尝？<br/>从你的好奇，开始这一程。</>}</p>
         <form className="home-question-form" onSubmit={ask}>
           <label className="home-sr-only" htmlFor="home-question">问淮源姐</label>
           <input id="home-question" maxLength={1000} value={question} onChange={event=>setQuestion(event.target.value)}/>
           <button type="submit" aria-label="和淮源姐开始对话"><PaperPlaneRight size={23} aria-hidden="true"/></button>
         </form>
-        <div className="hero-question-links"><Link to="/guide?q=只有一天，没有车，怎么逛溧水？">帮我规划一天<ArrowUpRight size={16} aria-hidden="true"/></Link><Link to="/guide?node=n_wx&q=无想山名字是怎么来的？">听无想山的故事<ArrowUpRight size={16} aria-hidden="true"/></Link></div>
+        <div className="hero-question-links"><Link to="/guide?q=只有一天，没有车，怎么逛溧水？">帮我规划一天</Link><Link to="/guide?node=n_wx&q=无想山名字是怎么来的？">听无想山的故事</Link></div>
         <div className="hero-scene-caption">
           <div role="group" aria-label="选择首页风景">{scenes.map((item,index)=><button type="button" key={item.id} aria-label={'查看'+item.name} aria-pressed={scene===index} disabled={failed.includes(index)} onClick={()=>select(index)}>{item.name}</button>)}</div>
           <button className="hero-carousel-toggle" type="button" aria-controls="home-scenery" aria-label={paused?'继续首页风景轮播':'暂停首页风景轮播'} aria-pressed={paused||reduced} disabled={reduced||available.length<2} onClick={()=>setPaused(value=>!value)}>{paused||reduced?<Play size={17} aria-hidden="true"/>:<Pause size={17} aria-hidden="true"/>}<span className="home-sr-only">{reduced?'静态模式':paused?'继续轮播':'暂停轮播'}</span></button>

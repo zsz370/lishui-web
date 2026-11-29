@@ -144,11 +144,6 @@
 .app-shell.travel-redesign .single-guide-heading { margin-bottom:26px; }
 .app-shell.travel-redesign .single-guide-heading nav { gap:20px; }
 .app-shell.travel-redesign .single-guide-heading nav a { font-size:14px; color:var(--site-ink); }
-.app-shell.travel-redesign .guide-resume { background:var(--site-surface); border-color:var(--site-line); border-radius:8px; padding:18px 24px; margin-bottom:24px; }
-.app-shell.travel-redesign .guide-resume-disclosure { border:1px solid var(--site-line); border-radius:6px; background:var(--site-surface); margin-bottom:22px; padding:0 18px; }
-.app-shell.travel-redesign .guide-resume-disclosure>summary { min-height:48px; font-size:14px; cursor:pointer; padding:10px 0; }
-.app-shell.travel-redesign .guide-resume-disclosure>summary span { color:var(--site-muted); font-size:12px; margin-left:18px; }
-.app-shell.travel-redesign .guide-resume-disclosure .guide-resume { border:0; padding:12px 0; margin:0; }
 .app-shell.travel-redesign .guide-context { background:var(--site-surface); padding:10px 16px; border-radius:4px; }
 .app-shell.travel-redesign .guide-conversation { grid-template-columns:230px minmax(0,1fr); gap:34px; align-items:start; }
 .app-shell.travel-redesign .guide-presence { background:var(--site-surface); border:1px solid var(--site-line); border-radius:8px; padding:20px 16px; position:sticky; top:96px; }
@@ -158,7 +153,6 @@
 .app-shell.travel-redesign .guide-presence small { color:var(--site-muted); font-size:12px; }
 .app-shell.travel-redesign .guide-dialogue { border:1px solid var(--site-line); background:#fff; border-radius:8px; box-shadow:none; }
 .app-shell.travel-redesign .guide-conversation:not(.is-keyboard-open) .guide-dialogue { height:clamp(440px,calc(100dvh - 275px),680px); min-height:0; }
-.app-shell.travel-redesign .single-guide-page:has(.guide-resume-disclosure) .guide-conversation:not(.is-keyboard-open) .guide-dialogue { height:clamp(330px,calc(100dvh - 380px),620px); }
 .app-shell.travel-redesign .guide-dialogue-top { padding:12px 24px; border-color:var(--site-line); background:#fafbf8; font-size:13px; flex-shrink:0; }
 .app-shell.travel-redesign .guide-dialogue-top button { font-size:13px; border:1px solid var(--site-line); border-radius:4px; padding:5px 12px; }
 .app-shell.travel-redesign .guide-dialogue-messages { min-height:0; max-height:none; padding:26px 30px; }
@@ -345,24 +339,45 @@
  .app-shell.travel-redesign .guide-presence h2 { font-size:23px; margin-top:4px; }
  .app-shell.travel-redesign .guide-presence p { font-size:13px; }
  .app-shell.travel-redesign .guide-presence small { font-size:11px; }
- .app-shell.travel-redesign .guide-conversation:not(.is-keyboard-open) .guide-dialogue { height:560px; min-height:0; }
- .app-shell.travel-redesign .single-guide-page:has(.guide-resume-disclosure) .guide-conversation:not(.is-keyboard-open) .guide-dialogue { height:560px; }
- .app-shell.travel-redesign .guide-conversation:not(.is-keyboard-open) .guide-composer { position:fixed; bottom:calc(76px + env(safe-area-inset-bottom)); left:18px; right:18px; margin:0; z-index:34; background:#fafbf8; box-shadow:0 -8px 18px rgba(250,251,248,.92); }
- .app-shell.travel-redesign .guide-conversation:not(.is-keyboard-open) .guide-dialogue-messages { padding-bottom:110px; }
+ /* A bounded message list can scroll; reaching its edge still scrolls the page. */
+ .app-shell.travel-redesign .guide-conversation:not(.is-keyboard-open) .guide-dialogue,
+ .app-shell.travel-redesign .guide-conversation .guide-dialogue-messages { flex:1; overflow-y:auto; overscroll-behavior-y:auto; min-height:0; max-height:none; padding:18px; }
+ .app-shell.travel-redesign .guide-conversation.is-keyboard-open .guide-dialogue { position:fixed; z-index:35; left:12px; right:12px; top:calc(var(--chat-viewport-top) + 8px); height:calc(var(--chat-visible-height) - 16px); min-height:0; }
+ .app-shell.travel-redesign .guide-conversation .guide-composer { position:static; margin:0 12px 10px; }
+ .app-shell.travel-redesign .guide-new-content { position:static; margin:0 12px 8px; padding:8px 12px; }
  .app-shell.travel-redesign .guide-dialogue-top { padding:9px 16px; }
- .app-shell.travel-redesign .guide-dialogue-messages { padding:22px 18px; }
- .app-shell.travel-redesign .guide-chat-welcome h2 { font-size:23px; }
- .app-shell.travel-redesign .guide-chat-welcome>div { grid-template-columns:1fr; }
+ .app-shell.travel-redesign .guide-chat-welcome { padding:0 0 6px; }
+ .app-shell.travel-redesign .guide-chat-welcome h2 { font-size:21px; }
+ .app-shell.travel-redesign .guide-chat-welcome p { margin-top:8px; font-size:14px; line-height:1.8; }
+ .app-shell.travel-redesign .guide-chat-welcome>div { grid-template-columns:1fr; gap:8px; margin-top:16px; }
+ .app-shell.travel-redesign .guide-chat-welcome button { padding:10px 12px; text-align:left; }
  .app-shell.travel-redesign .guide-composer { margin:0 12px; padding:10px; }
- .app-shell.travel-redesign .guide-input-note { padding:10px 15px 14px; font-size:11px; }
- .app-shell.travel-redesign .guide-resume { padding:18px; }
+ .app-shell.travel-redesign .guide-input-note { display:none; }
+ .app-shell.travel-redesign .guide-keyboard-hint { display:none; }
+ .app-shell.travel-redesign .guide-input-note.is-storage-error { display:block; padding:10px 15px 14px; font-size:11px; }
  .app-shell.travel-redesign .plan-scenes,.app-shell.travel-redesign .plan-basics { padding:22px; }
  .app-shell.travel-redesign .plan-fields { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 14px; }
  .app-shell.travel-redesign .plan-workspace { grid-template-columns:1fr; gap:28px; }
- .app-shell.travel-redesign .plan-stop { padding:22px 18px; }
+ .app-shell.travel-redesign .itinerary-heading { margin-bottom:20px; }
+ .app-shell.travel-redesign .itinerary-heading h1 { font-size:28px; }
+ .app-shell.travel-redesign .itinerary-heading h1+p { font-size:14px; margin-top:6px; }
+ .app-shell.travel-redesign .itinerary-actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:0; }
+ .app-shell.travel-redesign .itinerary-actions button { width:100%; min-height:48px; padding:10px 8px; }
+ .app-shell.travel-redesign .itinerary-experience>.journey-thread { display:none; }
+ .app-shell.travel-redesign .itinerary-secondary-actions { align-items:start; margin-top:10px; }
+ .app-shell.travel-redesign .itinerary-secondary-actions .account-plan-save { flex:1; }
+ .app-shell.travel-redesign .itinerary-secondary-actions .experience-text-button { padding:6px 0; font-size:13px; }
+ .app-shell.travel-redesign .itinerary-more summary { font-size:13px; }
+ .app-shell.travel-redesign .itinerary-more>div { right:0; }
+ .app-shell.travel-redesign .itinerary-experience>.page-guide-jump { font-size:13px; }
+ .app-shell.travel-redesign .plan-section-heading { margin-bottom:16px; gap:6px; }
+ .app-shell.travel-redesign .plan-section-heading h2 { font-size:20px; }
+ .app-shell.travel-redesign .plan-stop { padding:18px 15px; }
  .app-shell.travel-redesign .plan-stop-fields { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px 12px; }
- .app-shell.travel-redesign .plan-stop-heading h3 { font-size:21px; }
- .app-shell.travel-redesign .plan-stop-controls { flex-wrap:wrap; max-width:84px; }
+ .app-shell.travel-redesign .plan-stop-heading { display:grid; grid-template-columns:28px minmax(0,1fr); align-items:start; }
+ .app-shell.travel-redesign .plan-stop-heading h3 { font-size:20px; }
+ .app-shell.travel-redesign .plan-stop-controls { grid-column:2; flex-wrap:nowrap; max-width:none; justify-content:flex-start; gap:8px; }
+ .app-shell.travel-redesign .plan-stop-controls button { width:44px; min-width:44px; }
  .app-shell.travel-redesign .plan-endpoints { grid-template-columns:1fr; }
  .app-shell.travel-redesign .plan-review>section { padding:24px; }
  .app-shell.travel-redesign .service-menu { grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; }

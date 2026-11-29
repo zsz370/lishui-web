@@ -1,0 +1,12 @@
+{
+  "changedFiles": [
+    "src/pages/Atlas.css",
+    "src/pages/Atlas.jsx",
+    "src/pages/Home.css",
+    "src/pages/Home.jsx"
+  ],
+  "deletedFiles": [],
+  "allServerFilesUnchanged": true,
+  "auditedCorpusUnchanged": true,
+  "voiceAndAnimationUnchanged": true
+}

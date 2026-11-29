@@ -1,0 +1,33 @@
+{
+  "release": "20261012-mobile-chat-scroll-43f23113a148",
+  "backup": "/var/backups/lishui-guide/20261012-mobile-chat-scroll-43f23113a148-static-v2/site",
+  "staticFilesChecked": 100,
+  "previousHashedAssetsRetained": 832,
+  "originHTTP": {
+    "/": 200,
+    "/guide": 200,
+    "/atlas": 200,
+    "/nodes/n_tsq": 200,
+    "/itinerary": 200,
+    "/login": 200,
+    "/culture/dragon": 200,
+    "/assets/fonts/lishui-entrance-serif.woff2": 200,
+    "/assets/registration/police-badge.png": 200,
+    "/assets/EntranceCover-DZfjMFID.js": 200,
+    "/assets/EntranceCover-rl4XAJkT.css": 200,
+    "/assets/Guide-BUKBD_jC.css": 200,
+    "/assets/Guide-BVxpvqsl.js": 200,
+    "/assets/PageGuide-KtfTcbEQ.js": 200
+  },
+  "nginxUnchanged": true,
+  "cyberFilesUnchanged": true,
+  "cyberFilesChecked": 532,
+  "cyberProcessesUnchanged": true,
+  "port3000Unchanged": true,
+  "apiProcessUnchanged": true,
+  "serverSourceUnchanged": true,
+  "speechVoice": "anna",
+  "apiReady": true,
+  "atomicStaticExchange": true,
+  "frontendOnly": true
+}

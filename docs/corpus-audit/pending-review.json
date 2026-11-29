@@ -1,0 +1,106 @@
+{
+  "version": "2026-10-07-usability-retirement",
+  "count": 10,
+  "items": [
+    {
+      "id": "c_syg:来首溧水童谣？",
+      "nodeId": "c_syg",
+      "scope": "node",
+      "question": "来首溧水童谣？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "原稿儿歌尚未取得溧水本地采录或可定位文献出处，不能把通行儿歌认作溧水专属童谣，也不输出未核歌词。"
+    },
+    {
+      "id": "f_ypg:晶桥云片糕最早起源于哪年？",
+      "nodeId": "f_ypg",
+      "scope": "node",
+      "question": "晶桥云片糕最早起源于哪年？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺晶桥地方志、保护单位或可定位历史资料；一般云片糕介绍不能证明地方起源。"
+    },
+    {
+      "id": "c_tj:明觉铁画现在是省级非遗吗？",
+      "nodeId": "c_tj",
+      "scope": "node",
+      "question": "明觉铁画现在是省级非遗吗？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "仍缺省级正式认定文件；既有2008年市级名录不能证明当前是否升级。"
+    },
+    {
+      "id": "c_syg:石臼渔歌有哪些传统曲目？",
+      "nodeId": "c_syg",
+      "scope": "node",
+      "question": "石臼渔歌有哪些传统曲目？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺项目申报材料或保护单位曲目清单，不能把同名创作歌曲当成全部传统曲目。"
+    },
+    {
+      "id": "service:transport:天生桥停车场今天还有车位吗？",
+      "serviceId": "transport",
+      "scope": "service",
+      "question": "天生桥停车场今天还有车位吗？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺当日停车场运营或实时车位信息。"
+    },
+    {
+      "id": "service:accessibility:东屏湖观景入口最近的卫生间在哪里？",
+      "serviceId": "accessibility",
+      "scope": "service",
+      "question": "东屏湖观景入口最近的卫生间在哪里？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺具体入口对应的设施地图和当前开放确认。"
+    },
+    {
+      "id": "service:accessibility:海乐城母婴室具体在哪一层？",
+      "serviceId": "accessibility",
+      "scope": "service",
+      "question": "海乐城母婴室具体在哪一层？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺商场官方楼层导览和当前设施确认。"
+    },
+    {
+      "id": "service:accessibility:东庐山观音寺有没有全程无台阶路线？",
+      "serviceId": "accessibility",
+      "scope": "service",
+      "question": "东庐山观音寺有没有全程无台阶路线？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺场所无障碍路线图及管理方确认。"
+    },
+    {
+      "id": "service:support:通济街哪里可以免费寄存行李？",
+      "serviceId": "support",
+      "scope": "service",
+      "question": "通济街哪里可以免费寄存行李？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺溧水具体点位、运营时间和收费公示。"
+    },
+    {
+      "id": "service:etiquette:郭兴庄园现在允许带宠物入园吗？",
+      "serviceId": "etiquette",
+      "scope": "service",
+      "question": "郭兴庄园现在允许带宠物入园吗？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "缺庄园当前宠物入园规定。"
+    }
+  ]
+}

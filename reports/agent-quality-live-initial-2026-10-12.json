@@ -1,0 +1,834 @@
+{
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "index": {
+    "ready": true,
+    "chunks": 127,
+    "dimensions": 1024,
+    "model": "BAAI/bge-m3",
+    "hash": "50eb0894f9da306ac52fb72e64a1b476b8f92a2160a0a347b4afc4aa715f1b38",
+    "builtAt": "2026-10-07T07:45:45.044Z"
+  },
+  "samples": [
+    {
+      "question": "天生桥和无想山哪个更适合老人？",
+      "kind": "unavailable",
+      "ms": 11793,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。",
+      "characters": 38,
+      "sources": [
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟（地名叙述）",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2020-10-29"
+        },
+        {
+          "label": "金陵图书馆：夏日溧水无想山作",
+          "url": "https://www.jllib.cn/zy/gbgk/jtzc/202104/P020210422372176308406.pdf",
+          "publishedAt": "2017"
+        },
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "generate",
+          "durationMs": 1046,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 144,
+            "completionTokens": 10,
+            "totalTokens": 154
+          }
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 6,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 828,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1825,
+            "completionTokens": 21,
+            "totalTokens": 1846
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 6,
+          "selected": 3
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 7487,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1283,
+            "completionTokens": 337,
+            "totalTokens": 1620
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 2407,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 840,
+            "completionTokens": 121,
+            "totalTokens": 961
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge"
+        }
+      ]
+    },
+    {
+      "question": "天生桥和周园哪个更适合带孩子？",
+      "kind": "unavailable",
+      "ms": 22698,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。",
+      "characters": 38,
+      "sources": [
+        {
+          "label": "从南京坐公交到溧水周园,天生桥,溧水博物馆一日游 - 联途",
+          "url": "https://www.liantu.cn/baike/k110544.html"
+        },
+        {
+          "label": "南京市溧水旅游景点大全(不断更新)- 南京本地宝",
+          "url": "http://nj.bendibao.com/xiuxian/2021630/109802.shtm"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "generate",
+          "durationMs": 661,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 144,
+            "completionTokens": 10,
+            "totalTokens": 154
+          }
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 6,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 993,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1612,
+            "completionTokens": 33,
+            "totalTokens": 1645
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "failed",
+          "reason": "invalid_selection",
+          "taskId": "knowledge"
+        },
+        {
+          "operation": "tool_budget",
+          "method": "search",
+          "status": "started",
+          "count": 1
+        },
+        {
+          "operation": "search",
+          "durationMs": 412,
+          "status": "completed"
+        },
+        {
+          "operation": "knowledge_search",
+          "status": "found",
+          "attempt": 1,
+          "received": 5,
+          "accepted": 5
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1049,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 3316,
+            "completionTokens": 17,
+            "totalTokens": 3333
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 5,
+          "selected": 2
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 8233,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 2104,
+            "completionTokens": 366,
+            "totalTokens": 2470
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 6493,
+          "status": "failed",
+          "usage": {
+            "promptTokens": 1614,
+            "completionTokens": 220,
+            "totalTokens": 1834
+          }
+        },
+        {
+          "operation": "agent_recovery",
+          "method": "verifyEvidence",
+          "status": "retrying",
+          "attempt": 1
+        },
+        {
+          "operation": "generate",
+          "durationMs": 4635,
+          "status": "failed",
+          "usage": {
+            "promptTokens": 1614,
+            "completionTokens": 220,
+            "totalTokens": 1834
+          }
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "upstream_failed",
+          "taskId": "knowledge"
+        }
+      ]
+    },
+    {
+      "question": "介绍通济街",
+      "kind": "rag",
+      "ms": 9282,
+      "content": "通济街是溧水城中商圈里的一条街巷，和旁边的海乐城、永寿坊一起，构成了城区里逛街、吃饭、看人气的游逛线索 [K1][K3]。去的时候可以把这里当作城市日常的一站，和山林湖泊的安静换个节奏，看看街巷怎么把店铺、人流和商业活动连在一起 [K3]。\n\n看点可以从“街巷与店铺”入手。散步时留意街边的招牌、店门怎么开、人怎么进出，再比较不同店铺的风格和摆放，就能感觉到这条街的日常气息 [K3]。喜欢观察城市的人，可以多看街巷的走向、路面的变化、行人的停留点；喜欢逛街的人，可以按口味挑店，看看哪些店在营业、哪些在排队 [K3]。\n\n找乡味要先定目标，再查位置和营业情况，别指望每家店当天都开门，也别指望某家店一定供应某道菜 [K2]。到了街里，可以按自己的口味停下来吃一餐，让行程有一段随心的时间，把城市日常和街边店铺一起放进体验里 [K3]。\n\n把通济街和海乐城、永寿坊的商圈介绍一起看，能更清楚地认识溧水城中的商业片区，也能在街巷与商业空间之间做选择 [K1][K3]。如果接下来想继续逛，可以问问“海乐城和永寿坊各有什么适合停留的角落”，再决定下一步怎么走。",
+      "characters": 478,
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 3,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 791,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1355,
+            "completionTokens": 20,
+            "totalTokens": 1375
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 3,
+          "selected": 3
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 7560,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1254,
+            "completionTokens": 319,
+            "totalTokens": 1573
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 926,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 830,
+            "completionTokens": 15,
+            "totalTokens": 845
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "question": "介绍海乐城",
+      "kind": "unavailable",
+      "ms": 8036,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。",
+      "characters": 38,
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 3,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1196,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1317,
+            "completionTokens": 21,
+            "totalTokens": 1338
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 3,
+          "selected": 3
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 6086,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1235,
+            "completionTokens": 269,
+            "totalTokens": 1504
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 751,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 761,
+            "completionTokens": 15,
+            "totalTokens": 776
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge"
+        }
+      ]
+    },
+    {
+      "question": "介绍郭兴庄园",
+      "kind": "unavailable",
+      "ms": 7784,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。",
+      "characters": 38,
+      "sources": [
+        {
+          "label": "溧水区政府：郭兴庄园旅游特色",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221128_3767323.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 3,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 925,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1343,
+            "completionTokens": 21,
+            "totalTokens": 1364
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 3,
+          "selected": 3
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 5730,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1247,
+            "completionTokens": 259,
+            "totalTokens": 1506
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1125,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 764,
+            "completionTokens": 15,
+            "totalTokens": 779
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge"
+        }
+      ]
+    },
+    {
+      "question": "介绍天生桥",
+      "kind": "unavailable",
+      "ms": 21571,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。",
+      "characters": 38,
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 4,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1034,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1307,
+            "completionTokens": 25,
+            "totalTokens": 1332
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 4,
+          "selected": 4
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 19775,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1257,
+            "completionTokens": 366,
+            "totalTokens": 1623
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 760,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 878,
+            "completionTokens": 15,
+            "totalTokens": 893
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge"
+        }
+      ]
+    },
+    {
+      "question": "介绍无想山",
+      "kind": "unavailable",
+      "ms": 25086,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。",
+      "characters": 38,
+      "sources": [
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟（地名叙述）",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2020-10-29"
+        },
+        {
+          "label": "金陵图书馆：夏日溧水无想山作",
+          "url": "https://www.jllib.cn/zy/gbgk/jtzc/202104/P020210422372176308406.pdf",
+          "publishedAt": "2017"
+        },
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        },
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 5,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 876,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1643,
+            "completionTokens": 24,
+            "totalTokens": 1667
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 5,
+          "selected": 4
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 22956,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1314,
+            "completionTokens": 355,
+            "totalTokens": 1669
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1252,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 924,
+            "completionTokens": 26,
+            "totalTokens": 950
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge"
+        }
+      ]
+    },
+    {
+      "question": "介绍天生桥、无想山、周园和石臼湖",
+      "kind": "unavailable",
+      "ms": 12402,
+      "content": "这次讲解没能完成，点“重试”我再帮你整理。也可以先打开这处风物的介绍继续看。\n\n石臼湖的名字，据江苏省地方志网站《洪蓝山水古今吟》记载，是因为湖面形状像一口石臼，所以叫石臼湖 [K2]。这里最吸引人的是那种开阔感，水面、远岸和天空连成一片，大尺度的风景让人心静。相比不停换地方拍照，不如先找个安全的地方停下来，看看湖面上的光影变化，观察远处和近处的层次，试着把湖景和岸边的环境放进同一个画面里 [K4]。\n\n去的时候，可以留意南京地铁 S9 号线。这趟列车有一段是跨越石臼湖的景观路段，被称为“水上列车”，其实是列车在桥上行驶，并非真的在水面上 [K3]。从列车车窗看湖，能获得和岸边停留完全不同的视角，水面随着列车行进在眼前展开，把静止的湖和移动的风景联系起来 [K4]。不过要注意，观景时不要进入铁路设施或未开放水域，安全是第一位的 [K3]。\n\n石臼湖适合欣赏开阔湖景和夕阳，水位高低和天气状况会影响“天空之镜”这类景观的效果 [K1]。冬季这里还有候鸟景观，但观鸟时要保持距离，不要惊扰它们 [K1]。出发前记得查一下当天的天气，只在已开放的区域观景。不要把枯水期的湖滩直接当作可以随意骑行或露营的场地，那里可能并不适合 [K1]。\n\n这段旅程的线索，除了湖名来历和跨湖列车，还可以关注湖区文化与自然环境的结合。如果你感兴趣，我们可以聊聊溧水其他山水景点，比如天生桥或无想山，看看它们和石臼湖在风光上有什么不同的特点。",
+      "characters": 613,
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        },
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2021-04-30"
+        },
+        {
+          "label": "金陵图书馆：夏日溧水无想山作",
+          "url": "https://www.jllib.cn/zy/gbgk/jtzc/202104/P020210422372176308406.pdf",
+          "publishedAt": "2017"
+        },
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        },
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        },
+        {
+          "label": "南京市政府：石臼湖与水上列车",
+          "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge:n_tsq",
+          "status": "found",
+          "count": 4,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge:n_wx",
+          "status": "found",
+          "count": 5,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge:n_zy",
+          "status": "found",
+          "count": 4,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge:n_sj",
+          "status": "found",
+          "count": 4,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 986,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1460,
+            "completionTokens": 24,
+            "totalTokens": 1484
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 4,
+          "selected": 4
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1051,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1645,
+            "completionTokens": 25,
+            "totalTokens": 1670
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 5,
+          "selected": 4
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1424,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1308,
+            "completionTokens": 24,
+            "totalTokens": 1332
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 4,
+          "selected": 4
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1462,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1553,
+            "completionTokens": 24,
+            "totalTokens": 1577
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 4,
+          "selected": 4
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 5154,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1347,
+            "completionTokens": 356,
+            "totalTokens": 1703
+          }
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 5982,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1331,
+            "completionTokens": 265,
+            "totalTokens": 1596
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 723,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 950,
+            "completionTokens": 15,
+            "totalTokens": 965
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "accepted"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1004,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 844,
+            "completionTokens": 22,
+            "totalTokens": 866
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge:n_zy"
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 7144,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1269,
+            "completionTokens": 333,
+            "totalTokens": 1602
+          }
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 8185,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1326,
+            "completionTokens": 368,
+            "totalTokens": 1694
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 875,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 847,
+            "completionTokens": 26,
+            "totalTokens": 873
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge:n_tsq"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 3159,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 941,
+            "completionTokens": 26,
+            "totalTokens": 967
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge:n_wx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight } from '@phosphor-icons/react';
+import { ArrowLeft } from '@phosphor-icons/react';
 import { getNode } from '../data/nodes.js';
 import { getPersona, guideLink } from '../data/personas.js';
 import { getNodeCollection, getTopic, getGroup, collectionUrl } from '../data/collections.js';
@@ -39,18 +39,18 @@ export default function NodeDetail() {
           <div className="detail-description">{introduction.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
           <div className="detail-reading">{reading.map(section=><section key={section.id}><h2>{section.title}</h2><p>{section.content}</p></section>)}</div>
           {node.introductionReviewNote&&<details className="detail-extra"><summary>这段资料的说明</summary><p>{node.introductionReviewNote}</p></details>}
-          <Link className="detail-ask-link" to={guideLink({nodeId:node.id})}><GuideAvatar className="chat-avatar" persona={persona} /><span>向{persona.name}提问</span><ArrowUpRight size={17} aria-hidden="true" /></Link>
-          <div className="detail-actions"><button className="experience-button" type="button" onClick={() => add(node.id)} disabled={has(node.id)}>{has(node.id) ? '已加入我的行程' : '+ 加入我的行程'}</button><Link to="/itinerary">看看我的行程 <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
+          <Link className="detail-ask-link" to={guideLink({nodeId:node.id})}><GuideAvatar className="chat-avatar" persona={persona} /><span>向{persona.name}提问</span></Link>
+          <div className="detail-actions"><button className="experience-button" type="button" onClick={() => add(node.id)} disabled={has(node.id)}>{has(node.id) ? '已加入我的行程' : '+ 加入我的行程'}</button><Link to="/itinerary">看看我的行程</Link></div>
           <NodeVisitGuide nodeId={node.id} />
-          {node.id === 'c_ldl' && <Link className="detail-ask-link" to="/culture/dragon">用三道小题认识骆山大龙 <ArrowUpRight size={17} aria-hidden="true" /></Link>}
+          {node.id === 'c_ldl' && <Link className="detail-ask-link" to="/culture/dragon">用三道小题认识骆山大龙</Link>}
           {node.facts && <details className="detail-extra"><summary>再了解一点</summary><ul>{node.facts.map((fact) => <li key={fact}>{fact}</li>)}</ul></details>}
-          <details className="detail-sources" aria-label="简介参考资料"><summary>阅读参考资料</summary>{sources.map((source) => <a key={source.url} className="detail-source" href={source.url} target="_blank" rel="noreferrer">{source.label} <ArrowUpRight size={13} aria-hidden="true" /></a>)}</details>
+          <details className="detail-sources" aria-label="简介参考资料"><summary>阅读参考资料</summary>{sources.map((source) => <a key={source.url} className="detail-source" href={source.url} target="_blank" rel="noreferrer">{source.label}</a>)}</details>
         </div>
       </section>
       <section id="guide" className="detail-chat" aria-label="数字导游问答">
         <PageGuide node={node} title={`关于${node.name}，继续问淮源姐`} />
       </section>
     </div>
-    {topic && <section className="destination-directory detail-related" aria-labelledby="detail-related-title"><header className="journal-heading"><h2 id="detail-related-title">沿这个主题，继续看一看。</h2><p>从{topic.name}里，选择下一处好奇。</p></header><div className="destination-grid">{[...new Set(topic.groups.flatMap(item => item.nodeIds))].filter(nodeId => nodeId !== id).slice(0, 3).map(nodeId => { const related = getNode(nodeId); return <article key={nodeId}><Link to={`/nodes/${nodeId}`}><Photo src={nodePhotos[nodeId]} alt={related.name} /><h3>{related.name}<ArrowUpRight size={18} aria-hidden="true" /></h3><p>{related.summary}</p></Link></article>; })}</div></section>}
+    {topic && <section className="destination-directory detail-related" aria-labelledby="detail-related-title"><header className="journal-heading"><h2 id="detail-related-title">沿这个主题，继续看一看。</h2><p>从{topic.name}里，选择下一处好奇。</p></header><div className="destination-grid">{[...new Set(topic.groups.flatMap(item => item.nodeIds))].filter(nodeId => nodeId !== id).slice(0, 3).map(nodeId => { const related = getNode(nodeId); return <article key={nodeId}><Link to={`/nodes/${nodeId}`}><Photo src={nodePhotos[nodeId]} alt={related.name} /><h3>{related.name}</h3><p>{related.summary}</p></Link></article>; })}</div></section>}
   </div>;
 }

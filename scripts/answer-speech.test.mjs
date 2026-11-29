@@ -13,7 +13,7 @@ function fixture(voices = [local]) {
     addEventListener: (_, listener) => listeners.add(listener),
     removeEventListener: (_, listener) => listeners.delete(listener),
   };
-  const controller = createAnswerSpeech({ synthesis, Utterance: class { constructor(text) { this.text = text; } }, onState: (state) => states.push(state),
+  const controller = createAnswerSpeech({ mode: 'local', synthesis, Utterance: class { constructor(text) { this.text = text; } }, onState: (state) => states.push(state),
     schedule: (callback, ms) => { const id = ++nextTimer; timers.set(id, { callback, ms }); return id; }, unschedule: (id) => timers.delete(id) });
   return { controller, states, spoken, listeners, timers, synthesis, get cancelled() { return cancelled; },
     voices: (updated) => { voices = updated; [...listeners].forEach((listener) => listener()); },
@@ -64,7 +64,7 @@ test('没有voice清单或无法启动会给出可恢复错误，播放超时会
   assert.equal(h.states.at(-1).status, 'error'); assert.equal(h.cancelled, 1);
 });
 test('不支持API、调用异常或设备error均保留文字路径；空文字不入队', () => {
-  const states = []; const noAPI = createAnswerSpeech({ onState: (state) => states.push(state) }); noAPI.play(1, '答复。');
+  const states = []; const noAPI = createAnswerSpeech({ mode: 'local', onState: (state) => states.push(state) }); noAPI.play(1, '答复。');
   assert.equal(states.at(-1).status, 'error');
   const f = fixture(); f.synthesis.speak = () => { throw new Error('device'); }; f.controller.play(1, '答复。');
   assert.equal(f.states.at(-1).status, 'error');

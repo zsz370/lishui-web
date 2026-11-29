@@ -1,0 +1,386 @@
+{
+  "checkedAt": "2026-10-04T05:05:06.281Z",
+  "scope": "真实向量服务6组角色过滤检索与本地HTTP5组调用；未重新验收全部外部旅游服务",
+  "index": {
+    "ready": true,
+    "chunks": 46,
+    "dimensions": 1024,
+    "model": "BAAI/bge-m3",
+    "hash": "abe94df73aed1aba29fded0bc5f9d32a692d26b84f1f22ea5d54e21da15b5d77",
+    "builtAt": "2026-10-04T04:57:12.552Z"
+  },
+  "readiness": true,
+  "retrieval": [
+    {
+      "question": "一天游览该先确认哪些交通和开放信息？",
+      "filter": {
+        "expertId": "01_huaiyuanjie",
+        "serviceId": "planning"
+      },
+      "durationMs": 1173,
+      "hits": [
+        {
+          "id": "service:planning:只有一天时间，推荐哪条线？",
+          "score": 0.6534782941520172,
+          "sources": [
+            {
+              "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+              "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+              "publishedAt": "2026-09-23"
+            }
+          ]
+        },
+        {
+          "id": "service:planning:安排溧水行程前要准备哪些信息？",
+          "score": 0.6525428726751529,
+          "sources": [
+            {
+              "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+              "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+              "publishedAt": "2026-09-23"
+            }
+          ]
+        },
+        {
+          "id": "service:planning:溧水行程能进入未开放区域吗？",
+          "score": 0.6006188006014708,
+          "sources": [
+            {
+              "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+              "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+              "publishedAt": "2026-09-23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "大金山国防园有哪些教育展馆？",
+      "filter": {
+        "expertId": "02_laizhusheng",
+        "nodeId": "n_djs"
+      },
+      "durationMs": 390,
+      "hits": [
+        {
+          "id": "n_djs:大金山国防园有哪些学习主题？",
+          "score": 0.7077161270785507,
+          "sources": [
+            {
+              "label": "南京市体育局：大金山庄国防园（2023介绍）",
+              "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+              "publishedAt": "2023-07-25"
+            }
+          ]
+        },
+        {
+          "id": "n_djs:大金山的展馆参观和训练体验一样吗？",
+          "score": 0.6070512933511891,
+          "sources": [
+            {
+              "label": "南京市体育局：大金山庄国防园（2023介绍）",
+              "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+              "publishedAt": "2023-07-25"
+            }
+          ]
+        },
+        {
+          "id": "n_djs:大金山国防园在哪里，周边有什么环境？",
+          "score": 0.5729830051565205,
+          "sources": [
+            {
+              "label": "南京市体育局：大金山庄国防园（2023介绍）",
+              "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+              "publishedAt": "2023-07-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "网上预订住宿需要核对哪些条件？",
+      "filter": {
+        "expertId": "08_wuxiangsao",
+        "serviceId": "stay"
+      },
+      "durationMs": 169,
+      "hits": [
+        {
+          "id": "service:stay:看到住宿报价就代表订到了吗？",
+          "score": 0.6578445172989419,
+          "sources": [
+            {
+              "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+              "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+              "publishedAt": "2025-01-21"
+            }
+          ]
+        },
+        {
+          "id": "service:stay:预订溧水住宿前要核对什么？",
+          "score": 0.6534236539063624,
+          "sources": [
+            {
+              "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+              "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+              "publishedAt": "2025-01-21"
+            }
+          ]
+        },
+        {
+          "id": "service:stay:酒店取消规则应该在哪里查？",
+          "score": 0.5730633849959605,
+          "sources": [
+            {
+              "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+              "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+              "publishedAt": "2025-01-21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "买糕点时配料和保存标签怎么看？",
+      "filter": {
+        "expertId": "10_meiguisao",
+        "serviceId": "shopping"
+      },
+      "durationMs": 129,
+      "hits": [
+        {
+          "id": "service:shopping:买糕点伴手礼要看哪些标签？",
+          "score": 0.7758123030589278,
+          "sources": [
+            {
+              "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+              "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+              "publishedAt": "2018-09-17"
+            }
+          ]
+        },
+        {
+          "id": "service:shopping:糕点都能常温带回家吗？",
+          "score": 0.5781415626311214,
+          "sources": [
+            {
+              "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+              "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+              "publishedAt": "2018-09-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "南京非紧急政务服务咨询号码是什么？",
+      "filter": {
+        "expertId": "11_dongpingjie",
+        "serviceId": "support"
+      },
+      "durationMs": 200,
+      "hits": [
+        {
+          "id": "service:support:南京非紧急政务咨询可以打哪个电话？",
+          "score": 0.7681797054385023,
+          "sources": [
+            {
+              "label": "南京市政府：公共服务电话",
+              "url": "https://english.nanjing.gov.cn/LivinginNanjing/ServiceHotlines/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "寺庙展馆参观需要遵守什么礼仪？",
+      "filter": {
+        "expertId": "12_dongluke",
+        "serviceId": "etiquette"
+      },
+      "durationMs": 139,
+      "hits": [
+        {
+          "id": "service:etiquette:参观寺庙和展馆有什么礼仪？",
+          "score": 0.7492613187643135,
+          "sources": [
+            {
+              "label": "文化和旅游部门：文明旅游指引",
+              "url": "https://wglj.jiyuan.gov.cn/14204/15220/19023/19035/t927096.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "http": [
+    {
+      "id": "foundation_booking",
+      "status": "passed",
+      "durationMs": 7,
+      "input": {
+        "nodeId": "n_tsq",
+        "question": "预订溧水住宿前要核对什么？"
+      },
+      "kind": "preset",
+      "speaker": "无想嫂",
+      "content": "先核对入住和退房日期、人数、房型、总价及退订规则，保存预订页面和订单。需要电梯、儿童床或接驳时，另向住宿方确认；介绍和报价不能证明库存与设施已经落实。",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ]
+    },
+    {
+      "id": "foundation_shopping",
+      "status": "passed",
+      "durationMs": 2,
+      "input": {
+        "question": "买糕点伴手礼要看哪些标签？"
+      },
+      "kind": "preset",
+      "speaker": "玫瑰嫂",
+      "content": "查看实际包装的配料表、生产日期、保质期、贮存条件和生产者信息；有过敏需求时仔细核对配料。不同产品不共用一个保存期限。",
+      "sources": [
+        {
+          "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+          "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+          "publishedAt": "2018-09-17"
+        }
+      ]
+    },
+    {
+      "id": "foundation_learning",
+      "status": "passed",
+      "durationMs": 6714,
+      "input": {
+        "nodeId": "n_djs",
+        "question": "大金山国防园有哪些教育展馆？"
+      },
+      "kind": "rag",
+      "speaker": "濑渚生",
+      "content": "已审资料：南京市体育局2023年介绍列有党史国史教育馆、国防教育馆、雷锋文化馆、普法教育馆和生命安全体验馆等。可以按主题了解展陈；这份介绍不证明各馆当天全部开放。 [K1]\n\n联网摘录（未入审核库，时效与细节待核）：江苏南京大金山国防园位于南京市溧水区东屏街道金山路99号,始建于1990年,占地面积66公顷,与百里秦淮源头东屏湖相依相偎,风景旖旎,是全国最大的民营区级国防园。\n大金山国防园国防教育馆\n南京大金山国防园坚持“教育为本、公益报国”的办园精神,致力于国防教育和爱国主义教育的展示和宣传,引导广大青少年树立爱国、爱党、爱人民的坚定信仰,激发广大青少年的爱国热情。\n大金山国防园具有国防和爱国主义教育、素质拓展、社会实践、旅游观光四大功能,主要建有国防教育馆、雷锋文化馆、普法教育馆、生命安全体验馆、抗战纪念墙、军事文化体验园、实弹射击场等景点,展陈了溧水抗日斗争史、溧水籍革命烈士及英雄模范事迹、雷锋同志生前照片等丰富的历史资料,陈列了大炮、坦克、飞机等多种武器实物。\n大金山国防园雷锋文化馆\n大金山国防园依据得天独厚的地形地貌,打造了2.5公里“微缩版”长征路,建设了遵义会议、四渡赤水、飞夺泸定桥、爬雪山、过草地等众多经典场景,参观者可以亲身体验当年红军长征的场景。\n大金山国防园先后被命名为全国关心 [W1]\n\n联网摘录（未入审核库，时效与细节待核）：“长征之路”充分利用大金山的地形地貌,建设2.5公里长的体验线路,复刻了红军长征之路上的众多经典场景,建有长征广场、遵义会议、四渡赤水、飞夺泸定桥、爬雪山、过草地、会师广场等多个微缩景点,再现红军战士当年克服千难万险,走过千山万水的伟大历程,突显伟大的长征精神。 大金山党史国史教育馆: 大金山党史国史教育馆是全国关心下一代党史国史大金山基地的重要项目之一,占地约一千平方米,分为上下两层,一层主要展示中共一大至十九大的光辉历程和新中国成立以来所取得的辉煌成就,负一层主要展示溧水革命斗争史、社会主义革命与建设时期和现在的溧水“十三五”成就展。 大金山雷锋文化纪念馆: 大金山雷锋文化馆由大金山国防园创始人、退伍老兵张勇同志筹资新建的。历时四个多月建成,占地1500多平方,于2018年3月12日正式开馆。本馆在建设过程中受到了上级党委政府、部队老首长、雷锋生前战友及社会各界的关心和支持。 国防教育馆: 国防展馆共三层。建筑面积980平方米。一楼展示的是溧水人民革命斗争史迹和中国人民解放军成长史。 [W2]",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        },
+        {
+          "label": "江苏南京大金山国防园",
+          "url": "https://www.gzstv.com/a/5ec40254e233413aa174d593171a2ec3"
+        },
+        {
+          "label": "大金山国防园主要场馆介绍-南京溧水大金山国防园拓展基地南京拓展基地南京国防教育基地",
+          "url": "http://dangjianjidi.com/dongtai/zixun/318.html"
+        },
+        {
+          "label": "　　南京大金山国防园位于南京南郊、溧水之东、秦淮之源，占地面积66公顷。",
+          "url": "http://www.jjzb.net/djs.html"
+        }
+      ],
+      "trace": [
+        {
+          "taskId": "dispatch:leisure",
+          "agentId": "02_laizhusheng",
+          "tools": [
+            "task_dispatch"
+          ],
+          "dependsOn": [],
+          "status": "completed",
+          "assignedAgents": [
+            "02_laizhusheng"
+          ],
+          "checkedAt": "2026-10-04T05:04:58.415Z"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "02_laizhusheng",
+          "status": "completed",
+          "tools": [
+            "knowledge_retrieval",
+            "web_search"
+          ],
+          "dependsOn": [],
+          "checkedAt": "2026-10-04T05:05:05.117Z"
+        }
+      ]
+    },
+    {
+      "id": "literal_translation",
+      "status": "passed",
+      "durationMs": 1101,
+      "input": {
+        "nodeId": "n_wx",
+        "question": "翻译成英文：“明天下雨，我想预订无想山酒店。”"
+      },
+      "kind": "translation",
+      "speaker": "东庐客",
+      "content": "Tomorrow it will rain, I would like to book the Wuxiangshan Hotel.",
+      "trace": [
+        {
+          "taskId": "dispatch:services",
+          "agentId": "11_dongpingjie",
+          "tools": [
+            "task_dispatch"
+          ],
+          "dependsOn": [],
+          "status": "completed",
+          "assignedAgents": [
+            "12_dongluke"
+          ],
+          "checkedAt": "2026-10-04T05:05:05.120Z"
+        },
+        {
+          "taskId": "etiquette",
+          "agentId": "12_dongluke",
+          "status": "completed",
+          "tools": [
+            "translate"
+          ],
+          "dependsOn": [],
+          "checkedAt": "2026-10-04T05:05:06.219Z"
+        }
+      ]
+    },
+    {
+      "id": "missing_dates_in_card",
+      "status": "passed",
+      "durationMs": 60,
+      "input": {
+        "nodeId": "n_tsq",
+        "question": "天生桥附近300元内酒店"
+      },
+      "kind": "needs_input",
+      "speaker": "无想嫂",
+      "content": "请告诉我入住和退房日期（如2026-10-04至2026-10-05），我就能按日期和预算查询酒店、民宿报价。也可说明人数、床型和想住的片区。",
+      "trace": [
+        {
+          "taskId": "dispatch:services",
+          "agentId": "11_dongpingjie",
+          "tools": [
+            "task_dispatch"
+          ],
+          "dependsOn": [],
+          "status": "completed",
+          "assignedAgents": [
+            "08_wuxiangsao"
+          ],
+          "checkedAt": "2026-10-04T05:05:06.278Z"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "08_wuxiangsao",
+          "status": "needs_input",
+          "tools": [
+            "stay_search"
+          ],
+          "dependsOn": [],
+          "checkedAt": "2026-10-04T05:05:06.278Z"
+        }
+      ]
+    }
+  ]
+}

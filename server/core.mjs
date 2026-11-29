@@ -43,9 +43,11 @@ export function getConfig(env = process.env) {
   if(!origins.length||origins.some((value)=>{try{const url=new URL(value);return url.origin!==value||url.username||url.password||!(url.protocol==='https:'||url.protocol==='http:'&&['localhost','127.0.0.1'].includes(url.hostname));}catch{return true;}})) throw new Error('Invalid allowed origins');
   const integer=(name,fallback,min,max)=>{const value=Number(env[name]||fallback);if(!Number.isInteger(value)||value<min||value>max)throw new Error(`Invalid ${name}`);return value;};
   if(env.API_TRUST_LOOPBACK_PROXY && !['true','false'].includes(env.API_TRUST_LOOPBACK_PROXY)) throw new Error('Invalid API_TRUST_LOOPBACK_PROXY');
+  if(env.API_REQUIRE_ORIGIN && !['true','false'].includes(env.API_REQUIRE_ORIGIN)) throw new Error('Invalid API_REQUIRE_ORIGIN');
+  const requireOrigin=env.API_REQUIRE_ORIGIN!==undefined?env.API_REQUIRE_ORIGIN==='true':env.NODE_ENV==='production';
   return {
     port: Number(env.API_PORT || 8787), host: '127.0.0.1',
-    origins,trustLoopbackProxy:env.API_TRUST_LOOPBACK_PROXY==='true',rateLimit:integer('API_RATE_LIMIT',20,1,1000),maxInflight:integer('API_MAX_INFLIGHT',4,1,20),chatTimeoutMs:integer('API_CHAT_TIMEOUT_MS',90000,1000,180000),
+    origins,trustLoopbackProxy:env.API_TRUST_LOOPBACK_PROXY==='true',requireOrigin,rateLimit:integer('API_RATE_LIMIT',20,1,1000),maxInflight:integer('API_MAX_INFLIGHT',4,1,20),maxInflightPerIp:integer('API_MAX_INFLIGHT_PER_IP',2,1,20),dailyGlobalLimit:integer('API_DAILY_GLOBAL_LIMIT',5000,100,1000000),dailyIpLimit:integer('API_DAILY_IP_LIMIT',500,20,100000),chatTimeoutMs:integer('API_CHAT_TIMEOUT_MS',90000,1000,180000),
     llm: { base: endpoint(env.LLM_BASE_URL, 'https://api.siliconflow.cn/v1', ['api.siliconflow.cn']), key: env.LLM_API_KEY, model: env.LLM_MODEL || 'Qwen/Qwen3.5-4B' },
     embedding: { base: endpoint(env.EMBEDDING_BASE_URL, 'https://api.siliconflow.cn/v1', ['api.siliconflow.cn']), key: env.EMBEDDING_API_KEY, model: env.EMBEDDING_MODEL || 'BAAI/bge-m3' },
     bocha: { base: endpoint(env.BOCHA_BASE_URL, 'https://api.bochaai.com', ['api.bochaai.com', 'api.bocha.cn']), key: env.BOCHA_API_KEY },

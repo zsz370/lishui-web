@@ -1,0 +1,5691 @@
+{
+  "checkedAt": "2026-10-13T05:25:42.573Z",
+  "base": "http://127.0.0.1:8787",
+  "scope": "真实模型与工具、顺序SSE请求；匿名多轮复用前端状态机制。自动检查与人工审阅分开。",
+  "results": [
+    {
+      "id": "scene-intro",
+      "category": "风景",
+      "question": "介绍一下天生桥",
+      "keywords": [
+        "天生桥",
+        "胭脂河"
+      ],
+      "min": 300,
+      "durationMs": 17433,
+      "firstProgressMs": 36,
+      "firstAnswerMs": 17431,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "rag",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关 [K1]。去的时候可以看河道上保留的巨石，那是工匠在开河时特意留下的结构。\n\n这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色 [K2]。观察时可以把目光投向两岸的岩壁，看看那层暗红色的岩石纹理，那是铁元素氧化的自然痕迹。\n\n可以听一段关于开河的流传故事：南京大学转载的新华日报文章记述，人们传说开凿胭脂河时用火烧石，两岸山石因此呈红色，河便有了“胭脂”这个名字 [K3]。同文的科学解释另指出岩土红色与铁元素氧化有关，不能把故事当作已证实的地质成因。以上为有出处的传说叙述，尚无独立史料确证。\n\n明初开凿胭脂河与南京的粮食、物资运输有关：它把江南水路与南京联系起来，减少绕行长江的风险 [K4]。可以把天生桥放在开河与漕运的背景中认识，去的时候留意河道走向，想想当年船只如何在这里通行。\n\n关于胭脂河名字的由来，传说与科学解释并存，尚无史料确证。如果感兴趣，可以接着问问明代工匠具体是怎么用火烧水激的方法破岩的。",
+        "nodeId": "n_tsq",
+        "nodeName": "天生桥·胭脂河",
+        "source": "本次答复的参考资料",
+        "sources": [
+          {
+            "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+            "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+            "publishedAt": "2021-03-05"
+          }
+        ],
+        "sourceUrl": "https://www.nju.edu.cn/info/3191/218951.htm",
+        "links": [
+          {
+            "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+            "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+                "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+                "publishedAt": "2021-03-05"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "retrieval": {
+          "approvedChunks": 4,
+          "webResults": 0,
+          "searchFailed": false
+        },
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval",
+                "web_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "reviewed",
+              "title": "已审知识检索",
+              "sources": [
+                {
+                  "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+                  "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+                  "publishedAt": "2021-03-05"
+                }
+              ],
+              "note": "",
+              "notes": []
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval",
+                "web_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:24:56.008Z",
+              "checkedAt": "2026-10-13T05:25:13.407Z",
+              "durationMs": 17399
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "rag",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关 [K1]。去的时候可以看河道上保留的巨石，那是工匠在开河时特意留下的结构。\n\n这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色 [K2]。观察时可以把目光投向两岸的岩壁，看看那层暗红色的岩石纹理，那是铁元素氧化的自然痕迹。\n\n可以听一段关于开河的流传故事：南京大学转载的新华日报文章记述，人们传说开凿胭脂河时用火烧石，两岸山石因此呈红色，河便有了“胭脂”这个名字 [K3]。同文的科学解释另指出岩土红色与铁元素氧化有关，不能把故事当作已证实的地质成因。以上为有出处的传说叙述，尚无独立史料确证。\n\n明初开凿胭脂河与南京的粮食、物资运输有关：它把江南水路与南京联系起来，减少绕行长江的风险 [K4]。可以把天生桥放在开河与漕运的背景中认识，去的时候留意河道走向，想想当年船只如何在这里通行。\n\n关于胭脂河名字的由来，传说与科学解释并存，尚无史料确证。如果感兴趣，可以接着问问明代工匠具体是怎么用火烧水激的方法破岩的。",
+            "nodeId": "n_tsq",
+            "nodeName": "天生桥·胭脂河",
+            "source": "本次答复的参考资料",
+            "sources": [
+              {
+                "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+                "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+                "publishedAt": "2021-03-05"
+              }
+            ],
+            "sourceUrl": "https://www.nju.edu.cn/info/3191/218951.htm",
+            "links": [
+              {
+                "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+                "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+              }
+            ],
+            "evidenceGroups": [
+              {
+                "id": "reviewed",
+                "title": "已审知识检索",
+                "sources": [
+                  {
+                    "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+                    "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+                    "publishedAt": "2021-03-05"
+                  }
+                ],
+                "note": ""
+              }
+            ],
+            "retrieval": {
+              "approvedChunks": 4,
+              "webResults": 0,
+              "searchFailed": false
+            },
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "knowledge",
+                  "agentId": "expert_culture",
+                  "status": "completed",
+                  "tools": [
+                    "knowledge_retrieval",
+                    "web_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "reviewed",
+                  "title": "已审知识检索",
+                  "sources": [
+                    {
+                      "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+                      "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+                      "publishedAt": "2021-03-05"
+                    }
+                  ],
+                  "note": "",
+                  "notes": []
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "knowledge",
+                  "agentId": "expert_culture",
+                  "status": "completed",
+                  "tools": [
+                    "knowledge_retrieval",
+                    "web_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:24:56.008Z",
+                  "checkedAt": "2026-10-13T05:25:13.407Z",
+                  "durationMs": 17399
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "9600d999-3f1d-4512-804e-a2c0e8182496",
+          "durationMs": 17411,
+          "operations": [
+            {
+              "operation": "knowledge_retrieval",
+              "taskId": "knowledge",
+              "status": "found",
+              "count": 4,
+              "scope": "reviewed-overview"
+            },
+            {
+              "operation": "generate",
+              "durationMs": 1119,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1339,
+                "completionTokens": 25,
+                "totalTokens": 1364
+              }
+            },
+            {
+              "operation": "evidence_selection",
+              "status": "selected",
+              "candidates": 4,
+              "selected": 4
+            },
+            {
+              "operation": "generate_stream",
+              "durationMs": 7077,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1289,
+                "completionTokens": 309,
+                "totalTokens": 1598
+              }
+            },
+            {
+              "operation": "generate",
+              "durationMs": 907,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 923,
+                "completionTokens": 26,
+                "totalTokens": 949
+              }
+            },
+            {
+              "operation": "evidence_grounding",
+              "status": "rejected"
+            },
+            {
+              "operation": "knowledge_generation",
+              "status": "failed",
+              "reason": "unsupported_claim",
+              "taskId": "knowledge"
+            },
+            {
+              "operation": "generate_stream",
+              "durationMs": 7369,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1337,
+                "completionTokens": 315,
+                "totalTokens": 1652
+              }
+            },
+            {
+              "operation": "generate",
+              "durationMs": 921,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 930,
+                "completionTokens": 15,
+                "totalTokens": 945
+              }
+            },
+            {
+              "operation": "evidence_grounding",
+              "status": "accepted"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "running"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "scene-compare",
+      "category": "风景比较",
+      "question": "天生桥和无想山哪个适合带老人轻松逛？",
+      "keywords": [
+        "天生桥",
+        "无想山"
+      ],
+      "kind": [
+        "guide"
+      ],
+      "durationMs": 3700,
+      "firstProgressMs": 609,
+      "firstAnswerMs": 3700,
+      "checks": {
+        "answered": true,
+        "keywords": false,
+        "forbidden": true,
+        "kind": false,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": false,
+      "result": {
+        "kind": "planning",
+        "serviceId": "planning",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "溧水一日游\n先按一天安排。先逛城区街巷，再看文旅街区；跨日增加不同的游览主题。少走路版：游览只选一段，走累就休息，不追求全部打卡。\n\n上午｜通济街\n从通济街的街边店铺开始逛，把街巷游览与城区生活连起来。只走自己体力能承受的一段，不安排登顶或长距离徒步。\n\n午间｜海乐城\n把午餐、补给和休息放在这一段，吃完再开始下一站。\n\n下午｜无想水镇\n沿街巷慢步，留意唐风建筑与沿水空间。只走自己体力能承受的一段，不安排登顶或长距离徒步。\n\n路线串联\n第1天：通济街 → 无想水镇\n交通方式还没指定，这份先给游玩顺序；自驾按导航衔接，无车则把跨片区接驳单独查好。下午可提前结束，把返程和休息放在游览前面。",
+        "source": "知识库行程推荐",
+        "sources": [
+          {
+            "label": "溧水区政府：城区商圈与街区布局",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+          },
+          {
+            "label": "溧水区政府：无想水镇与唐风文化街区",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+          },
+          {
+            "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "知识库依据",
+            "sources": [
+              {
+                "label": "溧水区政府：城区商圈与街区布局",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+              },
+              {
+                "label": "溧水区政府：无想水镇与唐风文化街区",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+              },
+              {
+                "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+              }
+            ],
+            "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+          }
+        ],
+        "recommendedPlan": {
+          "title": "溧水一日游",
+          "days": 1,
+          "nights": 0,
+          "stops": [
+            {
+              "nodeId": "s_tj",
+              "day": 1,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：从通济街的街边店铺开始逛，把街巷游览与城区生活连起来。"
+            },
+            {
+              "nodeId": "s_hl",
+              "day": 1,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：把购物或补给集中在这一站，不把商场反复排成全天的游览主题。"
+            },
+            {
+              "nodeId": "s_wxsz",
+              "day": 1,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：沿街巷慢步，留意唐风建筑与沿水空间。"
+            }
+          ]
+        },
+        "links": [
+          {
+            "label": "通济街",
+            "url": "/nodes/s_tj"
+          },
+          {
+            "label": "海乐城",
+            "url": "/nodes/s_hl"
+          },
+          {
+            "label": "无想水镇",
+            "url": "/nodes/s_wxsz"
+          }
+        ],
+        "suggest": [
+          "保留天数，改成亲子游",
+          "保持轻松，改成自驾",
+          "改成两天一夜"
+        ],
+        "toolResults": [],
+        "choiceGroups": [],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": [],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:14.021Z",
+              "checkedAt": "2026-10-13T05:25:14.026Z",
+              "durationMs": 5
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:14.026Z",
+              "method": "reviewed_knowledge_completion",
+              "review": {
+                "adjusted": false,
+                "revisions": 0
+              },
+              "checkedAt": "2026-10-13T05:25:17.116Z",
+              "durationMs": 3090
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "translationText": "天生桥和无想山哪个适合带老人轻松逛？",
+            "correction": false,
+            "companions": "seniors"
+          }
+        },
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": []
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "status": "completed",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "id": "reviewed",
+              "title": "知识库依据",
+              "sources": [
+                {
+                  "label": "溧水区政府：城区商圈与街区布局",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+                },
+                {
+                  "label": "溧水区政府：无想水镇与唐风文化街区",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+                },
+                {
+                  "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+                }
+              ],
+              "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。",
+              "notes": [
+                "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+              ]
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "64139fd6-8afb-4b1e-adb4-d3564987de9b",
+          "durationMs": 3698,
+          "operations": [
+            {
+              "operation": "generate",
+              "durationMs": 599,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 139,
+                "completionTokens": 6,
+                "totalTokens": 145
+              }
+            },
+            {
+              "operation": "generate_stream",
+              "durationMs": 3087,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1644,
+                "completionTokens": 128,
+                "totalTokens": 1772
+              }
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "running"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "completed"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "running"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "region",
+      "category": "地区",
+      "question": "介绍一下溧水名字的由来",
+      "keywords": [
+        "溧水"
+      ],
+      "min": 100,
+      "durationMs": 810,
+      "firstProgressMs": 4,
+      "firstAnswerMs": 809,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "rag",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "溧水这个名字与古水名“濑水”有关。按地方志的地名解释，当地县名取自水名；吴语里“濑”和“溧”的读音相近，“溧水”这个名称便与“濑水”联系起来。理解这个名字，可以先抓住“县以水得名”这条线：古水名是地名的来源，读音的演变又留下了今天使用的写法。名字背后，记录的是水系与当地历史地名之间的联系。",
+        "source": "本次答复的参考资料",
+        "sources": [
+          {
+            "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+            "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+          }
+        ],
+        "sourceUrl": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml",
+        "links": [
+          {
+            "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+            "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "web",
+            "title": "联网待核",
+            "sources": [
+              {
+                "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+                "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+              }
+            ],
+            "note": "未审联网补充，不能视为已查证；出行前请向景区或主办方核对。"
+          }
+        ],
+        "retrieval": {
+          "approvedChunks": 0,
+          "webResults": 0,
+          "searchFailed": false
+        },
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval",
+                "web_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "web",
+              "title": "联网待核",
+              "sources": [
+                {
+                  "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+                  "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+                }
+              ],
+              "note": "未审联网补充，不能视为已查证；出行前请向景区或主办方核对。",
+              "notes": [
+                "未审联网补充，不能视为已查证；出行前请向景区或主办方核对。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval",
+                "web_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:17.125Z",
+              "checkedAt": "2026-10-13T05:25:17.930Z",
+              "durationMs": 805
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "rag",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "溧水这个名字与古水名“濑水”有关。按地方志的地名解释，当地县名取自水名；吴语里“濑”和“溧”的读音相近，“溧水”这个名称便与“濑水”联系起来。理解这个名字，可以先抓住“县以水得名”这条线：古水名是地名的来源，读音的演变又留下了今天使用的写法。名字背后，记录的是水系与当地历史地名之间的联系。",
+            "source": "本次答复的参考资料",
+            "sources": [
+              {
+                "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+                "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+              }
+            ],
+            "sourceUrl": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml",
+            "links": [
+              {
+                "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+                "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+              }
+            ],
+            "evidenceGroups": [
+              {
+                "id": "web",
+                "title": "联网待核",
+                "sources": [
+                  {
+                    "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+                    "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+                  }
+                ],
+                "note": "未审联网补充，不能视为已查证；出行前请向景区或主办方核对。"
+              }
+            ],
+            "retrieval": {
+              "approvedChunks": 0,
+              "webResults": 0,
+              "searchFailed": false
+            },
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "knowledge",
+                  "agentId": "expert_culture",
+                  "status": "completed",
+                  "tools": [
+                    "knowledge_retrieval",
+                    "web_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "web",
+                  "title": "联网待核",
+                  "sources": [
+                    {
+                      "label": "中国地情网《地名探源之溧水县》 · 来源《江苏地名溯源》",
+                      "url": "https://zhongguodiqing.cn/dmty/202001/t20200102_5070116.shtml"
+                    }
+                  ],
+                  "note": "未审联网补充，不能视为已查证；出行前请向景区或主办方核对。",
+                  "notes": [
+                    "未审联网补充，不能视为已查证；出行前请向景区或主办方核对。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "knowledge",
+                  "agentId": "expert_culture",
+                  "status": "completed",
+                  "tools": [
+                    "knowledge_retrieval",
+                    "web_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:17.125Z",
+                  "checkedAt": "2026-10-13T05:25:17.930Z",
+                  "durationMs": 805
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "01c75173-3f97-4eb3-a564-65fc090dd585",
+          "durationMs": 808,
+          "operations": [
+            {
+              "operation": "knowledge_retrieval",
+              "taskId": "knowledge",
+              "status": "found",
+              "count": 1,
+              "scope": "regional-reference"
+            },
+            {
+              "operation": "generate",
+              "durationMs": 805,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 865,
+                "completionTokens": 13,
+                "totalTokens": 878
+              }
+            },
+            {
+              "operation": "evidence_selection",
+              "status": "selected",
+              "candidates": 1,
+              "selected": 1
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "running"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "food-overview",
+      "category": "美食",
+      "question": "溧水有哪些好吃的食物？",
+      "keywords": [
+        "手抓鸡",
+        "玉带糕"
+      ],
+      "min": 300,
+      "durationMs": 1,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "guide",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "想尝溧水的乡味，可以先从这几样里挑一两样：\n\n1. 洪蓝手抓鸡\n洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。认识手抓鸡，可以先从眼前的一盘菜开始：看看切配与摆盘，尝尝鸡肉和调味怎样搭配，再留意与小菜、主食一起吃时的口味变化。它既是地方餐桌上的乡味，也与洪蓝的制作手艺相连。\n\n2. 洪蓝牛肉\n洪蓝牛肉是溧水地方特色美食，也是认识洪蓝饮食手艺的入口。看一盘洪蓝牛肉，可以留意切配、质地与调味之间的关系。不同的处理方式会带来不同的食用感受，地方特色菜与制作手艺也由此联系起来。先尝一口，再说说自己最有印象的是哪种口感。\n\n3. 明觉香菜\n明觉香菜是一种地方腌制小菜，名称里的“香菜”指这道乡味。这里的“香菜”指地方腌制小菜，认识它时可以先看原料形态，再注意腌渍带来的风味。与粥、面或其他乡味搭配，小菜在餐桌上的作用会更清楚：它是一餐中的一小份，也是一种地方手艺。\n\n4. 洪蓝玉带糕\n洪蓝玉带糕是认识溧水糕点与乡味的一条线索。玉带糕适合从外形与制作手艺两方面认识。先看看糕点怎样成形、怎样包装，再把眼前的食物和制作技艺联系起来。作为乡味，它可以是旅途中尝的一口，也可以是带回家分享的一份糕点。\n\n想吃一顿正餐，可以先考虑手抓鸡或牛肉；想带点糕点回家，可以看看玉带糕。你更想吃正餐、小菜，还是买伴手礼？",
+        "sources": [
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水旅游：地方美食介绍（2020）",
+            "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+          },
+          {
+            "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+            "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+          }
+        ],
+        "source": "已审乡味介绍",
+        "sourceUrl": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "南京市政府：2023年第五批非遗名录",
+                "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+              },
+              {
+                "label": "溧水区文旅局：地方特色菜与非遗美食",
+                "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+              },
+              {
+                "label": "溧水旅游：地方美食介绍（2020）",
+                "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+              },
+              {
+                "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+                "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "relatedTopics": [
+          {
+            "nodeId": "f_szc",
+            "title": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc",
+            "questions": [
+              "洪蓝手抓鸡怎么吃？",
+              "手抓鸡和洪蓝乡味怎么搭配成一餐？",
+              "点手抓鸡前要问清哪些配料？"
+            ]
+          },
+          {
+            "nodeId": "f_nr",
+            "title": "洪蓝牛肉",
+            "url": "/nodes/f_nr",
+            "questions": [
+              "洪蓝牛肉是不是非遗美食？",
+              "洪蓝牛肉各店的做法都一样吗？"
+            ]
+          },
+          {
+            "nodeId": "f_xc",
+            "title": "明觉香菜",
+            "url": "/nodes/f_xc",
+            "questions": [
+              "明觉香菜是怎样的一道乡味？",
+              "明觉香菜怎么佐餐、怎么带走？"
+            ]
+          },
+          {
+            "nodeId": "f_ydg",
+            "title": "洪蓝玉带糕",
+            "url": "/nodes/f_ydg",
+            "questions": [
+              "洪蓝玉带糕是什么来头？",
+              "玉带糕怎么挑、怎么带？",
+              "玉带糕的非遗认定是在保护什么？"
+            ]
+          }
+        ],
+        "suggest": [
+          "洪蓝手抓鸡怎么吃？",
+          "洪蓝牛肉是不是非遗美食？"
+        ],
+        "links": [
+          {
+            "label": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc"
+          },
+          {
+            "label": "洪蓝牛肉",
+            "url": "/nodes/f_nr"
+          },
+          {
+            "label": "明觉香菜",
+            "url": "/nodes/f_xc"
+          },
+          {
+            "label": "洪蓝玉带糕",
+            "url": "/nodes/f_ydg"
+          },
+          {
+            "label": "继续认识溧水乡味",
+            "url": "/nodes?topic=flavors"
+          }
+        ],
+        "diagnostics": {
+          "requestId": "5b0d705d-b159-48c2-9b46-3b879dfa09ea",
+          "durationMs": 0,
+          "operations": []
+        }
+      },
+      "events": [],
+      "manualReview": "pending"
+    },
+    {
+      "id": "food-preset",
+      "category": "美食原题",
+      "question": "洪蓝玉带糕是什么来头？",
+      "preset": true,
+      "durationMs": 1,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "preset",
+        "nodeId": "f_ydg",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "洪蓝玉带糕制作技艺已列入江苏省级非遗，是认识溧水传统糕点的一条线索。关于乾隆赐名的故事，目前还缺可靠文献。",
+        "source": "资料来源：江苏省政府：苏政发〔2023〕100号正式名录",
+        "sourceUrl": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+        "sources": [
+          {
+            "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+            "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+            "publishedAt": "2023-11-03"
+          }
+        ],
+        "reviewedAt": "2026-10-03",
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+                "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+                "publishedAt": "2023-11-03"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "links": [],
+        "diagnostics": {
+          "requestId": "0a254595-37a5-485a-9528-42e4c13d4faa",
+          "durationMs": 0,
+          "operations": []
+        }
+      },
+      "events": [],
+      "manualReview": "pending"
+    },
+    {
+      "id": "food-light",
+      "category": "饮食偏好",
+      "chain": "food",
+      "question": "溧水有什么好吃的？",
+      "keywords": [
+        "手抓鸡",
+        "玉带糕"
+      ],
+      "durationMs": 2,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "guide",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "想尝溧水的乡味，可以先从这几样里挑一两样：\n\n1. 洪蓝手抓鸡\n洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。认识手抓鸡，可以先从眼前的一盘菜开始：看看切配与摆盘，尝尝鸡肉和调味怎样搭配，再留意与小菜、主食一起吃时的口味变化。它既是地方餐桌上的乡味，也与洪蓝的制作手艺相连。\n\n2. 洪蓝牛肉\n洪蓝牛肉是溧水地方特色美食，也是认识洪蓝饮食手艺的入口。看一盘洪蓝牛肉，可以留意切配、质地与调味之间的关系。不同的处理方式会带来不同的食用感受，地方特色菜与制作手艺也由此联系起来。先尝一口，再说说自己最有印象的是哪种口感。\n\n3. 明觉香菜\n明觉香菜是一种地方腌制小菜，名称里的“香菜”指这道乡味。这里的“香菜”指地方腌制小菜，认识它时可以先看原料形态，再注意腌渍带来的风味。与粥、面或其他乡味搭配，小菜在餐桌上的作用会更清楚：它是一餐中的一小份，也是一种地方手艺。\n\n4. 洪蓝玉带糕\n洪蓝玉带糕是认识溧水糕点与乡味的一条线索。玉带糕适合从外形与制作手艺两方面认识。先看看糕点怎样成形、怎样包装，再把眼前的食物和制作技艺联系起来。作为乡味，它可以是旅途中尝的一口，也可以是带回家分享的一份糕点。\n\n想吃一顿正餐，可以先考虑手抓鸡或牛肉；想带点糕点回家，可以看看玉带糕。你更想吃正餐、小菜，还是买伴手礼？",
+        "sources": [
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水旅游：地方美食介绍（2020）",
+            "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+          },
+          {
+            "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+            "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+          }
+        ],
+        "source": "已审乡味介绍",
+        "sourceUrl": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "南京市政府：2023年第五批非遗名录",
+                "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+              },
+              {
+                "label": "溧水区文旅局：地方特色菜与非遗美食",
+                "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+              },
+              {
+                "label": "溧水旅游：地方美食介绍（2020）",
+                "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+              },
+              {
+                "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+                "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "relatedTopics": [
+          {
+            "nodeId": "f_szc",
+            "title": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc",
+            "questions": [
+              "洪蓝手抓鸡怎么吃？",
+              "手抓鸡和洪蓝乡味怎么搭配成一餐？",
+              "点手抓鸡前要问清哪些配料？"
+            ]
+          },
+          {
+            "nodeId": "f_nr",
+            "title": "洪蓝牛肉",
+            "url": "/nodes/f_nr",
+            "questions": [
+              "洪蓝牛肉是不是非遗美食？",
+              "洪蓝牛肉各店的做法都一样吗？"
+            ]
+          },
+          {
+            "nodeId": "f_xc",
+            "title": "明觉香菜",
+            "url": "/nodes/f_xc",
+            "questions": [
+              "明觉香菜是怎样的一道乡味？",
+              "明觉香菜怎么佐餐、怎么带走？"
+            ]
+          },
+          {
+            "nodeId": "f_ydg",
+            "title": "洪蓝玉带糕",
+            "url": "/nodes/f_ydg",
+            "questions": [
+              "洪蓝玉带糕是什么来头？",
+              "玉带糕怎么挑、怎么带？",
+              "玉带糕的非遗认定是在保护什么？"
+            ]
+          }
+        ],
+        "suggest": [
+          "洪蓝手抓鸡怎么吃？",
+          "洪蓝牛肉是不是非遗美食？"
+        ],
+        "links": [
+          {
+            "label": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc"
+          },
+          {
+            "label": "洪蓝牛肉",
+            "url": "/nodes/f_nr"
+          },
+          {
+            "label": "明觉香菜",
+            "url": "/nodes/f_xc"
+          },
+          {
+            "label": "洪蓝玉带糕",
+            "url": "/nodes/f_ydg"
+          },
+          {
+            "label": "继续认识溧水乡味",
+            "url": "/nodes?topic=flavors"
+          }
+        ],
+        "diagnostics": {
+          "requestId": "f4fb0d67-5aa7-4300-bac8-c08fabfe78e8",
+          "durationMs": 1,
+          "operations": []
+        }
+      },
+      "events": [],
+      "manualReview": "pending"
+    },
+    {
+      "id": "food-followup",
+      "category": "饮食偏好追问",
+      "chain": "food",
+      "question": "我不吃牛肉，有适合带走的点心吗？",
+      "keywords": [
+        "糕"
+      ],
+      "forbidden": [
+        "天生桥",
+        "无想山"
+      ],
+      "durationMs": 4298,
+      "firstProgressMs": 4,
+      "firstAnswerMs": 341,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "casual",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "不吃牛肉也没关系，溧水适合带走的点心，洪蓝玉带糕是很经典的选择。\n\n玉带糕名字里有“玉带”，是因为它切成长条状，色泽白润，看着像玉带一样。它通常是用糯米粉、白糖，有时还会加些桂花或芝麻做成。口感上，它不粘牙，入口松软，带着淡淡的米香和甜味，很适合当作伴手礼。\n\n去的时候可以看，有些店家会把它切成小块独立包装，方便携带。你也可以留意一下包装上的产地信息，确认是溧水当地制作的手艺。\n\n除了玉带糕，如果你想吃点别的，还可以问问店家有没有其他米制品糕点，比如定山糕之类的，不过具体有没有卖，得看当天的供应情况。\n\n你想了解玉带糕的制作特点，还是想知道哪里能买到比较正宗的？",
+        "source": "开放对话 · AI生成",
+        "sources": [],
+        "links": [],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "conversation",
+              "agentId": "01_huaiyuanjie",
+              "tools": [],
+              "status": "completed",
+              "label": "正在回答",
+              "startedAt": "2026-10-13T05:25:17.970Z",
+              "checkedAt": "2026-10-13T05:25:22.265Z",
+              "durationMs": 4295
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "216d3938-b7b1-49c6-b289-7160895e58a2",
+          "durationMs": 4297,
+          "operations": [
+            {
+              "operation": "generate_stream",
+              "durationMs": 4295,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1092,
+                "completionTokens": 179,
+                "totalTokens": 1271
+              }
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "conversation",
+          "agentId": "01_huaiyuanjie",
+          "status": "running"
+        },
+        {
+          "taskId": "conversation",
+          "agentId": "01_huaiyuanjie",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "stay-input",
+      "category": "住宿缺条件",
+      "chain": "stay",
+      "question": "溧水有没有评分高一点的品牌酒店推荐？",
+      "kind": [
+        "needs_input",
+        "stay",
+        "guide"
+      ],
+      "keywords": [
+        "入住"
+      ],
+      "durationMs": 4,
+      "firstProgressMs": 4,
+      "firstAnswerMs": 4,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "needs_input",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "可以比较溧水城区、乡村和山居，结合想去的地点选择接驳方便的片区。\n请补充入住日期和退房日期，我继续找酒店。",
+        "serviceId": "stay",
+        "choiceGroups": [
+          {
+            "id": "stay-date",
+            "prompt": "哪天入住？也可以另填日期。",
+            "custom": "stay-date",
+            "choices": [
+              {
+                "label": "明天住一晚",
+                "question": "明天入住，住一晚",
+                "preferences": {
+                  "checkInDate": "2026-10-14",
+                  "checkOutDate": "2026-10-15"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "后天住一晚",
+                "question": "后天入住，住一晚",
+                "preferences": {
+                  "checkInDate": "2026-10-15",
+                  "checkOutDate": "2026-10-16"
+                },
+                "planPatch": {}
+              }
+            ]
+          },
+          {
+            "id": "companions",
+            "prompt": "几位同行？也可以说明成人、儿童人数。",
+            "choices": [
+              {
+                "label": "1人",
+                "question": "1人出行，继续找住宿",
+                "preferences": {
+                  "companions": "1人"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "2人",
+                "question": "2人出行，继续找住宿",
+                "preferences": {
+                  "companions": "2人"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "3人以上",
+                "question": "3人以上出行，继续找住宿",
+                "preferences": {
+                  "companions": "3人以上"
+                },
+                "planPatch": {}
+              }
+            ]
+          },
+          {
+            "id": "stay-budget",
+            "prompt": "每晚预算多少？这里只选预算，还不是报价。",
+            "custom": "stay-budget",
+            "choices": [
+              {
+                "label": "300元以内",
+                "question": "住宿每晚300元以内",
+                "preferences": {
+                  "budget": "300"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "600元以内",
+                "question": "住宿每晚600元以内",
+                "preferences": {
+                  "budget": "600"
+                },
+                "planPatch": {}
+              }
+            ]
+          }
+        ],
+        "sources": [],
+        "links": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "needs_input",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": []
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "needs_input",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:22.274Z",
+              "checkedAt": "2026-10-13T05:25:22.275Z",
+              "durationMs": 1
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "needs_input",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "可以比较溧水城区、乡村和山居，结合想去的地点选择接驳方便的片区。\n请补充入住日期和退房日期，我继续找酒店。",
+            "serviceId": "stay",
+            "choiceGroups": [
+              {
+                "id": "stay-date",
+                "prompt": "哪天入住？也可以另填日期。",
+                "custom": "stay-date",
+                "choices": [
+                  {
+                    "label": "明天住一晚",
+                    "question": "明天入住，住一晚",
+                    "preferences": {
+                      "checkInDate": "2026-10-14",
+                      "checkOutDate": "2026-10-15"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "后天住一晚",
+                    "question": "后天入住，住一晚",
+                    "preferences": {
+                      "checkInDate": "2026-10-15",
+                      "checkOutDate": "2026-10-16"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              },
+              {
+                "id": "companions",
+                "prompt": "几位同行？也可以说明成人、儿童人数。",
+                "choices": [
+                  {
+                    "label": "1人",
+                    "question": "1人出行，继续找住宿",
+                    "preferences": {
+                      "companions": "1人"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "2人",
+                    "question": "2人出行，继续找住宿",
+                    "preferences": {
+                      "companions": "2人"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "3人以上",
+                    "question": "3人以上出行，继续找住宿",
+                    "preferences": {
+                      "companions": "3人以上"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              },
+              {
+                "id": "stay-budget",
+                "prompt": "每晚预算多少？这里只选预算，还不是报价。",
+                "custom": "stay-budget",
+                "choices": [
+                  {
+                    "label": "300元以内",
+                    "question": "住宿每晚300元以内",
+                    "preferences": {
+                      "budget": "300"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "600元以内",
+                    "question": "住宿每晚600元以内",
+                    "preferences": {
+                      "budget": "600"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              }
+            ],
+            "sources": [],
+            "links": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "needs_input",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": []
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "needs_input",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:22.274Z",
+                  "checkedAt": "2026-10-13T05:25:22.275Z",
+                  "durationMs": 1
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "f4962f1f-3d57-4d33-8661-760b9952cebe",
+          "durationMs": 3,
+          "operations": []
+        }
+      },
+      "events": [
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "needs_input"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "stay-dates",
+      "category": "住宿日期承接",
+      "chain": "stay",
+      "question": "2026-10-17入住，2026-10-18退房，每晚600以内，想看全季或桔子",
+      "keywords": [
+        "600"
+      ],
+      "kind": [
+        "stay",
+        "needs_input"
+      ],
+      "durationMs": 1155,
+      "firstProgressMs": 12,
+      "firstAnswerMs": 1155,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": false,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": false,
+      "result": {
+        "kind": "agent",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "2026-10-17入住，2026-10-18退房，每晚预算600元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:25:23.435Z",
+        "serviceId": "stay",
+        "source": "飞猪 FlyAI",
+        "links": [
+          {
+            "label": "桔子南京溧水开发区机场路酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8"
+          },
+          {
+            "label": "桔子南京溧水大学城酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC"
+          }
+        ],
+        "stayData": {
+          "provider": "飞猪 FlyAI",
+          "checkedAt": "2026-10-13T05:25:23.435Z",
+          "query": {
+            "destName": "南京市溧水区",
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeNames": [],
+              "excludeKeywords": []
+            },
+            "maxPrice": 600
+          },
+          "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+          "candidateCount": 2,
+          "ratingUnavailable": true,
+          "hotels": [
+            {
+              "name": "桔子南京溧水开发区机场路酒店",
+              "address": "宝塔北路22号金都华府商业街北端",
+              "price": "¥274",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6736,
+              "longitude": 119.019,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8",
+              "roomInventory": null
+            },
+            {
+              "name": "桔子南京溧水大学城酒店",
+              "address": "碧桂园影湖路111号",
+              "price": "¥236",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6449,
+              "longitude": 118.901,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC",
+              "roomInventory": null
+            }
+          ]
+        },
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC"
+              }
+            ],
+            "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+          }
+        ],
+        "sources": [],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "桔子南京溧水开发区机场路酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8"
+                },
+                {
+                  "label": "桔子南京溧水大学城酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC"
+                }
+              ],
+              "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+              "notes": [
+                "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:22.283Z",
+              "checkedAt": "2026-10-13T05:25:23.435Z",
+              "durationMs": 1152
+            }
+          ],
+          "context": {
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "maxPrice": 600,
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-18",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "agent",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "2026-10-17入住，2026-10-18退房，每晚预算600元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:25:23.435Z",
+            "serviceId": "stay",
+            "source": "飞猪 FlyAI",
+            "links": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC"
+              }
+            ],
+            "stayData": {
+              "provider": "飞猪 FlyAI",
+              "checkedAt": "2026-10-13T05:25:23.435Z",
+              "query": {
+                "destName": "南京市溧水区",
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeNames": [],
+                  "excludeKeywords": []
+                },
+                "maxPrice": 600
+              },
+              "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+              "candidateCount": 2,
+              "ratingUnavailable": true,
+              "hotels": [
+                {
+                  "name": "桔子南京溧水开发区机场路酒店",
+                  "address": "宝塔北路22号金都华府商业街北端",
+                  "price": "¥274",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6736,
+                  "longitude": 119.019,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8",
+                  "roomInventory": null
+                },
+                {
+                  "name": "桔子南京溧水大学城酒店",
+                  "address": "碧桂园影湖路111号",
+                  "price": "¥236",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6449,
+                  "longitude": 118.901,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC",
+                  "roomInventory": null
+                }
+              ]
+            },
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "桔子南京溧水开发区机场路酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8"
+                  },
+                  {
+                    "label": "桔子南京溧水大学城酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC"
+                  }
+                ],
+                "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              }
+            ],
+            "sources": [],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "桔子南京溧水开发区机场路酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2q6zu8"
+                    },
+                    {
+                      "label": "桔子南京溧水大学城酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F1IcQsC"
+                    }
+                  ],
+                  "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+                  "notes": [
+                    "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:22.283Z",
+                  "checkedAt": "2026-10-13T05:25:23.435Z",
+                  "durationMs": 1152
+                }
+              ],
+              "context": {
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "maxPrice": 600,
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-18",
+                "weatherDateAssumed": false,
+                "location": "lishui",
+                "locationAssumed": true,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "89bf0358-c4a5-4dd8-9e8b-ea9ad148bb04",
+          "durationMs": 1154,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "stays",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "stays",
+              "durationMs": 1152,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "stay-budget",
+      "category": "住宿预算修改",
+      "chain": "stay",
+      "question": "每晚预算改成400以内，其他条件不变",
+      "keywords": [
+        "400"
+      ],
+      "kind": [
+        "stay",
+        "needs_input"
+      ],
+      "durationMs": 981,
+      "firstProgressMs": 10,
+      "firstAnswerMs": 981,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": false,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": false,
+      "result": {
+        "kind": "agent",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "2026-10-17入住，2026-10-18退房，每晚预算400元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:25:24.421Z",
+        "serviceId": "stay",
+        "source": "飞猪 FlyAI",
+        "links": [
+          {
+            "label": "桔子南京溧水开发区机场路酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz"
+          },
+          {
+            "label": "桔子南京溧水大学城酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf"
+          }
+        ],
+        "stayData": {
+          "provider": "飞猪 FlyAI",
+          "checkedAt": "2026-10-13T05:25:24.421Z",
+          "query": {
+            "destName": "南京市溧水区",
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeNames": [],
+              "excludeKeywords": []
+            },
+            "maxPrice": 400
+          },
+          "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+          "candidateCount": 2,
+          "ratingUnavailable": true,
+          "hotels": [
+            {
+              "name": "桔子南京溧水开发区机场路酒店",
+              "address": "宝塔北路22号金都华府商业街北端",
+              "price": "¥274",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6736,
+              "longitude": 119.019,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz",
+              "roomInventory": null
+            },
+            {
+              "name": "桔子南京溧水大学城酒店",
+              "address": "碧桂园影湖路111号",
+              "price": "¥236",
+              "score": null,
+              "hotelType": "舒适型",
+              "brandName": null,
+              "latitude": 31.6449,
+              "longitude": 118.901,
+              "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf",
+              "roomInventory": null
+            }
+          ]
+        },
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf"
+              }
+            ],
+            "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+          }
+        ],
+        "sources": [],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "桔子南京溧水开发区机场路酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz"
+                },
+                {
+                  "label": "桔子南京溧水大学城酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf"
+                }
+              ],
+              "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+              "notes": [
+                "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:23.443Z",
+              "checkedAt": "2026-10-13T05:25:24.421Z",
+              "durationMs": 978
+            }
+          ],
+          "context": {
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "maxPrice": 400,
+            "hotelPreference": {
+              "sort": "rating",
+              "keyword": "桔子",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-18",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "agent",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "2026-10-17入住，2026-10-18退房，每晚预算400元以内。按“桔子”筛选。按平台评分优先查询。\n\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n\n2. 桔子南京溧水大学城酒店：¥236 · 舒适型\n碧桂园影湖路111号\n\n平台本轮未提供评分数值，可在酒店详情页比较住客评价。平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。\n查询时间：2026-10-13T05:25:24.421Z",
+            "serviceId": "stay",
+            "source": "飞猪 FlyAI",
+            "links": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz"
+              },
+              {
+                "label": "桔子南京溧水大学城酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf"
+              }
+            ],
+            "stayData": {
+              "provider": "飞猪 FlyAI",
+              "checkedAt": "2026-10-13T05:25:24.421Z",
+              "query": {
+                "destName": "南京市溧水区",
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeNames": [],
+                  "excludeKeywords": []
+                },
+                "maxPrice": 400
+              },
+              "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认",
+              "candidateCount": 2,
+              "ratingUnavailable": true,
+              "hotels": [
+                {
+                  "name": "桔子南京溧水开发区机场路酒店",
+                  "address": "宝塔北路22号金都华府商业街北端",
+                  "price": "¥274",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6736,
+                  "longitude": 119.019,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz",
+                  "roomInventory": null
+                },
+                {
+                  "name": "桔子南京溧水大学城酒店",
+                  "address": "碧桂园影湖路111号",
+                  "price": "¥236",
+                  "score": null,
+                  "hotelType": "舒适型",
+                  "brandName": null,
+                  "latitude": 31.6449,
+                  "longitude": 118.901,
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf",
+                  "roomInventory": null
+                }
+              ]
+            },
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "桔子南京溧水开发区机场路酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz"
+                  },
+                  {
+                    "label": "桔子南京溧水大学城酒店",
+                    "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf"
+                  }
+                ],
+                "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+              }
+            ],
+            "sources": [],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "桔子南京溧水开发区机场路酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2gLKhz"
+                    },
+                    {
+                      "label": "桔子南京溧水大学城酒店",
+                      "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F0p3cKf"
+                    }
+                  ],
+                  "note": "按本次日期与预算查询；平台报价不代表锁房或库存承诺。",
+                  "notes": [
+                    "按本次日期与预算查询；平台报价不代表锁房或库存承诺。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "stay",
+                  "agentId": "expert_stay",
+                  "status": "completed",
+                  "tools": [
+                    "stay_search"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:23.443Z",
+                  "checkedAt": "2026-10-13T05:25:24.421Z",
+                  "durationMs": 978
+                }
+              ],
+              "context": {
+                "checkInDate": "2026-10-17",
+                "checkOutDate": "2026-10-18",
+                "maxPrice": 400,
+                "hotelPreference": {
+                  "sort": "rating",
+                  "keyword": "桔子",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-18",
+                "weatherDateAssumed": false,
+                "location": "lishui",
+                "locationAssumed": true,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "dfed1ab2-89c4-40c5-b761-a59e8270db5d",
+          "durationMs": 980,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "stays",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "stays",
+              "durationMs": 978,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "weather-weekend",
+      "category": "天气相对日期",
+      "question": "这周末溧水天气怎么样？",
+      "keywords": [
+        "周末"
+      ],
+      "kind": [
+        "weather"
+      ],
+      "durationMs": 287,
+      "firstProgressMs": 3,
+      "firstAnswerMs": 287,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "weather",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "这周末是2026-10-17（周六）至2026-10-18（周日）。\n溧水城区\n2026-10-17：少云，20.05—30.43℃，降水概率67%。\n2026-10-18：小雨，18.81—26℃，降水概率87%。\n按这两天的预报准备衣物和雨具，户外活动留意临近预警。",
+        "serviceId": "weather",
+        "source": "本次答复的参考资料",
+        "sourceUrl": "https://developer.qweather.com/attribution.html",
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "日期按北京时间解析，天气只列实际返回的预报。"
+          }
+        ],
+        "links": [],
+        "sources": [
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                }
+              ],
+              "note": "日期按北京时间解析，天气只列实际返回的预报。",
+              "notes": [
+                "日期按北京时间解析，天气只列实际返回的预报。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:24.428Z",
+              "checkedAt": "2026-10-13T05:25:24.713Z",
+              "durationMs": 285
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-17",
+            "weatherDateAssumed": false,
+            "weatherWeekend": {
+              "start": "2026-10-17",
+              "end": "2026-10-18",
+              "label": "这周末"
+            },
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "weather",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "这周末是2026-10-17（周六）至2026-10-18（周日）。\n溧水城区\n2026-10-17：少云，20.05—30.43℃，降水概率67%。\n2026-10-18：小雨，18.81—26℃，降水概率87%。\n按这两天的预报准备衣物和雨具，户外活动留意临近预警。",
+            "serviceId": "weather",
+            "source": "本次答复的参考资料",
+            "sourceUrl": "https://developer.qweather.com/attribution.html",
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "和风天气",
+                    "url": "https://developer.qweather.com/attribution.html"
+                  }
+                ],
+                "note": "日期按北京时间解析，天气只列实际返回的预报。"
+              }
+            ],
+            "links": [],
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "weather",
+                  "agentId": "expert_weather",
+                  "status": "completed",
+                  "tools": [
+                    "weather_forecast"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "和风天气",
+                      "url": "https://developer.qweather.com/attribution.html"
+                    }
+                  ],
+                  "note": "日期按北京时间解析，天气只列实际返回的预报。",
+                  "notes": [
+                    "日期按北京时间解析，天气只列实际返回的预报。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "weather",
+                  "agentId": "expert_weather",
+                  "status": "completed",
+                  "tools": [
+                    "weather_forecast"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:24.428Z",
+                  "checkedAt": "2026-10-13T05:25:24.713Z",
+                  "durationMs": 285
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-17",
+                "weatherDateAssumed": false,
+                "weatherWeekend": {
+                  "start": "2026-10-17",
+                  "end": "2026-10-18",
+                  "label": "这周末"
+                },
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "ad259f7c-9598-4749-bc1e-df572af91dfe",
+          "durationMs": 286,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "weather",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "weather",
+              "durationMs": 285,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "weather",
+          "agentId": "expert_weather",
+          "status": "running"
+        },
+        {
+          "taskId": "weather",
+          "agentId": "expert_weather",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "route",
+      "category": "公共交通",
+      "question": "从南京南站坐公共交通去天生桥怎么走？",
+      "keywords": [
+        "南京南站",
+        "天生桥"
+      ],
+      "kind": [
+        "transport",
+        "needs_input",
+        "multi",
+        "guide"
+      ],
+      "durationMs": 187,
+      "firstProgressMs": 4,
+      "firstAnswerMs": 187,
+      "checks": {
+        "answered": true,
+        "keywords": false,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": false,
+      "result": {
+        "kind": "needs_input",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "没有找到明确的目的地位置，请提供完整地点名称。",
+        "serviceId": "transport",
+        "choiceGroups": [
+          {
+            "id": "destination",
+            "prompt": "想先去哪里？",
+            "choices": [
+              {
+                "label": "天生桥",
+                "question": "想去天生桥，怎么走？",
+                "preferences": {
+                  "destination": "天生桥"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "无想山",
+                "question": "想去无想山，怎么走？",
+                "preferences": {
+                  "destination": "无想山"
+                },
+                "planPatch": {}
+              },
+              {
+                "label": "石臼湖",
+                "question": "想去石臼湖，怎么走？",
+                "preferences": {
+                  "destination": "石臼湖"
+                },
+                "planPatch": {}
+              }
+            ]
+          }
+        ],
+        "sources": [],
+        "links": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "status": "needs_input",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": []
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "status": "needs_input",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:24.718Z",
+              "checkedAt": "2026-10-13T05:25:24.902Z",
+              "durationMs": 184
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "origin": "南京南站坐公共交通",
+            "destination": "天生桥怎么走",
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "needs_input",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "没有找到明确的目的地位置，请提供完整地点名称。",
+            "serviceId": "transport",
+            "choiceGroups": [
+              {
+                "id": "destination",
+                "prompt": "想先去哪里？",
+                "choices": [
+                  {
+                    "label": "天生桥",
+                    "question": "想去天生桥，怎么走？",
+                    "preferences": {
+                      "destination": "天生桥"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "无想山",
+                    "question": "想去无想山，怎么走？",
+                    "preferences": {
+                      "destination": "无想山"
+                    },
+                    "planPatch": {}
+                  },
+                  {
+                    "label": "石臼湖",
+                    "question": "想去石臼湖，怎么走？",
+                    "preferences": {
+                      "destination": "石臼湖"
+                    },
+                    "planPatch": {}
+                  }
+                ]
+              }
+            ],
+            "sources": [],
+            "links": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "transport",
+                  "agentId": "expert_route",
+                  "status": "needs_input",
+                  "tools": [
+                    "map_search",
+                    "route_plan"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": []
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "transport",
+                  "agentId": "expert_route",
+                  "status": "needs_input",
+                  "tools": [
+                    "map_search",
+                    "route_plan"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:24.718Z",
+                  "checkedAt": "2026-10-13T05:25:24.902Z",
+                  "durationMs": 184
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "origin": "南京南站坐公共交通",
+                "destination": "天生桥怎么走",
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "d25dd1a9-dfc8-4c20-a223-00f2daae81ae",
+          "durationMs": 186,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 2
+            },
+            {
+              "operation": "places",
+              "durationMs": 178,
+              "status": "completed"
+            },
+            {
+              "operation": "places",
+              "durationMs": 184,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "running"
+        },
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "needs_input"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "culture-preset",
+      "category": "非遗原题",
+      "question": "骆山大龙是几级非遗？",
+      "preset": true,
+      "durationMs": 1,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "preset",
+        "nodeId": "c_ldl",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "国家级。龙舞（骆山大龙）于2008年列入第二批国家级非遗扩展项目，保护单位是南京市溧水区文化馆。",
+        "source": "资料来源：中国非遗网：龙舞（骆山大龙）",
+        "sourceUrl": "https://www.ihchina.cn/project_details/12838",
+        "sources": [
+          {
+            "label": "中国非遗网：龙舞（骆山大龙）",
+            "url": "https://www.ihchina.cn/project_details/12838",
+            "publishedAt": "2008"
+          }
+        ],
+        "reviewedAt": "2026-10-03",
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "中国非遗网：龙舞（骆山大龙）",
+                "url": "https://www.ihchina.cn/project_details/12838",
+                "publishedAt": "2008"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "links": [],
+        "diagnostics": {
+          "requestId": "1401516e-3fc6-4263-a6bc-223f1668a7e2",
+          "durationMs": 0,
+          "operations": []
+        }
+      },
+      "events": [],
+      "manualReview": "pending"
+    },
+    {
+      "id": "legend-preset",
+      "category": "传说边界",
+      "question": "骆山大龙为什么是断尾的？",
+      "preset": true,
+      "keywords": [
+        "传说"
+      ],
+      "durationMs": 1,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "preset",
+        "nodeId": "c_ldl",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "当地传说，杨培庵避雨时遇到受罚断尾的小白龙，心生怜悯，将它带回家乡；村民后来按它的样子扎龙，便有了断尾形制。这是民间故事，尚无史料确证。",
+        "source": "地方传说；出处：中国非遗网：龙舞（骆山大龙）",
+        "sourceUrl": "https://www.ihchina.cn/project_details/12838",
+        "sources": [
+          {
+            "label": "中国非遗网：龙舞（骆山大龙）",
+            "url": "https://www.ihchina.cn/project_details/12838",
+            "publishedAt": "2008"
+          }
+        ],
+        "reviewedAt": "2026-10-05",
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "中国非遗网：龙舞（骆山大龙）",
+                "url": "https://www.ihchina.cn/project_details/12838",
+                "publishedAt": "2008"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "links": [],
+        "diagnostics": {
+          "requestId": "143518df-2908-40c2-8949-c183e09e5589",
+          "durationMs": 0,
+          "operations": []
+        }
+      },
+      "events": [],
+      "manualReview": "pending"
+    },
+    {
+      "id": "gift",
+      "category": "伴手礼",
+      "question": "在溧水买什么伴手礼适合送朋友？",
+      "keywords": [
+        "糕"
+      ],
+      "forbidden": [
+        "天生桥",
+        "无想山"
+      ],
+      "durationMs": 678,
+      "firstProgressMs": 678,
+      "firstAnswerMs": 678,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "service",
+        "serviceId": "shopping",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "喜欢乡味，可以比较玉带糕、云片糕等糕点；喜欢小物，可以寻找当地手艺相关文创。\n带回家前看清配料、过敏原、生产日期、保质期和保存条件，鲜果与需冷藏食品按返程时长挑选。不要默认糕点都能常温久放；包装、价格与售后由实际经营方确认，保留凭证。",
+        "source": "旅途咨询参考",
+        "suggest": [
+          "有什么适合带回家的伴手礼？",
+          "糕点怎么保存，坐高铁能带吗？",
+          "买文创需要注意什么？"
+        ],
+        "links": [
+          {
+            "label": "看看糕点与乡味",
+            "url": "/nodes?topic=flavors&group=sweet"
+          }
+        ],
+        "sources": [],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [],
+          "groups": []
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "shopping",
+              "agentId": "01_huaiyuanjie",
+              "status": "completed",
+              "tools": [],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:25:25.605Z",
+              "checkedAt": "2026-10-13T05:25:25.606Z",
+              "durationMs": 1
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "service",
+            "serviceId": "shopping",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "喜欢乡味，可以比较玉带糕、云片糕等糕点；喜欢小物，可以寻找当地手艺相关文创。\n带回家前看清配料、过敏原、生产日期、保质期和保存条件，鲜果与需冷藏食品按返程时长挑选。不要默认糕点都能常温久放；包装、价格与售后由实际经营方确认，保留凭证。",
+            "source": "旅途咨询参考",
+            "suggest": [
+              "有什么适合带回家的伴手礼？",
+              "糕点怎么保存，坐高铁能带吗？",
+              "买文创需要注意什么？"
+            ],
+            "links": [
+              {
+                "label": "看看糕点与乡味",
+                "url": "/nodes?topic=flavors&group=sweet"
+              }
+            ],
+            "sources": [],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [],
+              "groups": []
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "shopping",
+                  "agentId": "01_huaiyuanjie",
+                  "status": "completed",
+                  "tools": [],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:25:25.605Z",
+                  "checkedAt": "2026-10-13T05:25:25.606Z",
+                  "durationMs": 1
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "6d38e12f-60ca-44d6-9aa4-41212c00fb55",
+          "durationMs": 676,
+          "operations": [
+            {
+              "operation": "generate",
+              "durationMs": 675,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 147,
+                "completionTokens": 10,
+                "totalTokens": 157
+              }
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "shopping",
+          "agentId": "01_huaiyuanjie",
+          "status": "running"
+        },
+        {
+          "taskId": "shopping",
+          "agentId": "01_huaiyuanjie",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "planning",
+      "category": "亲子规划",
+      "chain": "trip",
+      "question": "这周末溧水两天一夜，两个大人一个孩子，自驾，喜欢山水，不去周园，帮我安排",
+      "kind": [
+        "planning"
+      ],
+      "days": 2,
+      "excluded": [
+        "n_zy"
+      ],
+      "durationMs": 5274,
+      "firstProgressMs": 3,
+      "firstAnswerMs": 5274,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "planning",
+        "serviceId": "planning",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "溧水2天1夜\n2026-10-17出发。\n围绕展品、建筑和湖景来玩，把午餐与休息穿插进去。\n\n第1天 · 上午｜大金山国防园\n从展品了解国防知识，选一个感兴趣的主题参观。和孩子选一个展品聊聊，不把整段变成赶项目。\n\n第1天 · 午间｜就近午餐 · 洪蓝手抓鸡\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝手抓鸡时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n第1天 · 下午｜东屏湖\n在允许到达的岸边看湖，留意水面、远岸与光影。让孩子选一个喜欢的景物，边看边聊，按体力决定何时结束。\n\n第1天 · 晚间｜晚餐与休息\n晚餐放在住宿落脚点周边，晚上不再增加远处的景点。\n住宿建议｜溧水城区住一晚\n建议选城区作落脚点，把晚餐与补给放在一起。选房时一起比较床型、儿童入住要求与早餐，按实际同行人数订。这是住宿选择建议，具体酒店与报价按入住日期查询。\n\n第2天 · 上午｜海乐城\n把购物或补给集中在这一站，不把商场反复排成全天的游览主题。让孩子选一个喜欢的景物，边看边聊，按体力决定何时结束。\n\n第2天 · 午间｜就近午餐 · 洪蓝牛肉\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝牛肉时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n第2天 · 下午｜无想水镇\n沿街巷慢步，留意唐风建筑与沿水空间。让孩子选一个喜欢的景物，边看边聊，按体力决定何时结束。\n\n路线串联\n第1天：大金山国防园 → 东屏湖\n第2天：海乐城 → 无想水镇\n大金山国防园毗邻东屏湖，把展馆与湖景放在同一天，减少跨片区换点。\n自驾把景点间移动交给导航，午餐就近，不为打卡来回折返；停车位置按景区指引选择。最后一天下午按返程时间收尾，不再额外加点。\n出行天气\n2026-10-17 少云，20.05—30.43℃。按体感增减衣物。\n2026-10-18 小雨，18.81—26℃。把户外停留缩短，展馆或商场作为调整方向。\n这是查询时的城区预报，湖边和山间按现场天气调整。\n住宿候选｜2026-10-17入住，2026-10-18退房\n优先比较舒适型连锁酒店。\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n2. 全季南京溧水永寿坊商业街酒店：¥286 · 舒适型\n南京市溧水区永阳街道西坛路99号\n3. 南京溧水新时代开元名都大酒店：¥350 · 豪华型\n天生桥大道388号时代广场东楼\n候选来自本次日期查询；报价不是锁房结果，入住人数需在详情页核对房型与核定人数。\n景点间交通参考\n第2天：海乐城 → 无想水镇，自驾参考约16分钟、5.8公里。\n按本次地图返回定位；正式入口、路况和现场接驳以出发时导航与景区指引为准。\n东屏湖返回了多个入口，请选择具体位置后继续查询。",
+        "source": "知识库行程推荐",
+        "sources": [
+          {
+            "label": "南京市体育局：大金山与东屏湖",
+            "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+          },
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水区政府：自然资源",
+            "url": "https://www.njls.gov.cn/zjls/zrzy/"
+          },
+          {
+            "label": "溧水区政府：城区商圈与街区布局",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+          },
+          {
+            "label": "溧水区政府：无想水镇与唐风文化街区",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+          },
+          {
+            "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          },
+          {
+            "label": "桔子南京溧水开发区机场路酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+          },
+          {
+            "label": "全季南京溧水永寿坊商业街酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+          },
+          {
+            "label": "南京溧水新时代开元名都大酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+          },
+          {
+            "label": "高德地图",
+            "url": "https://www.amap.com/"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "知识库依据",
+            "sources": [
+              {
+                "label": "南京市体育局：大金山与东屏湖",
+                "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+              },
+              {
+                "label": "南京市政府：2023年第五批非遗名录",
+                "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+              },
+              {
+                "label": "溧水区文旅局：地方特色菜与非遗美食",
+                "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+              },
+              {
+                "label": "溧水区政府：自然资源",
+                "url": "https://www.njls.gov.cn/zjls/zrzy/"
+              },
+              {
+                "label": "溧水区政府：城区商圈与街区布局",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+              },
+              {
+                "label": "溧水区政府：无想水镇与唐风文化街区",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+              },
+              {
+                "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+              },
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              },
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+              },
+              {
+                "label": "全季南京溧水永寿坊商业街酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+              },
+              {
+                "label": "南京溧水新时代开元名都大酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+              },
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+          },
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "天气来自本次工具返回。"
+          },
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+              },
+              {
+                "label": "全季南京溧水永寿坊商业街酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+              },
+              {
+                "label": "南京溧水新时代开元名都大酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+              }
+            ],
+            "note": "住宿来自本次工具返回。"
+          },
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "note": "路线来自本次工具返回。"
+          }
+        ],
+        "recommendedPlan": {
+          "title": "溧水2天1夜",
+          "days": 2,
+          "nights": 1,
+          "stops": [
+            {
+              "nodeId": "n_djs",
+              "day": 1,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：从展品了解国防知识，选一个感兴趣的主题参观。"
+            },
+            {
+              "nodeId": "f_szc",
+              "day": 1,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。"
+            },
+            {
+              "nodeId": "n_dp",
+              "day": 1,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：在允许到达的岸边看湖，留意水面、远岸与光影。"
+            },
+            {
+              "nodeId": "s_hl",
+              "day": 2,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：把购物或补给集中在这一站，不把商场反复排成全天的游览主题。"
+            },
+            {
+              "nodeId": "f_nr",
+              "day": 2,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：洪蓝牛肉是溧水地方特色美食，也是认识洪蓝饮食手艺的入口。"
+            },
+            {
+              "nodeId": "s_wxsz",
+              "day": 2,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：沿街巷慢步，留意唐风建筑与沿水空间。"
+            }
+          ]
+        },
+        "links": [
+          {
+            "label": "大金山国防园",
+            "url": "/nodes/n_djs"
+          },
+          {
+            "label": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc"
+          },
+          {
+            "label": "东屏湖",
+            "url": "/nodes/n_dp"
+          },
+          {
+            "label": "海乐城",
+            "url": "/nodes/s_hl"
+          },
+          {
+            "label": "洪蓝牛肉",
+            "url": "/nodes/f_nr"
+          },
+          {
+            "label": "无想水镇",
+            "url": "/nodes/s_wxsz"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          },
+          {
+            "label": "桔子南京溧水开发区机场路酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+          },
+          {
+            "label": "全季南京溧水永寿坊商业街酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+          },
+          {
+            "label": "南京溧水新时代开元名都大酒店",
+            "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+          },
+          {
+            "label": "高德地图",
+            "url": "https://www.amap.com/"
+          }
+        ],
+        "suggest": [
+          "保留亲子主题，少走路",
+          "保留天数，想轻松一点",
+          "按刚才条件找住宿"
+        ],
+        "toolResults": [
+          {
+            "kind": "weather",
+            "content": "\n出行天气\n2026-10-17 少云，20.05—30.43℃。按体感增减衣物。\n2026-10-18 小雨，18.81—26℃。把户外停留缩短，展馆或商场作为调整方向。\n这是查询时的城区预报，湖边和山间按现场天气调整。",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "days": [
+              {
+                "date": "2026-10-17",
+                "code": 102,
+                "text": "少云",
+                "min": 20.05,
+                "max": 30.43,
+                "rain": 67
+              },
+              {
+                "date": "2026-10-18",
+                "code": 305,
+                "text": "小雨",
+                "min": 18.81,
+                "max": 26,
+                "rain": 87
+              }
+            ],
+            "checkedAt": "2026-10-13T05:25:29.578Z"
+          },
+          {
+            "kind": "stay",
+            "content": "\n住宿候选｜2026-10-17入住，2026-10-18退房\n优先比较舒适型连锁酒店。\n1. 桔子南京溧水开发区机场路酒店：¥274 · 舒适型\n宝塔北路22号金都华府商业街北端\n2. 全季南京溧水永寿坊商业街酒店：¥286 · 舒适型\n南京市溧水区永阳街道西坛路99号\n3. 南京溧水新时代开元名都大酒店：¥350 · 豪华型\n天生桥大道388号时代广场东楼\n候选来自本次日期查询；报价不是锁房结果，入住人数需在详情页核对房型与核定人数。",
+            "sources": [
+              {
+                "label": "桔子南京溧水开发区机场路酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+              },
+              {
+                "label": "全季南京溧水永寿坊商业街酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+              },
+              {
+                "label": "南京溧水新时代开元名都大酒店",
+                "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+              }
+            ],
+            "checkedAt": "2026-10-13T05:25:30.882Z"
+          },
+          {
+            "kind": "transport",
+            "content": "\n景点间交通参考\n第2天：海乐城 → 无想水镇，自驾参考约16分钟、5.8公里。\n按本次地图返回定位；正式入口、路况和现场接驳以出发时导航与景区指引为准。\n东屏湖返回了多个入口，请选择具体位置后继续查询。",
+            "sources": [
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "routes": [
+              {
+                "day": 2,
+                "fromNodeId": "s_hl",
+                "toNodeId": "s_wxsz",
+                "from": {
+                  "id": "B0FFJBWF5X",
+                  "name": "南京海乐城",
+                  "address": "望京街9号",
+                  "location": "119.025955,31.656755",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=119.025955%2C31.656755&name=%E5%8D%97%E4%BA%AC%E6%B5%B7%E4%B9%90%E5%9F%8E",
+                  "checkedAt": "2026-10-13T05:25:29.533Z",
+                  "provider": "高德地图"
+                },
+                "to": {
+                  "id": "B0HGPASVX6",
+                  "name": "无想水镇景区",
+                  "address": "金井路66号",
+                  "location": "119.037959,31.622696",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=119.037959%2C31.622696&name=%E6%97%A0%E6%83%B3%E6%B0%B4%E9%95%87%E6%99%AF%E5%8C%BA",
+                  "checkedAt": "2026-10-13T05:25:29.519Z",
+                  "provider": "高德地图"
+                },
+                "minutes": 16,
+                "kilometers": "5.8",
+                "checkedAt": "2026-10-13T05:25:29.628Z",
+                "mode": "driving"
+              }
+            ],
+            "choiceGroups": [
+              {
+                "id": "transport-destination-n_dp",
+                "prompt": "请选择目的地，地图返回了多个位置",
+                "choices": [
+                  {
+                    "label": "东屏湖9号小区 · 金山路与屏湖路交叉口西南180米",
+                    "question": "去东屏湖9号小区（金山路与屏湖路交叉口西南180米），查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖泽山居",
+                    "question": "去东屏湖泽山居，查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖大道 · 溧水区",
+                    "question": "去东屏湖大道（溧水区），查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖小区二期(建设中) · 金山路与屏湖路交叉口西南100米",
+                    "question": "去东屏湖小区二期(建设中)（金山路与屏湖路交叉口西南100米），查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖大道与金湖路交叉口 · 溧水区",
+                    "question": "去东屏湖大道与金湖路交叉口（溧水区），查询交通路线"
+                  }
+                ]
+              }
+            ],
+            "coverage": {
+              "requested": 2,
+              "checked": 1
+            },
+            "checkedAt": "2026-10-13T05:25:29.628Z"
+          }
+        ],
+        "choiceGroups": [
+          {
+            "id": "transport-destination-n_dp",
+            "prompt": "请选择目的地，地图返回了多个位置",
+            "choices": [
+              {
+                "label": "东屏湖9号小区 · 金山路与屏湖路交叉口西南180米",
+                "question": "去东屏湖9号小区（金山路与屏湖路交叉口西南180米），查询交通路线"
+              },
+              {
+                "label": "东屏湖泽山居",
+                "question": "去东屏湖泽山居，查询交通路线"
+              },
+              {
+                "label": "东屏湖大道 · 溧水区",
+                "question": "去东屏湖大道（溧水区），查询交通路线"
+              },
+              {
+                "label": "东屏湖小区二期(建设中) · 金山路与屏湖路交叉口西南100米",
+                "question": "去东屏湖小区二期(建设中)（金山路与屏湖路交叉口西南100米），查询交通路线"
+              },
+              {
+                "label": "东屏湖大道与金湖路交叉口 · 溧水区",
+                "question": "去东屏湖大道与金湖路交叉口（溧水区），查询交通路线"
+              }
+            ]
+          }
+        ],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": [],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:25.611Z",
+              "checkedAt": "2026-10-13T05:25:25.612Z",
+              "durationMs": 1
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge",
+                "weather",
+                "stay",
+                "transport"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:25.612Z",
+              "method": "model_selection",
+              "review": {
+                "adjusted": false,
+                "revisions": 0
+              },
+              "checkedAt": "2026-10-13T05:25:30.883Z",
+              "durationMs": 5271
+            },
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:29.355Z",
+              "checkedAt": "2026-10-13T05:25:29.578Z",
+              "durationMs": 223
+            },
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:29.356Z",
+              "checkedAt": "2026-10-13T05:25:30.882Z",
+              "durationMs": 1526
+            },
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "needs_input",
+              "startedAt": "2026-10-13T05:25:29.356Z",
+              "checkedAt": "2026-10-13T05:25:29.628Z",
+              "durationMs": 272
+            }
+          ],
+          "context": {
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "departureDate": "2026-10-17",
+            "returnDate": "2026-10-18",
+            "weatherDate": "2026-10-17",
+            "weatherDateAssumed": false,
+            "weatherWeekend": {
+              "start": "2026-10-17",
+              "end": "2026-10-18",
+              "label": "这周末"
+            },
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "driving",
+            "to": "en",
+            "translationText": "这周末溧水两天一夜，两个大人一个孩子，自驾，喜欢山水，不去周园，帮我安排",
+            "correction": false,
+            "companions": "family"
+          }
+        },
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": []
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "status": "completed",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge",
+                "weather",
+                "stay",
+                "transport"
+              ]
+            },
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            },
+            {
+              "taskId": "stay",
+              "agentId": "expert_stay",
+              "status": "completed",
+              "tools": [
+                "stay_search"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            },
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "status": "needs_input",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "id": "reviewed",
+              "title": "知识库依据",
+              "sources": [
+                {
+                  "label": "南京市体育局：大金山与东屏湖",
+                  "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+                },
+                {
+                  "label": "南京市政府：2023年第五批非遗名录",
+                  "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+                },
+                {
+                  "label": "溧水区文旅局：地方特色菜与非遗美食",
+                  "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+                },
+                {
+                  "label": "溧水区政府：自然资源",
+                  "url": "https://www.njls.gov.cn/zjls/zrzy/"
+                },
+                {
+                  "label": "溧水区政府：城区商圈与街区布局",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+                },
+                {
+                  "label": "溧水区政府：无想水镇与唐风文化街区",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+                },
+                {
+                  "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+                },
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                },
+                {
+                  "label": "桔子南京溧水开发区机场路酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+                },
+                {
+                  "label": "全季南京溧水永寿坊商业街酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+                },
+                {
+                  "label": "南京溧水新时代开元名都大酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+                },
+                {
+                  "label": "高德地图",
+                  "url": "https://www.amap.com/"
+                }
+              ],
+              "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。",
+              "notes": [
+                "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+              ]
+            },
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                },
+                {
+                  "label": "桔子南京溧水开发区机场路酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F24TZHv"
+                },
+                {
+                  "label": "全季南京溧水永寿坊商业街酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F2CsCN7"
+                },
+                {
+                  "label": "南京溧水新时代开元名都大酒店",
+                  "url": "https://router.feizhu.com/multi/webview?url=https%3A%2F%2Frouter.feizhu.com%2Fws%2F022i4X"
+                },
+                {
+                  "label": "高德地图",
+                  "url": "https://www.amap.com/"
+                }
+              ],
+              "note": "天气来自本次工具返回。",
+              "notes": [
+                "天气来自本次工具返回。",
+                "住宿来自本次工具返回。",
+                "路线来自本次工具返回。"
+              ]
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "4aa4d67c-fdaf-4b6b-9839-516314db82d4",
+          "durationMs": 5273,
+          "operations": [
+            {
+              "operation": "generate_stream",
+              "durationMs": 3742,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1740,
+                "completionTokens": 155,
+                "totalTokens": 1895
+              }
+            },
+            {
+              "operation": "tool_budget",
+              "method": "weather",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "tool_budget",
+              "method": "stays",
+              "status": "started",
+              "count": 2
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 3
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 4
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 5
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 6
+            },
+            {
+              "operation": "places",
+              "durationMs": 140,
+              "status": "completed"
+            },
+            {
+              "operation": "places",
+              "durationMs": 147,
+              "status": "completed"
+            },
+            {
+              "operation": "places",
+              "durationMs": 153,
+              "status": "completed"
+            },
+            {
+              "operation": "places",
+              "durationMs": 168,
+              "status": "completed"
+            },
+            {
+              "operation": "tool_budget",
+              "method": "route",
+              "status": "started",
+              "count": 7
+            },
+            {
+              "operation": "weather",
+              "durationMs": 222,
+              "status": "completed"
+            },
+            {
+              "operation": "route",
+              "durationMs": 95,
+              "status": "completed"
+            },
+            {
+              "operation": "stays",
+              "durationMs": 1525,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "running"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "completed"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "running"
+        },
+        {
+          "taskId": "weather",
+          "agentId": "expert_weather",
+          "status": "running"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "running"
+        },
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "running"
+        },
+        {
+          "taskId": "weather",
+          "agentId": "expert_weather",
+          "status": "completed"
+        },
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "needs_input"
+        },
+        {
+          "taskId": "stay",
+          "agentId": "expert_stay",
+          "status": "completed"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "planning-social",
+      "category": "规划中问候",
+      "chain": "trip",
+      "question": "谢谢你呀",
+      "kind": [
+        "casual"
+      ],
+      "durationMs": 2212,
+      "firstProgressMs": 4,
+      "firstAnswerMs": 377,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "casual",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "不客气呀，能帮上忙就好。\n\n这一路山水多，节奏慢一点，孩子玩得开心最重要。如果到了现场想看具体的路线怎么绕，或者想聊聊某个景点背后的故事，随时喊我。祝你们周末玩得轻松自在。",
+        "source": "开放对话 · AI生成",
+        "sources": [],
+        "links": [],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "conversation",
+              "agentId": "01_huaiyuanjie",
+              "tools": [],
+              "status": "completed",
+              "label": "正在回答",
+              "startedAt": "2026-10-13T05:25:30.893Z",
+              "checkedAt": "2026-10-13T05:25:33.102Z",
+              "durationMs": 2209
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "a7aca914-0293-4ba0-b722-1ff25ae36eb0",
+          "durationMs": 2211,
+          "operations": [
+            {
+              "operation": "generate_stream",
+              "durationMs": 2209,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1544,
+                "completionTokens": 53,
+                "totalTokens": 1597
+              }
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "conversation",
+          "agentId": "01_huaiyuanjie",
+          "status": "running"
+        },
+        {
+          "taskId": "conversation",
+          "agentId": "01_huaiyuanjie",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "planning-change",
+      "category": "规划多轮修改",
+      "chain": "trip",
+      "question": "改成一天，保留天生桥，少走路",
+      "kind": [
+        "planning"
+      ],
+      "days": 1,
+      "excluded": [
+        "n_zy"
+      ],
+      "required": [
+        "n_tsq"
+      ],
+      "durationMs": 3507,
+      "firstProgressMs": 3,
+      "firstAnswerMs": 3506,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "planning",
+        "serviceId": "planning",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "溧水一日游\n按你刚补充的条件重新排。\n2026-10-17出发。\n围绕展品、建筑和湖景来玩，把午餐与休息穿插进去。少走路版：游览只选一段，走累就休息，不追求全部打卡。\n\n上午｜天生桥·胭脂河\n把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。让孩子选一个喜欢的景物，边看边聊，按体力决定何时结束。只走自己体力能承受的一段，不安排登顶或长距离徒步。\n\n午间｜就近午餐 · 洪蓝手抓鸡\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝手抓鸡时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n下午｜东屏湖\n在允许到达的岸边看湖，留意水面、远岸与光影。让孩子选一个喜欢的景物，边看边聊，按体力决定何时结束。只走自己体力能承受的一段，不安排登顶或长距离徒步。\n\n路线串联\n第1天：天生桥·胭脂河 → 东屏湖\n自驾把景点间移动交给导航，午餐就近，不为打卡来回折返；停车位置按景区指引选择。下午可提前结束，把返程和休息放在游览前面。\n出行天气\n2026-10-17 少云，20.05—30.43℃。按体感增减衣物。\n2026-10-18 小雨，18.81—26℃。把户外停留缩短，展馆或商场作为调整方向。\n这是查询时的城区预报，湖边和山间按现场天气调整。\n东屏湖返回了多个入口，请选择具体位置后继续查询。",
+        "source": "知识库行程推荐",
+        "sources": [
+          {
+            "label": "南京大学转载新华日报：胭脂河与天生桥",
+            "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+          },
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水区政府：自然资源",
+            "url": "https://www.njls.gov.cn/zjls/zrzy/"
+          },
+          {
+            "label": "南京市体育局：大金山与东屏湖",
+            "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          },
+          {
+            "label": "高德地图",
+            "url": "https://www.amap.com/"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "知识库依据",
+            "sources": [
+              {
+                "label": "南京大学转载新华日报：胭脂河与天生桥",
+                "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+              },
+              {
+                "label": "南京市政府：2023年第五批非遗名录",
+                "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+              },
+              {
+                "label": "溧水区文旅局：地方特色菜与非遗美食",
+                "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+              },
+              {
+                "label": "溧水区政府：自然资源",
+                "url": "https://www.njls.gov.cn/zjls/zrzy/"
+              },
+              {
+                "label": "南京市体育局：大金山与东屏湖",
+                "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+              },
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              },
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+          },
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "天气来自本次工具返回。"
+          },
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "note": "路线来自本次工具返回。"
+          }
+        ],
+        "recommendedPlan": {
+          "title": "溧水一日游",
+          "days": 1,
+          "nights": 0,
+          "stops": [
+            {
+              "nodeId": "n_tsq",
+              "day": 1,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。"
+            },
+            {
+              "nodeId": "f_szc",
+              "day": 1,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。"
+            },
+            {
+              "nodeId": "n_dp",
+              "day": 1,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：在允许到达的岸边看湖，留意水面、远岸与光影。"
+            }
+          ]
+        },
+        "links": [
+          {
+            "label": "天生桥·胭脂河",
+            "url": "/nodes/n_tsq"
+          },
+          {
+            "label": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc"
+          },
+          {
+            "label": "东屏湖",
+            "url": "/nodes/n_dp"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          },
+          {
+            "label": "高德地图",
+            "url": "https://www.amap.com/"
+          }
+        ],
+        "suggest": [
+          "保留亲子主题，少走路",
+          "保持轻松，改成自驾",
+          "改成两天一夜"
+        ],
+        "toolResults": [
+          {
+            "kind": "weather",
+            "content": "\n出行天气\n2026-10-17 少云，20.05—30.43℃。按体感增减衣物。\n2026-10-18 小雨，18.81—26℃。把户外停留缩短，展馆或商场作为调整方向。\n这是查询时的城区预报，湖边和山间按现场天气调整。",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "days": [
+              {
+                "date": "2026-10-17",
+                "code": 102,
+                "text": "少云",
+                "min": 20.05,
+                "max": 30.43,
+                "rain": 67
+              },
+              {
+                "date": "2026-10-18",
+                "code": 305,
+                "text": "小雨",
+                "min": 18.81,
+                "max": 26,
+                "rain": 87
+              }
+            ],
+            "checkedAt": "2026-10-13T05:25:36.616Z"
+          },
+          {
+            "kind": "transport",
+            "content": "\n东屏湖返回了多个入口，请选择具体位置后继续查询。",
+            "sources": [
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "routes": [],
+            "choiceGroups": [
+              {
+                "id": "transport-destination-n_dp",
+                "prompt": "请选择目的地，地图返回了多个位置",
+                "choices": [
+                  {
+                    "label": "东屏湖9号小区 · 金山路与屏湖路交叉口西南180米",
+                    "question": "去东屏湖9号小区（金山路与屏湖路交叉口西南180米），查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖泽山居",
+                    "question": "去东屏湖泽山居，查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖大道 · 溧水区",
+                    "question": "去东屏湖大道（溧水区），查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖小区二期(建设中) · 金山路与屏湖路交叉口西南100米",
+                    "question": "去东屏湖小区二期(建设中)（金山路与屏湖路交叉口西南100米），查询交通路线"
+                  },
+                  {
+                    "label": "东屏湖大道与金湖路交叉口 · 溧水区",
+                    "question": "去东屏湖大道与金湖路交叉口（溧水区），查询交通路线"
+                  }
+                ]
+              }
+            ],
+            "coverage": {
+              "requested": 1,
+              "checked": 0
+            }
+          }
+        ],
+        "choiceGroups": [
+          {
+            "id": "transport-destination-n_dp",
+            "prompt": "请选择目的地，地图返回了多个位置",
+            "choices": [
+              {
+                "label": "东屏湖9号小区 · 金山路与屏湖路交叉口西南180米",
+                "question": "去东屏湖9号小区（金山路与屏湖路交叉口西南180米），查询交通路线"
+              },
+              {
+                "label": "东屏湖泽山居",
+                "question": "去东屏湖泽山居，查询交通路线"
+              },
+              {
+                "label": "东屏湖大道 · 溧水区",
+                "question": "去东屏湖大道（溧水区），查询交通路线"
+              },
+              {
+                "label": "东屏湖小区二期(建设中) · 金山路与屏湖路交叉口西南100米",
+                "question": "去东屏湖小区二期(建设中)（金山路与屏湖路交叉口西南100米），查询交通路线"
+              },
+              {
+                "label": "东屏湖大道与金湖路交叉口 · 溧水区",
+                "question": "去东屏湖大道与金湖路交叉口（溧水区），查询交通路线"
+              }
+            ]
+          }
+        ],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": [],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:33.112Z",
+              "checkedAt": "2026-10-13T05:25:33.113Z",
+              "durationMs": 1
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge",
+                "weather",
+                "transport"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:33.113Z",
+              "method": "model_selection",
+              "review": {
+                "adjusted": false,
+                "revisions": 0
+              },
+              "checkedAt": "2026-10-13T05:25:36.616Z",
+              "durationMs": 3503
+            },
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:36.398Z",
+              "checkedAt": "2026-10-13T05:25:36.616Z",
+              "durationMs": 218
+            },
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "needs_input",
+              "startedAt": "2026-10-13T05:25:36.398Z",
+              "checkedAt": "2026-10-13T05:25:36.587Z",
+              "durationMs": 189
+            }
+          ],
+          "context": {
+            "checkInDate": "2026-10-17",
+            "checkOutDate": "2026-10-18",
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "destination": "天生桥",
+            "departureDate": "2026-10-17",
+            "returnDate": "2026-10-18",
+            "weatherDate": "2026-10-17",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "driving",
+            "to": "en",
+            "translationText": "改成一天，保留天生桥，少走路",
+            "correction": false,
+            "companions": "family"
+          }
+        },
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": []
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "status": "completed",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge",
+                "weather",
+                "transport"
+              ]
+            },
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            },
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "status": "needs_input",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "id": "reviewed",
+              "title": "知识库依据",
+              "sources": [
+                {
+                  "label": "南京大学转载新华日报：胭脂河与天生桥",
+                  "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+                },
+                {
+                  "label": "南京市政府：2023年第五批非遗名录",
+                  "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+                },
+                {
+                  "label": "溧水区文旅局：地方特色菜与非遗美食",
+                  "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+                },
+                {
+                  "label": "溧水区政府：自然资源",
+                  "url": "https://www.njls.gov.cn/zjls/zrzy/"
+                },
+                {
+                  "label": "南京市体育局：大金山与东屏湖",
+                  "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+                },
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                },
+                {
+                  "label": "高德地图",
+                  "url": "https://www.amap.com/"
+                }
+              ],
+              "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。",
+              "notes": [
+                "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+              ]
+            },
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                },
+                {
+                  "label": "高德地图",
+                  "url": "https://www.amap.com/"
+                }
+              ],
+              "note": "天气来自本次工具返回。",
+              "notes": [
+                "天气来自本次工具返回。",
+                "路线来自本次工具返回。"
+              ]
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "ef8ddbe8-7583-4acb-b22e-c41144ef9dbb",
+          "durationMs": 3505,
+          "operations": [
+            {
+              "operation": "generate_stream",
+              "durationMs": 3284,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1789,
+                "completionTokens": 76,
+                "totalTokens": 1865
+              }
+            },
+            {
+              "operation": "tool_budget",
+              "method": "weather",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 2
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 3
+            },
+            {
+              "operation": "places",
+              "durationMs": 152,
+              "status": "completed"
+            },
+            {
+              "operation": "places",
+              "durationMs": 187,
+              "status": "completed"
+            },
+            {
+              "operation": "weather",
+              "durationMs": 218,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "running"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "completed"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "running"
+        },
+        {
+          "taskId": "weather",
+          "agentId": "expert_weather",
+          "status": "running"
+        },
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "running"
+        },
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "needs_input"
+        },
+        {
+          "taskId": "weather",
+          "agentId": "expert_weather",
+          "status": "completed"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "three-days",
+      "category": "三日游",
+      "question": "能帮我完成三日游溧水的规划吗？",
+      "kind": [
+        "planning"
+      ],
+      "days": 3,
+      "durationMs": 5375,
+      "firstProgressMs": 3,
+      "firstAnswerMs": 5375,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "planning",
+        "serviceId": "planning",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "溧水3天2夜\n以人文山水为主，每天最多两个主要游览点，午餐就近解决。\n\n第1天 · 上午｜天生桥·胭脂河\n把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。\n\n第1天 · 午间｜就近午餐 · 洪蓝手抓鸡\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝手抓鸡时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n第1天 · 下午｜无想山\n选山林慢步或人文寻访，留意沿途遗址说明与石刻。\n\n第1天 · 晚间｜无想水镇\n晚餐后留一段短逛。沿街巷慢步，留意唐风建筑与沿水空间。当天开放允许时再去，累了就直接回酒店休息。\n住宿建议｜溧水城区连住2晚\n建议选城区作落脚点，把晚餐与补给放在一起。按同行人数比较房型、早餐与取消条款。这是住宿选择建议，具体酒店与报价按入住日期查询。\n\n第2天 · 上午｜大金山国防园\n从展品了解国防知识，选一个感兴趣的主题参观。\n\n第2天 · 午间｜就近午餐 · 洪蓝牛肉\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝牛肉时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n第2天 · 下午｜东屏湖\n在允许到达的岸边看湖，留意水面、远岸与光影。\n\n第3天 · 上午｜周园\n从门窗、梁柱和庭院布局看起，挑一两类雕刻或家具慢慢看。\n\n第3天 · 午间｜海乐城\n把午餐、补给和休息放在这一段，吃完再开始下一站。\n\n第3天 · 下午｜石臼湖\n看开阔湖面与远岸；湖岸观景和S9车窗看湖选一种作为主体验。\n\n路线串联\n第1天：天生桥·胭脂河 → 无想山 → 无想水镇（晚餐后可选）\n第2天：大金山国防园 → 东屏湖\n第3天：周园 → 石臼湖\n大金山国防园毗邻东屏湖，把展馆与湖景放在同一天，减少跨片区换点。\n交通方式还没指定，这份先给游玩顺序；自驾按导航衔接，无车则把跨片区接驳单独查好。最后一天下午按返程时间收尾，不再额外加点。",
+        "source": "知识库行程推荐",
+        "sources": [
+          {
+            "label": "南京大学转载新华日报：胭脂河与天生桥",
+            "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+          },
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水区政府：区情简介",
+            "url": "https://www.njls.gov.cn/zjls/qqjj/"
+          },
+          {
+            "label": "南京市体育局：大金山与东屏湖",
+            "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+          },
+          {
+            "label": "溧水区政府：自然资源",
+            "url": "https://www.njls.gov.cn/zjls/zrzy/"
+          },
+          {
+            "label": "溧水区政府：城区商圈与街区布局",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+          },
+          {
+            "label": "南京市政府：石臼湖与水上列车",
+            "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html"
+          },
+          {
+            "label": "溧水区政府：无想水镇与唐风文化街区",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+          },
+          {
+            "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+            "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "知识库依据",
+            "sources": [
+              {
+                "label": "南京大学转载新华日报：胭脂河与天生桥",
+                "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+              },
+              {
+                "label": "南京市政府：2023年第五批非遗名录",
+                "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+              },
+              {
+                "label": "溧水区文旅局：地方特色菜与非遗美食",
+                "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+              },
+              {
+                "label": "溧水区政府：区情简介",
+                "url": "https://www.njls.gov.cn/zjls/qqjj/"
+              },
+              {
+                "label": "南京市体育局：大金山与东屏湖",
+                "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+              },
+              {
+                "label": "溧水区政府：自然资源",
+                "url": "https://www.njls.gov.cn/zjls/zrzy/"
+              },
+              {
+                "label": "溧水区政府：城区商圈与街区布局",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+              },
+              {
+                "label": "南京市政府：石臼湖与水上列车",
+                "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html"
+              },
+              {
+                "label": "溧水区政府：无想水镇与唐风文化街区",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+              },
+              {
+                "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+                "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+              }
+            ],
+            "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+          }
+        ],
+        "recommendedPlan": {
+          "title": "溧水3天2夜",
+          "days": 3,
+          "nights": 2,
+          "stops": [
+            {
+              "nodeId": "n_tsq",
+              "day": 1,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。"
+            },
+            {
+              "nodeId": "f_szc",
+              "day": 1,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。"
+            },
+            {
+              "nodeId": "n_wx",
+              "day": 1,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：选山林慢步或人文寻访，留意沿途遗址说明与石刻。"
+            },
+            {
+              "nodeId": "s_wxsz",
+              "day": 1,
+              "period": "晚间",
+              "role": "visit",
+              "note": "晚餐后可选：沿街巷慢步，留意唐风建筑与沿水空间。按当天开放与体力选择。"
+            },
+            {
+              "nodeId": "n_djs",
+              "day": 2,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：从展品了解国防知识，选一个感兴趣的主题参观。"
+            },
+            {
+              "nodeId": "f_nr",
+              "day": 2,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：洪蓝牛肉是溧水地方特色美食，也是认识洪蓝饮食手艺的入口。"
+            },
+            {
+              "nodeId": "n_dp",
+              "day": 2,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：在允许到达的岸边看湖，留意水面、远岸与光影。"
+            },
+            {
+              "nodeId": "n_zy",
+              "day": 3,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：从门窗、梁柱和庭院布局看起，挑一两类雕刻或家具慢慢看。"
+            },
+            {
+              "nodeId": "s_hl",
+              "day": 3,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：把购物或补给集中在这一站，不把商场反复排成全天的游览主题。"
+            },
+            {
+              "nodeId": "n_sj",
+              "day": 3,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：看开阔湖面与远岸；湖岸观景和S9车窗看湖选一种作为主体验。"
+            }
+          ]
+        },
+        "links": [
+          {
+            "label": "天生桥·胭脂河",
+            "url": "/nodes/n_tsq"
+          },
+          {
+            "label": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc"
+          },
+          {
+            "label": "无想山",
+            "url": "/nodes/n_wx"
+          },
+          {
+            "label": "大金山国防园",
+            "url": "/nodes/n_djs"
+          },
+          {
+            "label": "洪蓝牛肉",
+            "url": "/nodes/f_nr"
+          },
+          {
+            "label": "东屏湖",
+            "url": "/nodes/n_dp"
+          },
+          {
+            "label": "周园",
+            "url": "/nodes/n_zy"
+          },
+          {
+            "label": "海乐城",
+            "url": "/nodes/s_hl"
+          },
+          {
+            "label": "石臼湖",
+            "url": "/nodes/n_sj"
+          },
+          {
+            "label": "无想水镇",
+            "url": "/nodes/s_wxsz"
+          }
+        ],
+        "suggest": [
+          "保留天数，改成亲子游",
+          "保留天数，想轻松一点",
+          "按刚才条件找住宿"
+        ],
+        "toolResults": [],
+        "choiceGroups": [],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": [],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:36.628Z",
+              "checkedAt": "2026-10-13T05:25:36.628Z",
+              "durationMs": 0
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T05:25:36.628Z",
+              "method": "model_selection",
+              "review": {
+                "adjusted": false,
+                "revisions": 0
+              },
+              "checkedAt": "2026-10-13T05:25:41.999Z",
+              "durationMs": 5371
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "translationText": "能帮我完成三日游溧水的规划吗？",
+            "correction": false,
+            "companions": "general"
+          }
+        },
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": []
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "status": "completed",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "id": "reviewed",
+              "title": "知识库依据",
+              "sources": [
+                {
+                  "label": "南京大学转载新华日报：胭脂河与天生桥",
+                  "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+                },
+                {
+                  "label": "南京市政府：2023年第五批非遗名录",
+                  "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+                },
+                {
+                  "label": "溧水区文旅局：地方特色菜与非遗美食",
+                  "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+                },
+                {
+                  "label": "溧水区政府：区情简介",
+                  "url": "https://www.njls.gov.cn/zjls/qqjj/"
+                },
+                {
+                  "label": "南京市体育局：大金山与东屏湖",
+                  "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+                },
+                {
+                  "label": "溧水区政府：自然资源",
+                  "url": "https://www.njls.gov.cn/zjls/zrzy/"
+                },
+                {
+                  "label": "溧水区政府：城区商圈与街区布局",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+                },
+                {
+                  "label": "南京市政府：石臼湖与水上列车",
+                  "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html"
+                },
+                {
+                  "label": "溧水区政府：无想水镇与唐风文化街区",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+                },
+                {
+                  "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+                  "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+                }
+              ],
+              "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。",
+              "notes": [
+                "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+              ]
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "a97e718a-9882-45f5-b287-4b66258b491e",
+          "durationMs": 5372,
+          "operations": [
+            {
+              "operation": "generate_stream",
+              "durationMs": 5369,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 1916,
+                "completionTokens": 232,
+                "totalTokens": 2148
+              }
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "running"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "expert_culture",
+          "status": "completed"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "running"
+        },
+        {
+          "taskId": "planning_summary",
+          "agentId": "expert_planning",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "casual",
+      "category": "日常对话",
+      "question": "今天好吗？",
+      "kind": [
+        "casual"
+      ],
+      "forbidden": [
+        "暂未找到",
+        "门票",
+        "待核"
+      ],
+      "durationMs": 550,
+      "firstProgressMs": 2,
+      "firstAnswerMs": 370,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "casual",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "今天问候收到了，你那边心情怎么样？",
+        "source": "开放对话 · AI生成",
+        "sources": [],
+        "links": [],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "conversation",
+              "agentId": "01_huaiyuanjie",
+              "tools": [],
+              "status": "completed",
+              "label": "正在回答",
+              "startedAt": "2026-10-13T05:25:42.008Z",
+              "checkedAt": "2026-10-13T05:25:42.556Z",
+              "durationMs": 548
+            }
+          ]
+        },
+        "diagnostics": {
+          "requestId": "92f8188a-a8d8-4ae9-afc8-70169fa65970",
+          "durationMs": 549,
+          "operations": [
+            {
+              "operation": "generate_stream",
+              "durationMs": 548,
+              "status": "completed",
+              "usage": {
+                "promptTokens": 728,
+                "completionTokens": 9,
+                "totalTokens": 737
+              }
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "conversation",
+          "agentId": "01_huaiyuanjie",
+          "status": "running"
+        },
+        {
+          "taskId": "conversation",
+          "agentId": "01_huaiyuanjie",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    },
+    {
+      "id": "translation",
+      "category": "翻译",
+      "question": "把“我想去天生桥看风景”翻译成英文",
+      "keywords": [
+        "bridge"
+      ],
+      "kind": [
+        "translation",
+        "service",
+        "guide",
+        "translated"
+      ],
+      "durationMs": 1,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "passed": false,
+      "error": "HTTP 429"
+    },
+    {
+      "id": "dynamic",
+      "category": "动态票价",
+      "question": "傅家边今天门票多少钱？",
+      "keywords": [
+        "票价"
+      ],
+      "forbidden": [
+        "具体结论待核"
+      ],
+      "durationMs": 1,
+      "firstProgressMs": null,
+      "firstAnswerMs": null,
+      "passed": false,
+      "error": "HTTP 429"
+    }
+  ]
+}

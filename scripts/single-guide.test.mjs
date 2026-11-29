@@ -29,7 +29,7 @@ test('扩展知识统一归属、向量与事实对应、童谣未被放行',asy
 test('发布角色素材仅含透明淮源姐，旧角色和不透明备选未混入',async()=>{
   const root=new URL('../public/assets/personas/',import.meta.url);
   async function walk(dir){const result=[];for(const e of await readdir(dir,{withFileTypes:true})){if(e.isDirectory())result.push(...await walk(new URL(e.name+'/',dir)));else result.push(e.name);}return result;}
-  const files=await walk(root);assert.equal(files.length,4);assert(files.every(f=>f.startsWith(HOST_ID)));assert.equal(files.filter(f=>f.endsWith('.webm')).length,2);assert.equal(personas[0].transparent,true);
+  const files=await walk(root);assert.deepEqual(files.sort(),[`${HOST_ID}-avatar.webp`,`${HOST_ID}-idle.webm`,`${HOST_ID}-idle.webp`,`${HOST_ID}-poster.webp`,`${HOST_ID}-speaking.webm`,`${HOST_ID}-speaking.webp`]);assert.equal(personas[0].transparent,true);
 });
 
 test('常见吃法、非遗级别与地名变体直接复用已有证据，不能按地名误答',async()=>{
@@ -49,7 +49,7 @@ test('一个导游答复合并工具结果，后台专家失败不丢失其他�
   const result=await chat(validateChat({question:'溧水今天天气和退票怎么处理？'}));
   assert.equal(result.replies.length,1);assert.equal(result.speaker.id,HOST_ID);assert.equal(result.collaboration.experts[0].agentId,'expert_weather');assert.deepEqual(result.collaboration.groups,[]);
   assert(result.operations.trace.every(t=>t.agentId===expertForTask(t.taskId)));assert(result.operations.trace.some(t=>t.taskId==='weather'&&t.status==='failed'));assert(result.operations.trace.some(t=>t.taskId==='support'&&t.status==='completed'));
-  assert.match(result.content,/订单|退改/);assert.match(result.content,/未完成|没完成/);
+  assert.match(result.content,/订单|退改/);assert.match(result.content,/未完成|没完成|没能完成/);
 });
 
 test('宽泛行程先完成知识库路线推荐，新天数和交通优先，不要求先指定景点',async()=>{

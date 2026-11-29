@@ -17,13 +17,30 @@ coverage
 *.tsbuildinfo
 scripts/probe-*.local.mjs
 
-# 内部资料，不随仓库共享（本地保留，队友看不到）
+# 内部原始快照与运行时目录（体积大，不入库）
 .web_review/
 .local_demo/
-docs/
+runtime.local/
+test-results/
+playwright-report/
+
+# 文档正文入库，超大压缩包和原始导出留在外部归档
+docs/**/*.zip
+docs/**/*.html
+docs/**/*.png
 
 # 生成产物（脚本可重跑，队友 clone 后自己生成）
 output/
 
 # 个人习惯启动脚本（README 里已有 npm run dev）
 启动本地联调.cmd
+
+# 证据中的大体积截图/日志/音频留在本地归档，仓库保留文字与 JSON 记录
+reports/**/*.png
+reports/**/*.jpg
+reports/**/*.jpeg
+reports/**/*.log
+reports/**/*.mp3
+reports/**/*.zip
+reports/**/*.patch
+

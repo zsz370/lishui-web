@@ -14,7 +14,6 @@ export default function GuideCollaboration({message}) {
   return <section className="guide-collaboration" aria-label="协作说明">
     <h3>协作说明</h3>
     {experts.length>0&&<ExpertProgress tasks={experts}/>}
-    {!message.recommendedPlan&&experts.some(task=>task.taskId==='planning_summary')&&<p>行程是本次结果的整理草案，待核项与未完成查询仍需确认。</p>}
-    {groups.length>0&&<details><summary>查看{groups.map(group=>group.title).join(' / ')}来源</summary><div>{groups.map(group=><section key={group.id} data-source={group.id}><h4>{group.title}</h4>{(group.notes || [group.note]).filter(Boolean).map(note=><p key={note}>{note}</p>)}{group.sources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label}</a>)}</section>)}</div></details>}
+    {groups.length>0&&<details><summary>参考资料</summary><div>{groups.map(group=><section key={group.id} data-source={group.id}><h4>{group.id==='reviewed'?'地方资料':group.id==='web'?'联网参考':group.title}</h4>{group.id==='web'?<p>引用的是网页记载；涉及当日运营时，以相应场所公布的信息为准。</p>:group.id!=='reviewed'&&(group.notes || [group.note]).filter(Boolean).map(note=><p key={note}>{note}</p>)}{group.sources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label}</a>)}</section>)}</div></details>}
   </section>;
 }

@@ -1,0 +1,21 @@
+{
+  "htmlStatus": 200,
+  "publicModuleAssets": [
+    "/assets/index-CvCzfKTR.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/v4bc70e2c01a94c73b74392e4234840661791215815920"
+  ],
+  "localModuleAssets": [
+    "/assets/index-CvCzfKTR.js"
+  ],
+  "publicStyles": [
+    "/assets/index-DJJxonCC.css"
+  ],
+  "localStyles": [
+    "/assets/index-DJJxonCC.css"
+  ],
+  "moduleReferencesMatch": true,
+  "styleReferencesMatch": true,
+  "cloudflareInjectionPresent": true,
+  "mainBundleStatus": 200,
+  "mainBundleShaMatches": true
+}

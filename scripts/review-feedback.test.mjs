@@ -91,7 +91,8 @@ test('跨节点票价与天气组合分别回答，不因参考票价短路其�
   const events=[];
   const chat=createChat({weather:async()=>({location:'溧水城区',days:[{date:today(),text:'晴',min:18,max:26,rain:0}],fetchedAt:Date.now(),provider:'测试',sourceUrl:'https://example.org'}),generate:unexpected},{retrieve:unexpected});
   const result=await chat(validateChat({question:'今天天生桥和周园门票多少钱，溧水天气怎样？'}),{onProgress:e=>events.push(e)});
-  const text=result.replies.map(r=>r.content).join('\n');
+  const text=result.questionAnswers.map(item=>item.reply.content).join('\n');
   assert.match(text,/18元/);assert.match(text,/150元/);assert.match(text,/26℃/);
-  assert(events.some(e=>e.taskId==='weather'&&e.status==='completed'));
+  assert.equal(result.questionAnswers.length,2);
+  assert(events.some(e=>e.taskId==='weather:question2'&&e.status==='completed'));
 });

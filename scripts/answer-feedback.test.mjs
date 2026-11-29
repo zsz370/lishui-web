@@ -67,8 +67,8 @@ test('没有DONE或长度截断的流必须失败；部分文字不能冒充完�
 test('生成失败或无证据相关性时不回填一个无关整段答案',async()=>{
   const seen=[];
   const result=await createChat({generate:async()=>'{"selectedIds":["K1"]}',generateStream:async(_, {onDelta})=>{onDelta('不完整');throw Error('断流');}},knowledge)(validateChat(input),{onAnswer:(e)=>seen.push(e)});
-  assert.match(result.content,/未能完整核对/);assert.doesNotMatch(result.content,/不完整|天生桥与人工开河/);
-  assert.match(seen.at(-1).reply.content,/未能完整核对/);
+  assert.match(result.content,/没能完成.*重试/);assert.doesNotMatch(result.content,/不完整|天生桥与人工开河/);
+  assert.match(seen.at(-1).reply.content,/没能完成.*重试/);
   const unknown=await createChat({generate:async()=>'{"selectedIds":[]}'},knowledge)(validateChat(input));
   assert.equal(unknown.kind,'unavailable');assert.doesNotMatch(unknown.content,/人工开河/);
 });

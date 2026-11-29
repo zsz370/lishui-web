@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>遇见美溧：山水与天生桥</title>
+  <rect width="64" height="64" rx="14" fill="#214C40"/>
+  <path d="M10 30 21 20 28 25 39 13 54 30v5H10Z" fill="#99C3B7"/>
+  <path d="M9 32q23-9 46 0v13h-8c0-13-30-13-30 0H9Z" fill="#F7F3E7"/>
+  <path d="M12 51c7-5 13 5 20 0s13 5 20 0" fill="none" stroke="#99C3B7" stroke-width="3" stroke-linecap="round"/>
+</svg>

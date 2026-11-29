@@ -1,0 +1,16 @@
+[
+  "src/data/guideMemory.js",
+  "src/services/chatContext.js",
+  "src/services/dialogueState.js",
+  "src/services/itineraryRecommendation.js",
+  "src/services/questionTasks.js",
+  "src/services/recommendationContext.js",
+  "src/services/travelDates.js",
+  "src/services/tripConditions.js",
+  "server/chat.mjs",
+  "server/questionTasks.mjs",
+  "server/recommendation.mjs",
+  "server/recommendationTools.mjs",
+  "scripts/answer-alignment.test.mjs",
+  "scripts/question-coverage.test.mjs"
+]

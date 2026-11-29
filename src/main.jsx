@@ -8,13 +8,13 @@ import './styles/Experience.css';
 import './styles/Services.css';
 import './styles/TravelDesign.css';
 import './styles/Expedition.css';
-import './pages/DesignPreview.css';
 import './styles/WholeSiteDesign.css';
 import { AccountProvider } from './data/account.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    {/* Commit navigation immediately; only the page body waits for lazy modules. */}
+    <BrowserRouter useTransitions={false}>
       <AccountProvider><ItineraryProvider>
         <App />
       </ItineraryProvider></AccountProvider>

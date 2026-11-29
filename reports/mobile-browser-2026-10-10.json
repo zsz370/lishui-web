@@ -1,0 +1,70 @@
+{
+  "mobile390": {
+    "clientWidth": 375,
+    "scrollWidth": 375,
+    "swipeOverMessages": {
+      "documentScrollPx": 422,
+      "messageScrollPx": 0
+    },
+    "composerBottom": 768,
+    "navigationTop": 781.33
+  },
+  "mobile360": {
+    "clientWidth": 345,
+    "scrollWidth": 345,
+    "exportCardPixels": [
+      750,
+      828
+    ],
+    "downloadTargetHeight": 48
+  },
+  "desktop": {
+    "clientWidth": 1265,
+    "scrollWidth": 1265,
+    "messagesOverflow": "auto",
+    "composerPosition": "static"
+  },
+  "speechSwitch": {
+    "welcomeStarted": "01_huaiyuanjie-speaking.webp",
+    "afterSpeechStopped": "01_huaiyuanjie-idle.webp"
+  },
+  "answerReading": {
+    "answerBottom": 673.81,
+    "composerTop": 695.48,
+    "latestButtonCleared": true
+  },
+  "screenshots": [
+    "mobile-home-2026-10-10.png",
+    "mobile-itinerary-2026-10-10.png",
+    "mobile-chat-answer-2026-10-10.png",
+    "mobile-export-final-2026-10-10.png",
+    "mobile-desktop-regression-2026-10-10.png",
+    "mobile-keyboard-simulation-2026-10-10.png",
+    "mobile-origin-home-2026-10-10.png",
+    "mobile-origin-itinerary-2026-10-10.png",
+    "mobile-origin-chat-2026-10-10.png"
+  ],
+  "limitations": [
+    "尺寸验证使用Chromium桌面浏览器，不等同于截图中的安卓厂商浏览器实机；系统软键盘未实机验证。"
+  ],
+  "keyboardSimulation": {
+    "visibleHeight": 420,
+    "inputTop": 334,
+    "inputBottom": 406.52,
+    "navigationDisplay": "none",
+    "messagesOverflow": "visible"
+  },
+  "deployedOrigin": {
+    "avatarLoaded": true,
+    "avatarWidth": 320,
+    "visibleVideoCount": 0,
+    "clientWidth": 375,
+    "scrollWidth": 375,
+    "messageHeight": 434,
+    "messageScrollHeight": 434,
+    "messageOverflow": "visible",
+    "swipeDocumentScrollPx": 422,
+    "swipeMessageScrollPx": 0,
+    "presetOriginalAnswer": "天生桥的形成与明代人工开凿胭脂河有关。工匠用火烧水激的方法破岩开河，并保留巨石作为桥梁。"
+  }
+}

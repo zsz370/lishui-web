@@ -75,10 +75,11 @@ test('旅游后切换考试、电影、代码安排，不返回溧水路线',()=
 test('改为自驾以后，旧“没车”条件不再强制城中路线',()=>{
  const prepared=prepareRecommendation(input('不是没车，是自驾',{history:[user('溧水一日游，没有车')]}));assert.equal(prepared.context.profile,'scenery');
 });
-test('不完整的周末日期不悄悄使用今天，明确星期可以按日历查预报',async()=>{
- const ctx=extractTripContext({question:'周末溧水天气',preferences:{weatherDate:today()}});assert.equal(ctx.weatherDate,'');assert.equal(ctx.weatherDateAssumed,false);
+test('周末按日历解析，未明确的节日不悄悄使用今天，明确星期可以查预报',async()=>{
+ const ctx=extractTripContext({question:'国庆溧水天气',preferences:{weatherDate:today()}});assert.equal(ctx.weatherDate,'');assert.equal(ctx.weatherDateAssumed,false);
+ const weekend=extractTripContext({question:'周末溧水天气',preferences:{weatherDate:today()}});assert.match(weekend.weatherDate,/^\d{4}-\d{2}-\d{2}$/);assert.equal(weekend.weatherDateAssumed,false);
  const dated=extractTripContext({question:'下周二溧水天气',preferences:{}},null,{today:'2026-10-08'});assert.equal(dated.weatherDate,'2026-10-13');
- const reply=await createChat({weather:async()=>({days:[{date:today()}]})},noKnowledge)(input('周末溧水天气'));assert.equal(reply.kind,'needs_input');
+ const reply=await createChat({weather:async()=>({days:[{date:today()}]})},noKnowledge)(input('国庆溧水天气'));assert.equal(reply.kind,'needs_input');
 });
 test('长中文历史不触发24KB拒绝，保留用户条件与最新回答，不修改原消息',async t=>{
  const history=[user('两天自驾，不去无想山'),assistant('长'.repeat(4000)),user('总预算2000元'),assistant('文'.repeat(4000)),user('天生桥附近'),assistant('答'.repeat(4000))];

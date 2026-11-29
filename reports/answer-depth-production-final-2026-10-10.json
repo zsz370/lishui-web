@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-10-10T04:43:29.990Z",
+  "source": "existing lsguide.cn origin via SSH loopback; public HTTPS not tested",
+  "checks": [
+    {
+      "question": "周园值得去吗？",
+      "durationMs": 169,
+      "chars": 184,
+      "reply": {
+        "kind": "preset",
+        "nodeId": "n_zy",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "如果喜欢建筑和收藏，周园可以纳入考虑。它以佛教文化和徽派建筑为主题，展示石雕、木雕、古床和古典家具等。出发前确认当天展陈、开放和预约即可。",
+        "detailSections": [
+          {
+            "title": "周园主要看哪些建筑与藏品？",
+            "content": "可以围绕徽派建筑、佛教文化，以及石雕、木雕、古床和古典家具来参观。",
+            "qaId": "n_zy:周园主要看哪些建筑与藏品？",
+            "sources": [
+              {
+                "label": "溧水区政府：区情简介",
+                "url": "https://www.njls.gov.cn/zjls/qqjj/"
+              }
+            ],
+            "kind": "fact",
+            "reviewedAt": "2026-10-07"
+          },
+          {
+            "title": "亲子逛周园可以从哪里看起？",
+            "content": "可以从门窗、梁柱和庭院布局看起，再比较石雕、木雕的材质与纹样。按孩子的兴趣少选几类藏品，不触摸展品。",
+            "qaId": "n_zy:亲子逛周园可以从哪里看起？",
+            "sources": [
+              {
+                "label": "溧水区政府：区情简介",
+                "url": "https://www.njls.gov.cn/zjls/qqjj/"
+              }
+            ],
+            "kind": "guidance",
+            "reviewedAt": "2026-10-07"
+          }
+        ],
+        "source": "咨询建议；参考：溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+        "sourceUrl": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html",
+        "sources": [
+          {
+            "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+            "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+          }
+        ],
+        "reviewedAt": "2026-10-04",
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "已审知识检索",
+            "sources": [
+              {
+                "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+                "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+              }
+            ],
+            "note": ""
+          }
+        ],
+        "links": [],
+        "diagnostics": {
+          "requestId": "21b957dd-cd64-415d-b5bc-1682174723dc",
+          "durationMs": 10,
+          "operations": []
+        }
+      },
+      "events": []
+    }
+  ]
+}

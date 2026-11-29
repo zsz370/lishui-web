@@ -1,0 +1,13 @@
+.account-avatar { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; border-radius:50%; overflow:hidden; background:#e7ece8; color:#284736; vertical-align:middle; }
+.account-avatar>img { display:block; width:100%; height:100%; object-fit:cover; }
+.account-avatar>span { font-size:inherit; font-weight:500; }
+.account-avatar-picker { min-width:0; border:0; }
+.account-avatar-picker legend { font-size:14px; margin-bottom:14px; }
+.account-avatar-picker>div { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; }
+.account-avatar-picker button { display:flex; flex-direction:column; align-items:center; gap:8px; padding:10px 4px; min-height:44px; border:1px solid transparent; border-radius:8px; }
+.account-avatar-picker button[aria-pressed='true'] { border-color:#284736; background:#edf0e6; }
+.account-avatar-picker button>span:last-child { font-size:12px; line-height:1.5; }
+.account-avatar-picker button:focus-visible { outline:2px solid #284736; outline-offset:2px; }
+.account-profile-actions { display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
+.desktop-nav .account-avatar { margin-right:7px; }
+@media(max-width:600px) { .account-avatar-picker>div { grid-template-columns:repeat(3,minmax(0,1fr)); } .account-profile-actions { gap:12px; } .app-shell .account-profile { flex-wrap:wrap; } }

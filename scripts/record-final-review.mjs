@@ -36,7 +36,7 @@ assert.match(findBrowser('行程刷新恢复日期时间人数预算和名片').
 assert.match(findBrowser('文化记录重新进入可见2\/3').dom, /2\s*\/\s*3/);
 const trip = await readFile(resolve(root, '.web_review/2026-10-05-R04-文化到行程闭环.txt'), 'utf8');
 assert.match(trip, /2026-10-07.*公共交通/); assert.match(trip, /成人2 \/ 儿童1/);
-assert.match(trip, /0—30元.*非经营方报价/); assert.match(trip, /https:\/\/www.ihchina.cn/);
+assert.match(trip, /0—30元.*非经营方报价/); assert.match(trip, /https:\/\/www.ihchina\.cn/);
 assert.match(trip, /交通：未知/);
 const coldRoot = resolve(root, '.web_review/R04R05离线冷启动_2026-10-05');
 const offline = await json('.local_demo/版本清单.json');

@@ -1,0 +1,13 @@
+{
+  "base": "https://lsguide.cn",
+  "pathsAndAssetsMatched": [
+    "/",
+    "/guide",
+    "/nodes",
+    "/itinerary",
+    "/login",
+    "/assets/index-w-h47A28.js",
+    "/assets/index-DvpafsLr.css"
+  ],
+  "frontendRelease": "20261014-navigation-fast-a594a74f6f"
+}

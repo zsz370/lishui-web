@@ -1,0 +1,88 @@
+{
+  "url": "http://127.0.0.1:15210/atlas",
+  "sizes": [
+    {
+      "columns": "311.333px",
+      "copyBelow": true,
+      "headerMeta": "flex",
+      "imageHeight": 207.55209350585935,
+      "imageWidth": 311.3333435058594,
+      "linksSeparate": true,
+      "overflow": false,
+      "photoFit": "cover",
+      "stepsWidth": 312.66668701171875,
+      "width": 360
+    },
+    {
+      "columns": "337.333px",
+      "copyBelow": true,
+      "headerMeta": "flex",
+      "imageHeight": 224.8854217529297,
+      "imageWidth": 337.3333435058594,
+      "linksSeparate": true,
+      "overflow": false,
+      "photoFit": "cover",
+      "stepsWidth": 338.66668701171875,
+      "width": 390
+    },
+    {
+      "columns": "278.125px 417.208px",
+      "copyBelow": false,
+      "headerMeta": "flex",
+      "imageHeight": 260,
+      "imageWidth": 225.45834350585935,
+      "linksSeparate": false,
+      "overflow": false,
+      "photoFit": "contain",
+      "stepsWidth": 186,
+      "width": 768
+    },
+    {
+      "columns": "423.458px 635.208px",
+      "copyBelow": false,
+      "headerMeta": "flex",
+      "imageHeight": 260,
+      "imageWidth": 370.7916870117187,
+      "linksSeparate": false,
+      "overflow": false,
+      "photoFit": "contain",
+      "stepsWidth": 186,
+      "width": 1440
+    }
+  ],
+  "paging": [
+    {
+      "category": "山水",
+      "next": "无想山",
+      "restored": "天生桥·胭脂河"
+    },
+    {
+      "category": "美食",
+      "next": "洪蓝手抓鸡",
+      "restored": "洪蓝玉带糕"
+    },
+    {
+      "category": "民俗",
+      "next": "明觉铁画锻制技艺",
+      "restored": "骆山大龙"
+    },
+    {
+      "category": "街区",
+      "next": "海乐城",
+      "restored": "通济街"
+    }
+  ],
+  "search": {
+    "headings": [
+      "无想山",
+      "东庐山观音寺"
+    ],
+    "query": "无想 山"
+  },
+  "fullCatalogue": {
+    "cards": 29,
+    "overflow": false,
+    "url": "/atlas?view=all"
+  },
+  "welcomePlayback": "淮源姐\n\n游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。\n\n▷\n听欢迎介绍\n重播字幕\n数字人形象与语音为 AI 生成 · 点击后播放语音"
+}

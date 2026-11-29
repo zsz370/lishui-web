@@ -1,0 +1,264 @@
+{
+  "date": "2026-10-11",
+  "repositoryCount": 8,
+  "repos": [
+    {
+      "repo": "danny-avila/LibreChat",
+      "branch": "main",
+      "sha": "e1dfc10449ff713faffacd60273fddcfe2c0a698",
+      "stars": 45500,
+      "pushed_at": "2026-10-10T23:17:03Z",
+      "filesRead": [
+        {
+          "path": "api/server/controllers/agents/client.js",
+          "lines": 6424,
+          "sha256": "417174bf2ae4aaec559093a897dafb3e1aa7a394237fbfffc5517ec6573243e4"
+        },
+        {
+          "path": "docker-compose.yml",
+          "lines": 99,
+          "sha256": "1a4942da0c02a8b33439a1689705b3d5bbae6b402976380cc406c55b87895fe1"
+        },
+        {
+          "path": "packages/api/src/agents/memory.ts",
+          "lines": 1233,
+          "sha256": "b484dcf4c28d2adfefbb27d4a9adbc09df97df9bac8e320baed86e1f8eabddf6"
+        }
+      ]
+    },
+    {
+      "repo": "ItzCrazyKns/Vane",
+      "branch": "master",
+      "sha": "348feca3e378fb4157b217724ed508dc707f853f",
+      "stars": 37238,
+      "pushed_at": "2026-09-01T14:12:12Z",
+      "filesRead": [
+        {
+          "path": "docker-compose.yaml",
+          "lines": 14,
+          "sha256": "962ba18ad6edddb659133a56cb631c7d4e1f108e97c2c4d480c5982ffef16b73"
+        },
+        {
+          "path": "docs/architecture/README.md",
+          "lines": 38,
+          "sha256": "8bf421e14745815baabddeb03a992a411588fcf20551553db5cc85f9a19469bb"
+        },
+        {
+          "path": "src/lib/agents/search/classifier.ts",
+          "lines": 53,
+          "sha256": "861f37ddae1a0bcfce85d9e11b6e4cf563eb7f952ee456b3acb9ed0528316e71"
+        },
+        {
+          "path": "src/lib/agents/search/index.ts",
+          "lines": 192,
+          "sha256": "2f4178c29ed1b07c9bbb04042dbd97c1230b46c33b9e02ec17a3c25d7628cd24"
+        },
+        {
+          "path": "src/lib/agents/search/researcher/index.ts",
+          "lines": 223,
+          "sha256": "59b776a3f505c099a5f23677430daf245f6dd178c13d62bf67616329a7cb7af8"
+        }
+      ]
+    },
+    {
+      "repo": "langgenius/dify",
+      "branch": "main",
+      "sha": "2683c0b14c44a6ff7e47e2d8df44de4d6f9827a2",
+      "stars": 158105,
+      "pushed_at": "2026-10-11T05:19:01Z",
+      "filesRead": [
+        {
+          "path": "api/core/agent/fc_agent_runner.py",
+          "lines": 575,
+          "sha256": "74cbf1ce7961a3713ae17b835e4aa468b8ec4d655efd6f954b3396a9903d7acf"
+        },
+        {
+          "path": "api/core/memory/token_buffer_memory.py",
+          "lines": 332,
+          "sha256": "cee6082a1906aa5dc0f96082773a20cc328114fd294f88360ddb7213a7152b83"
+        },
+        {
+          "path": "docker/docker-compose.yaml",
+          "lines": 1328,
+          "sha256": "cf5647e999cd71fed20924857f42bfc3100731d6881165c5cce904d05ded5533"
+        }
+      ]
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "branch": "main",
+      "sha": "f8ae8a6c328946dc62cd0712961a0632574581bf",
+      "stars": 154239,
+      "pushed_at": "2026-10-10T21:10:07Z",
+      "filesRead": [
+        {
+          "path": "backend/open_webui/utils/memory.py",
+          "lines": 609,
+          "sha256": "7f7cf53e48958c98a9c0d0c8caec0ade8adbf65f5991c16ec016cbd207525330"
+        },
+        {
+          "path": "backend/open_webui/utils/middleware.py",
+          "lines": 6788,
+          "sha256": "5fca741a0abe4a79fc536abf09c662322e699f5c6f856f9a6fa3eb4451cabd3c"
+        },
+        {
+          "path": "docker-compose.yaml",
+          "lines": 32,
+          "sha256": "8e42e874f8d7fa00a1afc5a1e6771ce31145e07ea698a7c86a8da25033902516"
+        }
+      ]
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "branch": "main",
+      "sha": "a68e3064e114b42eb14cf9913785a4568d49591b",
+      "stars": 83675,
+      "pushed_at": "2026-10-11T05:38:40Z",
+      "filesRead": [
+        {
+          "path": "backend/docs/summarization.md",
+          "lines": 440,
+          "sha256": "7f2a778b374a269ea1f7bbcd0150bdbf175355d919364ca65aaa022fd5c10990"
+        },
+        {
+          "path": "backend/packages/harness/deerflow/agents/lead_agent/agent.py",
+          "lines": 1443,
+          "sha256": "0f7a4068f6bcf84fa3ec3284d4752eee6239be0fe020084c6565b1d9e2095f48"
+        },
+        {
+          "path": "backend/packages/harness/deerflow/agents/middlewares/loop_detection_middleware.py",
+          "lines": 979,
+          "sha256": "28d55444f26e8c3cf41cadb2eed16ff0e53da2b3beb9509a1a7c78bfd604ec7e"
+        },
+        {
+          "path": "backend/packages/harness/deerflow/agents/middlewares/memory_middleware.py",
+          "lines": 231,
+          "sha256": "705c4549e0d4dd452251fdf1d03bd5cf95ecedbc78f9dfb2b6b81bd7389d1c81"
+        },
+        {
+          "path": "backend/packages/harness/deerflow/agents/middlewares/summarization_middleware.py",
+          "lines": 1201,
+          "sha256": "e30b3917b3b9abc861df42bf9b8c4f27d074025b0ea528f593b69c7b98358b77"
+        },
+        {
+          "path": "README.md",
+          "lines": 3067,
+          "sha256": "5ce8ac619a8c28dd4943d9c01ddfabb24a920bd8772700f49312ce9aa2d30975"
+        }
+      ]
+    },
+    {
+      "repo": "infiniflow/ragflow",
+      "branch": "main",
+      "sha": "5ccba271d95c1b8d5b5c04657e0020b549bb9aa4",
+      "stars": 91981,
+      "pushed_at": "2026-10-11T04:20:04Z",
+      "filesRead": [
+        {
+          "path": "docs/guides/agent/agent_overview.md",
+          "lines": 29,
+          "sha256": "ae1874647045bc8fc10adbf835ec4abd470d30350f6d91ef0cbd16d71d9bb493"
+        },
+        {
+          "path": "docs/guides/dataset/retrieval_testing.md",
+          "lines": 66,
+          "sha256": "ecd4875c3c0aed390aa4225326ae22f94f53e28701eb819a65e456de6e834ab6"
+        },
+        {
+          "path": "internal/agent/canvas/interrupt_resume.go",
+          "lines": 394,
+          "sha256": "65123bc867e9c8f598a3b7962bfcc41be67759eee6d659d033ceda9c4f14a37b"
+        },
+        {
+          "path": "internal/agent/canvas/retrieval_json_output_test.go",
+          "lines": 104,
+          "sha256": "6c6a244b29184337d080403df0ba9e40992443c72b9635bce30a66e76a337720"
+        },
+        {
+          "path": "README.md",
+          "lines": 355,
+          "sha256": "7d82984acd6c6591715a3ce06841c1a44806159d21dba85b61b50fef233776b9"
+        }
+      ]
+    },
+    {
+      "repo": "assafelovic/gpt-researcher",
+      "branch": "main",
+      "sha": "3582a6841fe7dc801e2a34e34ee408641aea9bce",
+      "stars": 30010,
+      "pushed_at": "2026-10-10T22:03:53Z",
+      "filesRead": [
+        {
+          "path": "evals/hallucination_eval/evaluate.py",
+          "lines": 74,
+          "sha256": "8e8f9f50ef77e8020f0d6fadd790b58f1c66fe535c65847da00b769861586956"
+        },
+        {
+          "path": "evals/quality_eval/README.md",
+          "lines": 106,
+          "sha256": "409e3b78f07f98192309e68d9c323ddd42e1d15cd732bbb3c02ee2b1b225351a"
+        },
+        {
+          "path": "gpt_researcher/context/compression.py",
+          "lines": 265,
+          "sha256": "a071de3c5fb5333d1e38696add7f97226ac7c683da596a49e5b05882edd6705c"
+        },
+        {
+          "path": "gpt_researcher/context/select.py",
+          "lines": 101,
+          "sha256": "10ecdebdb4c58a9ddd8e1be0e5935837585d55b94d0f90bdd8ee5d2f79fa11f4"
+        },
+        {
+          "path": "gpt_researcher/skills/researcher.py",
+          "lines": 1148,
+          "sha256": "4633e4d13fec3243c20e7d6e63b28903f2575eeafe45be17451010c1ad5a8c0e"
+        },
+        {
+          "path": "README.md",
+          "lines": 376,
+          "sha256": "e2671bd56df5432c6452e851df19354f9013ccc5bce8bc0975f0832a54ca5dc3"
+        }
+      ]
+    },
+    {
+      "repo": "langchain-ai/open_deep_research",
+      "branch": "main",
+      "sha": "1b7d2e80db9faa586165c60e09096dbbfd483a64",
+      "stars": 12682,
+      "pushed_at": "2026-08-10T18:13:37Z",
+      "filesRead": [
+        {
+          "path": "langgraph.json",
+          "lines": 14,
+          "sha256": "7b4e493b998c5e028bfbaa95727c4040db2e366f3f8f891910ff9f5459aafe5e"
+        },
+        {
+          "path": "README.md",
+          "lines": 149,
+          "sha256": "eb54a7b50271b2f24365d7273c54ebf27b7fe7b624454f8bffef0e4dd3f01059"
+        },
+        {
+          "path": "src/open_deep_research/configuration.py",
+          "lines": 252,
+          "sha256": "085e1f0293a00c8b042a54958adb324c42a501803d3f775f2a1fc2ff09407bfe"
+        },
+        {
+          "path": "src/open_deep_research/deep_researcher.py",
+          "lines": 719,
+          "sha256": "5f702068f13ede8639883426a94f84499df7afdbb06a4ad0674123c8ddaff707"
+        },
+        {
+          "path": "src/open_deep_research/state.py",
+          "lines": 96,
+          "sha256": "e2340f2c56747a6500e61dc4d76c2c0d4fe3e853260b40690a061f73b67e3b68"
+        },
+        {
+          "path": "tests/evaluators.py",
+          "lines": 174,
+          "sha256": "aa8cdbe858ff3bb55a37b1beb7e041f034109a5896190747f09e6c5e220f0824"
+        }
+      ]
+    }
+  ],
+  "method": "Read-only repository metadata, fixed-commit source and deployment documentation; external projects were not executed."
+}

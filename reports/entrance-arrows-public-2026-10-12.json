@@ -1,0 +1,55 @@
+{
+  "site": "https://lsguide.cn",
+  "release": "20261012-entrance-motion-arrows-cc4c29c4afca",
+  "publicHTMLCurrent": true,
+  "assets": {
+    "/assets/Atlas-BRvXJrOM.js": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/Atlas-D3ijXuD3.css": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/display/hero-lakeside-960.webp": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/EntranceCover-DTsD4Kve.js": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/EntranceCover-nGfLhQ_i.css": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/index-CcHc7ZG_.css": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/index-CTzNDTGB.js": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/Itinerary-C3JYgrzI.css": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/Itinerary-Dzfah51t.js": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/Nodes-46BKz2rd.js": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/personas/transparent/01_huaiyuanjie-avatar.webp": {
+      "status": 200,
+      "sha256Matches": true
+    },
+    "/assets/Services-DAI11TPH.js": {
+      "status": 200,
+      "sha256Matches": true
+    }
+  }
+}

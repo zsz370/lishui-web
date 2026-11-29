@@ -1,0 +1,18 @@
+{
+  "desktop": {
+    "centered": true,
+    "height": 720,
+    "href": "https://beian.miit.gov.cn/",
+    "text": "苏ICP备2026032900号-2",
+    "touchHeight": 44,
+    "width": 1280
+  },
+  "mobile": {
+    "height": 844,
+    "href": "https://beian.miit.gov.cn/",
+    "inViewport": true,
+    "text": "苏ICP备2026032900号-2",
+    "touchHeight": 44,
+    "width": 390
+  }
+}

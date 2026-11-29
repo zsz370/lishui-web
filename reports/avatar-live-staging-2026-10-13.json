@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-10-13T05:41:21.894Z",
+  "base": "http://127.0.0.1:8789",
+  "testAccount": "qaavatarace47c32",
+  "scope": "专用自动测试账号；注册、更换、读回、退出及重新登录真实Supabase验证；密码与Cookie不落盘。",
+  "checks": [
+    {
+      "name": "register_avatar",
+      "pass": true
+    },
+    {
+      "name": "update_avatar",
+      "pass": true
+    },
+    {
+      "name": "session_read",
+      "pass": true
+    },
+    {
+      "name": "logout",
+      "pass": true
+    },
+    {
+      "name": "login_persistence",
+      "pass": true
+    },
+    {
+      "name": "restore_initials",
+      "pass": true
+    }
+  ]
+}

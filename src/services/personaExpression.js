@@ -5,7 +5,7 @@ export function planningFallback(question, results) {
   const twoDays = /两天|两日|两天一晚|2天|2日/.test(question);
   const hasMissing = results.some(result=>result.kind==='needs_input');
   const failed = results.some(result=>result.kind==='unavailable');
-  return `${twoDays ? '第一天：围绕想了解的地方安排，先核对开放与当期活动。\n第二天：留出休息与返程时间。\n待核：这是一份两天草案，不保证有演出。' : '先围绕你想去的地方安排，给吃饭、休息和返程留些余地。'}${hasMissing ? '下面列出了还缺的条件，补齐后再查。' : ''}${failed ? '有查询没完成，这部分先待核，不能据此确定出行安排。' : ''}住宿以平台确认结果为准，活动以主办方当期公告为准。`;
+  return `${twoDays ? '先给你一份两天的顺序草案。\n第一天：围绕你想了解的地方看风景、读故事。\n第二天：按体力继续游览，给返程留出时间。' : '围绕你想去的地方安排，给吃饭、休息和返程留些余地。'}${/龙舞|大龙|灯会|演出|活动/.test(question)?'想看现场活动，还需要查主办方这次公布的时间。':''}${hasMissing ? '下面有还需要补充的条件，选好后我继续查询。' : ''}${failed ? '有一项查询没完成，可以用相同条件重试。' : ''}${results.some(result=>result.serviceId==='stay')?'选好入住日期，再按人数和预算比较房型。':''}`;
 }
 
 // 输出排版兜底，放在原有证据校验之后，不放行或修补被拒绝的事实。

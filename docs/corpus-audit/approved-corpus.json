@@ -1,0 +1,2970 @@
+{
+  "version": "2026-10-07-usability-retirement",
+  "scope": "淮源姐当前已审风物与出行建议；用户撤下节点仅留在历史审计，不进入当前语料",
+  "count": 127,
+  "chunks": [
+    {
+      "id": "n_tsq:天生桥是天然的还是人工的？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "天生桥是天然的还是人工的？",
+      "answer": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关。",
+      "keys": [
+        "天然",
+        "人工",
+        "怎么形成",
+        "形成",
+        "开凿"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ]
+    },
+    {
+      "id": "n_tsq:胭脂河的水为什么是红的？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "胭脂河的水为什么是红的？",
+      "answer": "这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色。",
+      "keys": [
+        "为什么红",
+        "为什么是红",
+        "红色",
+        "红的",
+        "胭脂之名",
+        "名字"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ]
+    },
+    {
+      "id": "n_tsq:去天生桥要注意什么？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "去天生桥要注意什么？",
+      "answer": "出发前确认景区当日开放、停止入园及票务公告；如果计划乘船，另向景区确认当天是否运营、班次和费用。游览时按开放路线行走，不进入封闭河岸。",
+      "keys": [
+        "注意",
+        "游船",
+        "门票",
+        "开放",
+        "时间"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:无想山名字是怎么来的？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "无想山名字是怎么来的？",
+      "answer": "这里可以听一段无想山与无想寺的流传故事。江苏省地方志《洪蓝山水古今吟》讲述：韩熙载寄情山水，在山中筑台读书，想到佛家的“无我”，便把旧称龙鸣山的山称作无想山，古寺也称无想寺。这里介绍的是地方文章的地名叙述，不据此判定山寺名称的先后；尚未核得所据原始史料，不能把这一解释当作独立证实的改名事件。以上传说尚无史料确证。",
+      "keys": [
+        "名字",
+        "得名",
+        "改名",
+        "龙鸣山",
+        "由来",
+        "无想寺名",
+        "无想山传说"
+      ],
+      "kind": "legend",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟（地名叙述）",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2020-10-29"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:周邦彦和溧水有什么关系？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "周邦彦和溧水有什么关系？",
+      "answer": "周邦彦曾任溧水县令，《满庭芳·夏日溧水无想山作》与当地山水相连。词的开篇是“风老莺雏，雨肥梅子，午阴嘉树清圆”。可以从这首词认识无想山的人文故事。",
+      "keys": [
+        "周邦彦",
+        "满庭芳",
+        "县令"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "金陵图书馆：夏日溧水无想山作",
+          "url": "https://www.jllib.cn/zy/gbgk/jtzc/202104/P020210422372176308406.pdf",
+          "publishedAt": "2017"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:韩熙载是谁？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "韩熙载是谁？",
+      "answer": "韩熙载是南唐大臣，也是《韩熙载夜宴图》的主人公。溧水区政府简介列有无想山的韩熙载读书台，可作为人文寻访线索；这些资料不能证明他亲自改了山名。",
+      "keys": [
+        "韩熙载是谁",
+        "夜宴图",
+        "人物"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:无想山值得爬多久、怎么玩？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "无想山值得爬多久、怎么玩？",
+      "answer": "可以先预留半天作为个人行程参考，围绕开放步道、无想寺及摩崖石刻安排，按体力和天气调整。带长辈孩子先确认步道坡度、休息点与接驳条件；不保证有观光车，也不把整个景区及所有项目一概说成免费。",
+      "keys": [
+        "多久",
+        "怎么玩",
+        "爬山",
+        "爬多久",
+        "路线"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_fjb:傅家边什么时候去最好？",
+      "nodeId": "n_fjb",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "傅家边什么时候去最好？",
+      "answer": "赏梅与草莓体验可关注冬末春初的活动和果园公告。2026年溧水赏梅季在2月21日启幕，官方报道同时介绍了傅家边草莓；这是2026年的活动记录，不能推成每年固定日期。以后出行请重新确认花期、采摘档期及开放安排。",
+      "keys": [
+        "什么时候",
+        "季节",
+        "梅花节",
+        "赏梅",
+        "花期"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+          "publishedAt": "2026-02-24"
+        }
+      ]
+    },
+    {
+      "id": "n_fjb:傅家边能采摘什么？",
+      "nodeId": "n_fjb",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "傅家边能采摘什么？",
+      "answer": "官方报道介绍了傅家边草莓，以及傅家边科技园的葡萄、梨等林果。种植品种不等于当天向游客开放采摘：先问具体果园现在有什么成熟果品、是否可入园、如何预约及计价，再安排行程。",
+      "keys": [
+        "能采摘",
+        "采摘什么",
+        "水果",
+        "草莓",
+        "葡萄",
+        "梨"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+          "publishedAt": "2026-02-24"
+        },
+        {
+          "label": "溧水区政府：洪蓝丰收节与林果产业",
+          "url": "https://www.njls.gov.cn/lsqrmzf/202311/t20231115_4098361.html",
+          "publishedAt": "2023-11-15"
+        }
+      ]
+    },
+    {
+      "id": "n_sj:石臼湖什么时候最美？",
+      "nodeId": "n_sj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "石臼湖什么时候最美？",
+      "answer": "石臼湖适合欣赏开阔湖景和夕阳，水位及天气会影响“天空之镜”等景观；冬季也有候鸟景观。出发前查天气，只在已开放区域观景，观鸟保持距离。不把枯水湖滩直接推荐为可自由骑行或露营的场地。",
+      "keys": [
+        "最美",
+        "日落",
+        "夕阳",
+        "天空之镜",
+        "什么时候",
+        "观鸟"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京市政府：石臼湖与S9跨湖列车",
+          "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html",
+          "publishedAt": "2026-08-17"
+        },
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_sj:石臼湖名字怎么来的？",
+      "nodeId": "n_sj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "石臼湖名字怎么来的？",
+      "answer": "江苏省地方志网站《洪蓝山水古今吟》记载，石臼湖因形似石臼而得名。这是该文所述的地名解释。",
+      "keys": [
+        "名字",
+        "得名",
+        "由来"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2021-04-30"
+        }
+      ]
+    },
+    {
+      "id": "n_sj:石臼湖水上列车是什么？",
+      "nodeId": "n_sj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "石臼湖水上列车是什么？",
+      "answer": "“水上列车”指南京地铁S9号线跨越石臼湖的景观路段，是列车沿桥梁行驶，并非在水中行驶。乘坐、换乘与运营时间请查地铁当天公告；观景时不要进入铁路设施或未开放水域。",
+      "keys": [
+        "水上列车",
+        "列车是什么",
+        "S9是什么",
+        "s9是什么",
+        "跨湖列车"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京市政府：石臼湖与S9跨湖列车",
+          "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html",
+          "publishedAt": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "id": "n_sj:石臼湖捕捞节是什么时候？",
+      "nodeId": "n_sj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "石臼湖捕捞节是什么时候？",
+      "answer": "本次没有核实到可用于当前出行的石臼湖捕捞节档期，因此不能沿用“每年12月固定举办”的旧说法。溧水区农业农村局的公开答复说明石臼湖实施禁捕管理；如见到文化展示或渔事活动宣传，应向主办方确认当年公告、活动地点与内容，不能理解为允许在湖中生产性捕捞。",
+      "keys": [
+        "捕捞节",
+        "头鱼",
+        "诸家岛"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区农业农村局：石臼湖禁捕管理答复",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231127_4108575.html",
+          "publishedAt": "2023-11-27"
+        }
+      ]
+    },
+    {
+      "id": "n_zy:周园值得去吗？",
+      "nodeId": "n_zy",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "周园值得去吗？",
+      "answer": "区政府介绍，周园以佛教文化和徽派建筑为主题，展示石雕、木雕、古床及古典家具等文化艺术品。若对建筑和收藏感兴趣，可把这些作为参观线索。具体展陈、开放、票价和预约仍需向园方核对。",
+      "keys": [
+        "值得",
+        "藏品",
+        "收藏",
+        "建筑"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ]
+    },
+    {
+      "id": "n_dp:东屏湖有什么？",
+      "nodeId": "n_dp",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "东屏湖有什么？",
+      "answer": "东屏湖可作为湖泊风景线索，区政府简介说明它与大金山国防园相邻。观景入口和允许进入的岸线须另行确认；现有资料不证明可以自由露营、骑行，也不证明某份鱼头煲的原料来自东屏湖。",
+      "keys": [
+        "有什么",
+        "湖景",
+        "大金山",
+        "周边"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ]
+    },
+    {
+      "id": "f_ydg:洪蓝玉带糕是什么来头？",
+      "nodeId": "f_ydg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "洪蓝玉带糕是什么来头？",
+      "answer": "洪蓝玉带糕制作技艺已列入江苏省级非遗。省政府苏政发〔2023〕100号正式名录的扩展项目中，列有“糕点制作技艺（洪蓝玉带糕制作技艺）”，编号JSⅦ-50，申报地区为南京市溧水区。关于乾隆赐名的故事，还需要专门文献支持。",
+      "keys": [
+        "来头",
+        "非遗",
+        "几级",
+        "省级",
+        "乾隆"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        }
+      ]
+    },
+    {
+      "id": "f_ydg:玉带糕怎么挑、怎么带？",
+      "nodeId": "f_ydg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "玉带糕怎么挑、怎么带？",
+      "answer": "购买时核对配料、过敏原、生产日期、保存条件和保质期，按实际包装要求携带；需要冷藏的产品要考虑返程时间。非遗名录认定的是制作技艺，不代表某一家店的所有商品都有品质保证。",
+      "keys": [
+        "怎么挑",
+        "怎么带",
+        "保质期",
+        "保存",
+        "伴手礼"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        }
+      ]
+    },
+    {
+      "id": "f_szc:洪蓝手抓鸡怎么吃？",
+      "nodeId": "f_szc",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "洪蓝手抓鸡怎么吃？",
+      "answer": "可以按个人口味撕取鸡肉、搭配店家提供的蘸料，具体食材和做法向经营方了解。洪蓝手抓鸡制作技艺列入2023年第五批南京市非遗名录，编号NJⅦ-61；本次不把“散养土鸡”“皮脆”作为所有店家的统一品质承诺。",
+      "keys": [
+        "怎么吃",
+        "手撕",
+        "土鸡",
+        "非遗"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        }
+      ]
+    },
+    {
+      "id": "f_wf:乌饭什么时候吃？",
+      "nodeId": "f_wf",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "乌饭什么时候吃？",
+      "answer": "2025年官方报道记载，和凤镇陈郭村传统乌饭会在农历四月初七、初八、初九举办，当年活动于5月4日开始、为期三天。这是该村传统会期与2025年的活动记录，不能套作下一年的公告，也不代表平日店铺供应或已取得某级非遗认定。",
+      "keys": [
+        "什么时候",
+        "乌饭会",
+        "四月八",
+        "初八",
+        "会期"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区政府：2025和凤乌饭会报道",
+          "url": "https://www.njls.gov.cn/jrs/syw/202505/t20250507_5141483.html",
+          "publishedAt": "2025-05-07"
+        }
+      ]
+    },
+    {
+      "id": "f_hm:白马黑莓有什么特别？",
+      "nodeId": "f_hm",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "白马黑莓有什么特别？",
+      "answer": "白马黑莓有国家知识产权局公布的地理标志产品保护要求，保护范围包含南京溧水白马镇及部分邻近地区。购买鲜果或加工品时核对实际产地和标识；不能仅凭“白马黑莓”字样认定任意果酱、果汁都符合该保护要求。",
+      "keys": [
+        "特别",
+        "地理标志",
+        "产地",
+        "保护"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护要求",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf",
+          "publishedAt": "2025"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙是几级非遗？",
+      "nodeId": "c_ldl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙是几级非遗？",
+      "answer": "国家级。中国非遗网列明“龙舞（骆山大龙）”为2008年第二批国家级非遗扩展项目，编号Ⅲ-4，申报地区为江苏省溧水区，保护单位为南京市溧水区文化馆。",
+      "keys": [
+        "几级",
+        "哪一级",
+        "国家级",
+        "非遗"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙有多大？",
+      "nodeId": "c_ldl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙有多大？",
+      "answer": "中国非遗网的项目介绍记载，传统骆山大龙长近百米，龙身24节，参与者约500人，分别承担舞龙、掌旗、掌灯和伴奏等工作。这是传统形制的资料描述，不代表每一场当代演出的规模都完全相同。",
+      "keys": [
+        "多大",
+        "龙身",
+        "多少人",
+        "几节",
+        "24节",
+        "500人"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙什么时候能看？",
+      "nodeId": "c_ldl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙什么时候能看？",
+      "answer": "中国非遗网记载的传统活动时段是农历腊月二十四至次年正月十八。这描述的是传统习俗，并非2026年或下一年度的演出日历；实际能否观看、哪天哪场，请以骆山村、保护单位或主办方当年公布的安排为准。",
+      "keys": [
+        "什么时候",
+        "正月",
+        "档期",
+        "时间",
+        "能看"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙为什么是断尾的？",
+      "nodeId": "c_ldl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙为什么是断尾的？",
+      "answer": "中国非遗网记载了一则民间传说：杨培庵在庙中避雨，遇到受罚断尾的小白龙，心生怜悯，带回家乡；村民后来按它的样子扎龙，故事便这样解释了断尾形制。可以把它作为乡土故事欣赏。传说与史实需要分开，不能把救龙故事当作真实历史事件；以上传说尚无史料确证。",
+      "keys": [
+        "断尾",
+        "白龙",
+        "传说"
+      ],
+      "kind": "legend",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:在哪能看到骆山大龙？",
+      "nodeId": "c_ldl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "在哪能看到骆山大龙？",
+      "answer": "骆山大龙的传统所在地是溧水区和凤镇骆山村。想看现场表演，先向村方、保护单位溧水区文化馆或活动主办方确认当年地点与档期。南京市人大2025年5月报道骆山大龙文化展示馆当时正在建设、计划当年年底完工；建设计划不证明今天已经开放，本次也未确认常年展陈、扎龙或刺绣体验，不能承诺随到随看。",
+      "keys": [
+        "在哪能看到",
+        "了解渠道",
+        "骆山村"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        },
+        {
+          "label": "南京市人大：骆山大龙文化展示馆建设报道（2025）",
+          "url": "https://rd.nanjing.gov.cn/dbfc/202505/t20250520_5565756.html",
+          "publishedAt": "2025-05-20"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:溧水一共有多少项非遗？",
+      "nodeId": "c_ldl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "溧水一共有多少项非遗？",
+      "answer": "本次尚未取得按同一日期和统计口径汇总的溧水完整现行名录，因此不给当前精确总数。已核对的例子包括国家级骆山大龙，省级洪蓝玉带糕制作技艺、溧水剪纸，以及市级石臼渔歌、洪蓝手抓鸡制作技艺等。总数还需区文旅部门的完整名录核定，不能把不同批次、公示与正式名单直接相加。",
+      "keys": [
+        "多少项",
+        "多少非遗",
+        "几项非遗",
+        "非遗总量",
+        "有多少非遗",
+        "非遗有多少"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        },
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_tj:明觉铁画怎么做的？",
+      "nodeId": "c_tj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "明觉铁画怎么做的？",
+      "answer": "明觉铁画以铁为材料，经过锻打、焊接等工序组织成线条与画面，借鉴国画的布局和笔意。可以从铁线的疏密、画面的层次与构图，认识这门手艺。",
+      "keys": [
+        "怎么做",
+        "锻制",
+        "技法",
+        "锻打"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "央广网：中国乡村之声明觉铁画介绍（技法）",
+          "url": "https://country.cnr.cn/xtxq/201406/t20140608_515636533.shtml",
+          "publishedAt": "2014-06-08"
+        }
+      ]
+    },
+    {
+      "id": "c_cs:蒲塘桥祠山庙会什么时候？",
+      "nodeId": "c_cs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "蒲塘桥祠山庙会什么时候？",
+      "answer": "溧水区政府介绍，传统蒲塘桥祠山庙会通常为三天，从农历三月二十五开始，二十六为正日；该页标注其为江苏省非遗。传统会期不是当年的活动承诺，实际安排请向主办方确认。",
+      "keys": [
+        "什么时候",
+        "三月",
+        "会期",
+        "日期"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_cs:蒲塘桥为什么是九孔？",
+      "nodeId": "c_cs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "蒲塘桥为什么是九孔？",
+      "answer": "江苏省地方志网站记载蒲塘桥为九孔石拱桥，1512年建成，由赵琪出资主持建造。该文另将孝亲造桥故事标为传说。资料没有证明九孔是“对应九龙”的设计理由；具体结构设计原因仍待文保或工程资料核准。",
+      "keys": [
+        "九孔",
+        "蒲塘桥建成",
+        "赵琪"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2021-04-30"
+        }
+      ]
+    },
+    {
+      "id": "c_xsm:西宋马灯是什么？",
+      "nodeId": "c_xsm",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "西宋马灯是什么？",
+      "answer": "西宋马灯是溧水的传统舞蹈，省政府2023年正式名录以“竹马（西宋马灯）”列入省级非遗扩展项目，编号JSⅢ-6。马灯表演使用竹篾、糊纸等制成的马形道具；当前展演和体验安排需另查主办方公告。",
+      "keys": [
+        "是什么",
+        "非遗",
+        "竹马"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_ljd:陆家大龙有什么特点？",
+      "nodeId": "c_ljd",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "陆家大龙有什么特点？",
+      "answer": "陆家大龙列入2023年第五批南京市非遗名录，编号NJⅢ-32。南京市农业农村局2025年刊载的报道介绍其为18节板龙，龙身结合竹编、剪纸和木工，内装木制平衡杆。这里说明报道记载的形制，不推定每场表演规模相同；报道的节期安排不能当作今年档期。",
+      "keys": [
+        "特点",
+        "板龙",
+        "18节",
+        "平衡杆"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "南京市农业农村局：陆家大龙形制报道",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202501/t20250126_5066382.html",
+          "publishedAt": "2025-01-26"
+        }
+      ]
+    },
+    {
+      "id": "c_lh:溧水剪纸去哪了解？",
+      "nodeId": "c_lh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "溧水剪纸去哪了解？",
+      "answer": "省政府2023年正式名录中，“剪纸（溧水剪纸）”列为省级非遗扩展项目，编号JSⅥ-5，不能继续仅标为区级。南京市教育局报道洪蓝街道社区教育中心曾开设剪纸等非遗课程；这可作为了解渠道，具体地址、当前课程、报名方式与开放安排仍应向中心确认。",
+      "keys": [
+        "哪里",
+        "去哪",
+        "李氏",
+        "非遗",
+        "级别"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        },
+        {
+          "label": "南京市教育局：洪蓝社区教育中心非遗课程",
+          "url": "https://edu.nanjing.gov.cn/xwdt/gqdt/202410/t20241008_4779852.html",
+          "publishedAt": "2024-10-08"
+        }
+      ]
+    },
+    {
+      "id": "c_syg:石臼渔歌是什么？",
+      "nodeId": "c_syg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "石臼渔歌是什么？",
+      "answer": "石臼渔歌列入2023年第五批南京市非遗代表性项目名录，类别为传统音乐，编号NJⅡ-13，申报地区为溧水区。具体曲目、演唱形式和当前演出需另核资料，不能由名录直接推断。",
+      "keys": [
+        "是什么",
+        "非遗",
+        "渔歌"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:无想山有哪些文化看点？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "无想山有哪些文化看点？",
+      "answer": "溧水区政府介绍了古无想寺、韩熙载读书台、摩崖石刻等人文遗迹，以及韩熙载、周邦彦等人物与这里的联系。可以把这些作为游览时了解历史的线索；各点位能否进入，请确认景区当天开放信息。",
+      "keys": [
+        "文化",
+        "看点",
+        "遗迹",
+        "石刻",
+        "古迹"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_fjb:去傅家边采摘要注意什么？",
+      "nodeId": "n_fjb",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "去傅家边采摘要注意什么？",
+      "answer": "先联系具体果园确认成熟品种、入园和预约方式、采摘计价及能否现场食用，再按天气和同行者体力安排行程。不要把一个果园的活动或某年节庆日期推广成傅家边所有果园的常年安排。",
+      "keys": [
+        "注意",
+        "预约",
+        "价格",
+        "收费",
+        "计价"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+          "publishedAt": "2026-02-24"
+        },
+        {
+          "label": "溧水区政府：洪蓝丰收节与林果产业",
+          "url": "https://www.njls.gov.cn/lsqrmzf/202311/t20231115_4098361.html",
+          "publishedAt": "2023-11-15"
+        }
+      ]
+    },
+    {
+      "id": "n_djs:大金山国防园有哪些学习主题？",
+      "nodeId": "n_djs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "大金山国防园有哪些学习主题？",
+      "answer": "南京市体育局2023年介绍列有党史国史教育馆、国防教育馆、雷锋文化馆、普法教育馆和生命安全体验馆等。可以按主题了解展陈；这份介绍不证明各馆当天全部开放。",
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        }
+      ]
+    },
+    {
+      "id": "n_djs:大金山的展馆参观和训练体验一样吗？",
+      "nodeId": "n_djs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "大金山的展馆参观和训练体验一样吗？",
+      "answer": "2023年官方介绍分别列出教育展馆和军事拓展、消防救援等体验项目。参观与实践是不同安排；项目是否开放、适龄条件和团体预约须向园区逐项确认，不能由介绍推定人人都能参加。",
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        }
+      ]
+    },
+    {
+      "id": "n_djs:大金山国防园在哪里，周边有什么环境？",
+      "nodeId": "n_djs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "大金山国防园在哪里，周边有什么环境？",
+      "answer": "南京市体育局2023年介绍，大金山国防园位于南京南郊、溧水之东，与东屏湖相邻。可结合山湖环境认识国防园；具体入口、路线和当天可进入的区域需另行确认。",
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html",
+          "publishedAt": "2023-07-25"
+        }
+      ]
+    },
+    {
+      "id": "n_tsq:天生桥门票和套票参考价是多少？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "天生桥门票和套票参考价是多少？",
+      "answer": "天生桥可以先按想玩的项目选择：成人门票18元；坐船＋门票57元；门票＋彩虹滑道＋画舫＋天堑探索桥＋乐园85元。以上是2026年10月5日项目核对的参考价，不是实时售票报价；天生桥儿童、老人、学生等优惠及套票是否优惠尚未查明，不自行按半价计算。出行前确认票种、适龄限制、当天项目运营和退改条款。你更想散步看河谷、坐船，还是体验多个项目？",
+      "keys": [
+        "门票",
+        "票价",
+        "套票",
+        "半价",
+        "优惠",
+        "多少钱"
+      ],
+      "kind": "reference-price",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "项目票务核对记录（2026-10-05，参考价）",
+          "url": "/about#ticket-reference",
+          "kind": "project_confirmation",
+          "publishedAt": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:无想山天池门票参考价是多少？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "无想山天池门票参考价是多少？",
+      "answer": "按2026年10月5日项目核对，所列收费景点为无想山天池：成人10元，儿童、老人、学生优待票半价，即5元。半价范围是天池景区，不套用到天生桥或其他项目；年龄、学生资格、所需证件及可能的免票条件还需向景区确认。此为有日期的参考价，不是实时报价；其他区域及项目以当天公告为准。你打算去天池，还是以山林慢步为主？",
+      "keys": [
+        "门票",
+        "票价",
+        "套票",
+        "半价",
+        "优惠",
+        "多少钱"
+      ],
+      "kind": "reference-price",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "项目票务核对记录（2026-10-05，参考价）",
+          "url": "/about#ticket-reference",
+          "kind": "project_confirmation",
+          "publishedAt": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "n_zy:周园门票和优待票参考价是多少？",
+      "nodeId": "n_zy",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "周园门票和优待票参考价是多少？",
+      "answer": "按2026年10月5日项目核对，周园成人门票150元；儿童、老人、学生、军人、残障人士半价，即75元。这是有日期的参考价，不是实时售票报价。年龄、资格证件、是否另有免票或平台活动，以及票种包含的参观范围需向园方确认，不能把其他景区优惠直接套用。你方便说一下同行人数和需要优待票的人群吗？",
+      "keys": [
+        "门票",
+        "票价",
+        "套票",
+        "半价",
+        "优惠",
+        "多少钱"
+      ],
+      "kind": "reference-price",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "项目票务核对记录（2026-10-05，参考价）",
+          "url": "/about#ticket-reference",
+          "kind": "project_confirmation",
+          "publishedAt": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "n_tsq:胭脂河名字有什么传说？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "胭脂河名字有什么传说？",
+      "answer": "可以听一段关于开河的流传故事：南京大学转载的新华日报文章记述，人们传说开凿胭脂河时用火烧石，两岸山石因此呈红色，河便有了“胭脂”这个名字。同文的科学解释另指出岩土红色与铁元素氧化有关，不能把故事当作已证实的地质成因。以上为有出处的传说叙述，尚无独立史料确证。",
+      "keys": [
+        "胭脂河名字",
+        "名称传说",
+        "烧红",
+        "胭脂河传说"
+      ],
+      "kind": "legend",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ]
+    },
+    {
+      "id": "c_tj:明觉铁画的非遗级别有哪些正式依据？",
+      "nodeId": "c_tj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "明觉铁画的非遗级别有哪些正式依据？",
+      "answer": "南京市政府宁政发〔2008〕6号第一批正式名录列有“明觉铁画锻制技艺”，编号NJⅦ-19，申报区县为当时的溧水县，保护单位为溧水县文化馆。这支持2008年的市级认定；央广网2014年报道另称省级，但本次未取得对应的省级正式认定文件，不能用报道代替名录，也不能据旧名录断言此后没有升级。",
+      "keys": [
+        "级别",
+        "正式依据",
+        "市级",
+        "省级",
+        "NJⅦ-19"
+      ],
+      "kind": "attributed",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2008〕6号第一批正式名录",
+          "url": "https://www.nanjing.gov.cn/zdgk/200805/t20080528_1054979.html",
+          "publishedAt": "2008-01-08"
+        },
+        {
+          "label": "央广网：中国乡村之声明觉铁画介绍（技法）",
+          "url": "https://country.cnr.cn/xtxq/201406/t20140608_515636533.shtml",
+          "publishedAt": "2014-06-08"
+        }
+      ]
+    },
+    {
+      "id": "c_tj:看明觉铁画可以观察哪些细节？",
+      "nodeId": "c_tj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "看明觉铁画可以观察哪些细节？",
+      "answer": "央广网的技法介绍说明，铁画把铁件锻成线条并焊接为画面，借鉴国画的布局和笔意。欣赏时可先看整体构图，再观察铁线的疏密、连接和前后层次，比较金属质感与画面虚实。这是观看建议，不是可自行照做的完整制作教程；现场体验、展陈及开放需向组织方确认。",
+      "keys": [
+        "观察细节",
+        "欣赏",
+        "看铁画",
+        "构图",
+        "铁线"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "央广网：中国乡村之声明觉铁画介绍（技法）",
+          "url": "https://country.cnr.cn/xtxq/201406/t20140608_515636533.shtml",
+          "publishedAt": "2014-06-08"
+        }
+      ]
+    },
+    {
+      "id": "n_tsq:胭脂河开凿与漕运有什么关系？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "胭脂河开凿与漕运有什么关系？",
+      "answer": "南京大学转载报道说明，明初开凿胭脂河与南京的粮食、物资运输有关：它把江南水路与南京联系起来，减少绕行长江的风险。可以把天生桥放在开河与漕运的背景中认识；历史通航不代表景区今天有固定游船班次。",
+      "keys": [
+        "漕运",
+        "粮食运输",
+        "开河目的"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ]
+    },
+    {
+      "id": "n_tsq:天生桥行程里的停留时间怎样填写？",
+      "nodeId": "n_tsq",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "天生桥行程里的停留时间怎样填写？",
+      "answer": "先区分步行看河谷、听文化讲解与乘船三种个人需求，再确认开放路线、预约和当天运营。现有已核材料没有一个人人适用的游览时长；在行程中填自己的停留估计，并把交通、排队和乘船安排另外核对。",
+      "keys": [
+        "停留时间",
+        "停留多久",
+        "游览时长"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ]
+    },
+    {
+      "id": "n_wx:无想山公共交通资料有哪些时效限制？",
+      "nodeId": "n_wx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "无想山公共交通资料有哪些时效限制？",
+      "answer": "2025年12月区交通运输局答复列出G1连接无想山、傅家边等景区，并说明G5自2024年10月26日起调整为周末和节假日运营。这是当时的线路说明，不能保证出行日站点、班次或运营仍相同；先确定日期和实际入口，再核对最新公告及地图路线。",
+      "keys": [
+        "公共交通资料",
+        "时效限制",
+        "G1",
+        "G5"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区交通运输局：2025公交旅游线路提案答复",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/lszxschy/202512/t20251201_5701112.html",
+          "publishedAt": "2025-12-01"
+        }
+      ]
+    },
+    {
+      "id": "n_fjb:傅家边青梅和赏梅是一回事吗？",
+      "nodeId": "n_fjb",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "傅家边青梅和赏梅是一回事吗？",
+      "answer": "赏梅观察花况，青梅采收关注果实成熟，两者属于不同阶段。洪蓝街道2026年5月报道傅家边片区青梅进入采摘收购期；这是农业采收记录，不能据此认定游客可以入园采摘。游客体验仍需联系具体园区。",
+      "keys": [
+        "青梅",
+        "赏梅区别",
+        "采收",
+        "一回事"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+          "publishedAt": "2026-02-24"
+        },
+        {
+          "label": "洪蓝街道：2026傅家边青梅采收报道",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202605/t20260511_5838241.html",
+          "publishedAt": "2026-05-11"
+        }
+      ]
+    },
+    {
+      "id": "n_fjb:傅家边行程里的停留时间怎样填写？",
+      "nodeId": "n_fjb",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "傅家边行程里的停留时间怎样填写？",
+      "answer": "先确定只赏花、参加采摘，还是两项都体验，再联系具体园区确认入园、预约和可参与项目。现有材料没有统一的游览时长；按个人活动填写停留估计，另留交通和园区之间移动的时间，不能把一处果园的安排套给整片傅家边。",
+      "keys": [
+        "停留时间",
+        "停留多久",
+        "游览时长"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+          "publishedAt": "2026-02-24"
+        },
+        {
+          "label": "溧水区政府：洪蓝丰收节与林果产业",
+          "url": "https://www.njls.gov.cn/lsqrmzf/202311/t20231115_4098361.html",
+          "publishedAt": "2023-11-15"
+        }
+      ]
+    },
+    {
+      "id": "n_sj:石臼湖观景行程里的停留时间怎样填写？",
+      "nodeId": "n_sj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "石臼湖观景行程里的停留时间怎样填写？",
+      "answer": "先区分乘地铁经过跨湖路段和在允许进入的岸线停留观景，两种安排的时间不同。现有材料没有保证“天空之镜”效果的固定时段；按个人观景需求填写停留估计，另核对交通、返程和当天可到达点位，湖滩不能自动作为可进入的目的地。",
+      "keys": [
+        "停留时间",
+        "停留多久",
+        "观景时长"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市政府：石臼湖与S9跨湖列车",
+          "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html",
+          "publishedAt": "2026-08-17"
+        }
+      ]
+    },
+    {
+      "id": "c_syg:同名的新四军歌曲《石臼渔歌》是谁创作的？",
+      "nodeId": "c_syg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "同名的新四军歌曲《石臼渔歌》是谁创作的？",
+      "answer": "人民日报2021年报道记载，同名新四军歌曲创作于1943年，由孙海云作词、涂克作曲；2021年在溧水李巷举行歌曲发布活动。这支持这首创作歌曲的背景，不据此证明非遗项目的所有曲目、传承谱系或当前演唱版本。",
+      "keys": [
+        "新四军歌曲",
+        "谁创作",
+        "作词",
+        "作曲",
+        "1943"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "人民日报：传唱红色歌曲，传承红色精神",
+          "url": "https://dangshi.people.com.cn/n1/2021/0708/c436975-32151873.html",
+          "publishedAt": "2021-07-08"
+        }
+      ]
+    },
+    {
+      "id": "c_syg:非遗石臼渔歌与同名歌曲可以直接等同吗？",
+      "nodeId": "c_syg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "非遗石臼渔歌与同名歌曲可以直接等同吗？",
+      "answer": "现有两类资料要分开使用：2023年市政府名录确认石臼渔歌是传统音乐项目；2021年人民日报报道的是同名新四军创作歌曲。仅凭同名不能把该歌曲的作者、年代或某次演唱版本套给整个非遗项目；两者的具体关系仍需保护单位或项目申报资料说明。",
+      "keys": [
+        "等同",
+        "同名歌曲关系",
+        "非遗与歌曲",
+        "可以直接"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "人民日报：传唱红色歌曲，传承红色精神",
+          "url": "https://dangshi.people.com.cn/n1/2021/0708/c436975-32151873.html",
+          "publishedAt": "2021-07-08"
+        }
+      ]
+    },
+    {
+      "id": "n_zy:周园主要看哪些建筑与藏品？",
+      "nodeId": "n_zy",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "周园主要看哪些建筑与藏品？",
+      "answer": "可以围绕徽派建筑、佛教文化，以及石雕、木雕、古床和古典家具来参观。先选自己感兴趣的一类慢慢看，具体展陈和开放范围请向园方确认。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_zy:亲子逛周园可以从哪里看起？",
+      "nodeId": "n_zy",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "亲子逛周园可以从哪里看起？",
+      "answer": "可以从门窗、梁柱和庭院布局看起，再比较石雕、木雕的材质与纹样。按孩子的兴趣少选几类藏品，不触摸展品；讲解和体验活动需提前确认。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_dls:东庐山与秦淮源头有什么联系？",
+      "nodeId": "n_dls",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "东庐山与秦淮源头有什么联系？",
+      "answer": "东庐山是认识秦淮河源头的一条线索，可以把山地环境、观音寺与源头文化联系起来了解。具体寻源点位和可进入的路线，请先向当地确认。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：永阳街道概况",
+          "url": "https://www.njls.gov.cn/zjls/jdgk/yyjd/"
+        },
+        {
+          "label": "溧水区政府：秦淮源头相关提案答复",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/zxsyjschy/202411/t20241107_5003091.html"
+        }
+      ]
+    },
+    {
+      "id": "n_dls:参观东庐山观音寺要注意什么？",
+      "nodeId": "n_dls",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "参观东庐山观音寺要注意什么？",
+      "answer": "尊重寺院习俗，按现场提示参观和拍照。出发前确认入口、开放范围和步行条件；若还想去无想山，先核对两地交通，再安排停留。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：永阳街道概况",
+          "url": "https://www.njls.gov.cn/zjls/jdgk/yyjd/"
+        },
+        {
+          "label": "溧水区政府：秦淮源头相关提案答复",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/zxsyjschy/202411/t20241107_5003091.html"
+        }
+      ]
+    },
+    {
+      "id": "n_gx:郭兴庄园适合围绕什么主题游览？",
+      "nodeId": "n_gx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "郭兴庄园适合围绕什么主题游览？",
+      "answer": "可以围绕田园景观、粉黛观赏或亲子休闲选择活动。先看当季花况和庄园公告，再决定以赏花拍照还是亲子活动为主。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：郭兴庄园旅游特色",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221128_3767323.html"
+        }
+      ]
+    },
+    {
+      "id": "n_gx:郭兴庄园往年的花田照片能代表现在吗？",
+      "nodeId": "n_gx",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "郭兴庄园往年的花田照片能代表现在吗？",
+      "answer": "不能。花田景象会随季节和养护变化，往年的盛花照片不代表这次出行的花况。先向庄园确认当季情况、可参加项目和开放安排。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：郭兴庄园旅游特色",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221128_3767323.html"
+        }
+      ]
+    },
+    {
+      "id": "n_dp:东屏湖可以和哪个邻近地点一起了解？",
+      "nodeId": "n_dp",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "东屏湖可以和哪个邻近地点一起了解？",
+      "answer": "可以把东屏湖与邻近的大金山国防园联系起来认识，一处看湖景，一处了解国防教育主题。是否串联游览，还要核对实际入口、交通和开放范围。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：自然资源",
+          "url": "https://www.njls.gov.cn/zjls/zrzy/"
+        },
+        {
+          "label": "南京市体育局：大金山与东屏湖",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+        }
+      ]
+    },
+    {
+      "id": "n_dp:去东屏湖观景前要确认哪些岸线条件？",
+      "nodeId": "n_dp",
+      "expertId": "01_huaiyuanjie",
+      "topic": "山水",
+      "scope": "node",
+      "question": "去东屏湖观景前要确认哪些岸线条件？",
+      "answer": "先确认允许到达的观景入口、岸线开放范围和返程路线，只沿开放区域行走。想垂钓或露营时另问管理方，不能把湖边空地直接当成可用场地。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：自然资源",
+          "url": "https://www.njls.gov.cn/zjls/zrzy/"
+        },
+        {
+          "label": "南京市体育局：大金山与东屏湖",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+        }
+      ]
+    },
+    {
+      "id": "f_ydg:玉带糕的非遗认定是在保护什么？",
+      "nodeId": "f_ydg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "玉带糕的非遗认定是在保护什么？",
+      "answer": "认定的是洪蓝玉带糕制作技艺。它可以帮助你认识地方糕点手艺，但不能代替某件商品的配料、保质期或品质核对。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_ydg:亲子了解玉带糕可以看什么？",
+      "nodeId": "f_ydg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "亲子了解玉带糕可以看什么？",
+      "answer": "可以先观察糕点形态，再看包装配料、听店家介绍制作方式。若想动手体验，先确认是否有课程、适龄要求和预约安排。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_szc:手抓鸡和洪蓝乡味怎么搭配成一餐？",
+      "nodeId": "f_szc",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "手抓鸡和洪蓝乡味怎么搭配成一餐？",
+      "answer": "可以按口味选手抓鸡，再搭配洪蓝牛肉或明觉香菜等小菜。先看实际菜单，问清份量和配料，按同行人数适量点餐。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_szc:点手抓鸡前要问清哪些配料？",
+      "nodeId": "f_szc",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "点手抓鸡前要问清哪些配料？",
+      "answer": "向店家问清鸡肉的调味、蘸料、辣度和份量；有忌口时说明哪些食材不能吃。各店做法不同，别把一家店的配方套给所有店。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_nr:洪蓝牛肉是不是非遗美食？",
+      "nodeId": "f_nr",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "洪蓝牛肉是不是非遗美食？",
+      "answer": "洪蓝牛肉制作技艺列入2023年第五批南京市非遗名录，属于传统技艺。认定对象是制作手艺，点餐时仍要按店家的实际菜单和供应选择。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_nr:洪蓝牛肉各店的做法都一样吗？",
+      "nodeId": "f_nr",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "洪蓝牛肉各店的做法都一样吗？",
+      "answer": "不能按同一种配方理解。点餐时问清实际部位、香料、切配、份量和当天供应，再按自己的口味选择。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_xc:明觉香菜是怎样的一道乡味？",
+      "nodeId": "f_xc",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "明觉香菜是怎样的一道乡味？",
+      "answer": "这里的明觉香菜是一道地方腌制小菜，“明觉香菜制作技艺”列入2023年第五批南京市非遗名录。具体原料、辣度和咸度请看实物或问店家。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水旅游：地方美食介绍（2020）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+        }
+      ]
+    },
+    {
+      "id": "f_xc:明觉香菜怎么佐餐、怎么带走？",
+      "nodeId": "f_xc",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "明觉香菜怎么佐餐、怎么带走？",
+      "answer": "可以用一小碟配粥、配面或搭配其他乡味。带走时核对配料、包装和保存条件，按实际产品要求携带。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水旅游：地方美食介绍（2020）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+        }
+      ]
+    },
+    {
+      "id": "f_ypg:云片糕一般怎样辨认？",
+      "nodeId": "f_ypg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "云片糕一般怎样辨认？",
+      "answer": "云片糕是一类切成薄片的传统糕点，可以先观察片形、色泽和层叠外观。这是品类介绍，不能据此认定晶桥当地的起源或非遗级别。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "深圳市政府：云片糕类糕点介绍（仅供品类参考）",
+          "url": "https://www.sz.gov.cn/cn/zjsz/szfy/intangible_items/gdsj/content/mpost_8055650.html"
+        }
+      ]
+    },
+    {
+      "id": "f_ypg:云片糕当伴手礼怎么挑？",
+      "nodeId": "f_ypg",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "云片糕当伴手礼怎么挑？",
+      "answer": "先看实物和包装，核对厂家、产地、配料、生产日期和保存条件，再结合返程时间选择。不要只凭名称判断产地或给所有产品套同一个保质期。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "深圳市政府：云片糕类糕点介绍（仅供品类参考）",
+          "url": "https://www.sz.gov.cn/cn/zjsz/szfy/intangible_items/gdsj/content/mpost_8055650.html"
+        }
+      ]
+    },
+    {
+      "id": "f_wf:乌饭为什么是乌黑色的？",
+      "nodeId": "f_wf",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "乌饭为什么是乌黑色的？",
+      "answer": "乌饭用南烛叶汁浸染糯米，再蒸煮成乌黑色的米饭。想尝一尝时，先向当地商家确认实际配料和当天供应。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：和凤乌饭会（2025报道）",
+          "url": "https://www.njls.gov.cn/jrs/syw/202505/t20250507_5141483.html"
+        }
+      ]
+    },
+    {
+      "id": "f_wf:乌饭会活动和日常售卖是一回事吗？",
+      "nodeId": "f_wf",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "乌饭会活动和日常售卖是一回事吗？",
+      "answer": "不是同一项安排。乌饭会按当地活动公告举办，日常能否买到则要问具体商家；往年的会期报道不能当作这次活动或平日供应的保证。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：和凤乌饭会（2025报道）",
+          "url": "https://www.njls.gov.cn/jrs/syw/202505/t20250507_5141483.html"
+        }
+      ]
+    },
+    {
+      "id": "f_hm:白马黑莓产品受保护就能去果园采摘吗？",
+      "nodeId": "f_hm",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "白马黑莓产品受保护就能去果园采摘吗？",
+      "answer": "不能。地理标志说明产品保护范围和要求，不代表某个果园这次对游客开放采摘。先联系具体园区确认成熟果品、预约和计价。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护公告",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf"
+        }
+      ]
+    },
+    {
+      "id": "f_hm:买黑莓鲜果和加工品分别要看什么？",
+      "nodeId": "f_hm",
+      "expertId": "01_huaiyuanjie",
+      "topic": "美食",
+      "scope": "node",
+      "question": "买黑莓鲜果和加工品分别要看什么？",
+      "answer": "鲜果先核对实际产地和产品标识；果酱、果汁等加工品还要查看配料、保存条件和保质期。黑莓口味不能自动证明符合白马黑莓的保护要求。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护公告",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c_cs:蒲塘桥祠山庙会在名录中叫什么？",
+      "nodeId": "c_cs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "蒲塘桥祠山庙会在名录中叫什么？",
+      "answer": "名录中使用“南京祠山庙会”这一名称，列为省级民俗项目。蒲塘桥的传统会期可以作为了解习俗的线索，赶会仍需查看当年公告。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        },
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c_cs:去蒲塘桥赶庙会前要核对什么？",
+      "nodeId": "c_cs",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "去蒲塘桥赶庙会前要核对什么？",
+      "answer": "向主办方核对当年的活动地点、日期、节目和入场安排，再查交通与返程。传统会期不等于所有展演都按同一时间举行。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        },
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c_xsm:西宋马灯为什么看起来像人在骑马？",
+      "nodeId": "c_xsm",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "西宋马灯为什么看起来像人在骑马？",
+      "answer": "马形道具固定在表演者腰间，随着人的步伐和队列动作呈现“骑马”的形象。观看时可以留意道具与脚步怎样配合。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_xsm:看西宋马灯可以留意哪些动作？",
+      "nodeId": "c_xsm",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "看西宋马灯可以留意哪些动作？",
+      "answer": "可以留意马形道具、舞者步伐和队伍配合，比较人与道具怎样共同表现骑马形象。具体节目、地点和日期以当次活动安排为准。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_hl:何林坊双龙属于什么非遗类别？",
+      "nodeId": "c_hl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "何林坊双龙属于什么非遗类别？",
+      "answer": "何林坊双龙列入2023年第五批南京市非遗名录，类别是传统舞蹈，是溧水地方龙舞项目。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "南京市农业农村局：洪蓝春节民俗活动（2026报道）",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202602/t20260209_5789604.html"
+        }
+      ]
+    },
+    {
+      "id": "c_hl:看何林坊双龙时怎样和其他龙舞比较？",
+      "nodeId": "c_hl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "看何林坊双龙时怎样和其他龙舞比较？",
+      "answer": "可以比较龙形道具、队伍动作与配合方式，再结合各自的传承介绍了解。不要把骆山大龙或陆家大龙的尺寸、人数直接套给何林坊双龙。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "南京市农业农村局：洪蓝春节民俗活动（2026报道）",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202602/t20260209_5789604.html"
+        }
+      ]
+    },
+    {
+      "id": "c_ljd:陆家大龙的板龙形制可以套给其他龙舞吗？",
+      "nodeId": "c_ljd",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "陆家大龙的板龙形制可以套给其他龙舞吗？",
+      "answer": "不能。陆家大龙的资料介绍板龙形制，骆山大龙另有自己的龙身和协同舞动传统。比较时分别看各项目的介绍，别混用尺寸、节数或参与人数。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "中国江苏网：2026春节陆家大龙现场报道",
+          "url": "https://tour.jschina.com.cn/lyzx/202602/t20260223_s699bffa7e4b0263ab066b8f8.shtml"
+        },
+        {
+          "label": "南京市农业农村局：陆家大龙形制报道",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202501/t20250126_5066382.html",
+          "publishedAt": "2025-01-26"
+        },
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ljd:看陆家大龙时可以观察哪些动作？",
+      "nodeId": "c_ljd",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "看陆家大龙时可以观察哪些动作？",
+      "answer": "可以关注长龙怎样完成转向、盘旋，以及舞龙手之间如何配合。具体队形和规模随当次活动而定，想看现场先确认节目安排。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "中国江苏网：2026春节陆家大龙现场报道",
+          "url": "https://tour.jschina.com.cn/lyzx/202602/t20260223_s699bffa7e4b0263ab066b8f8.shtml"
+        },
+        {
+          "label": "南京市农业农村局：陆家大龙形制报道",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202501/t20250126_5066382.html",
+          "publishedAt": "2025-01-26"
+        },
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_tdd:跳当当属于哪类地方表演？",
+      "nodeId": "c_tdd",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "跳当当属于哪类地方表演？",
+      "answer": "跳当当是溧水的传统民间舞蹈，南京市文旅局名录记载其于2009年6月列入省级非遗。可以从动作、节奏和舞台呈现认识它。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "江苏广电我苏网：2018南京非遗游乐会现场报道",
+          "url": "https://www.ourjiangsu.com/a/20180610/152862066358.shtml"
+        }
+      ]
+    },
+    {
+      "id": "c_tdd:跳当当一定每天都有演出吗？",
+      "nodeId": "c_tdd",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "跳当当一定每天都有演出吗？",
+      "answer": "不能把曾经参加展演理解为每天都有演出。想现场观看或体验，先问主办方当次节目、场次和参与条件。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "江苏广电我苏网：2018南京非遗游乐会现场报道",
+          "url": "https://www.ourjiangsu.com/a/20180610/152862066358.shtml"
+        }
+      ]
+    },
+    {
+      "id": "c_lh:欣赏溧水剪纸可以看哪些细节？",
+      "nodeId": "c_lh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "欣赏溧水剪纸可以看哪些细节？",
+      "answer": "先看轮廓与整体图案，再观察对称、镂空和细小连缀，体会一张纸怎样形成完整造型。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京市教育局：溧水非遗剪纸教育活动（2024报道）",
+          "url": "https://edu.nanjing.gov.cn/xwdt/gqdt/202410/t20241008_4779852.html"
+        }
+      ]
+    },
+    {
+      "id": "c_lh:溧水剪纸展览和体验课要分别确认吗？",
+      "nodeId": "c_lh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "溧水剪纸展览和体验课要分别确认吗？",
+      "answer": "要分别确认。看展与动手剪纸是不同活动，先问举办方当前有没有课程、适龄要求、时间和报名方式；往年的教育活动报道不代表现在随到随学。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京市教育局：溧水非遗剪纸教育活动（2024报道）",
+          "url": "https://edu.nanjing.gov.cn/xwdt/gqdt/202410/t20241008_4779852.html"
+        }
+      ]
+    },
+    {
+      "id": "c_qh:秦淮源头灯会往届在哪里举办过？",
+      "nodeId": "c_qh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "秦淮源头灯会往届在哪里举办过？",
+      "answer": "2023年第六届灯会的主会场设在无想水镇。这是往届记录，今后的地点、日期和入场安排要看当年公告。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第六届秦淮源头灯会",
+          "url": "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhbzqzghcjxlfbhqwhdjqgl/mtbd/202301/t20230129_3812226.html"
+        }
+      ]
+    },
+    {
+      "id": "c_qh:去看秦淮源头灯会要查哪些安排？",
+      "nodeId": "c_qh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "去看秦淮源头灯会要查哪些安排？",
+      "answer": "先查当年的举办地点、活动日期、入场与预约要求，再选想看的灯组或民俗节目。夜游还要核对交通与返程，不套用往届安排。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第六届秦淮源头灯会",
+          "url": "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhbzqzghcjxlfbhqwhdjqgl/mtbd/202301/t20230129_3812226.html"
+        }
+      ]
+    },
+    {
+      "id": "s_tj:通济街和海乐城是什么关系？",
+      "nodeId": "s_tj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "街区",
+      "scope": "node",
+      "question": "通济街和海乐城是什么关系？",
+      "answer": "它们都属于溧水城中商圈的游逛线索，官方商圈介绍把通济街、海乐城和永寿坊联系起来。可以结合街巷与商业空间选择停留。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ]
+    },
+    {
+      "id": "s_tj:去通济街找乡味要先查什么？",
+      "nodeId": "s_tj",
+      "expertId": "01_huaiyuanjie",
+      "topic": "街区",
+      "scope": "node",
+      "question": "去通济街找乡味要先查什么？",
+      "answer": "先确定想找的店或食物，查询实际位置和营业情况，再安排街巷步行。街区介绍不保证每家店当天都营业，也不指定某家店一定供应某道菜。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ]
+    },
+    {
+      "id": "s_hl:海乐城适合安排哪些出行需求？",
+      "nodeId": "s_hl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "街区",
+      "scope": "node",
+      "question": "海乐城适合安排哪些出行需求？",
+      "answer": "可以作为城中商圈购物、就餐和途中休息的候选，也可与通济街游逛衔接。具体店铺、娱乐项目和服务以当天公布的信息为准。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ]
+    },
+    {
+      "id": "s_hl:海乐城的同行关怀设施要怎样确认？",
+      "nodeId": "s_hl",
+      "expertId": "01_huaiyuanjie",
+      "topic": "街区",
+      "scope": "node",
+      "question": "海乐城的同行关怀设施要怎样确认？",
+      "answer": "先问需要的店铺是否营业，再确认停车、休息点、母婴设施和无障碍入口的实际位置与可用情况。商业综合体的介绍不能代替逐项设施确认。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ]
+    },
+    {
+      "id": "s_wxsz:无想水镇有哪些街区看点？",
+      "nodeId": "s_wxsz",
+      "expertId": "01_huaiyuanjie",
+      "topic": "街区",
+      "scope": "node",
+      "question": "无想水镇有哪些街区看点？",
+      "answer": "可以围绕唐风建筑、城隍文化街区、街巷和沿水空间慢慢逛。白天与夜间的体验不同，实际活动和营业情况需行前核对。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：无想水镇与唐风文化街区",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+        },
+        {
+          "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+        }
+      ]
+    },
+    {
+      "id": "s_wxsz:无想水镇夜游能直接按往届灯会安排吗？",
+      "nodeId": "s_wxsz",
+      "expertId": "01_huaiyuanjie",
+      "topic": "街区",
+      "scope": "node",
+      "question": "无想水镇夜游能直接按往届灯会安排吗？",
+      "answer": "不能。普通街区游逛与灯会、演出是不同安排，先看当年的活动公告，再单独核对开放、预约、费用和返程。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "溧水区政府：无想水镇与唐风文化街区",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+        },
+        {
+          "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+        }
+      ]
+    },
+    {
+      "id": "service:planning:只有一天时间，推荐哪条线？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "planning",
+      "question": "只有一天时间，推荐哪条线？",
+      "answer": "建议先选一个片区，围绕自己的兴趣安排少量地点，留出用餐、接驳和返程时间。请补充出发地、交通方式和同行人群，再细化路线；先核对天气、开放和预约，不预设湖滩可露营或全部景点都能串联。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:planning:安排溧水行程前要准备哪些信息？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "planning",
+      "question": "安排溧水行程前要准备哪些信息？",
+      "answer": "先确定日期、出发地、交通方式、同行人群和兴趣，再核对天气、开放、预约和返程安排。这是规划建议；具体票价、班次和设施仍需查当日公告。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:planning:溧水行程能进入未开放区域吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "planning",
+      "question": "溧水行程能进入未开放区域吗？",
+      "answer": "不要进入未开发开放、缺乏安全保障的区域。以场所开放路线和现场指引为准，无法确认的湖滩、山道先从行程中移除。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:stay:预订溧水住宿前要核对什么？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "stay",
+      "question": "预订溧水住宿前要核对什么？",
+      "answer": "先核对入住和退房日期、人数、房型、总价及退订规则，保存预订页面和订单。需要电梯、儿童床或接驳时，另向住宿方确认；介绍和报价不能证明库存与设施已经落实。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:stay:看到住宿报价就代表订到了吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "stay",
+      "question": "看到住宿报价就代表订到了吗？",
+      "answer": "查询报价只用于比较。应在正规预订渠道核对房型、日期和费用，完成订单并确认预订结果后再安排行程；本网页的查询不会锁房或提交付款。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:stay:酒店取消规则应该在哪里查？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "stay",
+      "question": "酒店取消规则应该在哪里查？",
+      "answer": "在原预订页面和订单条款查看退订时限、费用与违约责任，保存相关页面，再联系原平台或酒店核实。不能把一家酒店的规则套用到其他订单，也不能承诺必定免费取消。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:shopping:买糕点伴手礼要看哪些标签？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "shopping",
+      "question": "买糕点伴手礼要看哪些标签？",
+      "answer": "查看实际包装的配料表、生产日期、保质期、贮存条件和生产者信息；有过敏需求时仔细核对配料。不同产品不共用一个保存期限。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+          "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+          "publishedAt": "2018-09-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:shopping:糕点都能常温带回家吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "shopping",
+      "question": "糕点都能常温带回家吗？",
+      "answer": "按实际包装的贮存条件携带；标注冷藏、冷冻或开封后冷藏的产品不能当作常温食品。结合返程时间选择，不自行给玉带糕、云片糕统一保质期。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+          "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+          "publishedAt": "2018-09-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:shopping:黑莓果酱都属于白马黑莓地理标志产品吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "shopping",
+      "question": "黑莓果酱都属于白马黑莓地理标志产品吗？",
+      "answer": "不能仅凭黑莓口味或商品名称判断。国家知识产权局对白马黑莓规定了保护范围和产品要求；购买时核对实际产地与标识，任意加工品不能自动获得该资格。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护要求",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf",
+          "publishedAt": "2025"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:weather:去山间湖边前怎样核对天气风险？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "weather",
+      "question": "去山间湖边前怎样核对天气风险？",
+      "answer": "出发前关注途经地和目的地天气、交通及场所开放信息，按官方预警和现场指引调整。城区预报只能作参考，无法保证山间湖边现场条件。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:support:南京非紧急政务咨询可以打哪个电话？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "support",
+      "question": "南京非紧急政务咨询可以打哪个电话？",
+      "answer": "南京市政府公共服务电话页面列出的政务服务号码是12345。这里提供渠道指引，不代为登记或承诺处理时间；紧急危险应直接联系相应应急渠道。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市政府：公共服务电话",
+          "url": "https://english.nanjing.gov.cn/LivinginNanjing/ServiceHotlines/"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:带长辈如何确认场所适合参观？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "带长辈如何确认场所适合参观？",
+      "answer": "先联系具体场所询问入口台阶、步行强度、休息点和可用接驳，再按体力规划开放路线。这是行前核对建议，不代表已经确认场所有电梯、坡道或轮椅。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:etiquette:参观寺庙和展馆有什么礼仪？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "etiquette",
+      "question": "参观寺庙和展馆有什么礼仪？",
+      "answer": "尊重现场和宗教习俗，保持秩序，衣着与行为遵守场所要求。留意禁烟、禁食、拍照与闪光灯规定，不随意触摸文物或展品。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部门：文明旅游指引",
+          "url": "https://wglj.jiyuan.gov.cn/14204/15220/19023/19035/t927096.html"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:etiquette:拍摄居民或表演者前要注意什么？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "etiquette",
+      "question": "拍摄居民或表演者前要注意什么？",
+      "answer": "先征得对方同意，不强行合影，不堵住公共通道；有禁止拍照标志的地方不拍摄。具体活动另按主办方现场规则执行。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部门：文明旅游指引",
+          "url": "https://wglj.jiyuan.gov.cn/14204/15220/19023/19035/t927096.html"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:etiquette:字体能调大吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "etiquette",
+      "question": "字体能调大吗？",
+      "answer": "如果在Windows版Microsoft Edge浏览网页，可以按Ctrl与加号放大，Ctrl与减号缩小，Ctrl与0恢复。这里说明的是浏览器缩放；当前网页没有原稿所说的小程序大字版或导览屏设置。",
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "Microsoft：Edge键盘快捷方式",
+          "url": "https://support.microsoft.com/zh-cn/edge/keyboard-shortcuts-in-microsoft-edge"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:transport:自驾去景区怎样确认停车入口？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "transport",
+      "question": "自驾去景区怎样确认停车入口？",
+      "answer": "先查具体景区的停车入口和车辆引导，导航到停车入口后按现场标识驶入；别把游客步行入口当成车行入口。车位和临时交通安排需向景区确认。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:transport:景区停车收费应该怎么看？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "transport",
+      "question": "景区停车收费应该怎么看？",
+      "answer": "停车前看入口公示的收费方式、车型、计费时段和离场条件；有消费优惠时另问适用范围。没有查到这次停车场的公示时，费用保持待确认。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:transport:景区停车场满了能随便停路边吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "transport",
+      "question": "景区停车场满了能随便停路边吗？",
+      "answer": "按工作人员指引选择允许使用的停车区域，不占用通道或在禁停处停车。临时停车区是否启用要现场确认，必要时调整行程。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:游览时怎样找附近卫生间？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "游览时怎样找附近卫生间？",
+      "answer": "先看现场导览牌，也可以在地图中搜索“公共厕所”或“卫生间”，再向工作人员确认入口和是否开放。地图点位只作线索，别据此认定一直可用。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：中国全域旅游厕所导航系统报告（2018，地图仅作线索）",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202012/t20201204_906470.html",
+          "publishedAt": "2018-02-26"
+        },
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:带孩子或长辈找卫生间要问什么？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "带孩子或长辈找卫生间要问什么？",
+      "answer": "问清最近入口、台阶、是否有第三卫生间，以及是否适合陪同照护。所需设施要逐项确认，不把普通卫生间当成已经具备无障碍或母婴功能。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        },
+        {
+          "label": "国家卫生健康委：关于加快推进母婴设施建设的指导意见（核对建议，非场所设施清单）",
+          "url": "https://www.nhc.gov.cn/rkjcyjtfzs/c100148/201611/39dd581fd6f14a82941e62be5b269132.shtml"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:地图标了卫生间就一定能用吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "地图标了卫生间就一定能用吗？",
+      "answer": "不一定。到达前确认是否开放、入口在哪；需要无障碍或陪同照护时另问对应设施。若点位临时关闭，请工作人员指引其他可用卫生间。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：中国全域旅游厕所导航系统报告（2018，地图仅作线索）",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202012/t20201204_906470.html",
+          "publishedAt": "2018-02-26"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:带宝宝出游怎样确认母婴室？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "带宝宝出游怎样确认母婴室？",
+      "answer": "先问具体场所是否有母婴室、在哪一层、怎样进入和是否开放；再确认哺乳座椅、换尿布台及洗手设施是否可用。没有确认前，不默认每个景点都有。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "国家卫生健康委：关于加快推进母婴设施建设的指导意见（核对建议，非场所设施清单）",
+          "url": "https://www.nhc.gov.cn/rkjcyjtfzs/c100148/201611/39dd581fd6f14a82941e62be5b269132.shtml"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:母婴室和卫生间能直接当作同一设施吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "母婴室和卫生间能直接当作同一设施吗？",
+      "answer": "先按需求分开问：需要哺乳空间、换尿布台还是陪同孩子如厕，再确认现场对应设施和隐私条件。仅看到卫生间标识，不能认定有母婴室。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "国家卫生健康委：关于加快推进母婴设施建设的指导意见（核对建议，非场所设施清单）",
+          "url": "https://www.nhc.gov.cn/rkjcyjtfzs/c100148/201611/39dd581fd6f14a82941e62be5b269132.shtml"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:推婴儿车找母婴室前要确认什么？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "推婴儿车找母婴室前要确认什么？",
+      "answer": "问清从当前入口到母婴室的路线、楼层、台阶和电梯情况，以及婴儿车能否进入。设施暂不可用时，请工作人员指引合适的照护空间。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "国家卫生健康委：关于加快推进母婴设施建设的指导意见（核对建议，非场所设施清单）",
+          "url": "https://www.nhc.gov.cn/rkjcyjtfzs/c100148/201611/39dd581fd6f14a82941e62be5b269132.shtml"
+        },
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:带轮椅出行要提前确认什么？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "带轮椅出行要提前确认什么？",
+      "answer": "先问停车或下客点到入口的路线，再逐项确认台阶、坡道、电梯、无障碍卫生间和休息点。还要问这些设施当天是否可用，别仅凭“无障碍”标签决定全程路线。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        },
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:有无障碍入口就代表整条游线都适合轮椅吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "有无障碍入口就代表整条游线都适合轮椅吗？",
+      "answer": "还不能这样判断。入口之后的坡度、台阶、路面、卫生间和返程接驳都要逐项核对，选择已经确认可通行的路线。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:accessibility:长辈走累了怎样调整行程？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "accessibility",
+      "question": "长辈走累了怎样调整行程？",
+      "answer": "减少地点和跨片区折返，把休息放进安排中；先向场所确认休息点和可用接驳。需要坡道、电梯或轮椅协助时提前说明，按实际体力缩短游线。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "文化和旅游部：2026中秋、国庆假期出游提示",
+          "url": "https://www.mct.gov.cn/whzx/whyw/202609/t20260922_967218.htm",
+          "publishedAt": "2026-09-23"
+        },
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:support:带行李游溧水怎样找寄存点？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "support",
+      "question": "带行李游溧水怎样找寄存点？",
+      "answer": "先向具体游客中心、住宿方或车站询问是否提供寄存，再确认位置、柜型或尺寸限制、收费和取件时间。南京其他区域的寄存服务不能直接当作溧水已有点位。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2026南京行李寄存服务报道（不证明溧水点位）",
+          "url": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/gzcx/202602/t20260205_5787707.html",
+          "publishedAt": "2026-02-05"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:support:使用寄存服务前要确认哪些取件条件？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "support",
+      "question": "使用寄存服务前要确认哪些取件条件？",
+      "answer": "先问清取件时间、收费、物品限制和超时处理，保留领取凭证或存件记录；证件与贵重物品随身保管。按运营方公布的规则使用。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2026南京行李寄存服务报道（不证明溧水点位）",
+          "url": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/gzcx/202602/t20260205_5787707.html",
+          "publishedAt": "2026-02-05"
+        },
+        {
+          "label": "文化和旅游部：暑期出境旅游提示（仅参考物品保管建议）",
+          "url": "https://www.mct.gov.cn/zxbs/cxts/201907/t20190722_845206.htm",
+          "publishedAt": "2019-07-22"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:support:退房后酒店一定能免费寄存行李吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "support",
+      "question": "退房后酒店一定能免费寄存行李吗？",
+      "answer": "不能保证。退房前向住宿方确认是否接收、费用、截止取件时间和物品限制，再安排返程；未确认时不要把免费寄存写进行程。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2026南京行李寄存服务报道（不证明溧水点位）",
+          "url": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/gzcx/202602/t20260205_5787707.html",
+          "publishedAt": "2026-02-05"
+        },
+        {
+          "label": "文化和旅游部：暑期出境旅游提示（仅参考物品保管建议）",
+          "url": "https://www.mct.gov.cn/zxbs/cxts/201907/t20190722_845206.htm",
+          "publishedAt": "2019-07-22"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:etiquette:宠物入园前要确认哪些规定？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "etiquette",
+      "question": "宠物入园前要确认哪些规定？",
+      "answer": "分别向景区、住宿方和交通运营方确认是否接收宠物、允许进入的区域、牵引或携带要求。能住宠物友好酒店，不代表景区或交通工具也允许携带。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市交通运输局：轨道交通、公共汽车、有轨电车乘客守则（具体交通另行核对）",
+          "url": "https://jtj.nanjing.gov.cn/zwgk/gzk/202310/t20231012_4030065.html"
+        },
+        {
+          "label": "文化和旅游部：旅游景区文明引导工作指南",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/qt/202210/t20221017_936555.html",
+          "publishedAt": "2022-10-17"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:etiquette:宠物放进包里就一定能乘车吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "etiquette",
+      "question": "宠物放进包里就一定能乘车吗？",
+      "answer": "不能只凭放进包里判断。出发前向具体交通运营方确认该种动物的携带规定，再核对景区和住宿要求；没有确认前不要承诺可以乘车。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市交通运输局：轨道交通、公共汽车、有轨电车乘客守则（具体交通另行核对）",
+          "url": "https://jtj.nanjing.gov.cn/zwgk/gzk/202310/t20231012_4030065.html"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    },
+    {
+      "id": "service:etiquette:导盲犬和普通宠物的出行条件能混用吗？",
+      "expertId": "01_huaiyuanjie",
+      "serviceId": "etiquette",
+      "question": "导盲犬和普通宠物的出行条件能混用吗？",
+      "answer": "不能混用。咨询运营方时说明动物类型和所需协助，分别核对适用规定、材料和进出路线；普通宠物的规则不能直接套给导盲犬。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市交通运输局：轨道交通、公共汽车、有轨电车乘客守则（具体交通另行核对）",
+          "url": "https://jtj.nanjing.gov.cn/zwgk/gzk/202310/t20231012_4030065.html"
+        }
+      ],
+      "scope": "service",
+      "topic": "旅途服务"
+    }
+  ]
+}

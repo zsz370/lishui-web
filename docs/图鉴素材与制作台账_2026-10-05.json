@@ -1,0 +1,1135 @@
+{
+  "version": "2026-10-05",
+  "recordedAt": "2026-10-05T05:11:53.346Z",
+  "team": [
+    {
+      "name": "张潘赫",
+      "role": "队长",
+      "responsibilities": [
+        "网页搭建",
+        "智能体搭建",
+        "部署上线职责"
+      ]
+    },
+    {
+      "name": "张晨钰",
+      "role": "队员",
+      "responsibilities": [
+        "知识库搭建",
+        "图片资料",
+        "智能体形象制作",
+        "文案撰写"
+      ]
+    }
+  ],
+  "originality": {
+    "reportedByUser": "成员亲自搭建，没有复用旧参赛成果",
+    "evidenceType": "2026-10-05用户说明；不等同逐文件独立鉴证"
+  },
+  "ai": {
+    "toolReportedByUser": "阿里Qoder",
+    "modelReportedByUser": "qwen3.8flash/max",
+    "modelVisibleInScreenshot": "Qwen3.8-Fla…（被截断）",
+    "otherTool": "Codex参与本轮工程开发与验收",
+    "toolVersion": null,
+    "fullOriginalPrompts": null,
+    "screenshots": [
+      {
+        "path": "E:\\数媒\\屏幕截图 2026-10-05 124108.png",
+        "bytes": 236598,
+        "sha256": "189600c1a9bbc5af2d1ecba242c20112095fc09aba76e01fc5d45ffd5eb0f806"
+      },
+      {
+        "path": "E:\\数媒\\屏幕截图 2026-10-05 124124.png",
+        "bytes": 183538,
+        "sha256": "b3af14215696bc4f181ecca265cad8cceb03b580c5def605e42b97629332127b"
+      },
+      {
+        "path": "E:\\数媒\\屏幕截图 2026-10-05 124210.png",
+        "bytes": 891552,
+        "sha256": "3af2e37f761cac28f51347a83e8d4ac04a0790c6f18d5628dfe27dfca1b967b7"
+      }
+    ]
+  },
+  "counts": {
+    "entries": 32,
+    "illustrated": 28,
+    "textOnly": 4,
+    "unchangedNewCopies": 12
+  },
+  "removedNodeIds": [
+    "f_yt",
+    "f_le",
+    "f_pz",
+    "s_wd"
+  ],
+  "replacement": {
+    "from": "s_wd",
+    "to": "s_wxsz",
+    "migrateSavedPlace": false
+  },
+  "withdrawnPendingQA": [
+    {
+      "id": "f_le:溧水老鹅怎么做？",
+      "nodeId": "f_le",
+      "question": "溧水老鹅怎么做？",
+      "priorStatus": "pending"
+    },
+    {
+      "id": "f_yt:东屏湖鱼头煲是什么？",
+      "nodeId": "f_yt",
+      "question": "东屏湖鱼头煲是什么？",
+      "priorStatus": "pending"
+    }
+  ],
+  "entries": [
+    {
+      "id": "n_tsq",
+      "name": "天生桥·胭脂河",
+      "category": "山水",
+      "expertId": "03_yanzhike",
+      "summary": "沿胭脂河走近天生桥，在河谷风景中听秦淮源头的历史故事。",
+      "photo": "/nodes/n_tsq.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\nodes\\n_tsq.jpg",
+      "imageBytes": 431593,
+      "imageSha256": "cae841e58626bca2dca3b3d5a7ca9a96cafe1818059c53b03fe93ff70f36cb96",
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "既有接入图；拍摄原图路径尚未登记",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河与天生桥",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_wx",
+      "name": "无想山",
+      "category": "山水",
+      "expertId": "03_yanzhike",
+      "summary": "认识无想寺、韩熙载读书台与摩崖石刻，走近溧水的人文山水。",
+      "photo": "/nodes/n_wx.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\nodes\\n_wx.jpg",
+      "imageBytes": 290630,
+      "imageSha256": "75ee1d38245589eff1c27ef9676893c9542a9a188de4e155b1e5ee2bbb290247",
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "既有接入图；拍摄原图路径尚未登记",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_fjb",
+      "name": "傅家边",
+      "category": "山水",
+      "expertId": "07_fuxiaomei",
+      "summary": "关注赏梅与草莓体验，按当季果品和果园开放安排田园之旅。",
+      "photo": "/assets/catalog/orchard-plum.png",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\orchard-plum.png",
+      "imageBytes": 213842,
+      "imageSha256": "7da26385e155a6195342851ba6b533a61a5e331cb8dcea645e0b98c12dda076c",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\傅家边梅花山.png",
+      "sourceSha256": "7da26385e155a6195342851ba6b533a61a5e331cb8dcea645e0b98c12dda076c",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_sj",
+      "name": "石臼湖",
+      "category": "山水",
+      "expertId": "09_shijiulang",
+      "summary": "看开阔湖景，也认识南京地铁 S9 号线穿越石臼湖的“水上列车”。",
+      "photo": "/nodes/n_sj.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\nodes\\n_sj.jpg",
+      "imageBytes": 158901,
+      "imageSha256": "a43d1303fdf80c9017f5e6dba1424e992c5f52ac217c0872fee73d819813bda2",
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "既有接入图；拍摄原图路径尚未登记",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：石臼湖与水上列车",
+          "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_djs",
+      "name": "大金山国防园",
+      "category": "山水",
+      "expertId": "02_laizhusheng",
+      "summary": "以国防教育、红色研学和军事文化体验为主题，具体参观与活动安排以园区公布信息为准。",
+      "photo": "/assets/catalog/learning-dajinshan.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\learning-dajinshan.webp",
+      "imageBytes": 144184,
+      "imageSha256": "66b6227a55f2a048472835ccdff9e4e4b582d60e7a5756c2b9094ead279be6dc",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\大金山1.jpg",
+      "sourceSha256": "8fb0e2e4118d9233cdf0978156caa9452894c532046f704f3a22e600729f066e",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_zy",
+      "name": "周园",
+      "category": "山水",
+      "expertId": "02_laizhusheng",
+      "summary": "把周园作为认识地方园林与收藏故事的线索。想安排参观，可以先问濑渚生；具体展陈与开放信息请以园方公布为准。",
+      "photo": "/assets/catalog/garden-zhouyuan.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\garden-zhouyuan.webp",
+      "imageBytes": 97142,
+      "imageSha256": "ec162cc5a77f02cd4dfafc273d2d7f31cc74f78c00526a442562fbe36f3f400c",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\周园1.jpg",
+      "sourceSha256": "386c386883e79e1e5b68330b944ed338949be4e163c957cb09207a76c5b0ad72",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_dls",
+      "name": "东庐山观音寺",
+      "category": "山水",
+      "expertId": "08_wuxiangsao",
+      "summary": "走近东庐山观音寺，给行程留一段安静的参观时间。若想与其他景点串联，可以先查询交通、开放安排与参观礼仪。",
+      "photo": "/assets/catalog/mountain-donglu.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\mountain-donglu.webp",
+      "imageBytes": 40930,
+      "imageSha256": "556843c6aef5d8153fc78967cbf406f67622eb3b372e93c286a7efba7b3b0c2d",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\东庐山.jpg",
+      "sourceSha256": "7c7a1cb79415ecbcf3179f680e69aafdde5767de7a4331ea0adbb0c5e9f8e0fb",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：永阳街道概况",
+          "url": "https://www.njls.gov.cn/zjls/jdgk/yyjd/"
+        },
+        {
+          "label": "溧水区政府：秦淮源头相关提案答复",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/zxsyjschy/202411/t20241107_5003091.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_gx",
+      "name": "郭兴庄园",
+      "category": "山水",
+      "expertId": "07_fuxiaomei",
+      "summary": "田园景观与休闲体验，适合把一段时间留给乡野。花期及开放安排以园区信息为准。",
+      "photo": "/assets/catalog/garden-guoxing.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\garden-guoxing.webp",
+      "imageBytes": 88388,
+      "imageSha256": "12c92172a3befeb9152d4a9438d2eb38977d5941a43c1b4c894ca4701e38cadc",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\郭兴庄园.jpg",
+      "sourceSha256": "f63fd7a023265bc7f01cc99cfcfaa75cfe11e5224c42180d798bbee1e8f66b92",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：郭兴庄园旅游特色",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221128_3767323.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "n_dp",
+      "name": "东屏湖",
+      "category": "山水",
+      "expertId": "09_shijiulang",
+      "summary": "从东屏湖的湖畔风景开始，安排一段亲近山水的行程。观景位置、开放区域及交通可以向石臼郎咨询，露营等活动需另向管理方确认。",
+      "photo": "/assets/catalog/lake-dongping.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\lake-dongping.webp",
+      "imageBytes": 120216,
+      "imageSha256": "607c63a3ca16a314522c12d563912d45a0200f56d9674c0bd2aa2df64c4fd385",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\东屏湖.jpg",
+      "sourceSha256": "c95149c53a818e02ad4580f6ff715393da45bffa78708844b89cc7d5115c70e3",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：自然资源",
+          "url": "https://www.njls.gov.cn/zjls/zrzy/"
+        },
+        {
+          "label": "南京市体育局：大金山与东屏湖",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "f_ydg",
+      "name": "洪蓝玉带糕",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "认识洪蓝玉带糕制作技艺，也为旅途挑选一份糕点伴手礼。",
+      "photo": "/assets/catalog/food-jade-cake.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-jade-cake.webp",
+      "imageBytes": 23728,
+      "imageSha256": "4a52bda2f92e9ab4ff8e7c9d599326e2540875ada008d41ea7a8da93a14c642a",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\洪蓝玉带糕.jpg",
+      "sourceSha256": "8aa14c2fabd018b2a5165c0ace4b6cee1051ac67a6dd87ae92b37a625ba4a13f",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "f_szc",
+      "name": "洪蓝手抓鸡",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "一盘手抓鸡，开启洪蓝的一餐。跟着傅小莓，认识这道本地乡味。",
+      "photo": "/assets/catalog/food-honglan-chicken.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-honglan-chicken.webp",
+      "imageBytes": 105498,
+      "imageSha256": "85b674cf84c806241a7b7b39bfe2b3f3c9898ffcf7e679acbf712e94a7bb3ec0",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\洪蓝手抓鸡.jpg",
+      "sourceSha256": "08914bf886bbfd59993997f5a309acd94fe4376c39b4f8df646f00f62be156d4",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "f_nr",
+      "name": "洪蓝牛肉",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "从一盘洪蓝牛肉，认识地方餐桌与制作手艺。",
+      "photo": "/assets/catalog/food-honglan-beef.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-honglan-beef.webp",
+      "imageBytes": 29022,
+      "imageSha256": "40c633a7f4e0b83ff496daa24eb7b2b39a85a786dfdd3361216d194b7df42f78",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\洪蓝牛肉.jpg",
+      "sourceSha256": "b4aedccecc2ce38d9e2996d908d41ab114c3dd16d28e71f99ab692f49123ad4c",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "f_xc",
+      "name": "明觉香菜",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "腌渍的乡味，配面配粥都相宜。听听一碟小菜里的地方故事。",
+      "photo": "/assets/catalog/food-pickles.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-pickles.webp",
+      "imageBytes": 54248,
+      "imageSha256": "4a508cfd1356e943e21f12e4b30e1f4bcb81845eb5d7eec610f7a7415417ceda",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\明觉香菜.jpg",
+      "sourceSha256": "49e13fc6cd547f276569bc4eb09ab798bc533465b69a2526726c3bed5c568129",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水旅游：地方美食介绍（2020）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "f_ypg",
+      "name": "晶桥云片糕",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "先认识薄片糕点的形态与选购要点；晶桥的具体沿革与代表店铺仍待核实。",
+      "photo": "/assets/catalog/food-cloud-cake.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-cloud-cake.webp",
+      "imageBytes": 220456,
+      "imageSha256": "9bb51ead616690683262d08bb51e794716d7005cec206475ee2d9c14801548c4",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\晶桥云片糕.jpg",
+      "sourceSha256": "9e69cf3081b4f1454b79745a7066b30b1f83f490cd40378ef14011f6c70ab55b",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "深圳市政府：云片糕类糕点介绍（仅供品类参考）",
+          "url": "https://www.sz.gov.cn/cn/zjsz/szfy/intangible_items/gdsj/content/mpost_8055650.html"
+        }
+      ],
+      "reviewNote": "所列出处仅支持云片糕的一般品类介绍，不能证明晶桥起源、当地店铺或非遗级别。"
+    },
+    {
+      "id": "f_wf",
+      "name": "乌饭",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "南烛叶染出的糯米饭，带着乡间节俗的记忆。",
+      "photo": "/assets/catalog/food-wufan.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-wufan.webp",
+      "imageBytes": 45960,
+      "imageSha256": "b3fa15289961a2df6a4fcb6bab2b4a24689268b10a34c0fecd9d01e9e7413a47",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\乌饭.jpg",
+      "sourceSha256": "ed0aff9e3f252baf52d88393cd92ba6e05bf5d692eaba18ac7c204a72c6d5e33",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：和凤乌饭会（2025报道）",
+          "url": "https://www.njls.gov.cn/jrs/syw/202505/t20250507_5141483.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "f_hm",
+      "name": "白马黑莓",
+      "category": "美食",
+      "expertId": "07_fuxiaomei",
+      "summary": "认识获地理标志产品保护的白马黑莓，再按当季情况选择鲜果或加工品。",
+      "photo": "/assets/catalog/food-blackberry.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-blackberry.webp",
+      "imageBytes": 28056,
+      "imageSha256": "4f69ddac424b2ecf74ab88d99f452b53ca5578339f40efc2e86ed867adefb98d",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\白马黑莓.jpg",
+      "sourceSha256": "1903a48dc94c3fb5c870718ab03ef0dd28fcd7384b6e75c5d71f5a1cff90dbe6",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护公告",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_ldl",
+      "name": "骆山大龙",
+      "category": "民俗",
+      "expertId": "04_dalonggu",
+      "summary": "走近和凤镇骆山村的龙舞故事，听大龙姑讲讲一场热闹背后的乡情。",
+      "photo": "/assets/catalog/culture-luoshan-dragon.png",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-luoshan-dragon.png",
+      "imageBytes": 659677,
+      "imageSha256": "551268ffbb3369918e126eb6390243b1d5ad5719f493607cc39b51fcbf1f99a5",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\骆山大龙.png",
+      "sourceSha256": "551268ffbb3369918e126eb6390243b1d5ad5719f493607cc39b51fcbf1f99a5",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_tj",
+      "name": "明觉铁画锻制技艺",
+      "category": "民俗",
+      "expertId": "04_dalonggu",
+      "summary": "以铁作画，留住山水与花鸟。走近作品，也认识匠人手中的技艺。",
+      "photo": "/assets/catalog/culture-iron.webp",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-iron.webp",
+      "imageBytes": 47262,
+      "imageSha256": "722625d854094a0c9da890ac2ad0a6f378ce3e7f0f6f0aca79f3beda0350d2a3",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\明觉铁画.jpg",
+      "sourceSha256": "14f6d5286d234228a94599386dc4c245b8c2c7bda38da37fc764287020d0d876",
+      "relationship": "既有接入的显示副本；本轮登记对应原图，未重做转换",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "中央广播网：明觉铁画技艺介绍",
+          "url": "https://country.cnr.cn/xtxq/201406/t20140608_515636533.shtml"
+        }
+      ],
+      "reviewNote": "制作技法可参考报道；名录级别仍需同口径正式文件复核。"
+    },
+    {
+      "id": "c_cs",
+      "name": "蒲塘桥祠山庙会",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "从一场庙会的故事，认识乡里的节庆与生活。",
+      "photo": "/assets/catalog/culture-cishan.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-cishan.jpg",
+      "imageBytes": 1037050,
+      "imageSha256": "23e6d3cd1111e0faaac51a6023170b320cf66a4ca080945f5996c7150b4046f2",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\蒲塘桥祠山庙会.jpg",
+      "sourceSha256": "23e6d3cd1111e0faaac51a6023170b320cf66a4ca080945f5996c7150b4046f2",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        },
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_xsm",
+      "name": "西宋马灯",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "听听西宋马灯的故事，走近乡间流传的表演与记忆。",
+      "photo": "/assets/catalog/culture-xisong.png",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-xisong.png",
+      "imageBytes": 116695,
+      "imageSha256": "17d8b27c07198d56f4ef34db60a00c4b97b3a51176ba5bf20d5e778f7eb86129",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\西宋马灯.png",
+      "sourceSha256": "17d8b27c07198d56f4ef34db60a00c4b97b3a51176ba5bf20d5e778f7eb86129",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_hl",
+      "name": "何林坊双龙",
+      "category": "民俗",
+      "expertId": "04_dalonggu",
+      "summary": "顺着龙舞的故事，认识何林坊的地方传统。",
+      "photo": "/assets/catalog/culture-helinfang.png",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-helinfang.png",
+      "imageBytes": 822645,
+      "imageSha256": "5836b847616eef20c5faf5de6031c68d38479fc8a9a5384e3798223203127069",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\何林坊双龙.png",
+      "sourceSha256": "5836b847616eef20c5faf5de6031c68d38479fc8a9a5384e3798223203127069",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "南京市农业农村局：洪蓝春节民俗活动（2026报道）",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202602/t20260209_5789604.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_ljd",
+      "name": "陆家大龙",
+      "category": "民俗",
+      "expertId": "04_dalonggu",
+      "summary": "让大龙姑讲一段陆家大龙的乡里故事。",
+      "photo": null,
+      "imagePath": null,
+      "imageBytes": 0,
+      "imageSha256": null,
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "无配图，使用文字页",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "中国江苏网：2026春节陆家大龙现场报道",
+          "url": "https://tour.jschina.com.cn/lyzx/202602/t20260223_s699bffa7e4b0263ab066b8f8.shtml"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_xz",
+      "name": "虾子灯",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "从一项地方灯舞，认识溧水节庆表演；2023年列入南京市非遗名录。",
+      "photo": null,
+      "imagePath": null,
+      "imageBytes": 0,
+      "imageSha256": null,
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "无配图，使用文字页",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        }
+      ],
+      "reviewNote": "已核实项目名称、类别和2023年名录；起源、具体道具结构及传统队形尚未核实。"
+    },
+    {
+      "id": "c_tdd",
+      "name": "跳当当",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "走近溧水传统舞蹈跳当当，认识乡间动作与文化展演。",
+      "photo": "/assets/catalog/culture-tiaodangdang.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-tiaodangdang.jpg",
+      "imageBytes": 219912,
+      "imageSha256": "05e1965891341dfa949c62fbe9b174b2bbafaa17b5853ba860393b4c47642cd7",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\跳当当.jpg",
+      "sourceSha256": "05e1965891341dfa949c62fbe9b174b2bbafaa17b5853ba860393b4c47642cd7",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "江苏广电我苏网：2018南京非遗游乐会现场报道",
+          "url": "https://www.ourjiangsu.com/a/20180610/152862066358.shtml"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_dsh",
+      "name": "打社火",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "认识柘塘一带的传统舞蹈与乡里节庆，了解本地打社火的传承。",
+      "photo": null,
+      "imagePath": null,
+      "imageBytes": 0,
+      "imageSha256": null,
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "无配图，使用文字页",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_dw",
+      "name": "打五件",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "听打击乐器与演唱相互配合，认识溧水地方曲艺打五件。",
+      "photo": null,
+      "imagePath": null,
+      "imageBytes": 0,
+      "imageSha256": null,
+      "sourcePath": null,
+      "sourceSha256": null,
+      "relationship": "无配图，使用文字页",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京国家农高区：打五件表演形式",
+          "url": "https://www.njgjngq.com/shengtailvyou/220-cn.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_syg",
+      "name": "石臼渔歌",
+      "category": "民俗",
+      "expertId": "06_ruanyunan",
+      "summary": "从石臼渔歌认识地方传统音乐。它列入2023年第五批南京市非遗名录；具体曲目与演唱形式，可以接着向软语囡了解。",
+      "photo": "/assets/catalog/culture-fishing-song.png",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-fishing-song.png",
+      "imageBytes": 423186,
+      "imageSha256": "d2a3add7ebdd431559c2b72e428bdd5ebe349896ba99d0e618d73fe0983182fd",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\石臼渔歌表演.png",
+      "sourceSha256": "d2a3add7ebdd431559c2b72e428bdd5ebe349896ba99d0e618d73fe0983182fd",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        }
+      ],
+      "reviewNote": "非遗项目身份已核实；具体曲目、演唱形式以及与同名抗战歌曲的关系仍需专题资料。"
+    },
+    {
+      "id": "c_lh",
+      "name": "溧水剪纸",
+      "category": "民俗",
+      "expertId": "04_dalonggu",
+      "summary": "观察一张纸怎样剪刻成图案，认识溧水剪纸的地方手艺。",
+      "photo": "/assets/catalog/culture-paper-cut.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-paper-cut.jpg",
+      "imageBytes": 510860,
+      "imageSha256": "c6acd7e84646fdef1d206eaa0b545a0d9b80b483c70a119d4ee5a66205c3e1cd",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\剪纸.jpg",
+      "sourceSha256": "c6acd7e84646fdef1d206eaa0b545a0d9b80b483c70a119d4ee5a66205c3e1cd",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京市教育局：溧水非遗剪纸教育活动（2024报道）",
+          "url": "https://edu.nanjing.gov.cn/xwdt/gqdt/202410/t20241008_4779852.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "c_qh",
+      "name": "秦淮源头灯会",
+      "category": "民俗",
+      "expertId": "05_gusanniang",
+      "summary": "关注秦淮源头的灯会与灯彩，为夜游寻找一段节庆气氛。具体活动地点、日期与参观安排，请查看当年主办方公告。",
+      "photo": "/assets/catalog/culture-lanterns.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-lanterns.jpg",
+      "imageBytes": 269771,
+      "imageSha256": "e65da1b0fcecd2e96f7e4f53d3d8062cee3e53179fa7f92b4e8a7fa5c5878f0c",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\秦淮源灯会.jpg",
+      "sourceSha256": "e65da1b0fcecd2e96f7e4f53d3d8062cee3e53179fa7f92b4e8a7fa5c5878f0c",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "南京市政府：2023年第六届秦淮源头灯会",
+          "url": "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhbzqzghcjxlfbhqwhdjqgl/mtbd/202301/t20230129_3812226.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "s_tj",
+      "name": "通济街",
+      "category": "街区",
+      "expertId": "10_meiguisao",
+      "summary": "走进城中商业街区，与海乐城、永寿坊串联，看看溧水的城市日常。",
+      "photo": "/assets/catalog/street-tongji.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\street-tongji.jpg",
+      "imageBytes": 776692,
+      "imageSha256": "c6cb51e1f41e4fafaf3f538a4f6350b6f24491e1382cccb73a8dc3fef32b71eb",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\通济街.jpg",
+      "sourceSha256": "c6cb51e1f41e4fafaf3f538a4f6350b6f24491e1382cccb73a8dc3fef32b71eb",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "s_hl",
+      "name": "海乐城",
+      "category": "街区",
+      "expertId": "10_meiguisao",
+      "summary": "城中商圈的核心商业空间，可安排购物、就餐与城区游逛中的休息。",
+      "photo": "/assets/catalog/street-hello-city.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\street-hello-city.jpg",
+      "imageBytes": 373374,
+      "imageSha256": "b05d38e37a90c32a0eda0c1e225464fc93a2a2b3421df1de9f1495ef2f698f9c",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\海乐城.jpg",
+      "sourceSha256": "b05d38e37a90c32a0eda0c1e225464fc93a2a2b3421df1de9f1495ef2f698f9c",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ],
+      "reviewNote": null
+    },
+    {
+      "id": "s_wxsz",
+      "name": "无想水镇",
+      "category": "街区",
+      "expertId": "10_meiguisao",
+      "summary": "在城南街区看看唐风建筑与夜色，慢慢逛、歇一歇；灯会与演出以当年公告为准。",
+      "photo": "/assets/catalog/street-wuxiang-town.jpg",
+      "imagePath": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\street-wuxiang-town.jpg",
+      "imageBytes": 779890,
+      "imageSha256": "1f563a80a7f82b5c24a52c2424ea7ca7d324eafe28d374e48c4ec0a1479bb406",
+      "sourcePath": "E:\\数媒\\03_原始资料\\图片素材\\无想水镇.jpg",
+      "sourceSha256": "1f563a80a7f82b5c24a52c2424ea7ca7d324eafe28d374e48c4ec0a1479bb406",
+      "relationship": "本轮原文件直接复制，字节一致",
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sourceType": "团队提供资料；不推定为自拍",
+      "introductionSources": [
+        {
+          "label": "溧水区政府：无想水镇与唐风文化街区",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+        },
+        {
+          "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+        }
+      ],
+      "reviewNote": null
+    }
+  ],
+  "personas": [
+    {
+      "id": "01_huaiyuanjie",
+      "name": "淮源姐",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/01_淮源姐/淮源姐定稿.jpg",
+      "selected": "定稿",
+      "portrait": "/assets/personas/01_huaiyuanjie.webp",
+      "avatar": "/assets/personas/01_huaiyuanjie-avatar.webp",
+      "sourceSha256": "8f3e8dbc188a65e0534e4794e31c1c9bb404c2aec6113f461c36c42dbaf07e52",
+      "portraitSha256": "bfb2f552d85af7902bdeb0aa999227b4fae7bd6bf2bf809b2f4f368d9cdcef67",
+      "avatarSha256": "efdd8284e826ec855f053d0a0626c42dac7d8c40730003ab6acc614c06f2b386",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "02_laizhusheng",
+      "name": "濑渚生",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/02_濑渚生/02_濑渚生_静态立绘_v3.png",
+      "selected": "v3",
+      "portrait": "/assets/personas/02_laizhusheng.webp",
+      "avatar": "/assets/personas/02_laizhusheng-avatar.webp",
+      "sourceSha256": "3f32c0cfb0888809a05b797006873439d241c93ba29a31d5a3943ce41b8b62c8",
+      "portraitSha256": "ef4ae60b97bdc8421c0e61c51dd242799d77d183768eac144c15cd6323b1c210",
+      "avatarSha256": "9271c267125d24f718bd7e85d166a5b2f1e4fc3296d6cd15c35d132e6e0d208a",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "03_yanzhike",
+      "name": "胭脂客",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/03_胭脂客/胭脂客定稿.png",
+      "selected": "定稿",
+      "portrait": "/assets/personas/03_yanzhike.webp",
+      "avatar": "/assets/personas/03_yanzhike-avatar.webp",
+      "sourceSha256": "24c78c7a804bc2525665f2690aeb16a72ac0db1ab4009f7a99c90bc20631eefb",
+      "portraitSha256": "e49b98d97cfa3bf6620462f8c7bda6b487e6c307b4240b24fcd80fcb06f9fc72",
+      "avatarSha256": "ada0cfc1e48e7766405853ab1ab92ae9838d880117e8075e130717d3a4b37d88",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "04_dalonggu",
+      "name": "大龙姑",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/04_大龙姑/04_大龙姑_静态立绘_v3.png",
+      "selected": "v3",
+      "portrait": "/assets/personas/04_dalonggu.webp",
+      "avatar": "/assets/personas/04_dalonggu-avatar.webp",
+      "sourceSha256": "50e9102a5b7b1836d6036d1ac37c803c54d2100ce1448568fadeffdb8a22e0a5",
+      "portraitSha256": "3ad052b2c31d7b67c13a1bbd5fdca18391adcaca612ba5751012b4a2ccc0baed",
+      "avatarSha256": "fe8d1968ef4de410862a6363dc778edb2cff00c67ac4f4b3ca37464413237055",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "05_gusanniang",
+      "name": "鼓三娘",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/05_鼓三娘/05_鼓三娘_静态立绘_v3.png",
+      "selected": "v3",
+      "portrait": "/assets/personas/05_gusanniang.webp",
+      "avatar": "/assets/personas/05_gusanniang-avatar.webp",
+      "sourceSha256": "751e61f9ff83b9a105196de2007b06cd0d142fe25326b16aec3bc4cfef11959a",
+      "portraitSha256": "39bb58f2d3694fd9347c6d08fad7f612b50e28b73a53d1806a308500e5a860eb",
+      "avatarSha256": "f011113ec7e6f2aab02c1a302314c1fdabd851cd8c7e370f7c83e0a4d163f00e",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "06_ruanyunan",
+      "name": "软语囡",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/06_软语囡/06_软语囡_静态立绘_v3.png",
+      "selected": "v3",
+      "portrait": "/assets/personas/06_ruanyunan.webp",
+      "avatar": "/assets/personas/06_ruanyunan-avatar.webp",
+      "sourceSha256": "8965dde2e7635444ae538948afc8898cf4b747ccea9a61d17f1c27ef0df46468",
+      "portraitSha256": "176dc20e94ccb037ceb969aeb4771344a95c8e883b7e25a883f2b6f8fbd3a013",
+      "avatarSha256": "875399e27aab6e36bf1e7bcd672b176439a7aac33d88b2805606ae537eee9da6",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "07_fuxiaomei",
+      "name": "傅小莓",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/07_傅小莓/07_傅小莓_静态立绘_v3.png",
+      "selected": "v3",
+      "portrait": "/assets/personas/07_fuxiaomei.webp",
+      "avatar": "/assets/personas/07_fuxiaomei-avatar.webp",
+      "sourceSha256": "5a8103e4970416b7e6411522dad793052840f18366fa4372a468ecaff49ae8e1",
+      "portraitSha256": "a70d5bbf8845998d43c4bdafe2bd309a517232480d51480773ce512aae523bdb",
+      "avatarSha256": "f05fefb09a0ba4c38bd0242ed1b1db431ee7c844d5e5dc9be0f83b91345edaaf",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "08_wuxiangsao",
+      "name": "无想嫂",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/08_无想嫂/无想嫂定稿.jpg",
+      "selected": "定稿",
+      "portrait": "/assets/personas/08_wuxiangsao.webp",
+      "avatar": "/assets/personas/08_wuxiangsao-avatar.webp",
+      "sourceSha256": "3022eabc0132b627cc79e7c77b0e8737b266b4ac045a8e553ad1ba568db8bd81",
+      "portraitSha256": "3dbf73a448b4149fc8d1ac8afd35dc66d238ca21bb14db89144f1204d6849bbd",
+      "avatarSha256": "83a6b13b763af3e4dd83f900bbf02b407bcf901ea32ac1af9455112cd1973150",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "09_shijiulang",
+      "name": "石臼郎",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/09_石臼郎/09_石臼郎_静态立绘_v3.png",
+      "selected": "v3",
+      "portrait": "/assets/personas/09_shijiulang.webp",
+      "avatar": "/assets/personas/09_shijiulang-avatar.webp",
+      "sourceSha256": "1e87f5dc2ee7fed90f0bb650767d3299a79b76097ca3cd0c1af4fe2193a5c1b7",
+      "portraitSha256": "2cbcc1e8474b388dc3e4b624ae18b04be5fa3358e73720f065927e28cea679fa",
+      "avatarSha256": "23823e1d3a4ee412a68c210e663c64635d44ac2eb548466e293a1c13810977e8",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "10_meiguisao",
+      "name": "玫瑰嫂",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/10_玫瑰嫂/10_玫瑰嫂_静态立绘_v4.png",
+      "selected": "v4",
+      "portrait": "/assets/personas/10_meiguisao.webp",
+      "avatar": "/assets/personas/10_meiguisao-avatar.webp",
+      "sourceSha256": "fd22a2b01bf18aa3f7daf71db42b8e9218015a0257e83825c0a18adcd290c60b",
+      "portraitSha256": "f7fde3addbf5e7871126dc706cf2fd33a411579471ee0671a326a8dbc89694cc",
+      "avatarSha256": "f6fe3f2f87d19552fbb760c88fd3a88bdcb404bb4ac40ee27a5687473014f904",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "11_dongpingjie",
+      "name": "东屏姐",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/11_东屏姐/11_东屏姐_静态立绘_v4.png",
+      "selected": "v4",
+      "portrait": "/assets/personas/11_dongpingjie.webp",
+      "avatar": "/assets/personas/11_dongpingjie-avatar.webp",
+      "sourceSha256": "41dc4f479b8a4457a72ec925042dd45cb59493b1689f900f61adbb1840615b9d",
+      "portraitSha256": "4005942b1163853c13899bb3502e093c100c4bbd38df2f7df7290d918d846167",
+      "avatarSha256": "6493b4d5734befab644faf38f39f8e6c8c531371abb6d0daa3d37ea4a10b7a88",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    },
+    {
+      "id": "12_dongluke",
+      "name": "东庐客",
+      "source": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/12_东庐客/东庐客定稿.png",
+      "selected": "定稿",
+      "portrait": "/assets/personas/12_dongluke.webp",
+      "avatar": "/assets/personas/12_dongluke-avatar.webp",
+      "sourceSha256": "85312e8ed77cc2f2c9788a9b4e7aa41e09677d1024f592844428f1a8f1fc94a1",
+      "portraitSha256": "7caa932aa7f01448c7c58d3cf11381302a02a07f534279369972e5e919f3b701",
+      "avatarSha256": "16fe2414ee58ee95eecce1f9416a53214ad6378a6d4130ea7d216d1c3cf36b41",
+      "sourceType": "AI生成角色；团队提供，已有版本选用记录",
+      "initialPrompt": null,
+      "completeModelVersion": null
+    }
+  ],
+  "mediaNotes": {
+    "voice": "现有迎宾使用浏览器speechSynthesis，实际音色取决于设备；没有据此声明独立声音作品或完成R10对话配音",
+    "fonts": "CSS字体栈与系统回退；当前public目录没有独立字体文件",
+    "music": "当前public目录没有独立音乐/录音文件",
+    "guideMotion": "既有迎宾GIF/静态图，本轮未新增GIF制作，历史动作参考与接入记录保留"
+  },
+  "limits": [
+    "文件修改时间不是拍摄时间",
+    "素材作者、拍摄日期/地点未提供的记录为null",
+    "知乎页面本次无法读取；内部约50—60项估计不写成官方当前总数",
+    "版权按用户既有确认跳过",
+    "没有上传、更改或重启现有远程服务器",
+    "R07完整制作与来源证据仍保留未完成边界"
+  ]
+}

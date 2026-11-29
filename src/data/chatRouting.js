@@ -1,7 +1,8 @@
 import { nodes, getNode } from './nodes.js';
 import { HOST_ID } from './personas.js';
 import { routeServices } from '../services/travelAdvice.js';
-import { dialogueContext, followUpKnowledgeQuestion } from '../services/conversationContext.js';
+import { dialogueContext, followUpKnowledgeQuestion, pluralPlaceReference } from '../services/conversationContext.js';
+import { placeComparisonIntent } from '../services/placeComparison.js';
 
 export const translationIntent = /英文|英语|翻译|双语|english|translate|日语|韩语|法语/i;
 const aliases = { f_ydg: ['玉带糕'], f_ypg: ['云片糕'], f_szc: ['手抓鸡'], c_tj: ['明觉铁画'] };
@@ -13,13 +14,13 @@ export function focusKnowledgeQuestion(question, target, targets) {
   for (const other of targets.filter((item) => item.node?.id !== target.node?.id)) {
     for (const name of other.node ? namesOf(other.node) : []) focused = focused.replaceAll(name, '');
   }
-  return focused.replace(/(?:和|与|及)?分别/g, '').replace(/^(?:和|与|及)/, '').replace(/(?:和|与|及)(?=有|是|的)/g, '').trim();
+  return focused.replace(/(?:和|与|及)?分别/g, '').replace(/^(?:和|与|及)/, '').replace(/(?:和|与|及)(?=有|是|的)/g, '').replace(/(?:和|与|及)(?=[。！？?！\s]*$)/g,'').replace(/(介绍(?:一下)?|讲讲|说说)\s*(?:和|与|及)/g,'$1').trim();
 }
 
 export function planChat(input) {
   const question = input.question;
   const context = dialogueContext(input);
-  const mentioned = context.mentioned;
+  const mentioned = context.mentioned.length ? context.mentioned : pluralPlaceReference(question) ? context.references : [];
   const followUp = context.continuation;
   const history = (input.history || []).filter((item) => item.role === 'user');
   const previous = context.previous || history.at(-1)?.content || '';
@@ -31,6 +32,7 @@ export function planChat(input) {
   if (!literalTranslation && !services.length && followUp && previous) services.push(...routeServices(previous));
   if (!literalTranslation && !services.length && followUp && getTravelContextService(context.task)) services.push(context.task);
   if (!literalTranslation && followUp && context.task === 'stay' && !/怎么去|怎么走|怎么到|换乘|末班|导航/.test(question)) services = ['stay'];
+  if (!literalTranslation && followUp && context.task === 'weather' && !/行程|游|玩|旅行|旅游|安排|规划|酒店|住宿|入住|退房|交通|翻译/.test(question)) services = ['weather'];
   if (context.correction && context.activeTask && context.activeTask !== 'knowledge') services = [context.activeTask];
   // A transport preference in a lodging revision is not itself a route request.
   if (!literalTranslation && /^(?:预算|日期|入住|退房|明天入住|后天入住|改成|改为)/.test(question) && routeServices(previous).includes('stay') && !/怎么去|怎么走|怎么到|换乘|末班|导航/.test(question)) {
@@ -43,9 +45,11 @@ export function planChat(input) {
   }
   if(services.includes('planning') && /自驾|没有车|无车|公共交通/.test(question) && !/怎么去|怎么走|怎么到|换乘|末班|导航|路线|交通/.test(question)) services=services.filter(id=>id!=='transport');
   if (translationIntent.test(question) && !services.includes('etiquette')) services.push('etiquette');
-  const needKnowledge = !literalTranslation && !context.correction && (!services.length || (services.includes('planning') && Boolean(node)) || /门票|票价|套票|历史|非遗|童谣|方言|糕|故事|研学|龙舞|节庆|游览|游玩|看点|介绍|参观/.test(question));
-  const knowledgeTargets = !needKnowledge ? [] : mentioned.length ? mentioned.slice(0, 3).map((item) => ({ node: item, expertId: HOST_ID, question:followUpKnowledgeQuestion(input,item) })) : [{ node, expertId, question:followUpKnowledgeQuestion(input,node) }];
-  return { node, expertId, services, knowledgeTargets, literalTranslation, mentioned };
+  const comparison=!literalTranslation&&placeComparisonIntent(question,mentioned);
+  if(comparison)services=services.filter(id=>id!=='accessibility');
+  const needKnowledge = !literalTranslation && !context.correction && (comparison || !services.length || (services.includes('planning') && Boolean(node)) || /门票|票价|套票|历史|非遗|童谣|方言|糕|故事|研学|龙舞|节庆|游览|游玩|看点|介绍|参观/.test(question));
+  const knowledgeTargets = !needKnowledge ? [] : comparison ? [{node:undefined,expertId:HOST_ID,question}] : mentioned.length ? mentioned.map((item) => ({ node: item, expertId: HOST_ID, question:followUpKnowledgeQuestion(input,item) })) : [{ node, expertId, question:followUpKnowledgeQuestion(input,node) }];
+  return { node, expertId, services, knowledgeTargets, literalTranslation, mentioned, comparison };
 }
 
 const getTravelContextService = id => ['stay','weather','transport','planning','etiquette','shopping','support'].includes(id);

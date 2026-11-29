@@ -1,0 +1,1621 @@
+{
+  "date": "2026-10-06",
+  "name": "遇见美溧",
+  "scope": "真实现有证据说明，不补缺失记录",
+  "team": [
+    {
+      "name": "张潘赫",
+      "role": "队长",
+      "responsibilities": [
+        "网页搭建",
+        "智能体搭建",
+        "部署上线职责"
+      ]
+    },
+    {
+      "name": "张晨钰",
+      "role": "队员",
+      "responsibilities": [
+        "知识库搭建",
+        "图片资料",
+        "智能体形象制作",
+        "文案撰写"
+      ]
+    }
+  ],
+  "originality": {
+    "reportedByUser": "成员亲自搭建，没有复用旧参赛成果",
+    "evidenceType": "2026-10-05用户说明；不等同逐文件独立鉴证"
+  },
+  "entries": [
+    {
+      "id": "n_tsq",
+      "name": "天生桥·胭脂河",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\nodes\\n_tsq.jpg",
+        "bytes": 431593,
+        "sha256": "cae841e58626bca2dca3b3d5a7ca9a96cafe1818059c53b03fe93ff70f36cb96"
+      },
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河与天生桥",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+        }
+      ]
+    },
+    {
+      "id": "n_wx",
+      "name": "无想山",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\nodes\\n_wx.jpg",
+        "bytes": 290630,
+        "sha256": "75ee1d38245589eff1c27ef9676893c9542a9a188de4e155b1e5ee2bbb290247"
+      },
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_fjb",
+      "name": "傅家边",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\orchard-plum.png",
+        "bytes": 213842,
+        "sha256": "7da26385e155a6195342851ba6b533a61a5e331cb8dcea645e0b98c12dda076c"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\傅家边梅花山.png",
+        "bytes": 213842,
+        "sha256": "7da26385e155a6195342851ba6b533a61a5e331cb8dcea645e0b98c12dda076c"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：2026溧水赏梅季",
+          "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html"
+        }
+      ]
+    },
+    {
+      "id": "n_sj",
+      "name": "石臼湖",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\nodes\\n_sj.jpg",
+        "bytes": 158901,
+        "sha256": "a43d1303fdf80c9017f5e6dba1424e992c5f52ac217c0872fee73d819813bda2"
+      },
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：石臼湖与水上列车",
+          "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html"
+        }
+      ]
+    },
+    {
+      "id": "n_djs",
+      "name": "大金山国防园",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\learning-dajinshan.webp",
+        "bytes": 144184,
+        "sha256": "66b6227a55f2a048472835ccdff9e4e4b582d60e7a5756c2b9094ead279be6dc"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\大金山1.jpg",
+        "bytes": 640442,
+        "sha256": "8fb0e2e4118d9233cdf0978156caa9452894c532046f704f3a22e600729f066e"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市体育局：大金山庄国防园（2023介绍）",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+        }
+      ]
+    },
+    {
+      "id": "n_zy",
+      "name": "周园",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\garden-zhouyuan.webp",
+        "bytes": 97142,
+        "sha256": "ec162cc5a77f02cd4dfafc273d2d7f31cc74f78c00526a442562fbe36f3f400c"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\周园1.jpg",
+        "bytes": 511909,
+        "sha256": "386c386883e79e1e5b68330b944ed338949be4e163c957cb09207a76c5b0ad72"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ]
+    },
+    {
+      "id": "n_dls",
+      "name": "东庐山观音寺",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\mountain-donglu.webp",
+        "bytes": 40930,
+        "sha256": "556843c6aef5d8153fc78967cbf406f67622eb3b372e93c286a7efba7b3b0c2d"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\东庐山.jpg",
+        "bytes": 357388,
+        "sha256": "7c7a1cb79415ecbcf3179f680e69aafdde5767de7a4331ea0adbb0c5e9f8e0fb"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：永阳街道概况",
+          "url": "https://www.njls.gov.cn/zjls/jdgk/yyjd/"
+        },
+        {
+          "label": "溧水区政府：秦淮源头相关提案答复",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/zxsyjschy/202411/t20241107_5003091.html"
+        }
+      ]
+    },
+    {
+      "id": "n_gx",
+      "name": "郭兴庄园",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\garden-guoxing.webp",
+        "bytes": 88388,
+        "sha256": "12c92172a3befeb9152d4a9438d2eb38977d5941a43c1b4c894ca4701e38cadc"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\郭兴庄园.jpg",
+        "bytes": 219419,
+        "sha256": "f63fd7a023265bc7f01cc99cfcfaa75cfe11e5224c42180d798bbee1e8f66b92"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：郭兴庄园旅游特色",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221128_3767323.html"
+        }
+      ]
+    },
+    {
+      "id": "n_dp",
+      "name": "东屏湖",
+      "category": "山水",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\lake-dongping.webp",
+        "bytes": 120216,
+        "sha256": "607c63a3ca16a314522c12d563912d45a0200f56d9674c0bd2aa2df64c4fd385"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\东屏湖.jpg",
+        "bytes": 260083,
+        "sha256": "c95149c53a818e02ad4580f6ff715393da45bffa78708844b89cc7d5115c70e3"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：自然资源",
+          "url": "https://www.njls.gov.cn/zjls/zrzy/"
+        },
+        {
+          "label": "南京市体育局：大金山与东屏湖",
+          "url": "https://sports.nanjing.gov.cn/ztzl/njtyxfxcj/hwyd/202307/t20230725_3970450.html"
+        }
+      ]
+    },
+    {
+      "id": "f_ydg",
+      "name": "洪蓝玉带糕",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-jade-cake.webp",
+        "bytes": 23728,
+        "sha256": "4a52bda2f92e9ab4ff8e7c9d599326e2540875ada008d41ea7a8da93a14c642a"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\洪蓝玉带糕.jpg",
+        "bytes": 28343,
+        "sha256": "8aa14c2fabd018b2a5165c0ace4b6cee1051ac67a6dd87ae92b37a625ba4a13f"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_szc",
+      "name": "洪蓝手抓鸡",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-honglan-chicken.webp",
+        "bytes": 105498,
+        "sha256": "85b674cf84c806241a7b7b39bfe2b3f3c9898ffcf7e679acbf712e94a7bb3ec0"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\洪蓝手抓鸡.jpg",
+        "bytes": 1528786,
+        "sha256": "08914bf886bbfd59993997f5a309acd94fe4376c39b4f8df646f00f62be156d4"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_nr",
+      "name": "洪蓝牛肉",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-honglan-beef.webp",
+        "bytes": 29022,
+        "sha256": "40c633a7f4e0b83ff496daa24eb7b2b39a85a786dfdd3361216d194b7df42f78"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\洪蓝牛肉.jpg",
+        "bytes": 291998,
+        "sha256": "b4aedccecc2ce38d9e2996d908d41ab114c3dd16d28e71f99ab692f49123ad4c"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水区文旅局：地方特色菜与非遗美食",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+        }
+      ]
+    },
+    {
+      "id": "f_xc",
+      "name": "明觉香菜",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-pickles.webp",
+        "bytes": 54248,
+        "sha256": "4a508cfd1356e943e21f12e4b30e1f4bcb81845eb5d7eec610f7a7415417ceda"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\明觉香菜.jpg",
+        "bytes": 282245,
+        "sha256": "49e13fc6cd547f276569bc4eb09ab798bc533465b69a2526726c3bed5c568129"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "溧水旅游：地方美食介绍（2020）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_10238932"
+        }
+      ]
+    },
+    {
+      "id": "f_ypg",
+      "name": "晶桥云片糕",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-cloud-cake.webp",
+        "bytes": 220456,
+        "sha256": "9bb51ead616690683262d08bb51e794716d7005cec206475ee2d9c14801548c4"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\晶桥云片糕.jpg",
+        "bytes": 513859,
+        "sha256": "9e69cf3081b4f1454b79745a7066b30b1f83f490cd40378ef14011f6c70ab55b"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "深圳市政府：云片糕类糕点介绍（仅供品类参考）",
+          "url": "https://www.sz.gov.cn/cn/zjsz/szfy/intangible_items/gdsj/content/mpost_8055650.html"
+        }
+      ]
+    },
+    {
+      "id": "f_wf",
+      "name": "乌饭",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-wufan.webp",
+        "bytes": 45960,
+        "sha256": "b3fa15289961a2df6a4fcb6bab2b4a24689268b10a34c0fecd9d01e9e7413a47"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\乌饭.jpg",
+        "bytes": 294580,
+        "sha256": "ed0aff9e3f252baf52d88393cd92ba6e05bf5d692eaba18ac7c204a72c6d5e33"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：和凤乌饭会（2025报道）",
+          "url": "https://www.njls.gov.cn/jrs/syw/202505/t20250507_5141483.html"
+        }
+      ]
+    },
+    {
+      "id": "f_hm",
+      "name": "白马黑莓",
+      "category": "美食",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\food-blackberry.webp",
+        "bytes": 28056,
+        "sha256": "4f69ddac424b2ecf74ab88d99f452b53ca5578339f40efc2e86ed867adefb98d"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\白马黑莓.jpg",
+        "bytes": 22900,
+        "sha256": "1903a48dc94c3fb5c870718ab03ef0dd28fcd7384b6e75c5d71f5a1cff90dbe6"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护公告",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl",
+      "name": "骆山大龙",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-luoshan-dragon.png",
+        "bytes": 659677,
+        "sha256": "551268ffbb3369918e126eb6390243b1d5ad5719f493607cc39b51fcbf1f99a5"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\骆山大龙.png",
+        "bytes": 659677,
+        "sha256": "551268ffbb3369918e126eb6390243b1d5ad5719f493607cc39b51fcbf1f99a5"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_tj",
+      "name": "明觉铁画锻制技艺",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-iron.webp",
+        "bytes": 47262,
+        "sha256": "722625d854094a0c9da890ac2ad0a6f378ce3e7f0f6f0aca79f3beda0350d2a3"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\明觉铁画.jpg",
+        "bytes": 62937,
+        "sha256": "14f6d5286d234228a94599386dc4c245b8c2c7bda38da37fc764287020d0d876"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "中央广播网：明觉铁画技艺介绍",
+          "url": "https://country.cnr.cn/xtxq/201406/t20140608_515636533.shtml"
+        }
+      ]
+    },
+    {
+      "id": "c_cs",
+      "name": "蒲塘桥祠山庙会",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-cishan.jpg",
+        "bytes": 1037050,
+        "sha256": "23e6d3cd1111e0faaac51a6023170b320cf66a4ca080945f5996c7150b4046f2"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\蒲塘桥祠山庙会.jpg",
+        "bytes": 1037050,
+        "sha256": "23e6d3cd1111e0faaac51a6023170b320cf66a4ca080945f5996c7150b4046f2"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        },
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        }
+      ]
+    },
+    {
+      "id": "c_xsm",
+      "name": "西宋马灯",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-xisong.png",
+        "bytes": 116695,
+        "sha256": "17d8b27c07198d56f4ef34db60a00c4b97b3a51176ba5bf20d5e778f7eb86129"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\西宋马灯.png",
+        "bytes": 116695,
+        "sha256": "17d8b27c07198d56f4ef34db60a00c4b97b3a51176ba5bf20d5e778f7eb86129"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_hl",
+      "name": "何林坊双龙",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-helinfang.png",
+        "bytes": 822645,
+        "sha256": "5836b847616eef20c5faf5de6031c68d38479fc8a9a5384e3798223203127069"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\何林坊双龙.png",
+        "bytes": 822645,
+        "sha256": "5836b847616eef20c5faf5de6031c68d38479fc8a9a5384e3798223203127069"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "南京市农业农村局：洪蓝春节民俗活动（2026报道）",
+          "url": "https://nyncj.nanjing.gov.cn/nygzdt/202602/t20260209_5789604.html"
+        }
+      ]
+    },
+    {
+      "id": "c_ljd",
+      "name": "陆家大龙",
+      "category": "民俗",
+      "sourceType": "文字页，无配图",
+      "display": null,
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        },
+        {
+          "label": "中国江苏网：2026春节陆家大龙现场报道",
+          "url": "https://tour.jschina.com.cn/lyzx/202602/t20260223_s699bffa7e4b0263ab066b8f8.shtml"
+        }
+      ]
+    },
+    {
+      "id": "c_xz",
+      "name": "虾子灯",
+      "category": "民俗",
+      "sourceType": "文字页，无配图",
+      "display": null,
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        }
+      ]
+    },
+    {
+      "id": "c_tdd",
+      "name": "跳当当",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-tiaodangdang.jpg",
+        "bytes": 219912,
+        "sha256": "05e1965891341dfa949c62fbe9b174b2bbafaa17b5853ba860393b4c47642cd7"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\跳当当.jpg",
+        "bytes": 219912,
+        "sha256": "05e1965891341dfa949c62fbe9b174b2bbafaa17b5853ba860393b4c47642cd7"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "江苏广电我苏网：2018南京非遗游乐会现场报道",
+          "url": "https://www.ourjiangsu.com/a/20180610/152862066358.shtml"
+        }
+      ]
+    },
+    {
+      "id": "c_dsh",
+      "name": "打社火",
+      "category": "民俗",
+      "sourceType": "文字页，无配图",
+      "display": null,
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_dw",
+      "name": "打五件",
+      "category": "民俗",
+      "sourceType": "文字页，无配图",
+      "display": null,
+      "source": null,
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京国家农高区：打五件表演形式",
+          "url": "https://www.njgjngq.com/shengtailvyou/220-cn.html"
+        }
+      ]
+    },
+    {
+      "id": "c_syg",
+      "name": "石臼渔歌",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-fishing-song.png",
+        "bytes": 423186,
+        "sha256": "d2a3add7ebdd431559c2b72e428bdd5ebe349896ba99d0e618d73fe0983182fd"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\石臼渔歌表演.png",
+        "bytes": 423186,
+        "sha256": "d2a3add7ebdd431559c2b72e428bdd5ebe349896ba99d0e618d73fe0983182fd"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        }
+      ]
+    },
+    {
+      "id": "c_lh",
+      "name": "溧水剪纸",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-paper-cut.jpg",
+        "bytes": 510860,
+        "sha256": "c6acd7e84646fdef1d206eaa0b545a0d9b80b483c70a119d4ee5a66205c3e1cd"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\剪纸.jpg",
+        "bytes": 510860,
+        "sha256": "c6acd7e84646fdef1d206eaa0b545a0d9b80b483c70a119d4ee5a66205c3e1cd"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京市教育局：溧水非遗剪纸教育活动（2024报道）",
+          "url": "https://edu.nanjing.gov.cn/xwdt/gqdt/202410/t20241008_4779852.html"
+        }
+      ]
+    },
+    {
+      "id": "c_qh",
+      "name": "秦淮源头灯会",
+      "category": "民俗",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\culture-lanterns.jpg",
+        "bytes": 269771,
+        "sha256": "e65da1b0fcecd2e96f7e4f53d3d8062cee3e53179fa7f92b4e8a7fa5c5878f0c"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\秦淮源灯会.jpg",
+        "bytes": 269771,
+        "sha256": "e65da1b0fcecd2e96f7e4f53d3d8062cee3e53179fa7f92b4e8a7fa5c5878f0c"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "南京市政府：2023年第六届秦淮源头灯会",
+          "url": "https://www.nanjing.gov.cn/hdjl/xwfbh/xwfbhbzqzghcjxlfbhqwhdjqgl/mtbd/202301/t20230129_3812226.html"
+        }
+      ]
+    },
+    {
+      "id": "s_tj",
+      "name": "通济街",
+      "category": "街区",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\street-tongji.jpg",
+        "bytes": 776692,
+        "sha256": "c6cb51e1f41e4fafaf3f538a4f6350b6f24491e1382cccb73a8dc3fef32b71eb"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\通济街.jpg",
+        "bytes": 776692,
+        "sha256": "c6cb51e1f41e4fafaf3f538a4f6350b6f24491e1382cccb73a8dc3fef32b71eb"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ]
+    },
+    {
+      "id": "s_hl",
+      "name": "海乐城",
+      "category": "街区",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\street-hello-city.jpg",
+        "bytes": 373374,
+        "sha256": "b05d38e37a90c32a0eda0c1e225464fc93a2a2b3421df1de9f1495ef2f698f9c"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\海乐城.jpg",
+        "bytes": 373374,
+        "sha256": "b05d38e37a90c32a0eda0c1e225464fc93a2a2b3421df1de9f1495ef2f698f9c"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：城区商圈与街区布局",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231124_4106676.html"
+        }
+      ]
+    },
+    {
+      "id": "s_wxsz",
+      "name": "无想水镇",
+      "category": "街区",
+      "sourceType": "团队提供资料，非团队现场采录证明",
+      "display": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\catalog\\street-wuxiang-town.jpg",
+        "bytes": 779890,
+        "sha256": "1f563a80a7f82b5c24a52c2424ea7ca7d324eafe28d374e48c4ec0a1479bb406"
+      },
+      "source": {
+        "path": "E:\\数媒\\03_原始资料\\图片素材\\无想水镇.jpg",
+        "bytes": 779890,
+        "sha256": "1f563a80a7f82b5c24a52c2424ea7ca7d324eafe28d374e48c4ec0a1479bb406"
+      },
+      "photographer": null,
+      "captureDate": null,
+      "captureLocation": null,
+      "sources": [
+        {
+          "label": "溧水区政府：无想水镇与唐风文化街区",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/dsqjrddychy/202211/t20221124_3764333.html"
+        },
+        {
+          "label": "溧水区政府：城南街区与夜间文旅活动（2024）",
+          "url": "https://www.njls.gov.cn/zwgk/qrddbjy/rdschy/202411/t20241125_5017713.html"
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "01_huaiyuanjie",
+      "name": "淮源姐",
+      "sourceType": "AI生成创作角色",
+      "selection": "定稿",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/01_淮源姐/淮源姐定稿.jpg",
+        "bytes": 434121,
+        "sha256": "8f3e8dbc188a65e0534e4794e31c1c9bb404c2aec6113f461c36c42dbaf07e52"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\01_huaiyuanjie.webp",
+        "bytes": 55154,
+        "sha256": "bfb2f552d85af7902bdeb0aa999227b4fae7bd6bf2bf809b2f4f368d9cdcef67"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\01_huaiyuanjie-avatar.webp",
+        "bytes": 6034,
+        "sha256": "efdd8284e826ec855f053d0a0626c42dac7d8c40730003ab6acc614c06f2b386"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "02_laizhusheng",
+      "name": "濑渚生",
+      "sourceType": "AI生成创作角色",
+      "selection": "v3",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/02_濑渚生/02_濑渚生_静态立绘_v3.png",
+        "bytes": 1766724,
+        "sha256": "3f32c0cfb0888809a05b797006873439d241c93ba29a31d5a3943ce41b8b62c8"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\02_laizhusheng.webp",
+        "bytes": 57996,
+        "sha256": "ef4ae60b97bdc8421c0e61c51dd242799d77d183768eac144c15cd6323b1c210"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\02_laizhusheng-avatar.webp",
+        "bytes": 7740,
+        "sha256": "9271c267125d24f718bd7e85d166a5b2f1e4fc3296d6cd15c35d132e6e0d208a"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "03_yanzhike",
+      "name": "胭脂客",
+      "sourceType": "AI生成创作角色",
+      "selection": "定稿",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/03_胭脂客/胭脂客定稿.png",
+        "bytes": 1635136,
+        "sha256": "24c78c7a804bc2525665f2690aeb16a72ac0db1ab4009f7a99c90bc20631eefb"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\03_yanzhike.webp",
+        "bytes": 69352,
+        "sha256": "e49b98d97cfa3bf6620462f8c7bda6b487e6c307b4240b24fcd80fcb06f9fc72"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\03_yanzhike-avatar.webp",
+        "bytes": 8110,
+        "sha256": "ada0cfc1e48e7766405853ab1ab92ae9838d880117e8075e130717d3a4b37d88"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "04_dalonggu",
+      "name": "大龙姑",
+      "sourceType": "AI生成创作角色",
+      "selection": "v3",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/04_大龙姑/04_大龙姑_静态立绘_v3.png",
+        "bytes": 1735402,
+        "sha256": "50e9102a5b7b1836d6036d1ac37c803c54d2100ce1448568fadeffdb8a22e0a5"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\04_dalonggu.webp",
+        "bytes": 54928,
+        "sha256": "3ad052b2c31d7b67c13a1bbd5fdca18391adcaca612ba5751012b4a2ccc0baed"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\04_dalonggu-avatar.webp",
+        "bytes": 6322,
+        "sha256": "fe8d1968ef4de410862a6363dc778edb2cff00c67ac4f4b3ca37464413237055"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "05_gusanniang",
+      "name": "鼓三娘",
+      "sourceType": "AI生成创作角色",
+      "selection": "v3",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/05_鼓三娘/05_鼓三娘_静态立绘_v3.png",
+        "bytes": 1693494,
+        "sha256": "751e61f9ff83b9a105196de2007b06cd0d142fe25326b16aec3bc4cfef11959a"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\05_gusanniang.webp",
+        "bytes": 45152,
+        "sha256": "39bb58f2d3694fd9347c6d08fad7f612b50e28b73a53d1806a308500e5a860eb"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\05_gusanniang-avatar.webp",
+        "bytes": 6450,
+        "sha256": "f011113ec7e6f2aab02c1a302314c1fdabd851cd8c7e370f7c83e0a4d163f00e"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "06_ruanyunan",
+      "name": "软语囡",
+      "sourceType": "AI生成创作角色",
+      "selection": "v3",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/06_软语囡/06_软语囡_静态立绘_v3.png",
+        "bytes": 1792507,
+        "sha256": "8965dde2e7635444ae538948afc8898cf4b747ccea9a61d17f1c27ef0df46468"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\06_ruanyunan.webp",
+        "bytes": 58066,
+        "sha256": "176dc20e94ccb037ceb969aeb4771344a95c8e883b7e25a883f2b6f8fbd3a013"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\06_ruanyunan-avatar.webp",
+        "bytes": 7462,
+        "sha256": "875399e27aab6e36bf1e7bcd672b176439a7aac33d88b2805606ae537eee9da6"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "07_fuxiaomei",
+      "name": "傅小莓",
+      "sourceType": "AI生成创作角色",
+      "selection": "v3",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/07_傅小莓/07_傅小莓_静态立绘_v3.png",
+        "bytes": 1833186,
+        "sha256": "5a8103e4970416b7e6411522dad793052840f18366fa4372a468ecaff49ae8e1"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\07_fuxiaomei.webp",
+        "bytes": 61446,
+        "sha256": "a70d5bbf8845998d43c4bdafe2bd309a517232480d51480773ce512aae523bdb"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\07_fuxiaomei-avatar.webp",
+        "bytes": 7004,
+        "sha256": "f05fefb09a0ba4c38bd0242ed1b1db431ee7c844d5e5dc9be0f83b91345edaaf"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "08_wuxiangsao",
+      "name": "无想嫂",
+      "sourceType": "AI生成创作角色",
+      "selection": "定稿",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/08_无想嫂/无想嫂定稿.jpg",
+        "bytes": 381792,
+        "sha256": "3022eabc0132b627cc79e7c77b0e8737b266b4ac045a8e553ad1ba568db8bd81"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\08_wuxiangsao.webp",
+        "bytes": 67842,
+        "sha256": "3dbf73a448b4149fc8d1ac8afd35dc66d238ca21bb14db89144f1204d6849bbd"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\08_wuxiangsao-avatar.webp",
+        "bytes": 8060,
+        "sha256": "83a6b13b763af3e4dd83f900bbf02b407bcf901ea32ac1af9455112cd1973150"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "09_shijiulang",
+      "name": "石臼郎",
+      "sourceType": "AI生成创作角色",
+      "selection": "v3",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/09_石臼郎/09_石臼郎_静态立绘_v3.png",
+        "bytes": 1769353,
+        "sha256": "1e87f5dc2ee7fed90f0bb650767d3299a79b76097ca3cd0c1af4fe2193a5c1b7"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\09_shijiulang.webp",
+        "bytes": 55846,
+        "sha256": "2cbcc1e8474b388dc3e4b624ae18b04be5fa3358e73720f065927e28cea679fa"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\09_shijiulang-avatar.webp",
+        "bytes": 7150,
+        "sha256": "23823e1d3a4ee412a68c210e663c64635d44ac2eb548466e293a1c13810977e8"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "10_meiguisao",
+      "name": "玫瑰嫂",
+      "sourceType": "AI生成创作角色",
+      "selection": "v4",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/10_玫瑰嫂/10_玫瑰嫂_静态立绘_v4.png",
+        "bytes": 1823596,
+        "sha256": "fd22a2b01bf18aa3f7daf71db42b8e9218015a0257e83825c0a18adcd290c60b"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\10_meiguisao.webp",
+        "bytes": 70038,
+        "sha256": "f7fde3addbf5e7871126dc706cf2fd33a411579471ee0671a326a8dbc89694cc"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\10_meiguisao-avatar.webp",
+        "bytes": 8224,
+        "sha256": "f6fe3f2f87d19552fbb760c88fd3a88bdcb404bb4ac40ee27a5687473014f904"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "11_dongpingjie",
+      "name": "东屏姐",
+      "sourceType": "AI生成创作角色",
+      "selection": "v4",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/11_东屏姐/11_东屏姐_静态立绘_v4.png",
+        "bytes": 1686272,
+        "sha256": "41dc4f479b8a4457a72ec925042dd45cb59493b1689f900f61adbb1840615b9d"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\11_dongpingjie.webp",
+        "bytes": 48384,
+        "sha256": "4005942b1163853c13899bb3502e093c100c4bbd38df2f7df7290d918d846167"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\11_dongpingjie-avatar.webp",
+        "bytes": 6740,
+        "sha256": "6493b4d5734befab644faf38f39f8e6c8c531371abb6d0daa3d37ea4a10b7a88"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    },
+    {
+      "id": "12_dongluke",
+      "name": "东庐客",
+      "sourceType": "AI生成创作角色",
+      "selection": "定稿",
+      "source": {
+        "path": "E:/数媒/03_原始资料/数字人素材/矩阵人物立绘/12_东庐客/东庐客定稿.png",
+        "bytes": 671893,
+        "sha256": "85312e8ed77cc2f2c9788a9b4e7aa41e09677d1024f592844428f1a8f1fc94a1"
+      },
+      "portrait": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\12_dongluke.webp",
+        "bytes": 41474,
+        "sha256": "7caa932aa7f01448c7c58d3cf11381302a02a07f534279369972e5e919f3b701"
+      },
+      "avatar": {
+        "path": "E:\\数媒\\lishui-web\\public\\assets\\personas\\12_dongluke-avatar.webp",
+        "bytes": 4388,
+        "sha256": "16fe2414ee58ee95eecce1f9416a53214ad6378a6d4130ea7d216d1c3cf36b41"
+      },
+      "initialExecutedPrompt": null,
+      "completeGenerationModel": null
+    }
+  ],
+  "prompts": [
+    {
+      "path": "E:\\数媒\\03_原始资料\\数字人素材\\矩阵人物立绘\\剩余七位_角色图生成提示词.md",
+      "bytes": 6265,
+      "sha256": "8f2de3410ca5f9c8accf76a49dcdf7b849201f99402b9526733270d15e5c3bd0",
+      "status": "本地提示词稿；不证明已实际提交某模型或本轮完成GIF"
+    },
+    {
+      "path": "E:\\数媒\\03_原始资料\\数字人素材\\矩阵人物立绘\\02_濑渚生\\02_濑渚生_站立呼吸_提示词.txt",
+      "bytes": 2035,
+      "sha256": "056dbab7aaab3a7c02223a607cb510e189f95f8853bb0c8648ac602a30f4859a",
+      "status": "本地提示词稿；不证明已实际提交某模型或本轮完成GIF"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "E:\\数媒\\屏幕截图 2026-10-05 124108.png",
+      "bytes": 236598,
+      "sha256": "189600c1a9bbc5af2d1ecba242c20112095fc09aba76e01fc5d45ffd5eb0f806"
+    },
+    {
+      "path": "E:\\数媒\\屏幕截图 2026-10-05 124124.png",
+      "bytes": 183538,
+      "sha256": "b3af14215696bc4f181ecca265cad8cceb03b580c5def605e42b97629332127b"
+    },
+    {
+      "path": "E:\\数媒\\屏幕截图 2026-10-05 124210.png",
+      "bytes": 891552,
+      "sha256": "3af2e37f761cac28f51347a83e8d4ac04a0790c6f18d5628dfe27dfca1b967b7"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "classification": "第三方依赖，非团队原创"
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "classification": "第三方依赖，非团队原创"
+    },
+    {
+      "name": "react-router-dom",
+      "version": "6.30.6",
+      "classification": "第三方依赖，非团队原创"
+    },
+    {
+      "name": "vite",
+      "version": "5.4.21",
+      "classification": "第三方依赖，非团队原创"
+    },
+    {
+      "name": "@phosphor-icons/react",
+      "version": "2.1.10",
+      "classification": "第三方依赖，非团队原创"
+    },
+    {
+      "name": "@fly-ai/flyai-cli",
+      "version": "1.0.16",
+      "classification": "第三方依赖，非团队原创"
+    }
+  ],
+  "code": [
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\App.jsx",
+      "bytes": 1190,
+      "sha256": "c4d8326e75a5c68fab6d2cdb40d037cfb639b580669db8770914207df3cfb9c8"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\ChatPanel.jsx",
+      "bytes": 14688,
+      "sha256": "0998c3f8092186a9cebf9c35df10ed7cbf1839ef0d81fe77dde4879b23e22aef"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\ChatProgress.css",
+      "bytes": 1427,
+      "sha256": "2c903f378bef74f7869713ee8c62eeb603e82ca8374cf7407e6f79daac43600e"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\GuideAvatar.jsx",
+      "bytes": 548,
+      "sha256": "5f0233dfae1978a815dd031a4286e79a9a6c72bd1424aa87825bf094f6a4fdda"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\GuidePortrait.jsx",
+      "bytes": 1375,
+      "sha256": "ad1d40f893acd34a0f779d6abec92aa8cc518f1b4708385abc13262760b90bf2"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\HomeHero.jsx",
+      "bytes": 5812,
+      "sha256": "5f72d02339d55f3d19ad775fe9cb92e43e81463bcfcbe5011325d94920c0e3fe"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\ItineraryExport.css",
+      "bytes": 1679,
+      "sha256": "74c4722e0289632d14f032dc63480d2ded130a6893b7e6c954fef7d8e76b969f"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\ItineraryExport.jsx",
+      "bytes": 5846,
+      "sha256": "daf329030f00972c0245eb741be06415b714abd69dd678bb5b142441e894664d"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\ItineraryPlacePicker.jsx",
+      "bytes": 3420,
+      "sha256": "910e20dacd9e220ff029b9189b32fabc6b3946d17565ad60dacbeae4bf8a64dd"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\JourneyThread.css",
+      "bytes": 972,
+      "sha256": "43163afb9435485972a8ad3976cb59e204d1531856ef5d1b0334239eee370be3"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\JourneyThread.jsx",
+      "bytes": 1295,
+      "sha256": "3445727b0e3531fd020ce8de0416ab6f4861350cd982e6f6a12f95404ad61712"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\Layout.jsx",
+      "bytes": 3064,
+      "sha256": "0c572c6aced27a9f3b107077e514e307bd47f7796bbcdb14151d451aa3ff7d4b"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\NodeCard.jsx",
+      "bytes": 1449,
+      "sha256": "5bbf685a797669aa3273d3c7c4eccb3bb54f66ebae4ce3466921280bfafd4446"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\NodeVisitGuide.css",
+      "bytes": 1468,
+      "sha256": "05fd5969f36d10b7d9495685a5dde5153d5e642e8ee3b0c65adcd6557cc01aa7"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\NodeVisitGuide.jsx",
+      "bytes": 1333,
+      "sha256": "5abf723ebfc06f761b86b0432da8b3fcbc0eaa0e50ef2841a14c964d0b7b75ed"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\PageGuide.css",
+      "bytes": 1105,
+      "sha256": "11ebc0e9c0868e5192a802c1e32a983a173b943afb6c015e2662919fac7643ef"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\PageGuide.jsx",
+      "bytes": 550,
+      "sha256": "e4008b3aaea189f6952bbb5fc695c44da0d6ef0de3a572b10c33d9bbdc9d6620"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\Photo.jsx",
+      "bytes": 1283,
+      "sha256": "0d70e74effb68570626f5ed27cfa593702d7a56654bbab2f50a0488d8dc7f481"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\ServiceShortcuts.jsx",
+      "bytes": 1193,
+      "sha256": "7328f1145744e962e5dc31d24336b7e207d3e8e1d1eabf27eddf2a81f8743e27"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\StayPlanner.jsx",
+      "bytes": 4409,
+      "sha256": "a528d711962b31b8a24035126f13fe225c1ce86eca8d98bfe6fe8d588c8cf456"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\TopicIcon.jsx",
+      "bytes": 355,
+      "sha256": "0d7a670b815564001b08eaf9735419a758e029c3466c37aedc4750c2accec96b"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\WeatherPanel.jsx",
+      "bytes": 3508,
+      "sha256": "802f2792ea811579306d4e385008c61b7dfb717df9e42f78387669a7fa91dff9"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\components\\WelcomeGuide.jsx",
+      "bytes": 6872,
+      "sha256": "2d186660b62e8ccae5dd4f198b5306446adc8db55edb9e38fda9539971fd1313"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\atlas.js",
+      "bytes": 754,
+      "sha256": "6a625dafa6f0901f72bb8fa6c3480d92d746d4f9c990d8125ac7135a4ce76e37"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\chatRouting.js",
+      "bytes": 4465,
+      "sha256": "644d00031ad3ddbb8c8d137e4ed7f186c2f6bcc6a96ee8ad172bec9c618bca93"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\collections.js",
+      "bytes": 6319,
+      "sha256": "8563b744f2be156bae8500a40db46074f6464a570fc814905b9bf2c60c1c4f55"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\contentDepthQA.js",
+      "bytes": 7157,
+      "sha256": "8eb7b8a50d9b062dd0327f679aa15324e9cbb4e83503146729f27832ffd52d86"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\dragonExperience.js",
+      "bytes": 3576,
+      "sha256": "c0bfc5226c77c7910be35b691e26b145b67a0b63f23fea5930129dd1981a8477"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\foundationQA.js",
+      "bytes": 8281,
+      "sha256": "469313ae367f7cdd60161149b9501eb2faff61af8ac4dd7de9c37eed7e92b3ba"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\itinerary.js",
+      "bytes": 22934,
+      "sha256": "28771c1c77ef83c35f9f823c944b11f3a86f6d8aefdb5ded74fae07db5f6321e"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\itineraryExport.js",
+      "bytes": 1458,
+      "sha256": "3eeb225d0223a5f77a723ea0c43f66a737db7796798236f23b676a247e9ecf5d"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\nodeIntroductions.js",
+      "bytes": 21693,
+      "sha256": "05e3ab851a8545e3a032b625433200497aaa1f8de6306c837f8b2d1c50b8f0e7"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\nodeMedia.js",
+      "bytes": 1439,
+      "sha256": "f226c5cc23078d5c71a9c0521d22935f5313df78a4bba2c7c07d30744df60898"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\nodes.js",
+      "bytes": 11306,
+      "sha256": "982ea1cb7648b5f027d1f0e87974a88ca5410b271b2e5a842c32e8672f3d5ba4"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\nodeVisitGuides.js",
+      "bytes": 3000,
+      "sha256": "566f590867d319dfdf2d9c6b707ee1244bad90eda888aa9f74ecf626ddce3d3d"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\personas.js",
+      "bytes": 5463,
+      "sha256": "bca114ba49f4fb7aac42fe946f2cfffe08fbf694c0c81c5c6ef1520feaadda4a"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\presetQA.js",
+      "bytes": 19187,
+      "sha256": "a88d153d9711b2315b8f069fbf50c10090b5f2dc6109478998f73f581390cbc8"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\qaReview.js",
+      "bytes": 19432,
+      "sha256": "68124b006f9818332920332d3c39d9447f8b741fb297e098497f4f44a6ca06d9"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\store.jsx",
+      "bytes": 2045,
+      "sha256": "3c8a49de603aede260e3b66183bb9ad675a047cfe9529b98dacf02174495d8a3"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\ticketReference.js",
+      "bytes": 2682,
+      "sha256": "f61a01b177646d8f11bf41a0fbe9788936088670637421d03fa2f247c563285d"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\data\\travelServices.js",
+      "bytes": 7380,
+      "sha256": "20722b38d6cf09995094c46aacbb64523fa07971270c4312adffbc82b6a42531"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\index.css",
+      "bytes": 1277,
+      "sha256": "520f2d73cb51d6c771bf9360d20f27062dcd0542ef408aca0d276396918ce040"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\main.jsx",
+      "bytes": 508,
+      "sha256": "591b615957a631a54b29f5db2b8dec04ab35fa79aaf4137323fd1bf726faf9ed"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\About.jsx",
+      "bytes": 6027,
+      "sha256": "5c5e13b10d90ebca40234fdb2ffdc155bcb698a0c89a45f41e9e28a910f87deb"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Atlas.css",
+      "bytes": 6300,
+      "sha256": "0e1f0eda29394650a4d80a5e60efaa7d76109fe1043e343ff940f4dbb0e525ea"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Atlas.jsx",
+      "bytes": 6887,
+      "sha256": "a3d74498784881f36da44ad784f63c714a0d7ac9961dd254511e41031e34ffc7"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\DragonExperience.css",
+      "bytes": 4541,
+      "sha256": "7120ca81c81bebaeccb75d37bc474ee3a7b9762a5b8c2cda5aa893f97b4e7f03"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\DragonExperience.jsx",
+      "bytes": 8793,
+      "sha256": "ec382ef6f0aec419f25d4ccd0f715cecd9f64e85bb9b9f260f28d3290638a208"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Guides.jsx",
+      "bytes": 2667,
+      "sha256": "e164a280fa52dbfe39e84ea3ab75f93d32c6e6a2f8f4132274755b5c85c053c5"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Home.css",
+      "bytes": 10740,
+      "sha256": "ac8b05b4c75b2ee7e0dbda8c7eccf9f1f60fe50a5134d13390a16a4341cc771b"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Home.jsx",
+      "bytes": 4471,
+      "sha256": "41114d03b8f435801ab22b7d2ddaee3f29b8ea0164c64200103a6543024ac99d"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Itinerary.css",
+      "bytes": 10774,
+      "sha256": "30f236c35af0168ca09b9f029f1054432190f9270f951903f3c103955992903b"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Itinerary.jsx",
+      "bytes": 23270,
+      "sha256": "52516c02d50910bfe8e3d8e2359b56a042d6b00522a020803cd1e79361a5ef70"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\NodeDetail.jsx",
+      "bytes": 4340,
+      "sha256": "1b50a33eb47b051eb996ecddf3db6aa35af3bb12afc3aabcb0ef50ecc5f25b74"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Nodes.jsx",
+      "bytes": 10250,
+      "sha256": "19f2f95b0b2e572ea6e0cca502020e9f902b71bfd2b670354fc0a8d15a95115d"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\pages\\Services.jsx",
+      "bytes": 5351,
+      "sha256": "407327d830040ff63839fddcaef747e28b653ed2f78c406691efab284fb430c4"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\answerSpeech.js",
+      "bytes": 4502,
+      "sha256": "8d9434ba411a92852b5f6574e6a46022d9eb132a38334786366480fdb3a99c67"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\api.js",
+      "bytes": 2729,
+      "sha256": "0307e8feb00450069e4fb5a8f30f09424a7a056fd5d26159070e18a9f4741cc8"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\chat.js",
+      "bytes": 3860,
+      "sha256": "33ffc62658023d264d116bc9d83d7f809c6f43f9f77ea20fb0cd6475c31f05ca"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\chatContext.js",
+      "bytes": 5812,
+      "sha256": "67f417282d5512daa088498e23558ddb0a4017c4be7cbe8fea374ad962843101"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\chatStream.js",
+      "bytes": 1664,
+      "sha256": "cc2e2eed57d031d082b501bc98560cb3bcd2422178e18c0db9672e00294eee29"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\itinerary.js",
+      "bytes": 2096,
+      "sha256": "5c9757853fec0018ce5761ee387a2adcfcddb674b4abdedd090210cbdd8a1682"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\reviewedAnswer.js",
+      "bytes": 606,
+      "sha256": "985704caa5a2ba693ebdb8811b9fe6bb89a5653f408153f979010c2647c2b5fe"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\travelAdvice.js",
+      "bytes": 14635,
+      "sha256": "dffa2e96101fb752548cea745bcb55b8b4258af63d977bee1e39fec2f099dae5"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\services\\weather.js",
+      "bytes": 5971,
+      "sha256": "b56a2a2c9ce6e0c602fc8701a89fe3e5a4ed5ba04201f5b0d7ece9e6e109e7c9"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\styles\\Experience.css",
+      "bytes": 34462,
+      "sha256": "47574867f67ef1e1f63fe69b4f49a94ad088a25d6fe8cf2e47afc67fc74b02f1"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\styles\\Readability.css",
+      "bytes": 1487,
+      "sha256": "5681a79e639033af95831c76e3ae9a16402610f372004107cd13ca283c42b533"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\src\\styles\\Services.css",
+      "bytes": 9436,
+      "sha256": "284695a7c4e86067ccc5c5f70c8fab3c5d39fe424f061e9a960f0beda1571ac9"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\server\\chat.mjs",
+      "bytes": 20867,
+      "sha256": "e48c4d921e3f7f51abc358ca9ff66b3284bd2deaf6c8e19edc1c9e98c2417ca9"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\server\\core.mjs",
+      "bytes": 5157,
+      "sha256": "a2d30076bebb1faf9940a73dde1dbcfe8cd25f4f2804b78694d365ce5a015acf"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\server\\index.mjs",
+      "bytes": 7391,
+      "sha256": "bbcfb198f4c33ff63fb6a57a4df52d23fd1f4f0b4dec223da8db39190c0ae346"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\server\\knowledge.mjs",
+      "bytes": 3705,
+      "sha256": "8f4fed531c8fba868a9bbce8a7532be397cb681ef953e207f4349233d0867f71"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\server\\providers.mjs",
+      "bytes": 14594,
+      "sha256": "4e0a9b1c2df1a4c09483959e1026f7d6b0823c68c7a0616bc2b6d2ed5d12022f"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\index.html",
+      "bytes": 457,
+      "sha256": "d048f9d2f3660f055c7cd31a3cddcd4e69d15c0ef90e1d555a9fa01408dda2de"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\package.json",
+      "bytes": 2574,
+      "sha256": "e4c6b827ee1d7d0772c21e09c6e0d56d4b212f8d3d01c1584926c2e88c9bba8c"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\package-lock.json",
+      "bytes": 91436,
+      "sha256": "3a7441dc422c0372f6f8aaa8c87dcade0b85affc487783b2b4fdc9fb9b433d5c"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\config\\agent-system.plan.js",
+      "bytes": 6393,
+      "sha256": "d0f9cb835ad9d650f0eb88504e317d44fe5eeca2232f5bec30970cfcaa9eaf7a"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\docs\\corpus-audit\\approved-corpus.json",
+      "bytes": 67693,
+      "sha256": "31986981ec5e3b8dbb3d4986d006abc84ecc82e108000eaebe5075764b2efd0c"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\docs\\corpus-audit\\inventory.json",
+      "bytes": 3713,
+      "sha256": "ff06dc6ec73aa8e1639e80e33fbe3052106549f5efc7da8e4ef920d8f16902eb"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\runtime.local\\knowledge-index.json",
+      "bytes": 1502741,
+      "sha256": "1fd36447da7d7562c81eef470a85c6a8767b84cf0073ed824770f5b3696ea9da"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\dist\\index.html",
+      "bytes": 555,
+      "sha256": "61eab2ebfeaadfce6f463313b50a15ad80d10e7f6db084bd5313e91b47b8ba02"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\dist\\assets\\index-CZCL6WfS.js",
+      "bytes": 517284,
+      "sha256": "136d763f94f9849221293f92545cc9c958d02bdfad02487fb23b12df92613268"
+    },
+    {
+      "path": "E:\\数媒\\lishui-web\\dist\\assets\\index-BxRbV1mB.css",
+      "bytes": 86778,
+      "sha256": "1ca6a7698f35b874cd5b857d5ee602e287ca8fae75ec10ce363e3fd9ff108da4"
+    }
+  ],
+  "unknowns": [
+    "原摄影者/拍摄时间/地点缺失项",
+    "Qoder完整历史软件/模型版本",
+    "全体形象初始提示词及逐次执行日志"
+  ],
+  "userUpdates": {
+    "fieldCollectionUnavailable": true,
+    "photosCopyrightAccepted": true,
+    "r11": "用户报告截至10/6手机、电脑问题已完成修复；不补逐题数值指标",
+    "publicAccess": "当前525/ICP备案提示，开发验证历史不等于持续可用"
+  }
+}

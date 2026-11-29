@@ -16,7 +16,7 @@
     "test:atlas": "node --test scripts/atlas-content.test.mjs",
     "test:content": "node --test scripts/content-depth.test.mjs",
     "test:routing": "node --test scripts/routing-stream.test.mjs",
-    "test:speech": "node --test scripts/answer-speech.test.mjs",
+    "test:speech": "node --test scripts/answer-speech.test.mjs scripts/anna-speech.test.mjs scripts/speech-api.test.mjs",
     "check:routing": "node --env-file=config/integrations.env.local scripts/check-routing-live.mjs",
     "eval:human:prepare": "node scripts/prepare-human-review.mjs",
     "test:curation": "node --test scripts/content-curation.test.mjs scripts/review-score.test.mjs",
@@ -35,7 +35,12 @@
     "audit:guide": "node scripts/audit-guide.mjs",
     "test:guide": "node --test scripts/single-guide.test.mjs",
     "test:dialogue": "node --test scripts/dialogue-context.test.mjs scripts/review-dialogue.test.mjs",
-    "test:review": "node --test scripts/review-dialogue.test.mjs scripts/review-integrity.test.mjs"
+    "test:review": "node --test scripts/review-dialogue.test.mjs scripts/review-integrity.test.mjs",
+    "lint": "eslint src server scripts config vite.config.js eslint.config.js playwright.config.js",
+    "test:e2e": "playwright test",
+    "test:a11y": "playwright test e2e/accessibility.spec.js",
+    "test:all": "npm run lint && node scripts/run-all-tests.mjs && npm run build",
+    "assets:responsive": "node scripts/build-responsive-images.mjs"
   },
   "dependencies": {
     "@fly-ai/flyai-cli": "1.0.16",
@@ -45,10 +50,21 @@
     "react-router-dom": "7.18.4"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.65.1",
     "@vitejs/plugin-react": "^4.3.1",
     "autoprefixer": "^10.4.20",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^16.5.0",
     "postcss": "^8.4.41",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.10",
-    "vite": "6.4.3"
+    "vite": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=20 <25"
   }
 }

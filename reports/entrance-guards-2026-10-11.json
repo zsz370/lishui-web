@@ -1,0 +1,173 @@
+{
+  "baseline": "20261011-agent-improvement-cf913a4508",
+  "checks": [
+    {
+      "path": "server/account-api.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/accounts-config.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/agentExecution.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/agentTools.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/chat.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/chatPresentation.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/conversation-api.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/conversation-store.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/conversation.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/core.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/dialogueRouting.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/flyai-runner.cjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/index.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/knowledge.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/knowledgeOverview.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/modelStream.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/providers.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/recommendation.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/recommendationTools.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/regionReferences.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/speech.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/staySearch.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "server/supabase-accounts.mjs",
+      "unchanged": true
+    },
+    {
+      "path": "src/App.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/ChatPanel.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/DesignReviewBar.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/account.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/contentDepthQA.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/contentExpansionQA.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/foundationQA.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/nodes.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/personas.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/presetQA.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/reviewedCorpus.js",
+      "unchanged": true
+    },
+    {
+      "path": "src/data/store.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/main.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/Account.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/Atlas.css",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/Atlas.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/DesignPreview.jsx",
+      "unchanged": true
+    },
+    {
+      "path": "src/pages/Home.css",
+      "unchanged": true
+    },
+    {
+      "path": "src/styles/WholeSiteDesign.css",
+      "unchanged": true
+    }
+  ]
+}

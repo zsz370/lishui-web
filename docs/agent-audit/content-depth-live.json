@@ -1,0 +1,505 @@
+{
+  "checkedAt": "2026-10-04T11:50:16.998Z",
+  "scope": "7组真实向量检索、1组互斥过滤、6组本地HTTP（含1组RAG变体）；不是多智能体效果对照或公网验收",
+  "index": {
+    "ready": true,
+    "chunks": 61,
+    "dimensions": 1024,
+    "model": "BAAI/bge-m3",
+    "hash": "74134f20b166304a7616365995186783e611eb78ca426334b7f49130983eb4a2",
+    "builtAt": "2026-10-04T11:49:19.290Z"
+  },
+  "readiness": true,
+  "retrieval": [
+    {
+      "question": "胭脂河开挖是为了怎样运输粮食？",
+      "filter": {
+        "nodeId": "n_tsq",
+        "expertId": "03_yanzhike"
+      },
+      "durationMs": 233,
+      "hits": [
+        {
+          "id": "n_tsq:胭脂河开凿与漕运有什么关系？",
+          "score": 0.6502569077114672,
+          "sources": [
+            {
+              "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+              "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+              "publishedAt": "2021-03-05"
+            }
+          ]
+        },
+        {
+          "id": "n_tsq:天生桥是天然的还是人工的？",
+          "score": 0.5148872020138009,
+          "sources": [
+            {
+              "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+              "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+              "publishedAt": "2021-03-05"
+            }
+          ]
+        },
+        {
+          "id": "n_tsq:胭脂河的水为什么是红的？",
+          "score": 0.48640020553090535,
+          "sources": [
+            {
+              "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+              "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+              "publishedAt": "2021-03-05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "无想山G5线路在普通工作日是否运行，资料是哪年的？",
+      "filter": {
+        "nodeId": "n_wx",
+        "expertId": "03_yanzhike"
+      },
+      "durationMs": 182,
+      "hits": [
+        {
+          "id": "n_wx:无想山公共交通资料有哪些时效限制？",
+          "score": 0.6828866558154234,
+          "sources": [
+            {
+              "label": "溧水区交通运输局：2025公交旅游线路提案答复",
+              "url": "https://www.njls.gov.cn/zwgk/qzxta/lszxschy/202512/t20251201_5701112.html",
+              "publishedAt": "2025-12-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "傅家边的青梅成熟和梅花观赏有什么不同？",
+      "filter": {
+        "nodeId": "n_fjb",
+        "expertId": "07_fuxiaomei"
+      },
+      "durationMs": 110,
+      "hits": [
+        {
+          "id": "n_fjb:傅家边青梅和赏梅是一回事吗？",
+          "score": 0.7136054674843841,
+          "sources": [
+            {
+              "label": "溧水区政府：2026溧水赏梅季",
+              "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+              "publishedAt": "2026-02-24"
+            },
+            {
+              "label": "洪蓝街道：2026傅家边青梅采收报道",
+              "url": "https://www.njls.gov.cn/jrs/zjdt/202605/t20260511_5838241.html",
+              "publishedAt": "2026-05-11"
+            }
+          ]
+        },
+        {
+          "id": "n_fjb:傅家边什么时候去最好？",
+          "score": 0.6308328580989051,
+          "sources": [
+            {
+              "label": "溧水区政府：2026溧水赏梅季",
+              "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+              "publishedAt": "2026-02-24"
+            }
+          ]
+        },
+        {
+          "id": "n_fjb:傅家边行程里的停留时间怎样填写？",
+          "score": 0.5589153973133522,
+          "sources": [
+            {
+              "label": "溧水区政府：2026溧水赏梅季",
+              "url": "https://www.njls.gov.cn/jrs/zjdt/202602/t20260224_5795570.html",
+              "publishedAt": "2026-02-24"
+            },
+            {
+              "label": "溧水区政府：洪蓝丰收节与林果产业",
+              "url": "https://www.njls.gov.cn/lsqrmzf/202311/t20231115_4098361.html",
+              "publishedAt": "2023-11-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "石臼湖应如何填写观景停留时间？",
+      "filter": {
+        "nodeId": "n_sj",
+        "expertId": "09_shijiulang"
+      },
+      "durationMs": 118,
+      "hits": [
+        {
+          "id": "n_sj:石臼湖观景行程里的停留时间怎样填写？",
+          "score": 0.7570051550150113,
+          "sources": [
+            {
+              "label": "南京市政府：石臼湖与S9跨湖列车",
+              "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html",
+              "publishedAt": "2026-08-17"
+            }
+          ]
+        },
+        {
+          "id": "n_sj:石臼湖什么时候最美？",
+          "score": 0.6718718956377037,
+          "sources": [
+            {
+              "label": "南京市政府：石臼湖与S9跨湖列车",
+              "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html",
+              "publishedAt": "2026-08-17"
+            },
+            {
+              "label": "溧水区政府：区情简介",
+              "url": "https://www.njls.gov.cn/zjls/qqjj/"
+            }
+          ]
+        },
+        {
+          "id": "n_sj:石臼湖水上列车是什么？",
+          "score": 0.5731011502365866,
+          "sources": [
+            {
+              "label": "南京市政府：石臼湖与S9跨湖列车",
+              "url": "https://www.nanjing.gov.cn/zzb/ywdt/njxx/202608/t20260817_5894512.html",
+              "publishedAt": "2026-08-17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "打五件的正式非遗类别是曲艺吗？",
+      "filter": {
+        "nodeId": "c_dw",
+        "expertId": "05_gusanniang"
+      },
+      "durationMs": 120,
+      "hits": [
+        {
+          "id": "c_dw:打五件属于舞蹈还是曲艺？",
+          "score": 0.7523943100246244,
+          "sources": [
+            {
+              "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+              "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+              "publishedAt": "2023-11-03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "新四军歌曲石臼渔歌的词曲作者是谁？",
+      "filter": {
+        "nodeId": "c_syg",
+        "expertId": "06_ruanyunan"
+      },
+      "durationMs": 106,
+      "hits": [
+        {
+          "id": "c_syg:同名的新四军歌曲《石臼渔歌》是谁创作的？",
+          "score": 0.7418888743755964,
+          "sources": [
+            {
+              "label": "人民日报：传唱红色歌曲，传承红色精神",
+              "url": "https://dangshi.people.com.cn/n1/2021/0708/c436975-32151873.html",
+              "publishedAt": "2021-07-08"
+            }
+          ]
+        },
+        {
+          "id": "c_syg:非遗石臼渔歌与同名歌曲可以直接等同吗？",
+          "score": 0.5481428073194183,
+          "sources": [
+            {
+              "label": "南京市政府：宁政发〔2023〕11号正式名录",
+              "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+              "publishedAt": "2023-01-20"
+            },
+            {
+              "label": "人民日报：传唱红色歌曲，传承红色精神",
+              "url": "https://dangshi.people.com.cn/n1/2021/0708/c436975-32151873.html",
+              "publishedAt": "2021-07-08"
+            }
+          ]
+        },
+        {
+          "id": "c_syg:石臼渔歌是什么？",
+          "score": 0.4954376023895365,
+          "sources": [
+            {
+              "label": "南京市政府：宁政发〔2023〕11号正式名录",
+              "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+              "publishedAt": "2023-01-20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "网上预订住宿需要核对哪些条件？",
+      "filter": {
+        "serviceId": "stay",
+        "expertId": "08_wuxiangsao"
+      },
+      "durationMs": 107,
+      "hits": [
+        {
+          "id": "service:stay:看到住宿报价就代表订到了吗？",
+          "score": 0.6580244943963235,
+          "sources": [
+            {
+              "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+              "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+              "publishedAt": "2025-01-21"
+            }
+          ]
+        },
+        {
+          "id": "service:stay:预订溧水住宿前要核对什么？",
+          "score": 0.6524514995457329,
+          "sources": [
+            {
+              "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+              "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+              "publishedAt": "2025-01-21"
+            }
+          ]
+        },
+        {
+          "id": "service:stay:酒店取消规则应该在哪里查？",
+          "score": 0.573300510974387,
+          "sources": [
+            {
+              "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+              "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+              "publishedAt": "2025-01-21"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contradictoryFilterResult": [],
+  "http": [
+    {
+      "input": {
+        "nodeId": "n_wx",
+        "question": "韩熙载是谁？"
+      },
+      "durationMs": 7,
+      "content": "韩熙载是南唐大臣，也是《韩熙载夜宴图》的主人公。溧水区政府简介列有无想山的韩熙载读书台，可作为人文寻访线索；这些资料不能证明他亲自改了山名。",
+      "kind": "preset",
+      "speaker": {
+        "id": "03_yanzhike",
+        "name": "胭脂客",
+        "category": "scenery",
+        "domain": "山水掌故讲述",
+        "tagline": "沿着胭脂河，听一段山水故事。",
+        "intro": "天生桥的河谷、无想山的绿意，都是故事的开头。跟我沿着风景走一走，听听溧水的地方掌故。",
+        "destination": "/nodes?topic=scenery&group=river",
+        "action": "听山水故事",
+        "color": "#4a654d",
+        "portrait": "/assets/personas/03_yanzhike.webp",
+        "avatar": "/assets/personas/03_yanzhike-avatar.webp"
+      },
+      "sources": [
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ]
+    },
+    {
+      "input": {
+        "nodeId": "f_wf",
+        "question": "乌饭什么时候吃？"
+      },
+      "durationMs": 2,
+      "content": "2025年官方报道记载，和凤镇陈郭村传统乌饭会在农历四月初七、初八、初九举办，当年活动于5月4日开始、为期三天。这是该村传统会期与2025年的活动记录，不能套作下一年的公告，也不代表平日店铺供应或已取得某级非遗认定。",
+      "kind": "preset",
+      "speaker": {
+        "id": "07_fuxiaomei",
+        "name": "傅小莓",
+        "category": "flavors",
+        "domain": "美食与田园风物",
+        "tagline": "尝一口乡味，再逛一段田园。",
+        "intro": "洪蓝的一餐、糕点里的甜，还有田园中的鲜果，都可以成为认识溧水的开始。挑一样喜欢的，跟我慢慢尝。",
+        "destination": "/nodes?topic=flavors",
+        "action": "寻找地道乡味",
+        "color": "#4a654d",
+        "portrait": "/assets/personas/07_fuxiaomei.webp",
+        "avatar": "/assets/personas/07_fuxiaomei-avatar.webp"
+      },
+      "sources": [
+        {
+          "label": "溧水区政府：2025和凤乌饭会报道",
+          "url": "https://www.njls.gov.cn/jrs/syw/202505/t20250507_5141483.html",
+          "publishedAt": "2025-05-07"
+        }
+      ]
+    },
+    {
+      "input": {
+        "nodeId": "c_cs",
+        "question": "蒲塘桥为什么是九孔？"
+      },
+      "durationMs": 1,
+      "content": "江苏省地方志网站记载蒲塘桥为九孔石拱桥，1512年建成，由赵琪出资主持建造。该文另将孝亲造桥故事标为传说。资料没有证明九孔是“对应九龙”的设计理由；具体结构设计原因仍待文保或工程资料核准。",
+      "kind": "preset",
+      "speaker": {
+        "id": "05_gusanniang",
+        "name": "鼓三娘",
+        "category": "stories",
+        "domain": "节庆民俗",
+        "tagline": "听见节庆里的热闹与烟火。",
+        "intro": "庙会、马灯与灯彩，让乡里的日子有了不同的声音。听一段民俗故事，再寻找你感兴趣的地方传统。",
+        "destination": "/nodes?topic=culture&group=festivals",
+        "action": "认识节庆民俗",
+        "color": "#4a654d",
+        "portrait": "/assets/personas/05_gusanniang.webp",
+        "avatar": "/assets/personas/05_gusanniang-avatar.webp"
+      },
+      "sources": [
+        {
+          "label": "江苏省地方志：洪蓝山水古今吟",
+          "url": "https://jssdfz.jiangsu.gov.cn/n257/20210430/i6225.html",
+          "publishedAt": "2021-04-30"
+        }
+      ]
+    },
+    {
+      "input": {
+        "nodeId": "c_dw",
+        "question": "打五件属于舞蹈还是曲艺？"
+      },
+      "durationMs": 1,
+      "content": "江苏省政府2023年第五批正式名录把打五件列在曲艺类，编号JSⅤ-25，申报地区为南京市溧水区。认识这项表演时应使用正式类别，不把它仅因有锣鼓就归作舞蹈；具体唱段和本次节目需另核资料。",
+      "kind": "preset",
+      "speaker": {
+        "id": "05_gusanniang",
+        "name": "鼓三娘",
+        "category": "stories",
+        "domain": "节庆民俗",
+        "tagline": "听见节庆里的热闹与烟火。",
+        "intro": "庙会、马灯与灯彩，让乡里的日子有了不同的声音。听一段民俗故事，再寻找你感兴趣的地方传统。",
+        "destination": "/nodes?topic=culture&group=festivals",
+        "action": "认识节庆民俗",
+        "color": "#4a654d",
+        "portrait": "/assets/personas/05_gusanniang.webp",
+        "avatar": "/assets/personas/05_gusanniang-avatar.webp"
+      },
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        }
+      ]
+    },
+    {
+      "input": {
+        "nodeId": "c_syg",
+        "question": "非遗石臼渔歌与同名歌曲可以直接等同吗？"
+      },
+      "durationMs": 1,
+      "content": "现有两类资料要分开使用：2023年市政府名录确认石臼渔歌是传统音乐项目；2021年人民日报报道的是同名新四军创作歌曲。仅凭同名不能把该歌曲的作者、年代或某次演唱版本套给整个非遗项目；两者的具体关系仍需保护单位或项目申报资料说明。",
+      "kind": "preset",
+      "speaker": {
+        "id": "06_ruanyunan",
+        "name": "软语囡",
+        "category": "stories",
+        "domain": "乡音与童谣",
+        "tagline": "在乡音里，认识溧水的日常。",
+        "intro": "方言、童谣与渔歌，藏着一方水土的生活记忆。先从石臼渔歌的介绍，走近这里的乡音故事。",
+        "destination": "/nodes/c_syg?from=culture&group=festivals",
+        "action": "认识乡音故事",
+        "color": "#4a654d",
+        "portrait": "/assets/personas/06_ruanyunan.webp",
+        "avatar": "/assets/personas/06_ruanyunan-avatar.webp"
+      },
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "人民日报：传唱红色歌曲，传承红色精神",
+          "url": "https://dangshi.people.com.cn/n1/2021/0708/c436975-32151873.html",
+          "publishedAt": "2021-07-08"
+        }
+      ]
+    },
+    {
+      "input": {
+        "nodeId": "n_wx",
+        "question": "韩熙载是什么人？"
+      },
+      "durationMs": 1283,
+      "content": "已审资料：韩熙载是南唐大臣，也是《韩熙载夜宴图》的主人公。溧水区政府简介列有无想山的韩熙载读书台，可作为人文寻访线索；这些资料不能证明他亲自改了山名。 [K1]",
+      "kind": "rag",
+      "speaker": {
+        "id": "03_yanzhike",
+        "name": "胭脂客",
+        "category": "scenery",
+        "domain": "山水掌故讲述",
+        "tagline": "沿着胭脂河，听一段山水故事。",
+        "intro": "天生桥的河谷、无想山的绿意，都是故事的开头。跟我沿着风景走一走，听听溧水的地方掌故。",
+        "destination": "/nodes?topic=scenery&group=river",
+        "action": "听山水故事",
+        "color": "#4a654d",
+        "portrait": "/assets/personas/03_yanzhike.webp",
+        "avatar": "/assets/personas/03_yanzhike-avatar.webp"
+      },
+      "sources": [
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ],
+      "trace": [
+        {
+          "taskId": "dispatch:scenery",
+          "agentId": "03_yanzhike",
+          "tools": [
+            "task_dispatch"
+          ],
+          "dependsOn": [],
+          "status": "completed",
+          "assignedAgents": [
+            "03_yanzhike"
+          ],
+          "checkedAt": "2026-10-04T11:50:15.726Z"
+        },
+        {
+          "taskId": "knowledge",
+          "agentId": "03_yanzhike",
+          "status": "completed",
+          "tools": [
+            "knowledge_retrieval",
+            "web_search"
+          ],
+          "dependsOn": [],
+          "checkedAt": "2026-10-04T11:50:16.996Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "dialogWidth": 328,
+    "minControlHeight": 44,
+    "overflow": false,
+    "width": 360
+  },
+  {
+    "dialogWidth": 358,
+    "minControlHeight": 44,
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "dialogWidth": 560,
+    "minControlHeight": 44,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "dialogWidth": 560,
+    "minControlHeight": 44,
+    "overflow": false,
+    "width": 1440
+  }
+]

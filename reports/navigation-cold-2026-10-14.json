@@ -1,0 +1,65 @@
+[
+  {
+    "label": "问淮源姐",
+    "elapsedMs": 59,
+    "active": "/guide",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/guide"
+  },
+  {
+    "label": "探索",
+    "elapsedMs": 52,
+    "active": "/nodes",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/nodes"
+  },
+  {
+    "label": "行程",
+    "elapsedMs": 55,
+    "active": "/itinerary",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/itinerary"
+  },
+  {
+    "label": "登录",
+    "elapsedMs": 61,
+    "active": "/login",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/login"
+  },
+  {
+    "label": "首页",
+    "elapsedMs": 59,
+    "active": "/",
+    "heading": "山水之间遇见美溧",
+    "path": "/"
+  },
+  {
+    "label": "行程",
+    "elapsedMs": 56,
+    "active": "/itinerary",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/itinerary"
+  },
+  {
+    "label": "问淮源姐",
+    "elapsedMs": 59,
+    "active": "/guide",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/guide"
+  },
+  {
+    "label": "登录",
+    "elapsedMs": 52,
+    "active": "/login",
+    "heading": "山水之间遇见美溧",
+    "loading": "正在打开这一页…",
+    "path": "/login"
+  }
+]

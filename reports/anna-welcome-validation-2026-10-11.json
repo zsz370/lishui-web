@@ -1,0 +1,20 @@
+[
+  {
+    "file": "anna-v1-welcome-01.mp3",
+    "decoded": true,
+    "duration": "00:00:07.03",
+    "bytes": 113710
+  },
+  {
+    "file": "anna-v1-welcome-02.mp3",
+    "decoded": true,
+    "duration": "00:00:06.69",
+    "bytes": 108276
+  },
+  {
+    "file": "anna-v1-welcome-03.mp3",
+    "decoded": true,
+    "duration": "00:00:08.36",
+    "bytes": 135025
+  }
+]

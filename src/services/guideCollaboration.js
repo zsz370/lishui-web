@@ -18,8 +18,12 @@ export function collectCollaboration(results, trace = []) {
     target.sources.push(...(group.sources || []));
     if (group.note) target.notes.push(group.note);
   }
+  for(const result of results){
+    const sources=(result.detailSections||[]).flatMap(section=>section.sources||[]);
+    if(sources.length){if(!groups.has('reviewed'))groups.set('reviewed',{...reviewedEvidence(sources)[0],sources:[],notes:[]});groups.get('reviewed').sources.push(...sources);}
+  }
   return {experts:trace.filter(task=>getDepartment(task.agentId)).map(({taskId,agentId,status,tools,dependsOn})=>({taskId,agentId,status,tools,dependsOn})),groups:[...groups.values()].map(group=>({...group,sources:[...new Map(group.sources.map(source=>[source.url,source])).values()],notes:[...new Set(group.notes)]}))};
 }
 
-export const reviewedEvidence = sources => [{id:'reviewed',title:'已审知识检索',sources,note:'来自项目已审资料；时效信息仍需核对出行日安排。'}];
+export const reviewedEvidence = sources => [{id:'reviewed',title:'已审知识检索',sources,note:''}];
 export const liveEvidence = (sources,note) => [{id:'realtime',title:'实时工具',sources,note}];

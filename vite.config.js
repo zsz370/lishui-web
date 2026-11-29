@@ -33,4 +33,17 @@ export default defineConfig({
     proxy: { '/api': { target: 'http://127.0.0.1:8787', changeOrigin: true } },
   },
   preview: { port: 4173, proxy: { '/api': { target: 'http://127.0.0.1:8787', changeOrigin: true } } },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes('node_modules')) return undefined;
+          if (id.includes('/react/') || id.includes('/react-dom/') || id.includes('/scheduler/')) return 'react-vendor';
+          if (id.includes('/react-router')) return 'router-vendor';
+          if (id.includes('@phosphor-icons')) return 'icons-vendor';
+          return undefined;
+        },
+      },
+    },
+  },
 });

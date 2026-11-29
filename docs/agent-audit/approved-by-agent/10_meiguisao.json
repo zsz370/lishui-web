@@ -1,0 +1,65 @@
+{
+  "version": "2026-10-04",
+  "expertId": "10_meiguisao",
+  "name": "玫瑰嫂",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 0,
+  "serviceCount": 3,
+  "count": 3,
+  "chunks": [
+    {
+      "id": "service:shopping:买糕点伴手礼要看哪些标签？",
+      "expertId": "10_meiguisao",
+      "serviceId": "shopping",
+      "scope": "service",
+      "question": "买糕点伴手礼要看哪些标签？",
+      "answer": "查看实际包装的配料表、生产日期、保质期、贮存条件和生产者信息；有过敏需求时仔细核对配料。不同产品不共用一个保存期限。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+          "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+          "publishedAt": "2018-09-17"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:shopping:糕点都能常温带回家吗？",
+      "expertId": "10_meiguisao",
+      "serviceId": "shopping",
+      "scope": "service",
+      "question": "糕点都能常温带回家吗？",
+      "answer": "按实际包装的贮存条件携带；标注冷藏、冷冻或开封后冷藏的产品不能当作常温食品。结合返程时间选择，不自行给玉带糕、云片糕统一保质期。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "市场监管总局：月饼标签与保存消费提示（食品标签参考）",
+          "url": "https://www.samr.gov.cn/xw/zj/art/2023/art_172d59d5f16f4e96aa99761130379d5c.html",
+          "publishedAt": "2018-09-17"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:shopping:黑莓果酱都属于白马黑莓地理标志产品吗？",
+      "expertId": "10_meiguisao",
+      "serviceId": "shopping",
+      "scope": "service",
+      "question": "黑莓果酱都属于白马黑莓地理标志产品吗？",
+      "answer": "不能仅凭黑莓口味或商品名称判断。国家知识产权局对白马黑莓规定了保护范围和产品要求；购买时核对实际产地与标识，任意加工品不能自动获得该资格。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "国家知识产权局：白马黑莓地理标志产品保护要求",
+          "url": "https://www.cnipa.gov.cn/attach/0/20250826010509.pdf",
+          "publishedAt": "2025"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

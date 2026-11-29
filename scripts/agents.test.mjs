@@ -21,8 +21,8 @@ test('住宿日期和预算校验，不把缺失价格和库存补成可用房',
 });
 test('向量相似度与引用白名单，非法模型引用回退到真实证据',async()=>{
   assert.equal(cosine([1,0],[1,0]),1);assert.equal(cosine([1,0],[0,1]),0);assert.equal(cosine([1],[1,2]),0);
-  const valid=await createChat(defaults,knowledge)(validateChat({nodeId:'n_tsq',question:'介绍它的开河运输关系'}));assert.equal(valid.kind,'rag');assert.ok(valid.content.includes(chunk.answer));assert.equal(valid.sources[0].url,chunk.sources[0].url);
-  const invalid=await createChat({...defaults,generate:async()=>JSON.stringify({claims:[{text:'虚构回答',evidenceIds:['K999']}]})},knowledge)(validateChat({nodeId:'n_tsq',question:'介绍开河关系'}));assert.ok(!invalid.content.includes('虚构回答'));assert.equal(invalid.kind,'unavailable');
+  const valid=await createChat(defaults,knowledge)(validateChat({nodeId:'n_tsq',question:'开河运输关系是什么？'}));assert.equal(valid.kind,'rag');assert.ok(valid.content.includes(chunk.answer));assert.equal(valid.sources[0].url,chunk.sources[0].url);
+  const invalid=await createChat({...defaults,generate:async()=>JSON.stringify({claims:[{text:'虚构回答',evidenceIds:['K999']}]})},knowledge)(validateChat({nodeId:'n_tsq',question:'开河运输关系是什么？'}));assert.ok(!invalid.content.includes('虚构回答'));assert.equal(invalid.kind,'unavailable');
 });
 test('每位角色缺资料时使用联网补充，搜索资料保留未审标记',async()=>{
   const response=await createChat({...defaults,search:async()=>[{label:'网页',url:'https://example.org/',excerpt:'网页待核信息'}],generate:async()=>JSON.stringify({selectedIds:['W1']})},{...knowledge,retrieve:async()=>[]})(validateChat({expertId:'01_huaiyuanjie',question:'介绍研学项目'}));

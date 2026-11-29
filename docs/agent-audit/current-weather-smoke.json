@@ -1,0 +1,7 @@
+{
+  "provider": "current_frontend_open_meteo",
+  "status": "passed",
+  "days": 7,
+  "firstDate": "2026-10-03",
+  "checkedAt": "2026-10-03T13:05:03.158Z"
+}

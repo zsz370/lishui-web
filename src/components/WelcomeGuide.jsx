@@ -1,12 +1,8 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import GuideMedia from './GuideMedia.jsx';
-import { guideSpeechActivity } from '../services/guideSpeechActivity.js';
-
-const lines = [
-  '你好，欢迎来到溧水！我是淮源姐，很高兴陪你走这一程。',
-  '想先看山水，还是尝尝当地滋味？从你喜欢的地方开始，咱们慢慢逛。',
-  '游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。',
-];
+import { createAnnaSpeech } from '../services/annaSpeech.js';
+import { welcomeLines as lines, welcomeSpeech } from '../data/welcomeSpeech.js';
+import { useAccount } from '../data/account.jsx';
 
 function useReducedMotion() {
   const [reduced, setReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -22,24 +18,26 @@ function useReducedMotion() {
 // Isolate the looping guide media from the rest of the homepage.
 export default memo(function WelcomeGuide({ host }) {
   const reduced = useReducedMotion();
+  const { user } = useAccount();
   const [step, setStep] = useState(0);
   const [run, setRun] = useState(0);
   const [welcoming, setWelcoming] = useState(false);
-  const [speaking, setSpeaking] = useState(false);
-  const [notice, setNotice] = useState('');
-  const speechRun = useRef(0);
-  const speechOwner = useRef(Symbol('welcome-speech'));
-  const ownsSpeech = useRef(false);
-  const speechTimeout = useRef(null);
+  const [speech, setSpeech] = useState({ status: 'idle', error: '' });
+  const speechController = useRef(null);
+  const speaking = speech.status === 'playing';
+  const listening = ['starting', 'playing'].includes(speech.status);
+  const cancelSpeech = () => speechController.current?.stop();
 
-  const cancelSpeech = () => {
-    guideSpeechActivity.set(speechOwner.current, false);
-    speechRun.current += 1;
-    window.clearTimeout(speechTimeout.current);
-    if (ownsSpeech.current && 'speechSynthesis' in window) window.speechSynthesis.cancel();
-    ownsSpeech.current = false;
-    setSpeaking(false);
-  };
+  useEffect(() => {
+    const controller = createAnnaSpeech({ onState: state => {
+      setSpeech(state);
+      if (state.status === 'playing') setStep(state.segmentIndex);
+      if (['completed', 'error', 'stopped'].includes(state.status)) setWelcoming(false);
+    } });
+    speechController.current = controller;
+    return () => controller.dispose();
+  }, []);
+  useEffect(() => { cancelSpeech(); }, [user?.id]);
 
   useEffect(() => {
     let seen = false;
@@ -51,82 +49,35 @@ export default memo(function WelcomeGuide({ host }) {
       setWelcoming(true);
       setRun((value) => value + 1);
     }
-    return () => {
-      guideSpeechActivity.set(speechOwner.current, false);
-      speechRun.current += 1;
-      window.clearTimeout(speechTimeout.current);
-      if (ownsSpeech.current && 'speechSynthesis' in window) window.speechSynthesis.cancel();
-    };
   }, []);
 
   useEffect(() => {
-    if (!welcoming || speaking) return undefined;
+    if (!welcoming || listening) return undefined;
     const timers = [
       window.setTimeout(() => setStep(1), 4500),
       window.setTimeout(() => setStep(2), 9000),
       window.setTimeout(() => setWelcoming(false), 14000),
     ];
     return () => timers.forEach((timer) => window.clearTimeout(timer));
-  }, [run, welcoming, speaking]);
+  }, [run, welcoming, listening]);
 
   const replay = () => {
     cancelSpeech();
-    setNotice('');
+    setSpeech(state => ({ ...state, error: '' }));
     setStep(0);
     setWelcoming(true);
     setRun((value) => value + 1);
   };
 
   const listen = () => {
-    if (speaking) {
+    if (listening) {
       cancelSpeech();
       setWelcoming(false);
       return;
     }
-    cancelSpeech();
-    setNotice('');
-    if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
-      replay();
-      setNotice('当前浏览器不支持语音，欢迎介绍仍可通过字幕阅读。');
-      return;
-    }
-    const voices = window.speechSynthesis.getVoices();
-    const chineseVoice = voices.find((voice) => voice.localService === true && /^zh[-_]/i.test(voice.lang));
-    if (voices.length > 0 && !chineseVoice) {
-      replay();
-      setNotice('当前设备没有本地中文语音，请阅读欢迎字幕。');
-      return;
-    }
-    const token = speechRun.current;
-    ownsSpeech.current = true;
     setStep(0);
     setWelcoming(true);
-    const failed = () => {
-      if (speechRun.current !== token) return;
-      cancelSpeech();
-      setWelcoming(false);
-      setNotice('语音暂时无法播放，请阅读欢迎字幕或稍后重试。');
-    };
-    speechTimeout.current = window.setTimeout(failed, 60000);
-    lines.forEach((line, index) => {
-      const utterance = new SpeechSynthesisUtterance(line);
-      utterance.lang = 'zh-CN';
-      utterance.rate = 0.95;
-      if (chineseVoice) utterance.voice = chineseVoice;
-      utterance.onstart = () => {
-        if (speechRun.current === token) { setStep(index); setSpeaking(true); guideSpeechActivity.set(speechOwner.current, true); }
-      };
-      utterance.onerror = failed;
-      utterance.onend = () => {
-        if (index !== lines.length - 1 || speechRun.current !== token) return;
-        window.clearTimeout(speechTimeout.current);
-        ownsSpeech.current = false;
-        guideSpeechActivity.set(speechOwner.current, false);
-        setSpeaking(false);
-        setWelcoming(false);
-      };
-      window.speechSynthesis.speak(utterance);
-    });
+    speechController.current?.playSegments('welcome', welcomeSpeech);
   };
 
   return (
@@ -140,15 +91,15 @@ export default memo(function WelcomeGuide({ host }) {
         <p aria-live="polite" aria-atomic="true">{lines[step]}</p>
       </div>
       <div className="welcome-stage">
-        <GuideMedia persona={host} state={speaking ? 'speaking' : 'idle'} />
+        <GuideMedia persona={host} animate={!reduced} state={speaking ? 'speaking' : 'idle'} />
       </div>
       <div className="welcome-controls">
-        <button className="welcome-listen" type="button" onClick={listen} aria-label={speaking ? '停止介绍（淮源姐）' : '听欢迎介绍（淮源姐）'} aria-pressed={speaking}>
-          <span aria-hidden="true">{speaking ? 'Ⅱ' : '▷'}</span>{speaking ? '停止介绍' : '听欢迎介绍'}
+        <button className="welcome-listen" type="button" onClick={listen} aria-label={listening ? '停止介绍（淮源姐）' : '听欢迎介绍（淮源姐）'} aria-pressed={listening}>
+          <span aria-hidden="true">{listening ? 'Ⅱ' : '▷'}</span>{listening ? '停止介绍' : '听欢迎介绍'}
         </button>
         <button type="button" onClick={replay}>重播字幕</button>
       </div>
-      <div className="welcome-footnote" role="status">{notice || '数字人形象为 AI 生成 · 点击后播放语音'}</div>
+      <div className="welcome-footnote" role="status">{speech.error || (speech.status === 'starting' ? '正在准备语音…' : '数字人形象与语音为 AI 生成 · 点击后播放语音')}</div>
     </aside>
   );
 });

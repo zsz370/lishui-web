@@ -1,7 +1,7 @@
 import { agentPersona } from '../data/agentPersona.js';
 import { host } from '../data/personas.js';
 import { nodes } from '../data/nodes.js';
-import { dialogueContext } from './conversationContext.js';
+import { dialogueContext, isStandaloneQuestion } from './conversationContext.js';
 import { dialogueTopicText } from './tripConditions.js';
 import { hotelSearchIntent,hotelPreferenceFollowUp } from './stayPreferences.js';
 
@@ -16,6 +16,7 @@ const travelFollowUp = /^(?:那|这|它|再|换|改|继续|还有|有没有|有�
 const factualQuestion = text => {text=dialogueTopicText(text);return travel.test(text) || mentionsPlace(text) || /研学|开河|只有一天|没有车|无车|两天一晚/.test(text);};
 
 export function conversationIntent(question, history = [], { nodeId, serviceId } = {}) {
+  if(isStandaloneQuestion(question))return 'general';
   const context = dialogueContext({question, history, nodeId, serviceId});
   if(context.task==='stay'&&(hotelSearchIntent(question)||hotelPreferenceFollowUp(question)))return null;
   if (context.correction && (context.activeTask || serviceId) || context.continuation && context.task !== 'conversation') return null;
@@ -26,6 +27,8 @@ export function conversationIntent(question, history = [], { nodeId, serviceId }
   if (greetings.test(text)) return 'greeting';
   if (social.test(text)) return 'general';
   const previous = history.filter(message => message.role === 'user').at(-1)?.content;
+  // Food follow-ups need local evidence, even when the latest sentence omits “溧水”.
+  if (/点心|糕点|小吃|配料|过敏|忌口|不吃/.test(topic) && (mentionsPlace(topic) || context.references.some(node=>node.cat==='美食') || previous && /溧水|美食|好吃|乡味|小吃/.test(previous))) return null;
   // “那怎么去/还有别的吗”沿用最近的旅行话题；选中过景点不应劫持新的日常话题。
   const scopedNode = nodeId && nodes.some(node => node.id === nodeId);
   if (scopedNode && /开河|工程|传说|文化|来历|历史|看点|名录|级别|开放|入口|设施/.test(question)) return null;

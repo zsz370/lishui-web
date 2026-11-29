@@ -1,0 +1,29 @@
+{
+  "changedExistingFiles": [
+    "src/data/atlas.js",
+    "src/data/chatRouting.js",
+    "src/data/themeRoutes.js",
+    "src/pages/Atlas.css",
+    "src/pages/Atlas.jsx",
+    "src/pages/Home.css",
+    "src/pages/Home.jsx",
+    "src/services/answerDepth.js",
+    "src/services/conversationContext.js",
+    "src/services/itineraryRecommendation.js",
+    "server/chat.mjs",
+    "server/dialogueRouting.mjs",
+    "scripts/content-expansion.test.mjs",
+    "README.md"
+  ],
+  "addedSourceFiles": [
+    "server/agentExecution.mjs",
+    "scripts/atlas-agent.test.mjs"
+  ],
+  "deletedFiles": [],
+  "protectedSourceChecks": true,
+  "chatSafetyBlocksUnchanged": true,
+  "auditedCorpusUnchanged": true,
+  "modelConfigUnchanged": true,
+  "speechAndAvatarUnchanged": true,
+  "noDependencyChange": true
+}

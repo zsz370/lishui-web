@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">秦淮源头的一天：原创叙事草图</title>
+  <desc id="desc">首页、文化任务和随身行程三块布局以原创抽象河线相连。仅表示任务叙事，不是水系地图或传统纹样。</desc>
+  <rect width="1200" height="700" fill="#fffdf6"/>
+  <g fill="#344d36" font-family="Microsoft YaHei, sans-serif">
+    <text x="50" y="65" font-size="30">秦淮源头的一天</text><text x="50" y="105" font-size="17">遇见山水 → 听懂故事 → 带走一天 · 2026-10-04 原创布局与图形草图</text>
+    <g stroke="#637d53" fill="none"><path d="M50 170C210 170 210 125 350 140S640 220 850 170 1000 140 1150 150" stroke-width="3"/><path d="M50 185C210 185 210 140 350 155S640 235 850 185 1000 155 1150 165" stroke-width="1"/></g>
+    <circle cx="232" cy="146" r="7"/><circle cx="596" cy="186" r="7"/><circle cx="963" cy="150" r="7"/>
+    <g stroke="#c9d6bc" fill="#eef2e6"><rect x="50" y="230" width="330" height="350" rx="10"/><rect x="435" y="230" width="330" height="350" rx="10"/><rect x="820" y="230" width="330" height="350" rx="10"/></g>
+    <text x="74" y="270" font-size="20">01 遇见山水 · 首页 / 名片</text><text x="74" y="310" font-size="16">三幅风景 · 每5秒渐变</text><text x="74" y="345" font-size="16">照片 + 迎宾人物</text><text x="74" y="380" font-size="16">选栏目 / 安排一天</text><rect x="74" y="410" width="282" height="125" rx="5" fill="#fffdf6"/><text x="90" y="445" font-size="16">一条大龙，三点认识。</text><text x="90" y="480" font-size="15">读资料 → 文化小任务</text>
+    <text x="459" y="270" font-size="20">02 听懂故事 · 文化任务</text><text x="459" y="310" font-size="16">名录身份 / 规模 / 传说</text><text x="459" y="345" font-size="16">观察 → 选择 → 解释与出处</text><text x="459" y="380" font-size="16">错选也能继续认识</text><rect x="459" y="410" width="282" height="125" rx="5" fill="#fffdf6"/><text x="475" y="445" font-size="16">向大龙姑追问</text><text x="475" y="480" font-size="15">加入名片 → 本地体验记录</text>
+    <text x="844" y="270" font-size="20">03 带走一天 · 行程卡</text><text x="844" y="310" font-size="16">日期 / 时间轴 / 自估费用</text><text x="844" y="345" font-size="16">出处 / 导航 / 待确认项</text><text x="844" y="380" font-size="16">长文字分张，不截断</text><rect x="844" y="410" width="282" height="125" rx="5" fill="#fffdf6"/><text x="860" y="445" font-size="16">PNG保存 + 完整文字</text><text x="860" y="480" font-size="15">同一标题 / 河线 / 页码</text>
+    <text x="50" y="625" font-size="17">河线和三点是本轮创作的叙事示意，不是实际水系地图、历史原物或传统龙身纹样。</text><text x="50" y="657" font-size="15">事实复用获审资料；文化图形与AI角色分别说明。团队成员贡献待R07整理，不假署作者。</text>
+  </g>
+</svg>

@@ -33,7 +33,7 @@ test('童谣原题、变体、无节点及其他节点均不输出未审歌词�
     for (const mode of ['single', 'multi']) {
       const result = await chat(validateChat(input), { mode });
       assert.equal(result.kind, 'unavailable');
-      assert.match(result.content, /不输出未核歌词/);
+      assert.match(result.content, /没有可靠资料.*不会随意编/);
     }
     const offline = await ask(input);
     assert.equal(offline.kind, 'unavailable');

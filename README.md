@@ -1,4 +1,7 @@
-# 遇见美溧 · 1 位主导游 + 专家工具协作
+#2026-11-29（P0/P1 工程加固）：修复 `/about` 路由和票务来源死链，重写对话/账号/语音隐私说明；补齐 Supabase 账号数据永久删除、修改密码、API 来源校验、按 IP 并发限制、每日额度、真实 IP 部署说明和完整就绪检查；新增 ESLint、Playwright 路由/移动端/无障碍/SSE 测试、Node 版本锁定、CI、响应式图片与缓存/安全头部署示例。验证命令与限制见 [工程加固记录](reports/p0-p1-hardening-2026-11-29.md)。
+ 遇见美溧 · 1 位主导游 + 专家工具协作
+
+2026-10-11（图鉴、主题线路与 Agent 衔接）：图鉴按山水、美食、民俗、街区纵向展开29项风物；首页推荐图片顶部对齐，主题线路扩为6条、每条4个段落，可直接载入行程。参考 LangGraph、Google ADK、AutoGen 与 Anthropic 的公开工程实践，改进多地点指代、问候后的介绍记忆、亲子观察追问，以及带共享次数和时间预算的模型故障恢复。已审原题、证据校验、SSE、anna声音与当前设计保留。逐文件说明与验证见 [本批验收记录](reports/atlas-agent-implementation-2026-10-11.md)。
 
 2026-10-08（酒店查询修复）：移除默认最低价排序，宽泛住宿推荐优先比较实际评分、舒适型连锁与供应商酒店类型。对话支持华住/全季/桔子等品牌、每晚价格区间、评分条件与“换一批”，沿用用户给出的入住日期；明确要求低价时仍按预算查询。供应商没有返回数字评分时不补造评分。完整改动与21项新增回归见 [酒店查询验收](reports/hotel-quality-implementation-2026-10-08.md)。
 
@@ -10,7 +13,7 @@
 
 2026-10-08（开放对话与流式）：在线提问统一使用 SSE。日常交流、写作、学习和基础编程默认交给模型，并携带最近6条完整历史消息；模糊意图通过语义分类，不再只识别几个固定问句。供应商返回的文字分片直接显示，支持停止及复用原请求重试。普通交流标注“AI生成”；文旅事实继续经过原有检索、工具与证据校验，已审固定问答不改写。离线演示明确提示未连接模型。现有页面设计与账号功能保留。详见[开放对话验收记录](reports/dialogue-implementation-2026-10-08.md)。
 
-2026-10-08（账号与对话）：保留用户现有设计，“关于作品”导航替换为用户登录。`/login` 提供注册、登录和个人行程卡，`/about` 转到登录页。淮源姐可直接回应问候、近况、感谢，也能处理简单闲聊、写作和概念解释；旅游事实仍走既有审核与工具规则。
+2026-10-08（账号与对话）：保留用户现有设计，“关于作品”导航替换为用户登录。`/login` 提供注册、登录和个人行程卡；`/about` 保存作品说明、隐私披露、团队与票务核对范围。淮源姐可直接回应问候、近况、感谢，也能处理简单闲聊、写作和概念解释；旅游事实仍走既有审核与工具规则。
 
 2026-10-07（UI 发布历史）：全站新版已按用户批准正式启用并发布到 lsguide.cn 源站，版本 `20261007-whole-ui-9e04784d41`；当批145 项回归及源站功能核验通过。当批只发布前端，未改动 cyberemotionlab.cn、API 或 Nginx/Cloudflare 配置。详见[新版 UI 发布与回退记录](reports/whole-ui-production-2026-10-07.md)。
 
@@ -24,7 +27,7 @@
 
 ## 本地启动
 
-需要Node20或更高版本。
+需要 Node 20 或更高版本；仓库提供 `.nvmrc` 与 `package.json` 的 `engines` 约束，CI 固定使用 Node 20。
 
 ```powershell
 npm ci
@@ -57,24 +60,36 @@ npm run demo:offline:serve
 
 打开答案下“协作说明”核对实际专家、任务状态与来源。六位功能专家共享语料与规则、非独立人格；原关于页已由账号入口替代。协作改造历史详见 [验收记录](reports/persona-collaboration-2026-10-07.md)。
 
-对话只存在当前页面内存，站内导航连续，刷新/新对话结束；后端不建聊天数据库。个人行程先存当前浏览器，登录后可主动保存到账号、跨设备载入。设备本地中文声音用于主动朗读，自然音色接入仍待实施。
+游客对话与草稿会保存在当前浏览器本地存储，登录后对话会保存到 Supabase 并支持跨设备恢复；可在「历史与草稿」的回收站中永久删除。个人行程先存当前浏览器，只有点击「保存到账号」才会上传。完整的保存范围、第三方服务与删除方式见 `/about` 的「关于与隐私」。
+
+主动朗读使用淮源姐统一的 `anna` 女声：固定欢迎语随静态文件发布，答复通过同源 `/api/speech` 合成，按段预取并播放；真实播放驱动讲话动画，停止、新问题、换页和账号变化取消旧音频。动态音频不存入公共目录，也不跨用户缓存。语音配置示例见 `config/speech.env.example`，可将选项加入服务端 `config/integrations.env.local`；默认复用现有硅基流动服务密钥，禁止前端或URL传密钥。接口复用现有来源、限流和请求长度校验，并另设并发与进程内每日字节额度。离线欢迎语仍是anna，离线动态答复明确使用设备中文声音；云端失败保留重试与文字阅读，不自动切换另一种声音。
 
 ## 账号配置
 
 只使用 Supabase 项目 `zsz370's Lishui`。按 `config/accounts.env.example` 配置服务端私有文件 `config/accounts.env.local`，不使用 `VITE_` 变量、service_role 或前端密钥。生产 `ACCOUNT_COOKIE_SECURE=true`；本机 HTTP 联调可设为 false。
 
-新项目执行 `supabase/migrations/202610070001_itinerary_cards.sql` 一次，已存在表时先核查策略；`supabase/tests/itinerary_cards_rls.sql` 在事务中验证归属隔离并回滚测试数据。行程表启用强制 RLS，仅登录用户可读写自己的卡片，无永久删除权限。最多保留50张卡（包含回收站）；更新已有卡不增加数量。
+新项目依次执行 `supabase/migrations/202610070001_itinerary_cards.sql`、`supabase/migrations/202610110001_guide_conversations.sql`、`supabase/migrations/202611290001_account_data_purge.sql`，每个迁移只执行一次，已存在表时先核查策略。迁移显式授予 `authenticated` 所需的 `SELECT / INSERT / UPDATE`，并在第三个迁移中仅增加本人归属范围的 `DELETE` 权限与策略，永久删除仍需经过回收站确认，适配 [2026年10月30日的 Data API 授权变更](https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically)。不需要对全部表补 `GRANT ALL`，也不向匿名游客开放账号数据。
+
+`supabase/tests/data_api_permissions.sql` 只读核查三张业务表的权限、强制 RLS 与会话 RPC 授权，不读用户记录、不修改权限；`supabase/tests/itinerary_cards_rls.sql` 在事务中验证行程归属隔离并回滚测试数据。行程表仅登录用户可读写自己的卡片，无永久删除权限。最多保留50张卡（包含回收站）；更新已有卡不增加数量。
 
 按用户要求关闭 Authentication → Sign In / Providers → Confirm email。邮箱只作为登录名，不验证归属，不做验证码或邮件确认，无需 SMTP。Site URL 与唯一 Redirect URL 为 `https://lsguide.cn/login`。注册成功即登录，访问会话最多1小时，不在前端保存令牌、不发刷新令牌；过期请重新登录。未提供密码找回流程。
 
-行程页“保存到账号”是主动上传，编辑不会自动覆盖云端。账号页可载入、移到回收站、恢复；多页同时保存发生版本冲突时需重新载入。访客和各账号的本机行程草稿分开；账号切换或过期会清理当前对话，云端不存对话。
+行程页“保存到账号”是主动上传，编辑不会自动覆盖云端。账号页可载入、移到回收站、恢复或在回收站中永久删除；登录用户可在账号页修改密码。多页同时保存发生版本冲突时需重新载入。访客和各账号的本机行程草稿分开。配置会话签名密钥并完成会话迁移后，登录用户可保存、归档与恢复导游会话；账号切换时隔离各自的会话记录。数据库权限故障返回服务错误，不冒充密码错误或登录过期。
+
+Supabase Free 项目在连续7天低活跃时可能自动暂停，届时登录、云端行程和历史会话可能不可用。浏览风物、本机行程编辑与导出不依赖云端账号表。已暂停项目需从项目控制台恢复；如需保证不因低活跃暂停，应由项目所有者选择 Pro，代码和单次连通检查不能作此保证。参见[官方可用性说明](https://supabase.com/docs/guides/deployment/going-into-prod#availability)。
 
 ## 验证
 
-`npm run test:dialogue` 集中验证多轮分流、条件纠正、指代与翻译；`npm run test:review` 同时验证冷启动和请求/缓存隔离。全套回归使用 `node --test scripts/*test.mjs`。缺少向量时 `npm run audit:guide` 明确报告需建索引，不将未就绪API当作通过。
+`npm run test:dialogue` 集中验证多轮分流、条件纠正、指代与翻译；`npm run test:review` 同时验证冷启动和请求/缓存隔离。`npm run lint` 检查源码与脚本，`node scripts/run-all-tests.mjs` 运行全部 Node 回归，`npm run test:e2e` 用真实浏览器覆盖路由、深链刷新、移动端横向溢出、减少动态、无障碍扫描和 SSE 问答；CI 在 Node 20 + Chromium 上重复这些检查。缺少向量时 `npm run audit:guide` 明确报告需建索引，不将未就绪API当作通过。
 
 ```powershell
-node --test (Get-ChildItem scripts -Filter '*test.mjs').FullName
+npm run lint
+node scripts/run-all-tests.mjs
+npm run build
+# Windows 本机可使用已安装 Edge：
+$env:PLAYWRIGHT_CHANNEL='msedge'; npm run test:e2e
+# CI 使用 Playwright Chromium：
+npm run test:e2e
 npm run audit:guide
 ```
 
@@ -83,6 +98,8 @@ npm run audit:guide
 酒店专项回归：`node --test scripts/hotel-quality.test.mjs`。走查示例：“明天入住、后天退房，溧水酒店推荐” → “想住华住旗下酒店” → “全季呢” → “改找桔子” → “每晚200到300元” → “品牌不限、预算不限” → “换一批”。报价随日期和查询时刻变化；没有实际评分数值时，详情页评价供游客自行比较，品牌不等同于评分或入住承诺。
 
 ## 发布
+
+发布前使用 `config/integrations.env.production.example` 核对生产来源、真实 IP、限流、每日额度和会话签名配置；完整站点配置见 `config/deployment/nginx-site.conf.example`，其中包含 SPA 深链回退、缓存和 CSP/HSTS 等响应头。若 Cloudflare 在前面，必须同时配置可信 real-IP，否则 `X-Real-IP` 只是边缘节点地址。上线后检查 `/ready`：知识库、LLM、账号和对话签名任一缺失都会返回 503。
 
 本批目标域名仅为 lsguide.cn。最新前端与API版本、回退目录和保护项核对见[酒店部署记录](reports/hotel-quality-deployment-2026-10-08.json)及[酒店查询验收](reports/hotel-quality-implementation-2026-10-08.md)。账号批次发布为历史记录，见[账号部署记录](reports/accounts-deployment-2026-10-08.json)。遵照用户要求，不处理525，不调整Cloudflare或TLS配置，不改动cyberemotionlab.cn。
 

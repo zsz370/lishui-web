@@ -1,0 +1,855 @@
+{
+  "kind": "planning",
+  "speaker": {
+    "id": "01_huaiyuanjie",
+    "name": "淮源姐",
+    "category": "guide",
+    "color": "#325b46",
+    "domain": "你的溧水旅行向导",
+    "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+    "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+    "destination": "/guide",
+    "action": "和淮源姐聊聊",
+    "transparent": true,
+    "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+    "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+    "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+    "portraitMotion": {
+      "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+      "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+    }
+  },
+  "content": "1. 明天是几号\n明天是2026年10月14日，星期三（北京时间）。\n\n2. 天气如何？\n按溧水城区查询。\n溧水城区 2026-10-14：少云，15.21—24.85℃，降水概率0%。\n按体感增减衣物，户外行程同时留意现场天气。\n查询时间：2026/10/13 22:38:46（北京时间）。城区网格预报不能代替山间、湖边现场判断。\n\n3. 如果明天去玩怎么做安排？\n溧水一日游\n2026-10-14出发。\n先按一天安排。以人文山水为主，每天最多两个主要游览点，午餐就近解决。\n\n上午｜天生桥·胭脂河\n把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。\n\n午间｜就近午餐 · 洪蓝手抓鸡\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝手抓鸡时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n下午｜无想山\n选山林慢步或人文寻访，留意沿途遗址说明与石刻。\n\n路线串联\n第1天：天生桥·胭脂河 → 无想山\n交通方式还没指定，这份先给游玩顺序；自驾按导航衔接，无车则把跨片区接驳单独查好。最后一天下午按返程时间收尾，不再额外加点。\n出行天气\n2026-10-14 少云，15.21—24.85℃。按体感增减衣物。\n这是查询时的城区预报，湖边和山间按现场天气调整。",
+  "source": "分项答复的参考资料",
+  "sources": [
+    {
+      "label": "和风天气",
+      "url": "https://developer.qweather.com/attribution.html"
+    },
+    {
+      "label": "南京大学转载新华日报：胭脂河与天生桥",
+      "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+    },
+    {
+      "label": "南京市政府：2023年第五批非遗名录",
+      "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+    },
+    {
+      "label": "溧水区文旅局：地方特色菜与非遗美食",
+      "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+    },
+    {
+      "label": "溧水区政府：区情简介",
+      "url": "https://www.njls.gov.cn/zjls/qqjj/"
+    }
+  ],
+  "links": [
+    {
+      "label": "天生桥·胭脂河",
+      "url": "/nodes/n_tsq"
+    },
+    {
+      "label": "洪蓝手抓鸡",
+      "url": "/nodes/f_szc"
+    },
+    {
+      "label": "无想山",
+      "url": "/nodes/n_wx"
+    },
+    {
+      "label": "和风天气",
+      "url": "https://developer.qweather.com/attribution.html"
+    }
+  ],
+  "choiceGroups": [],
+  "relatedTopics": [],
+  "suggest": [
+    "保留天数，改成亲子游",
+    "保留天数，想轻松一点",
+    "改成两天一夜"
+  ],
+  "recommendedPlan": {
+    "title": "溧水一日游",
+    "days": 1,
+    "nights": 0,
+    "stops": [
+      {
+        "nodeId": "n_tsq",
+        "day": 1,
+        "period": "上午",
+        "role": "visit",
+        "note": "上午：把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。"
+      },
+      {
+        "nodeId": "f_szc",
+        "day": 1,
+        "period": "午间",
+        "role": "meal",
+        "note": "午间：洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。"
+      },
+      {
+        "nodeId": "n_wx",
+        "day": 1,
+        "period": "下午",
+        "role": "visit",
+        "note": "下午：选山林慢步或人文寻访，留意沿途遗址说明与石刻。"
+      }
+    ]
+  },
+  "operations": {
+    "trace": [
+      {
+        "taskId": "weather:question2",
+        "agentId": "expert_weather",
+        "status": "completed",
+        "tools": [
+          "weather_forecast"
+        ],
+        "dependsOn": [],
+        "startedAt": "2026-10-13T14:38:46.782Z",
+        "checkedAt": "2026-10-13T14:38:46.884Z",
+        "durationMs": 102,
+        "label": "查询天气"
+      },
+      {
+        "taskId": "knowledge:question3",
+        "agentId": "expert_culture",
+        "tools": [
+          "knowledge_retrieval"
+        ],
+        "dependsOn": [],
+        "status": "completed",
+        "startedAt": "2026-10-13T14:38:46.892Z",
+        "checkedAt": "2026-10-13T14:38:46.897Z",
+        "durationMs": 5
+      },
+      {
+        "taskId": "planning_summary:question3",
+        "agentId": "expert_planning",
+        "tools": [
+          "synthesis"
+        ],
+        "dependsOn": [
+          "knowledge:question3",
+          "weather:question3"
+        ],
+        "status": "completed",
+        "startedAt": "2026-10-13T14:38:46.897Z",
+        "method": "model_selection",
+        "review": {
+          "adjusted": false,
+          "revisions": 0
+        },
+        "checkedAt": "2026-10-13T14:38:48.909Z",
+        "durationMs": 2012
+      },
+      {
+        "taskId": "weather:question3",
+        "agentId": "expert_weather",
+        "tools": [
+          "weather_forecast"
+        ],
+        "dependsOn": [
+          "knowledge:question3"
+        ],
+        "status": "completed",
+        "startedAt": "2026-10-13T14:38:48.908Z",
+        "checkedAt": "2026-10-13T14:38:48.909Z",
+        "durationMs": 1
+      }
+    ]
+  },
+  "collaboration": {
+    "experts": [
+      {
+        "taskId": "weather:question2",
+        "agentId": "expert_weather",
+        "status": "completed",
+        "tools": [
+          "weather_forecast"
+        ],
+        "dependsOn": []
+      },
+      {
+        "taskId": "knowledge:question3",
+        "agentId": "expert_culture",
+        "status": "completed",
+        "tools": [
+          "knowledge_retrieval"
+        ],
+        "dependsOn": []
+      },
+      {
+        "taskId": "planning_summary:question3",
+        "agentId": "expert_planning",
+        "status": "completed",
+        "tools": [
+          "synthesis"
+        ],
+        "dependsOn": [
+          "knowledge:question3",
+          "weather:question3"
+        ]
+      },
+      {
+        "taskId": "weather:question3",
+        "agentId": "expert_weather",
+        "status": "completed",
+        "tools": [
+          "weather_forecast"
+        ],
+        "dependsOn": [
+          "knowledge:question3"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "id": "realtime",
+        "title": "实时工具",
+        "sources": [
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "note": "天气为查询时的城区预报，不代替现场判断。",
+        "notes": [
+          "天气为查询时的城区预报，不代替现场判断。",
+          "天气来自本次工具返回。"
+        ]
+      },
+      {
+        "id": "reviewed",
+        "title": "知识库依据",
+        "sources": [
+          {
+            "label": "南京大学转载新华日报：胭脂河与天生桥",
+            "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+          },
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水区政府：区情简介",
+            "url": "https://www.njls.gov.cn/zjls/qqjj/"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。",
+        "notes": [
+          "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+        ]
+      }
+    ]
+  },
+  "questionAnswers": [
+    {
+      "question": "明天是几号",
+      "reply": {
+        "kind": "casual",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "明天是2026年10月14日，星期三（北京时间）。",
+        "source": "时间信息 · 北京时间",
+        "sources": [],
+        "links": []
+      }
+    },
+    {
+      "question": "天气如何？",
+      "reply": {
+        "kind": "agent",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "按溧水城区查询。\n溧水城区 2026-10-14：少云，15.21—24.85℃，降水概率0%。\n按体感增减衣物，户外行程同时留意现场天气。\n查询时间：2026/10/13 22:38:46（北京时间）。城区网格预报不能代替山间、湖边现场判断。",
+        "serviceId": "weather",
+        "source": "本次答复的参考资料",
+        "sourceUrl": "https://developer.qweather.com/attribution.html",
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "天气为查询时的城区预报，不代替现场判断。"
+          }
+        ],
+        "sources": [
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "links": [],
+        "choiceGroups": [],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                }
+              ],
+              "note": "天气为查询时的城区预报，不代替现场判断。",
+              "notes": [
+                "天气为查询时的城区预报，不代替现场判断。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T14:38:46.782Z",
+              "checkedAt": "2026-10-13T14:38:46.884Z",
+              "durationMs": 102
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "weatherDate": "2026-10-14",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "agent",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "按溧水城区查询。\n溧水城区 2026-10-14：少云，15.21—24.85℃，降水概率0%。\n按体感增减衣物，户外行程同时留意现场天气。\n查询时间：2026/10/13 22:38:46（北京时间）。城区网格预报不能代替山间、湖边现场判断。",
+            "serviceId": "weather",
+            "source": "本次答复的参考资料",
+            "sourceUrl": "https://developer.qweather.com/attribution.html",
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "和风天气",
+                    "url": "https://developer.qweather.com/attribution.html"
+                  }
+                ],
+                "note": "天气为查询时的城区预报，不代替现场判断。"
+              }
+            ],
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "links": [],
+            "choiceGroups": [],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "weather",
+                  "agentId": "expert_weather",
+                  "status": "completed",
+                  "tools": [
+                    "weather_forecast"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "和风天气",
+                      "url": "https://developer.qweather.com/attribution.html"
+                    }
+                  ],
+                  "note": "天气为查询时的城区预报，不代替现场判断。",
+                  "notes": [
+                    "天气为查询时的城区预报，不代替现场判断。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "weather",
+                  "agentId": "expert_weather",
+                  "status": "completed",
+                  "tools": [
+                    "weather_forecast"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T14:38:46.782Z",
+                  "checkedAt": "2026-10-13T14:38:46.884Z",
+                  "durationMs": 102
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "weatherDate": "2026-10-14",
+                "weatherDateAssumed": false,
+                "location": "lishui",
+                "locationAssumed": true,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "question": "如果明天去玩怎么做安排？",
+      "reply": {
+        "kind": "planning",
+        "serviceId": "planning",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "溧水一日游\n2026-10-14出发。\n先按一天安排。以人文山水为主，每天最多两个主要游览点，午餐就近解决。\n\n上午｜天生桥·胭脂河\n把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。\n\n午间｜就近午餐 · 洪蓝手抓鸡\n在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有洪蓝手抓鸡时可以尝尝，先问配料与份量，饭后留出休息时间。\n\n下午｜无想山\n选山林慢步或人文寻访，留意沿途遗址说明与石刻。\n\n路线串联\n第1天：天生桥·胭脂河 → 无想山\n交通方式还没指定，这份先给游玩顺序；自驾按导航衔接，无车则把跨片区接驳单独查好。最后一天下午按返程时间收尾，不再额外加点。\n出行天气\n2026-10-14 少云，15.21—24.85℃。按体感增减衣物。\n这是查询时的城区预报，湖边和山间按现场天气调整。",
+        "source": "知识库行程推荐",
+        "sources": [
+          {
+            "label": "南京大学转载新华日报：胭脂河与天生桥",
+            "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+          },
+          {
+            "label": "南京市政府：2023年第五批非遗名录",
+            "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+          },
+          {
+            "label": "溧水区文旅局：地方特色菜与非遗美食",
+            "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+          },
+          {
+            "label": "溧水区政府：区情简介",
+            "url": "https://www.njls.gov.cn/zjls/qqjj/"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "evidenceGroups": [
+          {
+            "id": "reviewed",
+            "title": "知识库依据",
+            "sources": [
+              {
+                "label": "南京大学转载新华日报：胭脂河与天生桥",
+                "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+              },
+              {
+                "label": "南京市政府：2023年第五批非遗名录",
+                "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+              },
+              {
+                "label": "溧水区文旅局：地方特色菜与非遗美食",
+                "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+              },
+              {
+                "label": "溧水区政府：区情简介",
+                "url": "https://www.njls.gov.cn/zjls/qqjj/"
+              },
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+          },
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "天气来自本次工具返回。"
+          }
+        ],
+        "recommendedPlan": {
+          "title": "溧水一日游",
+          "days": 1,
+          "nights": 0,
+          "stops": [
+            {
+              "nodeId": "n_tsq",
+              "day": 1,
+              "period": "上午",
+              "role": "visit",
+              "note": "上午：把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。"
+            },
+            {
+              "nodeId": "f_szc",
+              "day": 1,
+              "period": "午间",
+              "role": "meal",
+              "note": "午间：洪蓝手抓鸡是溧水洪蓝的代表乡味之一，地方餐桌和制作手艺是它的两重看点。"
+            },
+            {
+              "nodeId": "n_wx",
+              "day": 1,
+              "period": "下午",
+              "role": "visit",
+              "note": "下午：选山林慢步或人文寻访，留意沿途遗址说明与石刻。"
+            }
+          ]
+        },
+        "links": [
+          {
+            "label": "天生桥·胭脂河",
+            "url": "/nodes/n_tsq"
+          },
+          {
+            "label": "洪蓝手抓鸡",
+            "url": "/nodes/f_szc"
+          },
+          {
+            "label": "无想山",
+            "url": "/nodes/n_wx"
+          },
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "suggest": [
+          "保留天数，改成亲子游",
+          "保留天数，想轻松一点",
+          "改成两天一夜"
+        ],
+        "toolResults": [
+          {
+            "kind": "weather",
+            "content": "\n出行天气\n2026-10-14 少云，15.21—24.85℃。按体感增减衣物。\n这是查询时的城区预报，湖边和山间按现场天气调整。",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "days": [
+              {
+                "date": "2026-10-14",
+                "code": 102,
+                "text": "少云",
+                "min": 15.21,
+                "max": 24.85,
+                "rain": 0
+              }
+            ],
+            "checkedAt": "2026-10-13T14:38:46.882Z"
+          }
+        ],
+        "choiceGroups": [],
+        "operations": {
+          "trace": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": [],
+              "status": "completed",
+              "startedAt": "2026-10-13T14:38:46.892Z",
+              "checkedAt": "2026-10-13T14:38:46.897Z",
+              "durationMs": 5
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge",
+                "weather"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T14:38:46.897Z",
+              "method": "model_selection",
+              "review": {
+                "adjusted": false,
+                "revisions": 0
+              },
+              "checkedAt": "2026-10-13T14:38:48.909Z",
+              "durationMs": 2012
+            },
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ],
+              "status": "completed",
+              "startedAt": "2026-10-13T14:38:48.908Z",
+              "checkedAt": "2026-10-13T14:38:48.909Z",
+              "durationMs": 1
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "departureDate": "2026-10-14",
+            "weatherDate": "2026-10-14",
+            "weatherDateAssumed": false,
+            "location": "lishui",
+            "locationAssumed": true,
+            "mode": "transit",
+            "to": "en",
+            "translationText": "如果明天去玩怎么做安排？",
+            "correction": false,
+            "companions": "general"
+          }
+        },
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "knowledge",
+              "agentId": "expert_culture",
+              "status": "completed",
+              "tools": [
+                "knowledge_retrieval"
+              ],
+              "dependsOn": []
+            },
+            {
+              "taskId": "planning_summary",
+              "agentId": "expert_planning",
+              "status": "completed",
+              "tools": [
+                "synthesis"
+              ],
+              "dependsOn": [
+                "knowledge",
+                "weather"
+              ]
+            },
+            {
+              "taskId": "weather",
+              "agentId": "expert_weather",
+              "status": "completed",
+              "tools": [
+                "weather_forecast"
+              ],
+              "dependsOn": [
+                "knowledge"
+              ]
+            }
+          ],
+          "groups": [
+            {
+              "id": "reviewed",
+              "title": "知识库依据",
+              "sources": [
+                {
+                  "label": "南京大学转载新华日报：胭脂河与天生桥",
+                  "url": "https://www.nju.edu.cn/info/3191/218951.htm"
+                },
+                {
+                  "label": "南京市政府：2023年第五批非遗名录",
+                  "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+                },
+                {
+                  "label": "溧水区文旅局：地方特色菜与非遗美食",
+                  "url": "https://www.njls.gov.cn/zwgk/qzxta/dsyjwyhdychy/202211/t20221129_3767985.html"
+                },
+                {
+                  "label": "溧水区政府：区情简介",
+                  "url": "https://www.njls.gov.cn/zjls/qqjj/"
+                },
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                }
+              ],
+              "note": "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。",
+              "notes": [
+                "地点看点取自项目已审介绍；游览顺序与停留节奏是本次推荐。"
+              ]
+            },
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "和风天气",
+                  "url": "https://developer.qweather.com/attribution.html"
+                }
+              ],
+              "note": "天气来自本次工具返回。",
+              "notes": [
+                "天气来自本次工具返回。"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "requestId": "6999cea5-10fd-44f4-a6af-b2c143c26a7d",
+    "durationMs": 2142,
+    "operations": [
+      {
+        "operation": "tool_budget",
+        "method": "weather",
+        "status": "started",
+        "count": 1
+      },
+      {
+        "operation": "weather",
+        "durationMs": 100,
+        "status": "completed"
+      },
+      {
+        "operation": "generate_stream",
+        "durationMs": 2009,
+        "status": "completed",
+        "usage": {
+          "promptTokens": 1671,
+          "completionTokens": 78,
+          "totalTokens": 1749
+        }
+      },
+      {
+        "operation": "tool_budget",
+        "method": "weather",
+        "status": "reused"
+      }
+    ]
+  }
+}

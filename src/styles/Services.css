@@ -4,7 +4,6 @@
 .travel-shortcuts .section-heading { margin-bottom: 17px; }
 .travel-shortcut-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .travel-shortcut-links a { display: flex; align-items: center; gap: 12px; padding: 14px; background: #fffdf5; border-radius: 10px; color: #5f7452; font-size: 12px; min-height: 50px; }
-.travel-shortcut-links a > svg:last-child { margin-left: auto; }
 .travel-shortcut-links a:active, .service-menu a:active { transform: scale(.98); }
 .services-experience .explore-heading > a { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; font-size: 11px; color: #819271; }
 .service-menu { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 27px; }

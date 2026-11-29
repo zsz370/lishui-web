@@ -1,0 +1,18 @@
+{
+  "case": "已部署源站手机朗读",
+  "answer": "天生桥的形成与明代人工开凿胭脂河有关。工匠用火烧水激的方法破岩开河，并保留巨石作为桥梁。",
+  "pageWidth": 378,
+  "stage": "/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+  "status": "正在朗读",
+  "viewportWidth": 378,
+  "navigation": {
+    "pressed": "false",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-idle.webp"
+  },
+  "welcome": {
+    "notice": "数字人形象与语音为 AI 生成 · 点击后播放语音",
+    "pressed": "true",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+    "text": "游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。"
+  }
+}

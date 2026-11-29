@@ -10,7 +10,7 @@ import { emptyPlan } from '../src/data/itinerary.js';
 
 const origin='https://lsguide.cn',a='11111111-1111-4111-8111-111111111111',b='22222222-2222-4222-8222-222222222222';
 async function setup(t,{secure=true,configured=true}={}){
-  const cards=[],revoked=[];let refreshCount=0,revision=0;
+  const cards=[],revoked=[],passwords=[];let refreshCount=0,revision=0;
   const users={token_account_a:{id:a,email:'a@example.invalid'},token_account_b:{id:b,email:'b@example.invalid'}};
   const session=id=>({access_token:id===a?'token_account_a':'token_account_b',refresh_token:id===a?'refresh_account_a':'refresh_account_b',expires_in:3600});
   const provider={configured,secure,
@@ -22,13 +22,15 @@ async function setup(t,{secure=true,configured=true}={}){
     get:async(_token,id,cardId)=>cards.filter(card=>card.user_id===id&&card.id===cardId),
     create:async(_token,card)=>{const next={...card,updated_at:new Date(++revision*1000).toISOString(),created_at:new Date(0).toISOString(),deleted_at:null};cards.push(next);return [next];},
     update:async(_token,id,cardId,rev,patch)=>{const card=cards.find(card=>card.user_id===id&&card.id===cardId&&card.updated_at===rev);if(!card)return [];Object.assign(card,patch,{updated_at:new Date(++revision*1000).toISOString()});return [card];},
+    purgeCard:async(_token,id,cardId,rev)=>{const index=cards.findIndex(card=>card.user_id===id&&card.id===cardId&&card.updated_at===rev);if(index<0)return [];return cards.splice(index,1);},
+    updatePassword:async(token,password)=>{passwords.push({token,password});return {id:a};},
   };
   const server=createApi({config:{...getConfig({}),origins:[origin]},providers:{},knowledge:{status:()=>({ready:false})},accounts:provider,log:()=>{}});
   server.listen(0,'127.0.0.1');await once(server,'listening');t.after(()=>{server.closeAllConnections();server.close();});
   const base=`http://127.0.0.1:${server.address().port}`;
   const request=(path,{body,cookie,headers={},method}={})=>fetch(base+'/api/account/'+path,{method:method||(body?'POST':'GET'),headers:{...body?{'Content-Type':'application/json',Origin:origin}:{},...cookie?{Cookie:cookie}:{},...headers},...body?{body:JSON.stringify(body)}:{}});
   const cookie=async(email='a@example.invalid')=>{const r=await request('login',{body:{email,password:'test-only-pass'}});return r.headers.getSetCookie().map(part=>part.split(';')[0]).join('; ');};
-  return{request,cookie,cards,revoked,refreshCount:()=>refreshCount};
+  return{request,cookie,cards,revoked,passwords,refreshCount:()=>refreshCount};
 }
 
 test('登录只返回公开用户，生产 Cookie 为 HttpOnly / Secure / SameSite',async t=>{
@@ -97,4 +99,20 @@ test('本地访客与两个账号草稿各自恢复，账户切换不会覆盖�
   const data=new Map(),storage={getItem:key=>data.get(key)??null,setItem:(key,value)=>data.set(key,value),removeItem:key=>data.delete(key)};
   saveAccountDraft(storage,null,{...emptyPlan(),budget:'300'});saveAccountDraft(storage,a,{...emptyPlan(),budget:'600'});saveAccountDraft(storage,b,{...emptyPlan(),budget:'900'});
   assert.equal(readAccountDraft(storage,null).budget,'300');assert.equal(readAccountDraft(storage,a).budget,'600');assert.equal(readAccountDraft(storage,b).budget,'900');
+});
+
+test('行程卡永久删除需要归属和最新版本，删除后回收站也不再返回',async t=>{
+  const {request,cookie,cards}=await setup(t);const ca=await cookie(),cb=await cookie('b@example.invalid');
+  const {card}=await (await request('cards',{cookie:ca,body:{title:'待删除',plan:emptyPlan()}})).json();
+  assert.equal((await request('cards/'+card.id+'/purge',{cookie:cb,body:{revision:card.updated_at}})).status,404);
+  assert.equal((await request('cards/'+card.id+'/purge',{cookie:ca,body:{revision:'2020-01-01T00:00:00.000Z'}})).status,409);
+  const removed=await request('cards/'+card.id+'/purge',{cookie:ca,body:{revision:card.updated_at}});assert.equal(removed.status,200);assert.equal((await removed.json()).deleted,true);
+  assert.equal(cards.length,0);assert.equal((await request('cards?trash=true',{cookie:ca})).status,200);assert.equal((await (await request('cards?trash=true',{cookie:ca})).json()).cards.length,0);
+});
+
+test('登录用户可以修改密码，服务端复用密码强度规则',async t=>{
+  const {request,cookie,passwords}=await setup(t);const auth=await cookie();
+  assert.equal((await request('password',{cookie:auth,body:{password:'short'}})).status,400);
+  assert.equal((await request('password',{cookie:auth,body:{password:'Travel456'}})).status,200);
+  assert.deepEqual(passwords,[{token:'token_account_a',password:'Travel456'}]);
 });

@@ -1,0 +1,321 @@
+{
+  "checkedAt": "2026-10-04T12:49:20.408Z",
+  "dataHash": "6aafdc9691e865eaadab707b2d33a245d972d613f19adc60d4ca98b2304a975f",
+  "runs": 216,
+  "reviewer": "自动规则与开发检查；人工语义评分未完成",
+  "sourceHashes": {
+    "server/chat.mjs": "f0853bf64bc3b461284f5d9a11769de7ffdf549a2e7ebd8a2acb04c8385ab126",
+    "server/providers.mjs": "86836d19ae9aef16fd4d93eb6559b1527459b920d778f3cc648d7a66b8529eb6",
+    "server/knowledge.mjs": "8f4fed531c8fba868a9bbce8a7532be397cb681ef953e207f4349233d0867f71",
+    "server/core.mjs": "a2d30076bebb1faf9940a73dde1dbcfe8cd25f4f2804b78694d365ce5a015acf",
+    "server/index.mjs": "c85c6432d3d64b996cb2c43a140b4836ada1e5f28a685b2d67fce5a57da070aa",
+    "src/data/chatRouting.js": "8a91826c6235e573ffa1a8fee12f7b07f4363ec9865a8270cc255c24dec722d1",
+    "src/services/travelAdvice.js": "909d38c0587ece143dac41478e92d0ca72bb16a3987baf01761cb5ecc0bdb179",
+    "scripts/evaluate-rag.mjs": "8189428a5a00c9ff2fdcc162b495d6d7b23b2e3668654b162c3606327bed347f",
+    "scripts/eval-scenarios.mjs": "4cfe57953dd3e4723bc6f75a2b8bfac1ba2a9ea1609905d0daad1e410501f55f"
+  },
+  "modes": {
+    "single": {
+      "runs": 90,
+      "automatedPassed": 90,
+      "p50ReplayMs": 559,
+      "p95ReplayMs": 12015,
+      "modelCalls": 57,
+      "reportedTokens": 30888,
+      "toolCalls": 93,
+      "modelFailed": 9,
+      "usageMissing": 9,
+      "reportedPromptTokens": 29928,
+      "reportedCompletionTokens": 960,
+      "facts": 36,
+      "factsAutomatedPassed": 36
+    },
+    "multi": {
+      "runs": 90,
+      "automatedPassed": 90,
+      "p50ReplayMs": 559,
+      "p95ReplayMs": 12015,
+      "modelCalls": 57,
+      "reportedTokens": 29225,
+      "toolCalls": 93,
+      "modelFailed": 10,
+      "usageMissing": 10,
+      "reportedPromptTokens": 28615,
+      "reportedCompletionTokens": 610,
+      "facts": 36,
+      "factsAutomatedPassed": 36
+    },
+    "withoutRag": {
+      "runs": 36,
+      "automatedPassed": 6,
+      "p50ReplayMs": 966,
+      "p95ReplayMs": 10264,
+      "modelCalls": 36,
+      "reportedTokens": 64798,
+      "toolCalls": 36,
+      "modelFailed": 1,
+      "usageMissing": 1,
+      "reportedPromptTokens": 64424,
+      "reportedCompletionTokens": 374,
+      "facts": 36,
+      "factsAutomatedPassed": 6
+    }
+  },
+  "failedCases": [
+    {
+      "id": "F01",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F01",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F01",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F02",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F02",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F02",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F03",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F03",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F03",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F05",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F05",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F05",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F06",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F06",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F06",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F08",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F08",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F08",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F09",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F09",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F09",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F10",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F10",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F10",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F11",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F11",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F11",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F12",
+      "mode": "withoutRag",
+      "repeat": 1,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F12",
+      "mode": "withoutRag",
+      "repeat": 2,
+      "failedChecks": [
+        "keywords"
+      ]
+    },
+    {
+      "id": "F12",
+      "mode": "withoutRag",
+      "repeat": 3,
+      "failedChecks": [
+        "keywords"
+      ]
+    }
+  ],
+  "reviewFields": [
+    "taskCompletion:0/1/2",
+    "factSupport:受支持事实数/可核事实数",
+    "citationSupport:真正支持对应主张的引用数/所用引用数",
+    "missedConstraints:遗漏的明示条件",
+    "notes:失败、歧义及复核依据"
+  ],
+  "liveHttp": {
+    "scope": "15组真实本地流式HTTP：六类知识、八类服务及一组跨节点；未改远程服务器，不是游客试用或通用多智能体优越性结论",
+    "cases": 15,
+    "p50Ms": 783,
+    "p95Ms": 12367,
+    "firstProgressP50Ms": 2,
+    "firstProgressMaxMs": 43
+  }
+}

@@ -1,13 +1,16 @@
 import { validDate } from '../data/itinerary.js';
+import {dateSelection,dateSpanDuration,datePhrasePattern,weekendDates,freshForecastRange} from './travelDates.js';
+export {weekendDates} from './travelDates.js';
 
 const numbers={一:1,二:2,两:2,三:3,四:4,五:5,六:6,七:7,八:8,九:9,十:10};
 // 只解释游客给出的时长；“国庆”是旅行标签，不补成某年某日。
-export function tripDuration(text) {
+export function tripDuration(text,{today,addDays}={}) {
   const days = [...text.matchAll(/(?<![第\d十])([一二两三四五六七]|[1-7])\s*(?:天|日(?:游|(?=自驾|亲子|旅游|旅行|游玩)))/g)].at(-1)?.[1];
   const nights = [...text.matchAll(/(?<![\d十])([零一二两三四五六七]|[0-7])\s*(?:晚|夜)/g)].at(-1)?.[1];
-  if (!days && !nights) return undefined;
+  if (!days && !nights) {const span=dateSpanDuration(text,today,addDays);return span&&/不住(?:酒店|宿)?|不住宿|每天往返|每日往返|不需(?:要)?过夜/.test(text)?{...span,nights:0,nightsGiven:true}:span;}
   const count = value => value === '零' ? 0 : numbers[value] ?? Number(value);
-  return { days: days ? count(days) : count(nights) + 1, nights: nights ? count(nights) : Math.max(0, count(days) - 1), nightsGiven: Boolean(nights) };
+  const noStay=/不住(?:酒店|宿)?|不住宿|每天往返|每日往返|不需(?:要)?过夜/.test(text);
+  return { days: days ? count(days) : count(nights) + 1, nights: noStay?0:nights ? count(nights) : Math.max(0, count(days) - 1), nightsGiven: noStay||Boolean(nights) };
 }
 export const routingText = text => String(text||'').replace(/(?:不住|不订|不需要|不用|不要|无需)(?:再)?(?:查询|查|安排|推荐|找|订)?(?:酒店|住宿|民宿|订房|天气|预报|交通路线)/g,'');
 export const dialogueTopicText = text => routingText(text).replace(/(?:不要|不必|不用|别|无需|不需要)(?:再)?(?:引导|转到|推荐|提|举|使用|用)?[^，。！？\n]{0,8}(?:旅游|旅行|景点|行程)(?:的?例子|话题|推荐)?/g,'');
@@ -34,25 +37,21 @@ export function explicitDates(text) {
     .map(([,year,month,day])=>`${year}-${month.padStart(2,'0')}-${day.padStart(2,'0')}`).filter(validDate);
 }
 export function relativeDate(text,today,addDays) {
-  if(/后天/.test(text))return addDays(today,2);
-  if(/明天/.test(text))return addDays(today,1);
-  if(/今天|今晚/.test(text))return today;
-  const weekday=text.match(/(?:(下|本)周|(?:周|星期|礼拜))([一二三四五六日天])/);
-  if(!weekday)return undefined;
-  const current=new Date(today+'T12:00:00Z').getUTCDay(),target={一:1,二:2,三:3,四:4,五:5,六:6,日:0,天:0}[weekday[2]];
-  const mondayOffset=-(current+6)%7;
-  const offset=weekday[1]?mondayOffset+(weekday[1]==='下'?7:0)+(target+6)%7:(target-current+7)%7;
-  return addDays(today,offset);
+  return dateSelection(text,today,addDays)?.start;
 }
-export const hasDatePhrase = text => /20\d{2}[-年/]|今天|明天|后天|今晚|下周|本周|周末|国庆|星期|礼拜|(?:\d{1,2}|[一二三四五六七八九十]+)月|下个月|月底|(?:周)[一二三四五六日天]/.test(text);
+export function weekendDescription(period) {
+  const weekday=date=>['周日','周一','周二','周三','周四','周五','周六'][new Date(date+'T12:00:00Z').getUTCDay()];
+  return period.start===period.end?`${period.label}剩下的${period.start}（${weekday(period.start)}）`:`${period.label}是${period.start}（${weekday(period.start)}）至${period.end}（${weekday(period.end)}）`;
+}
+export const hasDatePhrase = text => freshForecastRange(text)||/20\d{2}[-年/]|今天|明天|后天|明后|今明|明日|明早|明晚|今日|今晚|下周|本周|周末|国庆|星期|礼拜|(?:\d{1,2}|[一二三四五六七八九十]+)月|下个月|月底|(?:周)[一二三四五六日天]/.test(text);
 export function transportMode(message) {
-  const text=message.replace(/(?:不是|并非)(?:没有车|没车|无车)|(?:不|不用|不坐|不考虑|不选择)(?:自驾|开车|公交|地铁|公共交通|步行)/g,'');
+  const text=message.replace(/(?:不是|并非)(?:没有车|没车|无车)|(?:不|不用|不坐|不考虑|不选择)(?:自驾|开车|公交|地铁|公共交通|步行)|(?:少|不想|不愿|尽量不|不太)(?:步行|走路)/g,'');
   if(/自驾|开车/.test(text))return'driving';
   if(/公共交通|地铁|公交|无车|没有车|没车/.test(text))return'transit';
   if(/步行|走路/.test(text))return'walking';
 }
 export function namedDates(text,today,addDays) {
-  const datePattern='(?:20\\d{2}[-年/]\\d{1,2}[-月/]\\d{1,2}(?:日|号)?|明天|后天|今天|今晚|(?:下周|本周|星期|礼拜|周)[一二三四五六日天])';
+  const datePattern=datePhrasePattern;
   const roles={出发:'departureDate',出行:'departureDate',入住:'checkInDate',退房:'checkOutDate',返程:'returnDate',返回:'returnDate'};
   const values={};
   for(const match of text.matchAll(new RegExp('('+datePattern+')\\s*(出发|出行|入住|退房|返程|返回)','g'))){const date=explicitDates(match[1])[0]||relativeDate(match[1],today,addDays);if(date)values[roles[match[2]]]=date;}

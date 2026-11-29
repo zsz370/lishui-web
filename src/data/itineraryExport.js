@@ -5,6 +5,12 @@ export const EXPORT_LINE_HEIGHT = 48;
 export const EXPORT_MARGIN = 48;
 export const EXPORT_FIRST_LINE = 210;
 export const EXPORT_ROWS = 24;
+// Short trips do not need a mostly empty, fixed-height image. Full pages keep
+// the existing export limit and every wrapped line remains visible.
+export function exportPageHeight(rows) {
+  if (!Number.isInteger(rows) || rows < 0 || rows > EXPORT_ROWS) throw new Error('无效行程卡行数');
+  return Math.max(640, EXPORT_FIRST_LINE + rows * EXPORT_LINE_HEIGHT + 138);
+}
 
 // 保留原文本的每个字符；长链接按实际字宽换行，不截断或以省略号代替出处。
 export function wrapExportText(text, measure, width) {

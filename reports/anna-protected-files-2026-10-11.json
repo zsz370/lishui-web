@@ -1,0 +1,16 @@
+{
+  "changedExistingFiles": [
+    "src/components/ChatPanel.jsx",
+    "src/components/WelcomeGuide.jsx",
+    "src/services/answerSpeech.js",
+    "server/index.mjs",
+    "scripts/answer-speech.test.mjs",
+    "scripts/batch3-usability.test.mjs",
+    "scripts/build-offline-demo.mjs",
+    "scripts/route-quality.test.mjs",
+    "package.json"
+  ],
+  "coreAndChatUnchanged": true,
+  "auditedCorpusUnchanged": true,
+  "textModelConfigUnchanged": true
+}

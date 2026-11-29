@@ -1,0 +1,8 @@
+[
+  "scripts/conversation-history.test.mjs",
+  "scripts/conversation-store.test.mjs",
+  "src/components/GuideHistory.css",
+  "src/components/GuideHistory.jsx",
+  "src/data/guideSession.jsx",
+  "src/services/conversationHistory.js"
+]

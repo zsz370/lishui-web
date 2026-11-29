@@ -1,0 +1,24 @@
+{
+  "changedProtectedFiles": [
+    "src\\data\\itineraryExport.js"
+  ],
+  "serverAndAuditedContentUnchanged": true,
+  "animations": [
+    {
+      "path": "public/assets/personas/transparent/01_huaiyuanjie-idle.webp",
+      "bytes": 469916,
+      "frames": 40,
+      "durationMs": 2499,
+      "loop": 0,
+      "transparentCorners": "all frames"
+    },
+    {
+      "path": "public/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+      "bytes": 862208,
+      "frames": 73,
+      "durationMs": 4562,
+      "loop": 0,
+      "transparentCorners": "all frames"
+    }
+  ]
+}

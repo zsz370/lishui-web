@@ -1,0 +1,18 @@
+{
+  "base": "https://lsguide.cn",
+  "pathsAndAssetsMatched": [
+    "/",
+    "/atlas",
+    "/guide",
+    "/nodes",
+    "/itinerary",
+    "/login",
+    "/assets/index-KCoNIjCc.js",
+    "/assets/index-DvpafsLr.css",
+    "/assets/Atlas-DMTI8BaN.css",
+    "/assets/guide/voice/anna-v2-welcome-01.mp3",
+    "/assets/guide/voice/anna-v2-welcome-02.mp3",
+    "/assets/guide/voice/anna-v2-welcome-03.mp3"
+  ],
+  "release": "20261014-atlas-speech-9c75858eb6"
+}

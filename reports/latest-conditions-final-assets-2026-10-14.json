@@ -1,0 +1,12 @@
+{
+  "release": "20261014-latest-conditions-85f3973923",
+  "assetHashesMatched": [
+    "/assets/display/hero-lakeside-960.webp",
+    "/assets/index-C7qKi9_7.js",
+    "/assets/index-DvpafsLr.css",
+    "/assets/personas/transparent/01_huaiyuanjie-avatar.webp"
+  ],
+  "backendFilesEquivalentTo17ScenarioRelease": 80,
+  "publicJsonAndSseCasesPassed": 17,
+  "mainBundle": "index-C7qKi9_7.js"
+}

@@ -1,0 +1,22 @@
+{
+  "packId": "3a014cf319222e3dc7ef29397049338a344d4ce909d354192f3a6d7ae98c9866",
+  "sourceHashes": {
+    "cases.json": "d04573fb5d9cd38a8cfb9cead7e7c8a24ea08b49f9443640f711645d38041c11",
+    "results.local.json": "4f97368039596f2412bb36d7be17763ffd07845112d75aea79347f5cf85843ce",
+    "tool-snapshots.local.json": "def5b08117169c04fdd5343ef1f6ecf369d0ab95b4f3ba4a9f98c13ba9ecc12b",
+    "summary.json": "e08002c8bc9830d76914c62aff39d7aef3a24c4f0aab15b154963d56e924af78"
+  },
+  "cards": 216,
+  "modes": {
+    "single": 90,
+    "multi": 90,
+    "withoutRag": 36
+  },
+  "humanScoresWritten": 0,
+  "htmlSha256": "8e4673119be002a04af70faca9039a3d2cc455a8d713168c2a49f2cd331ac4e1",
+  "limitations": [
+    "隐藏分组标签并打散顺序；输出中的角色文字和展开的原始输出仍可能暴露分组，不构成严格盲评。",
+    "天气/住宿/路线按采集时证据核对，不能拿今天的结果判断历史查询。",
+    "评分为人工填写，未填写不计零分；默认没有人工正确率或优势结论。"
+  ]
+}

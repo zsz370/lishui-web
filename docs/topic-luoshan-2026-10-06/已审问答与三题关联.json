@@ -1,0 +1,213 @@
+{
+  "date": "2026-10-06",
+  "type": "公开资料整理，非原创采录",
+  "qa": [
+    {
+      "id": "c_ldl:骆山大龙是几级非遗？",
+      "nodeId": "c_ldl",
+      "expertId": "04_dalonggu",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙是几级非遗？",
+      "answer": "国家级。中国非遗网列明“龙舞（骆山大龙）”为2008年第二批国家级非遗扩展项目，编号Ⅲ-4，申报地区为江苏省溧水区，保护单位为南京市溧水区文化馆。",
+      "keys": [
+        "几级",
+        "哪一级",
+        "国家级",
+        "非遗"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙有多大？",
+      "nodeId": "c_ldl",
+      "expertId": "04_dalonggu",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙有多大？",
+      "answer": "中国非遗网的项目介绍记载，传统骆山大龙长近百米，龙身24节，参与者约500人，分别承担舞龙、掌旗、掌灯和伴奏等工作。这是传统形制的资料描述，不代表每一场当代演出的规模都完全相同。",
+      "keys": [
+        "多大",
+        "龙身",
+        "多少人",
+        "几节",
+        "24节",
+        "500人"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙什么时候能看？",
+      "nodeId": "c_ldl",
+      "expertId": "04_dalonggu",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙什么时候能看？",
+      "answer": "中国非遗网记载的传统活动时段是农历腊月二十四至次年正月十八。这描述的是传统习俗，并非2026年或下一年度的演出日历；实际能否观看、哪天哪场，请以骆山村、保护单位或主办方当年公布的安排为准。",
+      "keys": [
+        "什么时候",
+        "正月",
+        "档期",
+        "时间",
+        "能看"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:骆山大龙为什么是断尾的？",
+      "nodeId": "c_ldl",
+      "expertId": "04_dalonggu",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "骆山大龙为什么是断尾的？",
+      "answer": "中国非遗网记载了一则民间传说：杨培庵在庙中避雨，遇到受罚断尾的小白龙，心生怜悯，带回家乡；村民后来按它的样子扎龙，故事便这样解释了断尾形制。可以把它作为乡土故事欣赏。传说与史实需要分开，不能把救龙故事当作真实历史事件；以上传说尚无史料确证。",
+      "keys": [
+        "断尾",
+        "白龙",
+        "传说"
+      ],
+      "kind": "legend",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:在哪能看到骆山大龙？",
+      "nodeId": "c_ldl",
+      "expertId": "04_dalonggu",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "在哪能看到骆山大龙？",
+      "answer": "骆山大龙的传统所在地是溧水区和凤镇骆山村。想看现场表演，先向村方、保护单位溧水区文化馆或活动主办方确认当年地点与档期。南京市人大2025年5月报道骆山大龙文化展示馆当时正在建设、计划当年年底完工；建设计划不证明今天已经开放，本次也未确认常年展陈、扎龙或刺绣体验，不能承诺随到随看。",
+      "keys": [
+        "在哪能看到",
+        "了解渠道",
+        "骆山村"
+      ],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-05",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        },
+        {
+          "label": "南京市人大：骆山大龙文化展示馆建设报道（2025）",
+          "url": "https://rd.nanjing.gov.cn/dbfc/202505/t20250520_5565756.html",
+          "publishedAt": "2025-05-20"
+        }
+      ]
+    },
+    {
+      "id": "c_ldl:溧水一共有多少项非遗？",
+      "nodeId": "c_ldl",
+      "expertId": "04_dalonggu",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "溧水一共有多少项非遗？",
+      "answer": "本次尚未取得按同一日期和统计口径汇总的溧水完整现行名录，因此不给当前精确总数。已核对的例子包括国家级骆山大龙，省级洪蓝玉带糕制作技艺、溧水剪纸，以及市级石臼渔歌、洪蓝手抓鸡制作技艺等。总数还需区文旅部门的完整名录核定，不能把不同批次、公示与正式名单直接相加。",
+      "keys": [
+        "多少项",
+        "多少非遗",
+        "几项非遗",
+        "非遗总量",
+        "有多少非遗",
+        "非遗有多少"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        },
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        },
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "identity",
+      "question": "正式名录里的骆山大龙，属于哪一类、哪一级？",
+      "referenceId": "c_ldl:骆山大龙是几级非遗？",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "question": "资料中“24节、约500人”的描述，可以怎样使用？",
+      "referenceId": "c_ldl:骆山大龙有多大？",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    },
+    {
+      "id": "legend",
+      "question": "杨培庵救下断尾小白龙的故事，应怎样向同行者讲述？",
+      "referenceId": "c_ldl:骆山大龙为什么是断尾的？",
+      "sources": [
+        {
+          "label": "中国非遗网：龙舞（骆山大龙）",
+          "url": "https://www.ihchina.cn/project_details/12838",
+          "publishedAt": "2008"
+        }
+      ]
+    }
+  ],
+  "newKnowledgeAdded": false
+}

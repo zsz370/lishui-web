@@ -37,6 +37,7 @@ test('无docs、无私钥、无本地向量的新工作目录也能运行整套�
  for(const folder of ['src','server','scripts','public'])await cp(join(root,folder),join(temp,folder),{recursive:true});
  await mkdir(join(temp,'config'));await cp(join(root,'config/agent-system.plan.js'),join(temp,'config/agent-system.plan.js'));
  await cp(join(root,'package.json'),join(temp,'package.json'));
+ await cp(join(root,'index.html'),join(temp,'index.html'));
  await assert.rejects(()=>access(join(temp,'docs')));await assert.rejects(()=>access(join(temp,'config/integrations.env.local')));await assert.rejects(()=>access(join(temp,'runtime.local')));
  const tests=(await readdir(join(temp,'scripts'))).filter(name=>name.endsWith('test.mjs')&&name!=='review-integrity.test.mjs').map(name=>'scripts/'+name);
  const childEnvironment={...process.env};delete childEnvironment.NODE_TEST_CONTEXT;

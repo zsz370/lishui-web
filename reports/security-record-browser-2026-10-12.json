@@ -1,0 +1,448 @@
+{
+  "entrance": [
+    {
+      "bottom": {
+        "bottom": 900,
+        "height": 88,
+        "left": 0,
+        "right": 1440,
+        "top": 812,
+        "width": 1440,
+        "x": 0,
+        "y": 812
+      },
+      "enter": {
+        "bottom": 683.2916870117188,
+        "height": 54,
+        "left": 80,
+        "right": 244.33334350585935,
+        "top": 629.2916870117188,
+        "width": 164.33334350585938,
+        "x": 80,
+        "y": 629.2916870117188
+      },
+      "height": 900,
+      "icon": [
+        {
+          "complete": true,
+          "naturalWidth": 36,
+          "rect": {
+            "bottom": 866,
+            "height": 20,
+            "left": 699.4896240234375,
+            "right": 719.4896240234375,
+            "top": 846,
+            "width": 20,
+            "x": 699.4896240234375,
+            "y": 846
+          }
+        }
+      ],
+      "links": [
+        {
+          "href": "https://beian.miit.gov.cn/",
+          "rect": {
+            "bottom": 878,
+            "height": 44,
+            "left": 543.9896240234375,
+            "right": 681.4896240234375,
+            "top": 834,
+            "width": 137.5,
+            "x": 543.9896240234375,
+            "y": 834
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏ICP备2026032900号-2"
+        },
+        {
+          "href": "https://beian.mps.gov.cn/#/query/webSearch?code=32011302323448",
+          "rect": {
+            "bottom": 878,
+            "height": 44,
+            "left": 699.4896240234375,
+            "right": 896.0104675292969,
+            "top": 834,
+            "width": 196.52084350585935,
+            "x": 699.4896240234375,
+            "y": 834
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏公网安备32011302323448号"
+        }
+      ],
+      "width": 1440
+    },
+    {
+      "bottom": {
+        "bottom": 1024,
+        "height": 88,
+        "left": 0,
+        "right": 768,
+        "top": 936,
+        "width": 768,
+        "x": 0,
+        "y": 936
+      },
+      "enter": {
+        "bottom": 691.7916870117188,
+        "height": 54,
+        "left": 56,
+        "right": 220.33334350585935,
+        "top": 637.7916870117188,
+        "width": 164.33334350585938,
+        "x": 56,
+        "y": 637.7916870117188
+      },
+      "height": 1024,
+      "icon": [
+        {
+          "complete": true,
+          "naturalWidth": 36,
+          "rect": {
+            "bottom": 990,
+            "height": 20,
+            "left": 363.4895935058594,
+            "right": 383.4895935058594,
+            "top": 970,
+            "width": 20,
+            "x": 363.4895935058594,
+            "y": 970
+          }
+        }
+      ],
+      "links": [
+        {
+          "href": "https://beian.miit.gov.cn/",
+          "rect": {
+            "bottom": 1002,
+            "height": 44,
+            "left": 207.98959350585935,
+            "right": 345.4895935058594,
+            "top": 958,
+            "width": 137.5,
+            "x": 207.98959350585935,
+            "y": 958
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏ICP备2026032900号-2"
+        },
+        {
+          "href": "https://beian.mps.gov.cn/#/query/webSearch?code=32011302323448",
+          "rect": {
+            "bottom": 1002,
+            "height": 44,
+            "left": 363.4895935058594,
+            "right": 560.0104370117188,
+            "top": 958,
+            "width": 196.52084350585935,
+            "x": 363.4895935058594,
+            "y": 958
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏公网安备32011302323448号"
+        }
+      ],
+      "width": 768
+    },
+    {
+      "bottom": {
+        "bottom": 844,
+        "height": 160,
+        "left": 0,
+        "right": 390,
+        "top": 684,
+        "width": 390,
+        "x": 0,
+        "y": 684
+      },
+      "enter": {
+        "bottom": 492.84375,
+        "height": 52,
+        "left": 28,
+        "right": 182.33334350585935,
+        "top": 440.84375,
+        "width": 154.33334350585938,
+        "x": 28,
+        "y": 440.84375
+      },
+      "height": 844,
+      "icon": [
+        {
+          "complete": true,
+          "naturalWidth": 36,
+          "rect": {
+            "bottom": 816,
+            "height": 20,
+            "left": 96.73958587646484,
+            "right": 116.73958587646484,
+            "top": 796,
+            "width": 20,
+            "x": 96.73958587646484,
+            "y": 796
+          }
+        }
+      ],
+      "links": [
+        {
+          "href": "https://beian.miit.gov.cn/",
+          "rect": {
+            "bottom": 784,
+            "height": 44,
+            "left": 126.25,
+            "right": 263.75,
+            "top": 740,
+            "width": 137.5,
+            "x": 126.25,
+            "y": 740
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏ICP备2026032900号-2"
+        },
+        {
+          "href": "https://beian.mps.gov.cn/#/query/webSearch?code=32011302323448",
+          "rect": {
+            "bottom": 828,
+            "height": 44,
+            "left": 96.73958587646484,
+            "right": 293.2604293823242,
+            "top": 784,
+            "width": 196.52084350585935,
+            "x": 96.73958587646484,
+            "y": 784
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏公网安备32011302323448号"
+        }
+      ],
+      "width": 390
+    },
+    {
+      "bottom": {
+        "bottom": 640,
+        "height": 160,
+        "left": 0,
+        "right": 360,
+        "top": 480,
+        "width": 360,
+        "x": 0,
+        "y": 480
+      },
+      "enter": {
+        "bottom": 387.34375,
+        "height": 52,
+        "left": 28,
+        "right": 182.33334350585935,
+        "top": 335.34375,
+        "width": 154.33334350585938,
+        "x": 28,
+        "y": 335.34375
+      },
+      "height": 640,
+      "icon": [
+        {
+          "complete": true,
+          "naturalWidth": 36,
+          "rect": {
+            "bottom": 612,
+            "height": 20,
+            "left": 81.73958587646484,
+            "right": 101.73958587646484,
+            "top": 592,
+            "width": 20,
+            "x": 81.73958587646484,
+            "y": 592
+          }
+        }
+      ],
+      "links": [
+        {
+          "href": "https://beian.miit.gov.cn/",
+          "rect": {
+            "bottom": 580,
+            "height": 44,
+            "left": 111.25,
+            "right": 248.75,
+            "top": 536,
+            "width": 137.5,
+            "x": 111.25,
+            "y": 536
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏ICP备2026032900号-2"
+        },
+        {
+          "href": "https://beian.mps.gov.cn/#/query/webSearch?code=32011302323448",
+          "rect": {
+            "bottom": 624,
+            "height": 44,
+            "left": 81.73958587646484,
+            "right": 278.2604293823242,
+            "top": 580,
+            "width": 196.52084350585935,
+            "x": 81.73958587646484,
+            "y": 580
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏公网安备32011302323448号"
+        }
+      ],
+      "width": 360
+    },
+    {
+      "bottom": {
+        "bottom": 375.3333435058594,
+        "height": 160,
+        "left": 0,
+        "right": 667.3333740234375,
+        "top": 215.33334350585935,
+        "width": 667.3333740234375,
+        "x": 0,
+        "y": 215.33334350585935
+      },
+      "enter": {
+        "bottom": 206.2604217529297,
+        "height": 44,
+        "left": 28,
+        "right": 172.33334350585938,
+        "top": 162.2604217529297,
+        "width": 144.33334350585938,
+        "x": 28,
+        "y": 162.2604217529297
+      },
+      "height": 375,
+      "icon": [
+        {
+          "complete": true,
+          "naturalWidth": 36,
+          "rect": {
+            "bottom": 347.3333435058594,
+            "height": 20,
+            "left": 235.40625,
+            "right": 255.40625,
+            "top": 327.3333435058594,
+            "width": 20,
+            "x": 235.40625,
+            "y": 327.3333435058594
+          }
+        }
+      ],
+      "links": [
+        {
+          "href": "https://beian.miit.gov.cn/",
+          "rect": {
+            "bottom": 315.3333435058594,
+            "height": 44,
+            "left": 264.91668701171875,
+            "right": 402.4166870117187,
+            "top": 271.3333435058594,
+            "width": 137.5,
+            "x": 264.91668701171875,
+            "y": 271.3333435058594
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏ICP备2026032900号-2"
+        },
+        {
+          "href": "https://beian.mps.gov.cn/#/query/webSearch?code=32011302323448",
+          "rect": {
+            "bottom": 359.3333435058594,
+            "height": 44,
+            "left": 235.40625,
+            "right": 431.9270935058594,
+            "top": 315.3333435058594,
+            "width": 196.52084350585935,
+            "x": 235.40625,
+            "y": 315.3333435058594
+          },
+          "rel": "noopener noreferrer",
+          "target": "_blank",
+          "text": "苏公网安备32011302323448号"
+        }
+      ],
+      "width": 667
+    }
+  ],
+  "footer": {
+    "footer": {
+      "bottom": 843.8646240234375,
+      "height": 375.9479370117187,
+      "left": 0,
+      "right": 374.6666870117187,
+      "top": 467.9166870117187,
+      "width": 374.6666870117187,
+      "x": 0,
+      "y": 467.9166870117187
+    },
+    "height": 844,
+    "icon": [
+      {
+        "complete": true,
+        "naturalWidth": 36,
+        "rect": {
+          "bottom": 670.8646240234375,
+          "height": 20,
+          "left": 18,
+          "right": 38,
+          "top": 650.8646240234375,
+          "width": 20,
+          "x": 18,
+          "y": 650.8646240234375
+        }
+      }
+    ],
+    "links": [
+      {
+        "href": "https://beian.miit.gov.cn/",
+        "rect": {
+          "bottom": 638.8646240234375,
+          "height": 44,
+          "left": 18,
+          "right": 155.5,
+          "top": 594.8646240234375,
+          "width": 137.5,
+          "x": 18,
+          "y": 594.8646240234375
+        },
+        "rel": "noopener noreferrer",
+        "target": "_blank",
+        "text": "苏ICP备2026032900号-2"
+      },
+      {
+        "href": "https://beian.mps.gov.cn/#/query/webSearch?code=32011302323448",
+        "rect": {
+          "bottom": 682.8646240234375,
+          "height": 44,
+          "left": 18,
+          "right": 214.52084350585935,
+          "top": 638.8646240234375,
+          "width": 196.52084350585935,
+          "x": 18,
+          "y": 638.8646240234375
+        },
+        "rel": "noopener noreferrer",
+        "target": "_blank",
+        "text": "苏公网安备32011302323448号"
+      }
+    ],
+    "tabbar": {
+      "bottom": 844.0000419616699,
+      "height": 62.66666793823242,
+      "left": 0,
+      "right": 374.6666870117187,
+      "top": 781.3333740234375,
+      "width": 374.6666870117187,
+      "x": 0,
+      "y": 781.3333740234375
+    },
+    "width": 390
+  }
+}

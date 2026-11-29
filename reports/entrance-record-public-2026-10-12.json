@@ -1,0 +1,16 @@
+{
+  "homepage": {
+    "status": 200,
+    "moduleReferencesMatch": true
+  },
+  "/assets/EntranceCover-B3UQtwZI.js": {
+    "status": 200,
+    "shaMatchesBuild": true,
+    "recordNumberPresent": true,
+    "officialLinkPresent": true
+  },
+  "/assets/EntranceCover-Dm9veAoL.css": {
+    "status": 200,
+    "shaMatchesBuild": true
+  }
+}

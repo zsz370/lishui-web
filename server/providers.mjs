@@ -3,6 +3,7 @@ import { execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { AppError, requireValue, upstream, safeUrl, textField, dates, today } from './core.mjs';
 import { readModelStream } from './modelStream.mjs';
+import { groundingMessages } from './answerEvidence.mjs';
 import { normalizeStaySearch, stayProviderSort, stayQueryKeyword, selectStayHotels } from './staySearch.mjs';
 
 export function normalizeHotels(raw, query) {
@@ -36,6 +37,9 @@ export function createProviders(config, fetcher = fetch, runFile = execFile, { s
     return upstream('硅基流动', `${service.base}/${path}`, options, request);
   };
   const providers = {
+    async verifyEvidence(payload,{timeoutMs=10000}={}) {
+      return JSON.parse(await providers.generate(groundingMessages(payload),{structured:true,timeoutMs,maxTokens:500}));
+    },
     async generateStream(messages, { onDelta = () => {}, timeoutMs = 30000, maxTokens = 650, temperature = 0 } = {}) {
       const started = Date.now(); let usage;
       try {
@@ -48,10 +52,10 @@ export function createProviders(config, fetcher = fetch, runFile = execFile, { s
         metrics('generate_stream', started, 'completed', usage); return result.content;
       } catch (error) { metrics('generate_stream', started, signal?.aborted ? 'cancelled' : 'failed', usage); throw error; }
     },
-    async generate(messages, { structured = false, timeoutMs = 12000 } = {}) {
+    async generate(messages, { structured = false, timeoutMs = 12000, maxTokens = structured ? 220 : 650 } = {}) {
       const started=Date.now();let usage;
       try {
-      const body = await silicon(config.llm, 'chat/completions', { model: config.llm.model, messages, temperature: 0, max_tokens: structured ? 220 : 650, enable_thinking: false, ...(structured ? { response_format: { type: 'json_object' } } : {}) }, timeoutMs);
+      const body = await silicon(config.llm, 'chat/completions', { model: config.llm.model, messages, temperature: 0, max_tokens: Math.max(1,Math.min(1200,maxTokens)), enable_thinking: false, ...(structured ? { response_format: { type: 'json_object' } } : {}) }, timeoutMs);
       usage=body.usage;
       const choice = body.choices?.[0];
       if (!choice?.message?.content || choice.finish_reason === 'length') throw new AppError('UPSTREAM_FAILED', '模型未返回完整答复', 502);

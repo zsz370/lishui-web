@@ -1,0 +1,19 @@
+{
+  "baseline": "20261014-latest-conditions-85f3973923",
+  "files": [
+    "index.html",
+    "public/assets/brand/apple-touch-icon-v1.png",
+    "public/assets/brand/favicon-32-v1.png",
+    "public/assets/brand/lishui-mark-512-v1.png",
+    "public/assets/brand/lishui-mark-v1.svg",
+    "public/favicon.ico",
+    "scripts/ordered-requests.test.mjs",
+    "scripts/review-integrity.test.mjs",
+    "scripts/site-icon.test.mjs",
+    "server/questionTasks.mjs",
+    "src/services/conversationContext.js",
+    "src/services/itineraryIntent.js",
+    "src/services/itineraryRecommendation.js",
+    "src/services/questionTasks.js"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "categoryChecks": [
+    {
+      "cards": 9,
+      "groups": 1,
+      "name": "山水",
+      "url": "http://127.0.0.1:15197/atlas?cat=%E5%B1%B1%E6%B0%B4"
+    },
+    {
+      "cards": 7,
+      "groups": 1,
+      "name": "美食",
+      "url": "http://127.0.0.1:15197/atlas?cat=%E7%BE%8E%E9%A3%9F"
+    },
+    {
+      "cards": 10,
+      "groups": 1,
+      "name": "民俗",
+      "url": "http://127.0.0.1:15197/atlas?cat=%E6%B0%91%E4%BF%97"
+    },
+    {
+      "cards": 3,
+      "groups": 1,
+      "name": "街区",
+      "url": "http://127.0.0.1:15197/atlas?cat=%E8%A1%97%E5%8C%BA"
+    }
+  ],
+  "searchCheck": {
+    "cards": 3,
+    "query": " 陆家大龙 ",
+    "results": [
+      "陆家大龙",
+      "骆山大龙",
+      "何林坊双龙"
+    ]
+  },
+  "originAtlas": {
+    "bundle": [
+      "/assets/index-DNPb9lSB.js"
+    ],
+    "groups": [
+      {
+        "cards": 1,
+        "copyBelowPhoto": true,
+        "link": "查看更多山水",
+        "linkHeight": 44,
+        "name": "山水"
+      },
+      {
+        "cards": 1,
+        "copyBelowPhoto": true,
+        "link": "查看更多美食",
+        "linkHeight": 44,
+        "name": "美食"
+      },
+      {
+        "cards": 1,
+        "copyBelowPhoto": true,
+        "link": "查看更多民俗",
+        "linkHeight": 44,
+        "name": "民俗"
+      },
+      {
+        "cards": 1,
+        "copyBelowPhoto": true,
+        "link": "查看更多街区",
+        "linkHeight": 44,
+        "name": "街区"
+      }
+    ],
+    "overflow": false,
+    "toolsText": "搜索图鉴",
+    "url": "http://127.0.0.1:15185/atlas",
+    "viewport": {
+      "height": 852,
+      "width": 393
+    }
+  },
+  "originMore": {
+    "cards": 10,
+    "category": "民俗",
+    "groups": 1
+  },
+  "originHome": {
+    "lines": 1,
+    "overflow": false,
+    "scenes": [
+      "湖畔暮色",
+      "无想山",
+      "天生桥"
+    ],
+    "title": "山水之间\n遇见美溧"
+  },
+  "readerCategoryRetained": true,
+  "readerFocusVerified": true,
+  "originImages": [
+    {
+      "loaded": true,
+      "name": "天生桥·胭脂河资料配图"
+    },
+    {
+      "loaded": true,
+      "name": "洪蓝玉带糕资料配图"
+    },
+    {
+      "loaded": true,
+      "name": "骆山大龙资料配图"
+    },
+    {
+      "loaded": true,
+      "name": "通济街资料配图"
+    }
+  ]
+}

@@ -13,7 +13,7 @@ export async function readChatEvents(response, onProgress = () => {}, onAnswer =
     if (type === 'progress') onProgress(payload);
     if (type === 'answer') onAnswer(payload);
     if (type === 'result') result = payload;
-    if (type === 'error') throw new Error(payload.error?.message || '查询未完成，请重试。');
+    if (type === 'error') throw Object.assign(new Error(payload.error?.message || '查询未完成，请重试。'),{code:payload.error?.code});
   };
   try {
     while (true) {

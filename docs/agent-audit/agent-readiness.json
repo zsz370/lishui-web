@@ -1,0 +1,1810 @@
+{
+  "summary": {
+    "auditDate": "2026-10-04",
+    "phase": "本地RAG与多智能体工具协作试运行；原始语料全面审核及部署尚未完成",
+    "scope": "本地网页项目和原始数据包",
+    "agents": 12,
+    "originalDocuments": 99,
+    "originalQAFiles": 12,
+    "rawNonemptyQARows": 187,
+    "rowsWithQuestionAndAnswer": 181,
+    "incompleteRows": 6,
+    "reviewedWebQA": 65,
+    "approvedWebQA": 61,
+    "approvedNodeQA": 46,
+    "approvedServiceQA": 15,
+    "pendingWebQA": 4,
+    "agentsWithApprovedNodeQA": 7,
+    "agentsWithoutApprovedNodeQA": 5,
+    "agentsWithApprovedQA": 12,
+    "agentsWithoutApprovedQA": 0,
+    "approvedQAByKind": {
+      "fact": 33,
+      "guidance": 28
+    },
+    "nodes": 35,
+    "primaryNodes": 4,
+    "topicBoards": 4,
+    "currentSubgroups": 12,
+    "serviceModules": 8,
+    "staticPortraits": 12,
+    "staticAvatars": 12,
+    "sourceHashChecks": 111,
+    "originalFileInventoryCount": 157,
+    "globalCoordinator": "01_huaiyuanjie",
+    "ragBackendConnected": true,
+    "vectorIndexBuilt": true,
+    "vectorIndex": {
+      "ready": true,
+      "chunks": 61,
+      "dimensions": 1024,
+      "model": "BAAI/bge-m3",
+      "hash": "74134f20b166304a7616365995186783e611eb78ca426334b7f49130983eb4a2",
+      "builtAt": "2026-10-04T11:49:19.290Z"
+    },
+    "llmConnected": true,
+    "webSearchConnectedToApp": true,
+    "departmentalCoordinatorRuntime": true,
+    "coordinatedSynthesis": true,
+    "currentWeatherProvider": "和风天气服务端代理，实时与未来7天预报"
+  },
+  "agents": [
+    {
+      "id": "01_huaiyuanjie",
+      "name": "淮源姐",
+      "domain": "全域行程导览",
+      "sourceName": "淮源姐",
+      "legacyName": "阿城",
+      "rawDocuments": 9,
+      "rawQARows": 18,
+      "rawRowsWithQuestionAndAnswer": 16,
+      "incompleteRows": [
+        {
+          "path": "03_原始资料/数据包资源/QA_15条/QA导入_淮源姐.xlsx",
+          "sheet": "QA",
+          "row": 5
+        },
+        {
+          "path": "03_原始资料/数据包资源/QA_15条/QA导入_淮源姐.xlsx",
+          "sheet": "QA",
+          "row": 6
+        }
+      ],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D1_溧水全域导览手册.docx",
+          "sha256": "1da6afe30a6889290d419b2ec6b08d6aa14fa644818400904185f9a09c4e57ea",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D2_溧水自然山水景点.docx",
+          "sha256": "2c78117e34c4ca77cfacfe8d7398b3904ea270eb314c12d155fe59957ee15b10",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D3_溧水人文古迹与田园.docx",
+          "sha256": "dfb505a3d6355d41d01b778d5805f96244e96a564667345ad4d8088ba2d4d784",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D4_南京经典景点导览.docx",
+          "sha256": "7afd5fde680b48adf335be4b64f76e94174c6de7a4a33ff758b351271228b9a0",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D5_溧水经典路线一日两日三日.docx",
+          "sha256": "f7cb09594454f133a6dd32a862f3dc21b2f19b57182c463b4e144ac8ff7c19bf",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D6_南京经典路线一日两日三日.docx",
+          "sha256": "2a78c674de2ebc763f9dc6202f4b83b11d9fdf8f113f3493dcff9f49d64a0199",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D7_主题路线库亲子研学美食夜游.docx",
+          "sha256": "654346592695c1f93aec40470eb4f3cc3dbf85df5ce7176e8080a4d1a75223ff",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D8_「几天×人数×偏好」推荐规则库.docx",
+          "sha256": "306f4cad7fdd52014e48fc1322403c330a43f6fd43b811e69a095314fdbeffda",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/01_淮源姐/D9_南京—溧水联动行程4天样板.docx",
+          "sha256": "401ca1c33830582ab16edde516c5b1527662521738cc3aaab6b82072357815ac",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/01_淮源姐_溧水全域行程导览.pdf",
+          "sha256": "2f39212c5c7234d880f867bfb59b678efed9e0c0f5a6f444aae88b0cc7c16c7d",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿城_10_当季主题游：金秋溧水三日攻略.docx",
+          "sha256": "f954df5a6a05637f90d744af50e479d7673ab007a94365081575d00601361100",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿城 · 全域导览_知识文档1.docx",
+          "sha256": "7b6e98340a53473f43b0d4bf2a8bcb56d4fce7334d8cc761ea98ae62e7535efc",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [],
+      "serviceModules": [
+        {
+          "id": "planning",
+          "name": "日常与行程",
+          "status": "server_tools_and_guidance"
+        }
+      ],
+      "approvedNodeQA": 0,
+      "approvedServiceQA": 3,
+      "approvedQA": 3,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "service:planning:只有一天时间，推荐哪条线？",
+        "service:planning:安排溧水行程前要准备哪些信息？",
+        "service:planning:溧水行程能进入未开放区域吗？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/01_huaiyuanjie.webp",
+        "avatar": "/assets/personas/01_huaiyuanjie-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "已有3条行程基础QA；扩展条件识别、多轮约束与协作评测"
+    },
+    {
+      "id": "02_laizhusheng",
+      "name": "濑渚生",
+      "domain": "历史人文研学",
+      "sourceName": "濑渚生",
+      "legacyName": "阿墨",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D1_把县城当一间大教室研学总览与路线方案.docx",
+          "sha256": "96516702067754aafcf6b816b43c3eff1b7e26ea0054907780f3c6010a550a93",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D2_红色研学课堂：红色李巷与石臼渔歌.docx",
+          "sha256": "b8b17f6bc3bdeb9660fc28c2f63a1fda739d5927cbdd9d60773a34b1bde53440",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D3_农业研学课堂：傅家边的四季果园.docx",
+          "sha256": "69f5fce5a33caf8b3b1b4a01ee548b95615ae29c8f4795a7f020a051c1658a4c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D4_工业研学课堂：长安汽车的5G智能工厂.docx",
+          "sha256": "b9f5dc0dfecc95af72bba4556157d531501e2e7c084b1b8ca7703712086faa82",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D5_生态研学课堂：无想山与石臼湖.docx",
+          "sha256": "18bf2ed230040298653063e4a131f0a4912f235964a55aa49b3c9086a5aca5bd",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D6_非遗手作课堂：剪纸、老虎鞋与骆山大龙.docx",
+          "sha256": "21ee2b92011f22a93a49c3487348f6b093351cd2376d6177064fbb0bc395891e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D7_分龄问答语料：幼儿园小学中学.docx",
+          "sha256": "7afe0fed9fc185e249ca98c87ce813eb3efb80f06df2e4f15d8da6e4e908edd2",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/02_濑渚生/D8_研学安全与组织手册.docx",
+          "sha256": "bdb2f3f8e476d3cd4326875bfb4d22f760dadcd4f3cf778ce118c4409441879e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/02_濑渚生_溧水历史人文研学.pdf",
+          "sha256": "827c74ae33d5fa1387607f0c864cbf2811152545cd30b14a4e422c6dc3a670ac",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿墨_10_一日研学方案包.docx",
+          "sha256": "e3ce3efae8a326daac15ac3212aae2dcbb8bf4376ada451d6e554116bf36a9b0",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿墨_11_研学导师带团 SOP.docx",
+          "sha256": "ee42d89cb49a61638717d28ef17cc1b41e0305d39590b79df87891814cdf5292",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿墨 · 研学导师_知识文档.docx",
+          "sha256": "0d87e79e781f4e7f36f9fca9f2d0dcf1a58b32012a5b5840a2652bc7b9626eae",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "n_djs",
+          "name": "大金山国防园"
+        },
+        {
+          "id": "n_zy",
+          "name": "周园"
+        }
+      ],
+      "serviceModules": [],
+      "approvedNodeQA": 4,
+      "approvedServiceQA": 0,
+      "approvedQA": 4,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "n_zy:周园值得去吗？",
+        "n_djs:大金山国防园有哪些学习主题？",
+        "n_djs:大金山的展馆参观和训练体验一样吗？",
+        "n_djs:大金山国防园在哪里，周边有什么环境？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/02_laizhusheng.webp",
+        "avatar": "/assets/personas/02_laizhusheng-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "已有3条大金山基础QA；补周园与深度历史，核实预约与年龄适配"
+    },
+    {
+      "id": "03_yanzhike",
+      "name": "胭脂客",
+      "domain": "山水掌故讲述",
+      "sourceName": "胭脂客",
+      "legacyName": "老讲古",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D1_溧水建置沿革：从濑水到溧水.docx",
+          "sha256": "378167a8348c6355e681ec83d82c93ace2e46cc3dd5b61ba9aa66a8530936dbb",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D2_无想山得名与周邦彦.docx",
+          "sha256": "a26d3893c300382bc396d1816d3168a694e9e7e90c0174f65a2ac7ce521d264a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D3_天生桥开河传奇：胭脂河的由来.docx",
+          "sha256": "b39bb5e33d65db902e13c967d0b1f9038194fd48061dadac0693fc18ae50875b",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D4_溧水地名由来：石臼湖、东庐山、永寿塔.docx",
+          "sha256": "ccf76bd158df7e6bc86d7e1c1c9daf1c98019d3f710182080db7f6ae0e05c5e7",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D5_名人传记：韩熙载、袁枚与游历溧水的诗人们.docx",
+          "sha256": "cc790511ca0718e46be78f71c0697402130c79d0babbdecdee0d02b36d24babd",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D6_红色李巷抗战史.docx",
+          "sha256": "a298c158c9c03b361efaa12854bc338de04722d48e625b7bdd8f9c4ab8d25786",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D7_南京篇掌故：石头城、乌衣巷与金陵诗词.docx",
+          "sha256": "b66a9a90f3c3020c7a15df40143d6f76269505c34af97280a595334ad20f25f4",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/03_胭脂客/D8_说书人「抛钩子」金句集.docx",
+          "sha256": "d504dc258555b8f7b9ea9ae58afe287b0a74a381a16a048f11e60c83c8a366a4",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/03_胭脂客_溧水传说掌故说书.pdf",
+          "sha256": "a2a183ece3335752a7fbcec9c500611e556fa9954d005fe94c9cc162b6b994f2",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/老讲古_10_溧水十大掌故合集.docx",
+          "sha256": "ca1bbc23c1f99d235addc6d384d0a1ce1d5cfbf5de0685227c4eaba279720e7c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/老讲古_11_「一城一味」背后的县城故事.docx",
+          "sha256": "da1b69feab2f4b06a6a8f7aa85cddc2b20430fcb4c5a1cfc8405ac4190f81417",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/老讲古 · 城门官_知识文档.docx",
+          "sha256": "1901d139c055a6cad5dd1b1ee92e7b0c95124617b79348c3d5d45ef91ace5849",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "n_tsq",
+          "name": "天生桥·胭脂河"
+        },
+        {
+          "id": "n_wx",
+          "name": "无想山"
+        }
+      ],
+      "serviceModules": [],
+      "approvedNodeQA": 10,
+      "approvedServiceQA": 0,
+      "approvedQA": 10,
+      "pendingNodeQA": 1,
+      "approvedQuestionIds": [
+        "n_tsq:天生桥是天然的还是人工的？",
+        "n_tsq:胭脂河的水为什么是红的？",
+        "n_tsq:去天生桥要注意什么？",
+        "n_wx:周邦彦和溧水有什么关系？",
+        "n_wx:韩熙载是谁？",
+        "n_wx:无想山值得爬多久、怎么玩？",
+        "n_wx:无想山有哪些文化看点？",
+        "n_tsq:胭脂河开凿与漕运有什么关系？",
+        "n_tsq:天生桥行程里的停留时间怎样填写？",
+        "n_wx:无想山公共交通资料有哪些时效限制？"
+      ],
+      "pendingQuestions": [
+        {
+          "question": "无想山名字是怎么来的？",
+          "reason": "韩熙载改名及佛家无我解释尚缺可定位的地方文献，不能把相传改写为史实。"
+        }
+      ],
+      "images": {
+        "portrait": "/assets/personas/03_yanzhike.webp",
+        "avatar": "/assets/personas/03_yanzhike-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "补掌故来源；史实、传说、文学引文分别标注；核实无想山得名"
+    },
+    {
+      "id": "04_dalonggu",
+      "name": "大龙姑",
+      "domain": "龙舞与乡土手艺",
+      "sourceName": "大龙姑",
+      "legacyName": "阿绣",
+      "rawDocuments": 9,
+      "rawQARows": 16,
+      "rawRowsWithQuestionAndAnswer": 16,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D1_溧水非遗名录总览46项四档.docx",
+          "sha256": "db4daf0867333f327f6f0ca8205fdbae7dd313b661ec163ccfb955bcf0476cd6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D2_国家级骆山大龙.docx",
+          "sha256": "cb3e83ad2299a674c90d855e4fb8f8a25c2a5f764ffec4d2ce5521934fd8f4e6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D3_省级非遗八项详录.docx",
+          "sha256": "aad534cd7f24e00f1ee6b2420ba760c93a685051af4bc8aba775c6fe37f0a7e7",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D4_市级非遗十四项.docx",
+          "sha256": "c73061b626352ccdcde9ed7bdfd974be52fe6d793bf132971a6d58026babfa9b",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D5_区级非遗速览28项.docx",
+          "sha256": "99a5d01ba4ec870c0503be6d4e7404f6d9e8b8a004679ff78a241292572e1c81",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D6_南京人类非遗与国家级十三项.docx",
+          "sha256": "2c7e0b64639f3c1081d6ca77034ae32d1e7b2914cea4684906f1aee1afc05d8e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D7_非遗体验点与工坊指南.docx",
+          "sha256": "d3a5692f72b9ba6bb76856080dd16790956a35da44e57500850f3b6a5625386a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D8_绣样辨识入门.docx",
+          "sha256": "a6cc5c8e62074ad84f05f80b3674c5a6f8320c0633c7e12fae1582d60f794080",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/04_大龙姑/D9_非遗体验课引导话术.docx",
+          "sha256": "ccace7dc5f0c6fe1bbc24f521e15a1e41484c69aa32a64832b5f633baee29969",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/04_大龙姑_骆山大龙非遗守艺.pdf",
+          "sha256": "0d6b41271b12dac34d7dcd3821df725069c1696de987ed3a394b6771b10d9bb3",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿绣_10_非遗体验课全指南.docx",
+          "sha256": "22e1b83e67e7f071c3c84e1062c775d4fb0828bfce85d8e5086ed2b14f939be4",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿绣 · 非遗守艺人_知识文档.docx",
+          "sha256": "87f52788920c4861975cec0e6a2be42e1ffbbcc6321953b68b96ac0997f79a1d",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "c_ldl",
+          "name": "骆山大龙"
+        },
+        {
+          "id": "c_tj",
+          "name": "明觉铁画锻制技艺"
+        },
+        {
+          "id": "c_hl",
+          "name": "何林坊双龙"
+        },
+        {
+          "id": "c_ljd",
+          "name": "陆家大龙"
+        },
+        {
+          "id": "c_lh",
+          "name": "溧水剪纸"
+        }
+      ],
+      "serviceModules": [],
+      "approvedNodeQA": 8,
+      "approvedServiceQA": 0,
+      "approvedQA": 8,
+      "pendingNodeQA": 1,
+      "approvedQuestionIds": [
+        "c_ldl:骆山大龙是几级非遗？",
+        "c_ldl:骆山大龙有多大？",
+        "c_ldl:骆山大龙什么时候能看？",
+        "c_ldl:骆山大龙为什么是断尾的？",
+        "c_ldl:溧水一共有多少项非遗？",
+        "c_tj:明觉铁画怎么做的？",
+        "c_ljd:陆家大龙有什么特点？",
+        "c_lh:溧水剪纸去哪了解？"
+      ],
+      "pendingQuestions": [
+        {
+          "question": "在哪能看到骆山大龙？",
+          "reason": "陈列馆的当前开放、常年扎龙刺绣展示及体验能力没有经营方确认，不能承诺随到随看。"
+        }
+      ],
+      "images": {
+        "portrait": "/assets/personas/04_dalonggu.webp",
+        "avatar": "/assets/personas/04_dalonggu-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "逐条核对非遗级别、名录与体验点；补陆家大龙与现场观看公告"
+    },
+    {
+      "id": "05_gusanniang",
+      "name": "鼓三娘",
+      "domain": "节庆民俗",
+      "sourceName": "鼓三娘",
+      "legacyName": "鼓公",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D1_溧水节庆年历全年排片.docx",
+          "sha256": "531cdaf42e8d0fb4865b86557aafa135aa8c69d9ece784240804834395dcc278",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D2_骆山大龙节俗.docx",
+          "sha256": "0bd15b0abcc3ba273a27a94db5cfa28fb5925fa9a9b897f5fd08f1544b400ab3",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D3_秦淮灯会.docx",
+          "sha256": "fdf298395be4d3e63bfd97e7ed2bd1037ad8c304e5d2ac40d67a0d1db4d12434",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D4_溧水庙会与赶集.docx",
+          "sha256": "dad80bdf4cc8250f9f1862b5ddf52a2d6171a48323fc023f43fc9dbf74a844d9",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D5_农事节庆.docx",
+          "sha256": "5e49daf1cf7e62a6ccaccc0b5340d13c340822ca792d4511390483073de9fdeb",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D6_南京民俗节庆总览.docx",
+          "sha256": "c63b9415a5c9f65a335aeb754261ba40902f6e61e65c48ecb1066442ae035f8c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D7_节庆观看攻略.docx",
+          "sha256": "b135ff3675db45fb89a7753a0a1276100f3f02545fc2d26ca6c5356d46fdc031",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/05_鼓三娘/D8_节庆安全与出行提醒.docx",
+          "sha256": "9cde2d86cce11620e85be59247782580cd3136a702aa9dff8bba1bf2964ffe62",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/05_鼓三娘_溧水节庆民俗掌事.pdf",
+          "sha256": "aa0d4864134d474d86f475399ec25aa2d4c89e6953ea135ccebc984abfacfb0e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/鼓公_10_年度节庆活动日历.docx",
+          "sha256": "10ed1d87e5c72d1bcbcd92520fff343cd22db6cb7562f52af2245e71674c4b14",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/鼓公_11_骆山大龙文化季深度介绍.docx",
+          "sha256": "c2fae6a0a1b1cbe7b4c73d470c95850f2d8451d8301e3de58eceaae055b97824",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/鼓公 · 节庆掌事_知识文档.docx",
+          "sha256": "c7bd020706f1ecbedba9375d12577b2af0bc93c9dca39ba8b0599378ecb36c8b",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/鼓公 · 节庆日历表.docx",
+          "sha256": "cb4332b0073ed463a47d697a04401dfd576400065934aa0ddae243e478fe196a",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "c_cs",
+          "name": "蒲塘桥祠山庙会"
+        },
+        {
+          "id": "c_xsm",
+          "name": "西宋马灯"
+        },
+        {
+          "id": "c_xz",
+          "name": "虾子灯"
+        },
+        {
+          "id": "c_tdd",
+          "name": "跳当当"
+        },
+        {
+          "id": "c_dsh",
+          "name": "打社火"
+        },
+        {
+          "id": "c_dw",
+          "name": "打五件"
+        },
+        {
+          "id": "c_qh",
+          "name": "秦淮源头灯会"
+        }
+      ],
+      "serviceModules": [],
+      "approvedNodeQA": 5,
+      "approvedServiceQA": 0,
+      "approvedQA": 5,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "c_cs:蒲塘桥祠山庙会什么时候？",
+        "c_cs:蒲塘桥为什么是九孔？",
+        "c_xsm:西宋马灯是什么？",
+        "c_xz:虾子灯列入哪一级、哪一类非遗？",
+        "c_dw:打五件属于舞蹈还是曲艺？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/05_gusanniang.webp",
+        "avatar": "/assets/personas/05_gusanniang-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "将传统节期与本年度活动分开；补年度公告和取消变更处理"
+    },
+    {
+      "id": "06_ruanyunan",
+      "name": "软语囡",
+      "domain": "乡音与童谣",
+      "sourceName": "软语囡",
+      "legacyName": "牙牙",
+      "rawDocuments": 8,
+      "rawQARows": 16,
+      "rawRowsWithQuestionAndAnswer": 14,
+      "incompleteRows": [
+        {
+          "path": "03_原始资料/数据包资源/QA_15条/QA导入_软语囡.xlsx",
+          "sheet": "QA",
+          "row": 4
+        },
+        {
+          "path": "03_原始资料/数据包资源/QA_15条/QA导入_软语囡.xlsx",
+          "sheet": "QA",
+          "row": 5
+        }
+      ],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D1_溧水方言语料集.docx",
+          "sha256": "3e5eb1c4008ce8e8ec8dd8b3b7c783fe869766726d2c42d58254ca729bc0b900",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D2_南京方言语料集.docx",
+          "sha256": "356f3e544d5f6e16bfd4996c1d362257eb9a66ff1ef2b1bf2c26eb0d93de8453",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D3_谚语里的生活智慧.docx",
+          "sha256": "233f6dd759d853c6a441410d0fcb66d64725741cbdcdc5d26940c86be3120430",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D4_童谣拾遗已录档3首·计划十首.docx",
+          "sha256": "d170c51b9a6d833c31cd643638bf22241b307f94afda2a62bdb1e6fbf43797f4",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D5_市井叫卖声.docx",
+          "sha256": "d65a53602014df01e45d08be5a6490cc4a621be129ab57dadcae156aff7b2183",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D6_口头禅与礼貌用语.docx",
+          "sha256": "b1b38fac26138409109329203c210bdcbc928076048650823a05aaf2e5c7b824",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D7_方言背后的民俗.docx",
+          "sha256": "538c07a455e7f0fb404b7b7bba92e217cfb32973fba58c96653416a880d6c8c3",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/06_软语囡/D8_方言保护小课堂.docx",
+          "sha256": "3dd329716e4360c9e6429f557aa309052e2d4d800c0cb85d3eeeaece823da703",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/06_软语囡_溧水方言童谣.pdf",
+          "sha256": "f73a48c8ef95c0434ac103adc226db96c1fa3e67d74364841a723048a59e448e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/牙牙_10_溧水童谣集.docx",
+          "sha256": "bc72051c3aa83d8e918fe669131fc8b223e22badeed75a7896420cbc781809c2",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/牙牙_11_方言故事剧场脚本.docx",
+          "sha256": "3213d784988a6cb44706660ecdc23f12c241dede5ed945fd9dff93d054d2fbca",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/牙牙 · 方言拾遗官_知识文档.docx",
+          "sha256": "2ab379c6748cff4a195ef897a2670dcae2cffc8d8bb4a38cc222c621ca47f2c3",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "c_syg",
+          "name": "石臼渔歌"
+        }
+      ],
+      "serviceModules": [],
+      "approvedNodeQA": 3,
+      "approvedServiceQA": 0,
+      "approvedQA": 3,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "c_syg:石臼渔歌是什么？",
+        "c_syg:同名的新四军歌曲《石臼渔歌》是谁创作的？",
+        "c_syg:非遗石臼渔歌与同名歌曲可以直接等同吗？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/06_ruanyunan.webp",
+        "avatar": "/assets/personas/06_ruanyunan-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "核实方言与童谣采录来源；修复空答案，补乡音专属问答"
+    },
+    {
+      "id": "07_fuxiaomei",
+      "name": "傅小莓",
+      "domain": "美食与田园风物",
+      "sourceName": "傅小莓",
+      "legacyName": "阿滋",
+      "rawDocuments": 9,
+      "rawQARows": 16,
+      "rawRowsWithQuestionAndAnswer": 16,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D1_溧水风味总览.docx",
+          "sha256": "757b257475bf505cf73165bb977b2979451814236040e3563c02d33fce4ef09c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D2_洪蓝美食集.docx",
+          "sha256": "be602c96b6e5fda81cb85605fd4e1ea6eac61c994ae8bbc47f438d8bcb6fe373",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D3_石臼湖湖鲜.docx",
+          "sha256": "909740a924e23158ecf259178428c0b775c614e84985e7b94ec2e3569307ea8c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D4_傅家边时令水果.docx",
+          "sha256": "a1056574214515035686197b4156318864f7aae024d485f428a6f97a9d1281dc",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D5_南京风味.docx",
+          "sha256": "6c47121e21bbbe8587d5d4aea71d535abef83f61d3e2949f43fccc52d06933fb",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D6_老门东小吃地图.docx",
+          "sha256": "f491ffb2bb21344d27a1555d603a348f841cfb158a6b9e04a005de292eca5ee9",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D7_当季吃什么.docx",
+          "sha256": "220b1fbb491a9d031e93089782c91ea8b0cb657965a21f6ee7572e3ae569555c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D8_忌口与带娃适配.docx",
+          "sha256": "9d359d7fc5cd313dba94dc2865d3fc4bdb1a5f960f5e745dffb9626113c1d8c6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/07_傅小莓/D9_美食街巷动线.docx",
+          "sha256": "85855d5f56e909428a62db16b8ebc7a6ff2366fa19f8a6b0a293a506771dc101",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/07_傅小莓_溧水美食当季风物.pdf",
+          "sha256": "099bfdb01e607ac913ceca7006319c2ea94eed4f2190f8deee7f295abda1e3ca",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿滋_10_当季美食图鉴.docx",
+          "sha256": "78d23b5baf46da6235805cf6e9e3aeb72637f4447eaa8eec5c1b4cd46ed045d9",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿滋 · 寻味官_知识文档.docx",
+          "sha256": "b2f9c47451b73e7ea6b345a78abe04011e281c3ca2c49e98d39fe3b004b7cd9c",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "n_fjb",
+          "name": "傅家边"
+        },
+        {
+          "id": "n_gx",
+          "name": "郭兴庄园"
+        },
+        {
+          "id": "f_ydg",
+          "name": "洪蓝玉带糕"
+        },
+        {
+          "id": "f_szc",
+          "name": "洪蓝手抓鸡"
+        },
+        {
+          "id": "f_nr",
+          "name": "洪蓝牛肉"
+        },
+        {
+          "id": "f_xc",
+          "name": "明觉香菜"
+        },
+        {
+          "id": "f_ypg",
+          "name": "晶桥云片糕"
+        },
+        {
+          "id": "f_wf",
+          "name": "乌饭"
+        },
+        {
+          "id": "f_hm",
+          "name": "白马黑莓"
+        },
+        {
+          "id": "f_yt",
+          "name": "东屏湖鱼头煲"
+        },
+        {
+          "id": "f_le",
+          "name": "溧水老鹅"
+        },
+        {
+          "id": "f_pz",
+          "name": "螃蟹粽"
+        }
+      ],
+      "serviceModules": [],
+      "approvedNodeQA": 10,
+      "approvedServiceQA": 0,
+      "approvedQA": 10,
+      "pendingNodeQA": 2,
+      "approvedQuestionIds": [
+        "n_fjb:傅家边什么时候去最好？",
+        "n_fjb:傅家边能采摘什么？",
+        "f_ydg:洪蓝玉带糕是什么来头？",
+        "f_ydg:玉带糕怎么挑、怎么带？",
+        "f_szc:洪蓝手抓鸡怎么吃？",
+        "f_wf:乌饭什么时候吃？",
+        "f_hm:白马黑莓有什么特别？",
+        "n_fjb:去傅家边采摘要注意什么？",
+        "n_fjb:傅家边青梅和赏梅是一回事吗？",
+        "n_fjb:傅家边行程里的停留时间怎样填写？"
+      ],
+      "pendingQuestions": [
+        {
+          "question": "溧水老鹅怎么做？",
+          "reason": "“红烧与盐水两派”及具体地方工艺缺已核来源。"
+        },
+        {
+          "question": "东屏湖鱼头煲是什么？",
+          "reason": "鱼种和原料产地绑定缺证据，不应把菜名当作供应链溯源。"
+        }
+      ],
+      "images": {
+        "portrait": "/assets/personas/07_fuxiaomei.webp",
+        "avatar": "/assets/personas/07_fuxiaomei-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "补食品工艺与配料来源；当季供应及采摘开放用新公告确认"
+    },
+    {
+      "id": "08_wuxiangsao",
+      "name": "无想嫂",
+      "domain": "住宿与民宿度假",
+      "sourceName": "无想嫂",
+      "legacyName": "阿宿",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D1_溧水住宿总览.docx",
+          "sha256": "0f8a26bb58ad1bb117992b9bf5fac79ad3d76afd35b454c5de79a89b7eb672a8",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D2_城区住宿.docx",
+          "sha256": "5c015f02778bd3f116a2deef28e459a351b87a9fbc5498c0c3dd68ba1ffe8620",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D3_无想山民宿.docx",
+          "sha256": "7859a597bdd087bb2a41393c7112363516f862ddfa88393ced1c44012e39bcab",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D4_山凹村民宿集群.docx",
+          "sha256": "2ed719d07b2af075e3f22006b50c69cfe3ead307767a455991399b7493feb92f",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D5_湖畔露营与渔家民宿.docx",
+          "sha256": "e91c6039216e546fab2a89cf5b28aa60d1bfe684515d148a2444cfd013f1f053",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D6_亲子房推荐.docx",
+          "sha256": "383acc47557b7eaeaeca8dda8ba73a73381c758132f567c1947648c53ce073c5",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D7_长者友好住宿.docx",
+          "sha256": "18385184553ee340e8898f73471ac8b04679ed01c4ece2d600232adcc7a8dbed",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/08_无想嫂/D8_住宿政策与价格带.docx",
+          "sha256": "a67ce392212f34ae6c74b6ab6d8f306f36221df4e04c117a4582d64896dc3fa2",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/08_无想嫂_溧水民宿度假管家.pdf",
+          "sha256": "495690abe525edc1b718eb44c45ceba054c9a4cfef91602a074d92dd16bcea70",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿宿_10_民宿预订政策与旺季建议.docx",
+          "sha256": "dde645b5d6853f6fc268802416785f58dcbd26ffddf8f0777f1ae2e6e0fad291",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿宿_11_溧水露营过夜全攻略.docx",
+          "sha256": "5938cffb6b37d48ec6b5c9fa2e4dfef90f94226a7c16fd73c2b2d76be6a96db8",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿宿 · 旅宿管家_知识文档.docx",
+          "sha256": "e02f3cdc2ec0d127c719c3ebf719c08ed3d5b3edc3fdc8854ee2364f8f38bc11",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "n_dls",
+          "name": "东庐山观音寺"
+        }
+      ],
+      "serviceModules": [
+        {
+          "id": "stay",
+          "name": "住宿与度假",
+          "status": "server_tools_and_guidance"
+        }
+      ],
+      "approvedNodeQA": 0,
+      "approvedServiceQA": 3,
+      "approvedQA": 3,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "service:stay:预订溧水住宿前要核对什么？",
+        "service:stay:看到住宿报价就代表订到了吗？",
+        "service:stay:酒店取消规则应该在哪里查？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/08_wuxiangsao.webp",
+        "avatar": "/assets/personas/08_wuxiangsao-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search",
+        "stay_search"
+      ],
+      "nextWork": "已有3条订房基础QA；核实具体住宿设施、房态与入住政策"
+    },
+    {
+      "id": "09_shijiulang",
+      "name": "石臼郎",
+      "domain": "交通与水陆出行",
+      "sourceName": "石臼郎",
+      "legacyName": "阿路",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D1_溧水交通总览.docx",
+          "sha256": "b7a3f4c319fb47da6ccaf7e665995489ecda6212d41c37ecc4ef0a9aa73a918e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D2_高铁与地铁.docx",
+          "sha256": "0cc960f343bdeb70106da63eed4f2610133273cfd910d4ec24ede42dc59ac02e",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D3_自驾停车.docx",
+          "sha256": "cae1991c38bc497b2f0a6bc13bc9482ae05130d21f1afb316a9d0bf49667fd6a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D4_景区接驳.docx",
+          "sha256": "ae1e7cad7f58d50be11056b882dbcf38c55737949d6a8194a93bcaa6eb87e5e7",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D5_南京—溧水转场.docx",
+          "sha256": "79395399f1ca35de6d862013dfd059ec0ca03ee40f29d73aed67241181f0882a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D6_无障碍出行.docx",
+          "sha256": "4e621641cf7e67bad6ba3592f38660f9943aa2c5fa4f6ef827e34d4c9df4c41a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D7_景点票务规则.docx",
+          "sha256": "67eec7c546ad49c3ffb68801d03aad13f6c1573baa3f6a88a0378abe21ca5b0c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/09_石臼郎/D8_出行安全提醒.docx",
+          "sha256": "f6054faf38e76ff21604782fc14e43028940ddef93915c03b9bbe3b12f72c3c0",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/09_石臼郎_溧水水陆交通动线.pdf",
+          "sha256": "15e305195c763b25823006a3f8ee0cd30b9085927d9ffbc95b4efcd98a113a2d",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿路_10_溧水公共交通班次时刻表.docx",
+          "sha256": "7c58d23675f28d8d895b87c1d47f224ca353aa50196d76b62c2bf64aae3e3327",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿路_11_新能源车自驾充电指南.docx",
+          "sha256": "0c9f0ad30cf656f9695f4fbdc2dd8db1818dd4f9f6f7751ed9eed8e269df99dc",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿路 · 出行导航_知识文档.docx",
+          "sha256": "3d8e2693e26849c139ceb63e237a83d3a3dc027937c9c2aa9ae359b00972b5c1",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "n_sj",
+          "name": "石臼湖"
+        },
+        {
+          "id": "n_dp",
+          "name": "东屏湖"
+        }
+      ],
+      "serviceModules": [
+        {
+          "id": "transport",
+          "name": "交通与出行",
+          "status": "server_tools_and_guidance"
+        }
+      ],
+      "approvedNodeQA": 6,
+      "approvedServiceQA": 0,
+      "approvedQA": 6,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "n_sj:石臼湖什么时候最美？",
+        "n_sj:石臼湖名字怎么来的？",
+        "n_sj:石臼湖水上列车是什么？",
+        "n_sj:石臼湖捕捞节是什么时候？",
+        "n_dp:东屏湖有什么？",
+        "n_sj:石臼湖观景行程里的停留时间怎样填写？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/09_shijiulang.webp",
+        "avatar": "/assets/personas/09_shijiulang-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search",
+        "map_search",
+        "route_plan"
+      ],
+      "nextWork": "补交通已审QA；核对末班车、班次、入口与步行接驳"
+    },
+    {
+      "id": "10_meiguisao",
+      "name": "玫瑰嫂",
+      "domain": "伴手礼与街巷闲逛",
+      "sourceName": "玫瑰嫂",
+      "legacyName": "阿商",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D1_非遗伴手礼总览.docx",
+          "sha256": "bec2ab2fdf2152c1be0458c7bfffe59e6b3980b4e9f69f91ed6e04a98036c4f6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D2_绣品团扇.docx",
+          "sha256": "a7402cf0362414f8d0a7b42c4d8319e332f3e08b59b094e98e2059d8eee64376",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D3_玉带糕与炒米糖.docx",
+          "sha256": "cbdfde23c1cf17f5e0d0c2ab323e37059d72c8f635bf9519b2b4cba1dbf08c6f",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D4_山货与果干.docx",
+          "sha256": "4910a6a1a293df03c6c3d9885e15153cee3199a383085b84659f12d99881d52d",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D5_湖鲜干货.docx",
+          "sha256": "52c38c5a71edc71acdb0738df172be211d3151407c9319b965ccfce633528710",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D6_产地溯源.docx",
+          "sha256": "c1bc9296bcc711f76f9b359bc64c2de00d149abd7af49475d985b172586f6d7c",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D7_助农故事.docx",
+          "sha256": "f21315bcedfd124989ce1acbf62a0edcceeeeb2302349419b98c3e8b29ab3329",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/10_玫瑰嫂/D8_防坑话术.docx",
+          "sha256": "e924db03077d4203ee53a8c2fa7e5825e405fc66d1b5608e5aba2fc75fb98ee6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/10_玫瑰嫂_溧水伴手礼文创选品.pdf",
+          "sha256": "544b6ac4a5eedc701e78aea2eb6b9e2cf59e48a8cee9e47b3e3cdc45b97ab9d6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿商_10_伴手礼选购指南.docx",
+          "sha256": "b732a0893be3881431a6098de31d68e3464b39c4b38c20729792322d9878b714",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿商_11_非遗手作礼盒介绍.docx",
+          "sha256": "64ade6f67f0f4e8867209a674ae9675ecbc5e120990f94b4aa72ffae16e37865",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿商 · 市集掌柜_知识文档.docx",
+          "sha256": "97233f0592dc2fba443ea4f742fbeb352804e620f10f51405499e2c6c3dd55ae",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [
+        {
+          "id": "s_tj",
+          "name": "通济街"
+        },
+        {
+          "id": "s_hl",
+          "name": "海乐城"
+        },
+        {
+          "id": "s_wd",
+          "name": "万达广场"
+        }
+      ],
+      "serviceModules": [
+        {
+          "id": "shopping",
+          "name": "伴手礼与消费",
+          "status": "server_tools_and_guidance"
+        }
+      ],
+      "approvedNodeQA": 0,
+      "approvedServiceQA": 3,
+      "approvedQA": 3,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "service:shopping:买糕点伴手礼要看哪些标签？",
+        "service:shopping:糕点都能常温带回家吗？",
+        "service:shopping:黑莓果酱都属于白马黑莓地理标志产品吗？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/10_meiguisao.webp",
+        "avatar": "/assets/personas/10_meiguisao-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search"
+      ],
+      "nextWork": "已有3条消费基础QA；补具体产品与街区，不推定保存期限或地理标志资格"
+    },
+    {
+      "id": "11_dongpingjie",
+      "name": "东屏姐",
+      "domain": "天气与游客服务",
+      "sourceName": "东屏姐",
+      "legacyName": "阿好",
+      "rawDocuments": 8,
+      "rawQARows": 15,
+      "rawRowsWithQuestionAndAnswer": 15,
+      "incompleteRows": [],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D1_求助服务总览.docx",
+          "sha256": "070ff8b8bdc742fddffd7eee22ce216d725ec8a1148d32cde281a3be25ee4def",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D2_失物招领流程.docx",
+          "sha256": "17e26d870c8cc455cd03e6e7791af066f983414e14ca66c799cd6128124adc74",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D3_投诉处理与升级路径.docx",
+          "sha256": "b3a275ba696f213ebb785e59dcd98a87aeb1c8d13afce21e27033e164ad3db88",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D4_退改与票务咨询.docx",
+          "sha256": "65a5bdc7fca2aad99fd39c4fb8c29d619c74a8a73032ceaf2fd2761ea8dfe30b",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D5_老人儿童关怀服务.docx",
+          "sha256": "6108350af95e587f6998029d17f4b14b3882f593afac1c7f244af708a77b5a67",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D6_无障碍协助.docx",
+          "sha256": "a80cf931f5c428ab729e4453df2c397a597f2270aade2ef8e19fecfe7dfff5fe",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D7_办事指引清单.docx",
+          "sha256": "05f9cec09c04d72398264b6bdd041c8e45ce01933636bcc10c5128a1b6485664",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/11_东屏姐/D8_回访与满意度跟进.docx",
+          "sha256": "3573cad7f4b49a04d0100909b1a4669fe76795412e0c41c22ab24043066751e0",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/11_东屏姐_溧水游客服务台.pdf",
+          "sha256": "129deaf797d7b5a1e70daea7086b8a11b078c13a5613c659ab5e22ea624e6e8a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿好_10_游客常见问题 FAQ 手册.docx",
+          "sha256": "64139640f1c3f3f362b91a15adf7de8c1cb521e838a1a34f7a55e2efae310e2a",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/阿好_11_特殊天气应急服务指南.docx",
+          "sha256": "7c884351f397ae0ebc0e2a129e0cc877c8e928330e4fccf41e870cfc77e5cd3d",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/阿好 · 游客服务_知识文档.docx",
+          "sha256": "11ffed1457f3ef18ea38134d8358e045888788d238f0c96417ec2327155be654",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [],
+      "serviceModules": [
+        {
+          "id": "weather",
+          "name": "天气与穿着",
+          "status": "server_tools_and_guidance"
+        },
+        {
+          "id": "support",
+          "name": "求助与退改",
+          "status": "server_tools_and_guidance"
+        },
+        {
+          "id": "accessibility",
+          "name": "亲子与无障碍",
+          "status": "server_tools_and_guidance"
+        }
+      ],
+      "approvedNodeQA": 0,
+      "approvedServiceQA": 3,
+      "approvedQA": 3,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "service:weather:去山间湖边前怎样核对天气风险？",
+        "service:support:南京非紧急政务咨询可以打哪个电话？",
+        "service:accessibility:带长辈如何确认场所适合参观？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/11_dongpingjie.webp",
+        "avatar": "/assets/personas/11_dongpingjie-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search",
+        "weather_forecast"
+      ],
+      "nextWork": "已有3条服务基础QA；核实具体设施、游客中心与渠道，不承诺代办理"
+    },
+    {
+      "id": "12_dongluke",
+      "name": "东庐客",
+      "domain": "双语与参观礼仪",
+      "sourceName": "天生桥",
+      "legacyName": "小译",
+      "rawDocuments": 8,
+      "rawQARows": 16,
+      "rawRowsWithQuestionAndAnswer": 14,
+      "incompleteRows": [
+        {
+          "path": "03_原始资料/数据包资源/QA_15条/QA导入_天生桥.xlsx",
+          "sheet": "QA",
+          "row": 5
+        },
+        {
+          "path": "03_原始资料/数据包资源/QA_15条/QA导入_天生桥.xlsx",
+          "sheet": "QA",
+          "row": 6
+        }
+      ],
+      "sourceReferences": [
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D1_中英迎宾开场白.docx",
+          "sha256": "6329b093539ad14eb1d394bd111145539f3fa388e80d2e3432a52d86b1e930b3",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D2_溧水景点英文名目.docx",
+          "sha256": "c6982e2e353248b9002f8db6136ad6e7cebc3dc6b8473942f45f1591c68aa7ed",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D3_南京景点英文名目.docx",
+          "sha256": "84f96442831fc3db9ac960108b9c91c4d8fd504856db9c44c7b37e9cf4a4aae9",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D4_美食英文名目.docx",
+          "sha256": "de8317757db0d8a23c525f2e88fb35c177cd4834eb2eb7d76b00fad631a2a410",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D5_英文字体与大字版指南.docx",
+          "sha256": "7e6cf3b9547955c6419e16465385f9529c58d691739e0ebfb49533ed68ec70b5",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D6_语音无障碍说明.docx",
+          "sha256": "ccd0a8ae55d4548a9415d769be6877be2ffd4f91220aede44a9b52f09692b89d",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D7_紧急情况多语言提示.docx",
+          "sha256": "92f4db930f2510b7bcc7bfb0252ccb86772b652d2c2bbf05996c9eac9a2cd5d1",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/文档_8篇/12_天生桥/D8_跨文化服务小贴士.docx",
+          "sha256": "6985af71f460c37f34dc00178e59f93eba10afdb0c74c9e0e4f7e0b6580548ff",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/数据包资源/12_天生桥_溧水双语讲解接待.pdf",
+          "sha256": "fe8ba96968f0e15e2d0f49d41c076d90912b2b20543d46ee1f789b33acaa3c38",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/小译_10_实用旅游短语手册.docx",
+          "sha256": "eab6a957e30cdae867bd40d3b4ab01af58b5a46902a35f2bdc6a3a6818fb52a6",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识库/_阶段三补量草稿/小译_11_无障碍服务与跨文化礼仪.docx",
+          "sha256": "23560e7466e64e99da5875780efa904d05b3c96dbdf12bcd991363faa0bba22f",
+          "status": "not_approved_for_full_ingestion"
+        },
+        {
+          "path": "03_原始资料/南京溧水文旅_知识文档/output/小译 · 迎宾多语言_知识文档.docx",
+          "sha256": "c98fd38eda81249482ca4b046173246f470d670eef31ee9f1a4d9cade15ec8e6",
+          "status": "not_approved_for_full_ingestion"
+        }
+      ],
+      "linkedNodes": [],
+      "serviceModules": [
+        {
+          "id": "etiquette",
+          "name": "礼仪与双语",
+          "status": "server_tools_and_guidance"
+        }
+      ],
+      "approvedNodeQA": 0,
+      "approvedServiceQA": 3,
+      "approvedQA": 3,
+      "pendingNodeQA": 0,
+      "approvedQuestionIds": [
+        "service:etiquette:参观寺庙和展馆有什么礼仪？",
+        "service:etiquette:拍摄居民或表演者前要注意什么？",
+        "service:etiquette:字体能调大吗？"
+      ],
+      "pendingQuestions": [],
+      "images": {
+        "portrait": "/assets/personas/12_dongluke.webp",
+        "avatar": "/assets/personas/12_dongluke-avatar.webp",
+        "portraitExists": true,
+        "avatarExists": true,
+        "currentMode": "static"
+      },
+      "currentReadiness": "专属基础QA可调用；节点事实与服务建议分别计数；知识覆盖仍待扩展",
+      "plannedTools": [
+        "web_search",
+        "translate"
+      ],
+      "nextWork": "已有3条礼仪与网页阅读QA；核实官方英文名，扩展翻译质量与多语种验收"
+    }
+  ],
+  "integrationSmoke": {
+    "checkedAt": "2026-10-04T03:14:16.337Z",
+    "live": true,
+    "scope": "通过真实服务端适配器验证只读查询；搜索报价不保证客房库存",
+    "results": [
+      {
+        "provider": "bocha",
+        "status": "passed",
+        "durationMs": 891,
+        "resultCount": 5
+      },
+      {
+        "provider": "amap_poi",
+        "status": "passed",
+        "durationMs": 200,
+        "resultCount": 5
+      },
+      {
+        "provider": "amap_route",
+        "status": "passed",
+        "durationMs": 103,
+        "routeCount": 1
+      },
+      {
+        "provider": "baidu_translation",
+        "status": "passed",
+        "durationMs": 391,
+        "translated": true
+      },
+      {
+        "provider": "qweather",
+        "status": "passed",
+        "durationMs": 499,
+        "forecastDays": 7,
+        "currentConditionsAvailable": true
+      },
+      {
+        "provider": "llm",
+        "status": "passed",
+        "durationMs": 534,
+        "model": "Qwen/Qwen3.5-4B",
+        "nonempty": true
+      },
+      {
+        "provider": "embedding",
+        "status": "passed",
+        "durationMs": 179,
+        "model": "BAAI/bge-m3",
+        "dimensions": 1024
+      },
+      {
+        "provider": "stay_query",
+        "status": "passed",
+        "durationMs": 1462,
+        "resultCount": 5,
+        "withQuote": 5,
+        "roomInventoryReturned": false,
+        "scope": "按日期查询酒店/民宿及平台返回报价；未返回的房型库存、设施和取消政策须在预订页面确认"
+      }
+    ]
+  },
+  "architecture": {
+    "status": "implemented_local_pilot",
+    "departments": [
+      {
+        "id": "scenery",
+        "name": "山水漫游",
+        "coordinator": "03_yanzhike",
+        "sections": [
+          {
+            "id": "river",
+            "name": "秦淮寻源",
+            "owner": "03_yanzhike"
+          },
+          {
+            "id": "forest",
+            "name": "山林慢步",
+            "owner": "03_yanzhike"
+          },
+          {
+            "id": "lake",
+            "name": "湖畔放空",
+            "owner": "09_shijiulang",
+            "collaborators": [
+              "03_yanzhike"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flavors",
+        "name": "寻味溧水",
+        "coordinator": "07_fuxiaomei",
+        "sections": [
+          {
+            "id": "honglan",
+            "name": "洪蓝一桌鲜",
+            "owner": "07_fuxiaomei"
+          },
+          {
+            "id": "sweet",
+            "name": "糕点与乡味",
+            "owner": "07_fuxiaomei",
+            "collaborators": [
+              "10_meiguisao"
+            ]
+          },
+          {
+            "id": "orchard",
+            "name": "田园鲜甜",
+            "owner": "07_fuxiaomei"
+          }
+        ]
+      },
+      {
+        "id": "culture",
+        "name": "非遗乡里",
+        "coordinator": "04_dalonggu",
+        "sections": [
+          {
+            "id": "craft",
+            "name": "手艺里的溧水",
+            "owner": "04_dalonggu"
+          },
+          {
+            "id": "dragon",
+            "name": "跟着大龙听乡情",
+            "owner": "04_dalonggu"
+          },
+          {
+            "id": "festivals",
+            "name": "节庆里的热闹",
+            "owner": "05_gusanniang"
+          },
+          {
+            "id": "oral",
+            "name": "乡音与童谣",
+            "owner": "06_ruanyunan",
+            "currentUi": "尚未独立分区；目前入口在乡音节点和角色页"
+          }
+        ]
+      },
+      {
+        "id": "leisure",
+        "name": "慢享时光",
+        "coordinator": "02_laizhusheng",
+        "sections": [
+          {
+            "id": "garden",
+            "name": "园林与田园",
+            "owner": "02_laizhusheng",
+            "collaborators": [
+              "08_wuxiangsao"
+            ]
+          },
+          {
+            "id": "learning",
+            "name": "一起去研学",
+            "owner": "02_laizhusheng"
+          },
+          {
+            "id": "streets",
+            "name": "街巷日常",
+            "owner": "10_meiguisao"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "name": "旅途服务",
+        "coordinator": "11_dongpingjie",
+        "sections": [
+          {
+            "id": "weather",
+            "name": "天气与穿着",
+            "owner": "11_dongpingjie"
+          },
+          {
+            "id": "stay",
+            "name": "住宿与度假",
+            "owner": "08_wuxiangsao"
+          },
+          {
+            "id": "transport",
+            "name": "交通与地图",
+            "owner": "09_shijiulang"
+          },
+          {
+            "id": "etiquette",
+            "name": "礼仪与双语",
+            "owner": "12_dongluke"
+          },
+          {
+            "id": "support",
+            "name": "求助与退改",
+            "owner": "11_dongpingjie"
+          },
+          {
+            "id": "accessibility",
+            "name": "亲子与无障碍",
+            "owner": "11_dongpingjie"
+          },
+          {
+            "id": "shopping",
+            "name": "伴手礼与消费",
+            "owner": "10_meiguisao"
+          },
+          {
+            "id": "planning",
+            "name": "日常与行程",
+            "owner": "01_huaiyuanjie"
+          }
+        ]
+      }
+    ],
+    "collaboration": {
+      "status": "implemented_local_pilot",
+      "globalCoordinator": "01_huaiyuanjie",
+      "sharedContext": [
+        "travelDates",
+        "origin",
+        "destinations",
+        "budget",
+        "partySize",
+        "companions",
+        "transport",
+        "language",
+        "accessibilityNeeds"
+      ],
+      "agentOutput": [
+        "taskId",
+        "agentId",
+        "status",
+        "answer",
+        "evidence",
+        "checkedAt",
+        "validUntil",
+        "missingFields"
+      ],
+      "example": {
+        "question": "明天带老人去无想山，两天一晚，没有车，想找300元内的住处，并给英文行程。",
+        "tasks": [
+          {
+            "id": "forecast",
+            "agentId": "11_dongpingjie",
+            "tools": [
+              "weather_forecast"
+            ],
+            "dependsOn": []
+          },
+          {
+            "id": "stay",
+            "agentId": "08_wuxiangsao",
+            "tools": [
+              "stay_search"
+            ],
+            "dependsOn": []
+          },
+          {
+            "id": "mobility",
+            "agentId": "09_shijiulang",
+            "tools": [
+              "map_search",
+              "route_plan"
+            ],
+            "dependsOn": [
+              "stay"
+            ]
+          },
+          {
+            "id": "visit",
+            "agentId": "03_yanzhike",
+            "tools": [
+              "knowledge_retrieval",
+              "web_search"
+            ],
+            "dependsOn": []
+          },
+          {
+            "id": "itinerary",
+            "agentId": "01_huaiyuanjie",
+            "dependsOn": [
+              "forecast",
+              "stay",
+              "mobility",
+              "visit"
+            ]
+          },
+          {
+            "id": "translation",
+            "agentId": "12_dongluke",
+            "tools": [
+              "translate"
+            ],
+            "dependsOn": [
+              "itinerary"
+            ]
+          }
+        ]
+      },
+      "runtimeNeeded": [
+        "approved knowledge retrieval",
+        "evidence-preserving web supplement",
+        "tool adapters",
+        "dependency execution",
+        "coordinator synthesis",
+        "visible agent handoffs",
+        "partial-failure handling"
+      ]
+    }
+  }
+}

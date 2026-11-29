@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-10-13T09:15:21.158983+00:00",
+  "base": "https://lsguide.cn",
+  "assetsMatched": [
+    "/assets/display/hero-lakeside-960.webp",
+    "/assets/index-CkwYHakM.js",
+    "/assets/index-DvpafsLr.css",
+    "/assets/personas/transparent/01_huaiyuanjie-avatar.webp"
+  ],
+  "cases": [
+    {
+      "question": "明天是几号",
+      "durationMs": 2299,
+      "kind": "casual",
+      "content": "明天是2026年10月14日，星期三（北京时间）。",
+      "speaker": "01_huaiyuanjie"
+    },
+    {
+      "question": "为什么海水是咸的",
+      "durationMs": 5772,
+      "kind": "casual",
+      "content": "海水变咸，主要有三个“接力”过程：\n\n1. 岩石里的盐被雨水“洗”出来。雨水本身很弱，但落到地面后，会溶解岩石里的钠、氯、镁等离子。这些离子顺着河流一路被带到海里。\n2. 海水蒸发，盐却留下。太阳把水变成水汽飞走，盐分却不会跟着跑，只能留在海里，时间久了浓度就越来越高。\n3. 海底也有“加盐”。海底火山、热液喷口会把新的矿物质和离子释放到海水里，继续给“咸度”添料。\n\n至于为什么没有“溢出来”？因为海洋也在“排水”。部分盐会跟海底沉积物结合，或被生物利用、形成新的矿物，慢慢沉到海底；同时海水也在不断循环，但总体来看，进盐的速度长期大于出盐的速度，所以越积越咸。\n\n如果你愿意，我们可以把这个问题延伸一下：比如从“咸”的角度，聊聊不同海域为什么咸度不一样（像红海、死海更咸，北海、波罗的海偏淡），或者从“溶解”的角度，讲讲雨水如何一步步把陆地变成海。你更想听哪一块？",
+      "speaker": "01_huaiyuanjie"
+    },
+    {
+      "question": "天生桥是天然的还是人工的？",
+      "durationMs": 2758,
+      "kind": "preset",
+      "content": "天生桥的形成与明代人工开凿胭脂河有关。工匠用火烧水激的方法破岩开河，并保留巨石作为桥梁。",
+      "speaker": "01_huaiyuanjie"
+    }
+  ]
+}

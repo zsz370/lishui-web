@@ -1,0 +1,18 @@
+{
+  "baseline": "20261014-answer-alignment-8a8076d18e",
+  "files": [
+    "scripts/latest-conditions.test.mjs",
+    "server/chat.mjs",
+    "server/questionTasks.mjs",
+    "src/data/chatRouting.js",
+    "src/data/guideSession.jsx",
+    "src/services/chatContext.js",
+    "src/services/conversationContext.js",
+    "src/services/dialogueState.js",
+    "src/services/itineraryRecommendation.js",
+    "src/services/recommendationContext.js",
+    "src/services/travelAdvice.js",
+    "src/services/travelDates.js",
+    "src/services/tripConditions.js"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "withdrawn": 11,
+  "originalWebQA": 35,
+  "originalExactQueryFailures": 13,
+  "reviewedWebQA": 137,
+  "approved": 127,
+  "approvedNodeQA": 94,
+  "approvedServiceQA": 33,
+  "pending": 10,
+  "pendingNodeQA": 4,
+  "pendingServiceQA": 6,
+  "approvedNodes": 29,
+  "mainCoverage": [
+    {
+      "id": "n_tsq",
+      "name": "天生桥·胭脂河",
+      "approvedQuestions": [
+        "天生桥是天然的还是人工的？",
+        "胭脂河的水为什么是红的？",
+        "去天生桥要注意什么？",
+        "天生桥门票和套票参考价是多少？",
+        "胭脂河名字有什么传说？",
+        "胭脂河开凿与漕运有什么关系？",
+        "天生桥行程里的停留时间怎样填写？"
+      ]
+    },
+    {
+      "id": "n_wx",
+      "name": "无想山",
+      "approvedQuestions": [
+        "无想山名字是怎么来的？",
+        "周邦彦和溧水有什么关系？",
+        "韩熙载是谁？",
+        "无想山值得爬多久、怎么玩？",
+        "无想山有哪些文化看点？",
+        "无想山天池门票参考价是多少？",
+        "无想山公共交通资料有哪些时效限制？"
+      ]
+    },
+    {
+      "id": "n_fjb",
+      "name": "傅家边",
+      "approvedQuestions": [
+        "傅家边什么时候去最好？",
+        "傅家边能采摘什么？",
+        "去傅家边采摘要注意什么？",
+        "傅家边青梅和赏梅是一回事吗？",
+        "傅家边行程里的停留时间怎样填写？"
+      ]
+    },
+    {
+      "id": "n_sj",
+      "name": "石臼湖",
+      "approvedQuestions": [
+        "石臼湖什么时候最美？",
+        "石臼湖名字怎么来的？",
+        "石臼湖水上列车是什么？",
+        "石臼湖捕捞节是什么时候？",
+        "石臼湖观景行程里的停留时间怎样填写？"
+      ]
+    }
+  ]
+}

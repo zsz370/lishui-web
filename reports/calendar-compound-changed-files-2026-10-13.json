@@ -1,0 +1,10 @@
+[
+  "scripts/calendar-compound.test.mjs",
+  "scripts/question-tasks.test.mjs",
+  "server/chat.mjs",
+  "server/questionTasks.mjs",
+  "src/services/calendarQuestion.js",
+  "src/services/chatContext.js",
+  "src/services/questionClauses.js",
+  "src/services/questionTasks.js"
+]

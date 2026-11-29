@@ -1,0 +1,62 @@
+{
+  "version": "2026-10-04",
+  "expertId": "12_dongluke",
+  "name": "东庐客",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 0,
+  "serviceCount": 3,
+  "count": 3,
+  "chunks": [
+    {
+      "id": "service:etiquette:参观寺庙和展馆有什么礼仪？",
+      "expertId": "12_dongluke",
+      "serviceId": "etiquette",
+      "scope": "service",
+      "question": "参观寺庙和展馆有什么礼仪？",
+      "answer": "尊重现场和宗教习俗，保持秩序，衣着与行为遵守场所要求。留意禁烟、禁食、拍照与闪光灯规定，不随意触摸文物或展品。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部门：文明旅游指引",
+          "url": "https://wglj.jiyuan.gov.cn/14204/15220/19023/19035/t927096.html"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:etiquette:拍摄居民或表演者前要注意什么？",
+      "expertId": "12_dongluke",
+      "serviceId": "etiquette",
+      "scope": "service",
+      "question": "拍摄居民或表演者前要注意什么？",
+      "answer": "先征得对方同意，不强行合影，不堵住公共通道；有禁止拍照标志的地方不拍摄。具体活动另按主办方现场规则执行。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "文化和旅游部门：文明旅游指引",
+          "url": "https://wglj.jiyuan.gov.cn/14204/15220/19023/19035/t927096.html"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:etiquette:字体能调大吗？",
+      "expertId": "12_dongluke",
+      "serviceId": "etiquette",
+      "scope": "service",
+      "question": "字体能调大吗？",
+      "answer": "如果在Windows版Microsoft Edge浏览网页，可以按Ctrl与加号放大，Ctrl与减号缩小，Ctrl与0恢复。这里说明的是浏览器缩放；当前网页没有原稿所说的小程序大字版或导览屏设置。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "Microsoft：Edge键盘快捷方式",
+          "url": "https://support.microsoft.com/zh-cn/edge/keyboard-shortcuts-in-microsoft-edge"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "changedFiles": [
+    "src/components/HomeHero.jsx",
+    "src/pages/Atlas.css",
+    "src/pages/Atlas.jsx"
+  ],
+  "deletedFiles": [],
+  "allServerFilesUnchanged": true,
+  "auditedCorpusUnchanged": true,
+  "voiceAndAnimationUnchanged": true
+}

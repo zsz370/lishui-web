@@ -1,0 +1,11 @@
+{
+  "changedExistingFiles": [
+    "src/data/chatRouting.js",
+    "src/services/answerDepth.js",
+    "server/chat.mjs"
+  ],
+  "inputIdNumberCitationLegendGuardsUnchanged": true,
+  "coreProvidersAllFrontendUIAndApprovedCorpusUnchanged": true,
+  "newReferenceStatus": "reference (not approved, not indexed)",
+  "modelUnchanged": true
+}

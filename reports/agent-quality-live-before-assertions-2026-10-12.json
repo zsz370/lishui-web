@@ -1,0 +1,336 @@
+{
+  "model": "Qwen/Qwen3.5-35B-A3B",
+  "index": {
+    "ready": true,
+    "chunks": 127,
+    "dimensions": 1024,
+    "model": "BAAI/bge-m3",
+    "hash": "50eb0894f9da306ac52fb72e64a1b476b8f92a2160a0a347b4afc4aa715f1b38",
+    "builtAt": "2026-10-07T07:45:45.044Z"
+  },
+  "samples": [
+    {
+      "question": "天生桥和无想山哪个更适合老人？",
+      "kind": "rag",
+      "ms": 9159,
+      "content": "去的时候可以看，天生桥和无想山各有侧重，老人选哪处，主要看体力与兴趣。\n\n天生桥·胭脂河 [K1] 的核心是看“桥”与“河”的关联。这里并非纯自然形成，而是明代工匠用火烧水激的方法破岩，特意在河道上保留巨石作为桥梁。老人若喜欢听工程故事，可以留意河面与巨石的衔接处，观察水流如何从巨石下穿过，感受古人开河时的巧思。这里地势相对平缓，适合慢慢走，重点在于看水、看石、听讲解，不需要爬高。\n\n无想山 [K3][K4] 则更偏向人文寻访与山林漫步。这里曾是南唐大臣韩熙载读书的地方，区政府简介里列有“韩熙载读书台”，老人若对历史人物感兴趣，可以顺着线索找找读书台的痕迹。宋代词人周邦彦任溧水县令时，写下“风老莺雏，雨肥梅子，午阴嘉树清圆”，词里的景色与无想山相连，老人若爱诗词，可以在树荫下读读这首词，体会当年的山水意境。\n\n比较来看，天生桥节奏更稳，适合腿脚一般、想听故事、看水景的老人；无想山林深树密，适合体力尚可、喜欢寻访古迹、读词赏景的老人。若同行老人行动稍慢，天生桥的平路更稳妥；若老人爱静、爱历史，无想山的读书台与诗词氛围更对味。\n\n建议先问问老人：是更想听明代开河的故事，还是更想寻南唐读书台的踪迹？",
+      "characters": 504,
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        },
+        {
+          "label": "金陵图书馆：夏日溧水无想山作",
+          "url": "https://www.jllib.cn/zy/gbgk/jtzc/202104/P020210422372176308406.pdf",
+          "publishedAt": "2017"
+        },
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "generate",
+          "durationMs": 887,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 144,
+            "completionTokens": 10,
+            "totalTokens": 154
+          }
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 4,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 830,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1402,
+            "completionTokens": 16,
+            "totalTokens": 1418
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 4,
+          "selected": 3
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 6162,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1234,
+            "completionTokens": 357,
+            "totalTokens": 1591
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 1256,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 881,
+            "completionTokens": 15,
+            "totalTokens": 896
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "accepted"
+        }
+      ],
+      "generated": [
+        "去的时候可以看，天生桥和无想山各有侧重，老人选哪处，主要看体力与兴趣。\n\n天生桥·胭脂河 [K1] 的核心是看“桥”与“河”的关联。这里并非纯自然形成，而是明代工匠用火烧水激的方法破岩，特意在河道上保留巨石作为桥梁。老人若喜欢听工程故事，可以留意河面与巨石的衔接处，观察水流如何从巨石下穿过，感受古人开河时的巧思。这里地势相对平缓，适合慢慢走，重点在于看水、看石、听讲解，不需要爬高。\n\n无想山 [K3][K4] 则更偏向人文寻访与山林漫步。这里曾是南唐大臣韩熙载读书的地方，区政府简介里列有“韩熙载读书台”，老人若对历史人物感兴趣，可以顺着线索找找读书台的痕迹。宋代词人周邦彦任溧水县令时，写下“风老莺雏，雨肥梅子，午阴嘉树清圆”，词里的景色与无想山相连，老人若爱诗词，可以在树荫下读读这首词，体会当年的山水意境。\n\n比较来看，天生桥节奏更稳，适合腿脚一般、想听故事、看水景的老人；无想山林深树密，适合体力尚可、喜欢寻访古迹、读词赏景的老人。若同行老人行动稍慢，天生桥的平路更稳妥；若老人爱静、爱历史，无想山的读书台与诗词氛围更对味。\n\n建议先问问老人：是更想听明代开河的故事，还是更想寻南唐读书台的踪迹？"
+      ],
+      "groundingReviews": [
+        {
+          "verdict": {
+            "supported": true,
+            "citationsSupported": true,
+            "unsupportedClaims": []
+          },
+          "evidence": [
+            {
+              "id": "K1",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "天生桥·胭脂河",
+              "question": "天生桥是天然的还是人工的？",
+              "text": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关。"
+            },
+            {
+              "id": "K3",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "无想山",
+              "question": "周邦彦和溧水有什么关系？",
+              "text": "周邦彦曾任溧水县令，《满庭芳·夏日溧水无想山作》与当地山水相连。词的开篇是“风老莺雏，雨肥梅子，午阴嘉树清圆”。可以从这首词认识无想山的人文故事。"
+            },
+            {
+              "id": "K4",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "无想山",
+              "question": "韩熙载是谁？",
+              "text": "韩熙载是南唐大臣，也是《韩熙载夜宴图》的主人公。溧水区政府简介列有无想山的韩熙载读书台，可作为人文寻访线索；这些资料不能证明他亲自改了山名。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question": "天生桥和周园哪个更适合带孩子？",
+      "kind": "rag",
+      "ms": 16895,
+      "content": "天生桥适合喜欢户外和看大景的孩子。这里能看到明代工匠用火烧水激的方法开凿胭脂河，并在河道上特意保留巨石作为桥梁，形成天然与人工结合的奇观 [K1]。带孩子去的时候，可以让他们观察两岸岩土呈现的暗红色，这是岩石中铁元素氧化造成的，但要注意河水本身并不一定是红色的 [K2]。\n\n周园则更适合喜欢安静看细节、对建筑花纹感兴趣的孩子。这里以佛教文化和徽派建筑为主题，展示了大量石雕、木雕、古床及古典家具等艺术品 [K4]。逛园子时，可以从门窗、梁柱和庭院布局看起，再比较不同石雕、木雕的材质与纹样 [K3]。建议按孩子的兴趣少选几类藏品重点看，切记不要触摸展品，具体的讲解和体验活动需要出发前提前确认 [K3]。\n\n比较来看，天生桥节奏较开阔，孩子能直观看到“火烧水激”留下的痕迹和巨大的岩石结构；周园节奏较紧凑，需要孩子静下心来观察建筑构件和收藏品的细节。如果同行孩子精力旺盛、喜欢跑动，天生桥的户外空间可能更合适；如果孩子对图案、纹理好奇，愿意慢慢看，周园的室内展示会更吸引他们。\n\n去的时候，可以问问孩子：“你猜石头上的红颜色是染上去的，还是石头自己带的？”或者在周园里问：“你觉得哪块木头上的花纹最像你在书上见过的？”\n\n如果决定去周园，出发前记得先确认当天是否有适合孩子的讲解或体验活动安排。",
+      "characters": 548,
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        },
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ],
+      "operations": [
+        {
+          "operation": "generate",
+          "durationMs": 737,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 144,
+            "completionTokens": 10,
+            "totalTokens": 154
+          }
+        },
+        {
+          "operation": "knowledge_retrieval",
+          "taskId": "knowledge",
+          "status": "found",
+          "count": 4,
+          "scope": "reviewed-overview"
+        },
+        {
+          "operation": "generate",
+          "durationMs": 905,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1320,
+            "completionTokens": 16,
+            "totalTokens": 1336
+          }
+        },
+        {
+          "operation": "evidence_selection",
+          "status": "selected",
+          "candidates": 4,
+          "selected": 4
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 5998,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1327,
+            "completionTokens": 270,
+            "totalTokens": 1597
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 878,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 838,
+            "completionTokens": 15,
+            "totalTokens": 853
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "rejected"
+        },
+        {
+          "operation": "knowledge_generation",
+          "status": "failed",
+          "reason": "unsupported_claim",
+          "taskId": "knowledge"
+        },
+        {
+          "operation": "generate_stream",
+          "durationMs": 7493,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 1375,
+            "completionTokens": 330,
+            "totalTokens": 1705
+          }
+        },
+        {
+          "operation": "generate",
+          "durationMs": 876,
+          "status": "completed",
+          "usage": {
+            "promptTokens": 900,
+            "completionTokens": 15,
+            "totalTokens": 915
+          }
+        },
+        {
+          "operation": "evidence_grounding",
+          "status": "accepted"
+        }
+      ],
+      "generated": [
+        "带孩子去周园，能顺着门窗、梁柱和庭院布局慢慢看，再比较石雕、木雕的材质与纹样。周园以佛教文化和徽派建筑为主题，展示古床、古典家具等藏品，适合对建筑和收藏感兴趣的家庭。按孩子的兴趣少选几类藏品，不触摸展品，讲解和体验活动需提前确认。\n\n去天生桥，可以看它与明代人工开凿的胭脂河相连，开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁。这里形成与人工开河工程有关，两岸岩土呈暗红色，与其中铁元素氧化有关，不能据此说河水本身一直是红色。孩子可以观察巨石与河道的关系，比较岩色与故事。\n\n周园节奏更稳，适合慢慢看细节，孩子能专注比较纹样和材质；天生桥视野开阔，适合看工程痕迹和自然岩色，但需留意安全。若孩子喜欢动手找细节，周园更合适；若喜欢听故事和看大场景，天生桥更有趣。\n\n去的时候可以看周园的庭院布局，问孩子“哪块石头最特别”；去天生桥时，问孩子“石头怎么变成桥的”。两个地方各有看点，选一个先走，再决定要不要去另一个。",
+        "天生桥适合喜欢户外和看大景的孩子。这里能看到明代工匠用火烧水激的方法开凿胭脂河，并在河道上特意保留巨石作为桥梁，形成天然与人工结合的奇观 [K1]。带孩子去的时候，可以让他们观察两岸岩土呈现的暗红色，这是岩石中铁元素氧化造成的，但要注意河水本身并不一定是红色的 [K2]。\n\n周园则更适合喜欢安静看细节、对建筑花纹感兴趣的孩子。这里以佛教文化和徽派建筑为主题，展示了大量石雕、木雕、古床及古典家具等艺术品 [K4]。逛园子时，可以从门窗、梁柱和庭院布局看起，再比较不同石雕、木雕的材质与纹样 [K3]。建议按孩子的兴趣少选几类藏品重点看，切记不要触摸展品，具体的讲解和体验活动需要出发前提前确认 [K3]。\n\n比较来看，天生桥节奏较开阔，孩子能直观看到“火烧水激”留下的痕迹和巨大的岩石结构；周园节奏较紧凑，需要孩子静下心来观察建筑构件和收藏品的细节。如果同行孩子精力旺盛、喜欢跑动，天生桥的户外空间可能更合适；如果孩子对图案、纹理好奇，愿意慢慢看，周园的室内展示会更吸引他们。\n\n去的时候，可以问问孩子：“你猜石头上的红颜色是染上去的，还是石头自己带的？”或者在周园里问：“你觉得哪块木头上的花纹最像你在书上见过的？”\n\n如果决定去周园，出发前记得先确认当天是否有适合孩子的讲解或体验活动安排。"
+      ],
+      "groundingReviews": [
+        {
+          "verdict": {
+            "supported": true,
+            "citationsSupported": true,
+            "unsupportedClaims": []
+          },
+          "evidence": [
+            {
+              "id": "K1",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "天生桥·胭脂河",
+              "question": "天生桥是天然的还是人工的？",
+              "text": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关。"
+            },
+            {
+              "id": "K2",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "天生桥·胭脂河",
+              "question": "胭脂河的水为什么是红的？",
+              "text": "这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色。"
+            },
+            {
+              "id": "K3",
+              "kind": "guidance",
+              "reviewed": true,
+              "nodeName": "周园",
+              "question": "亲子逛周园可以从哪里看起？",
+              "text": "可以从门窗、梁柱和庭院布局看起，再比较石雕、木雕的材质与纹样。按孩子的兴趣少选几类藏品，不触摸展品；讲解和体验活动需提前确认。"
+            },
+            {
+              "id": "K4",
+              "kind": "guidance",
+              "reviewed": true,
+              "nodeName": "周园",
+              "question": "周园值得去吗？",
+              "text": "区政府介绍，周园以佛教文化和徽派建筑为主题，展示石雕、木雕、古床及古典家具等文化艺术品。若对建筑和收藏感兴趣，可把这些作为参观线索。"
+            }
+          ]
+        },
+        {
+          "verdict": {
+            "supported": true,
+            "citationsSupported": true,
+            "unsupportedClaims": []
+          },
+          "evidence": [
+            {
+              "id": "K1",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "天生桥·胭脂河",
+              "question": "天生桥是天然的还是人工的？",
+              "text": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关。"
+            },
+            {
+              "id": "K2",
+              "kind": "fact",
+              "reviewed": true,
+              "nodeName": "天生桥·胭脂河",
+              "question": "胭脂河的水为什么是红的？",
+              "text": "这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色。"
+            },
+            {
+              "id": "K3",
+              "kind": "guidance",
+              "reviewed": true,
+              "nodeName": "周园",
+              "question": "亲子逛周园可以从哪里看起？",
+              "text": "可以从门窗、梁柱和庭院布局看起，再比较石雕、木雕的材质与纹样。按孩子的兴趣少选几类藏品，不触摸展品；讲解和体验活动需提前确认。"
+            },
+            {
+              "id": "K4",
+              "kind": "guidance",
+              "reviewed": true,
+              "nodeName": "周园",
+              "question": "周园值得去吗？",
+              "text": "区政府介绍，周园以佛教文化和徽派建筑为主题，展示石雕、木雕、古床及古典家具等文化艺术品。若对建筑和收藏感兴趣，可把这些作为参观线索。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -56,9 +56,12 @@ test('缺来源的节点及具体设施事实都隔离，未混入获审语料�
 
 test('主题草案保留个人条件，不伪造地点、时间、费用、路线或设施', () => {
   const previous = { ...emptyPlan(), date: '2099-01-01', returnDate: '2099-01-01', mode: 'driving', budget: '500', adults: '2', children: '1', goal: '自己选择的兴趣', routes: { old: {} } };
-  assert.equal(themeRoutes.length, 2);
+  assert.equal(themeRoutes.length, 6);
   for (const theme of themeRoutes) {
     assert(theme.sources.length && theme.status === 'approved' && theme.kind === 'guidance');
+    assert.equal(theme.nodeIds.length, 4);
+    assert.equal(new Set(theme.nodeIds).size, theme.nodeIds.length);
+    assert(theme.nodeIds.every(id => getNode(id) && theme.stopNotes[id] && theme.stopLabels[id]));
     const plan = scenePlan(theme.id, previous);
     assert.deepEqual(plan.stops.map(stop => stop.nodeId), theme.nodeIds);
     for (const key of ['date', 'returnDate', 'mode', 'budget', 'adults', 'children', 'goal']) assert.equal(plan[key], previous[key]);

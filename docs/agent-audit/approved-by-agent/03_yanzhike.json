@@ -1,0 +1,254 @@
+{
+  "version": "2026-10-04",
+  "expertId": "03_yanzhike",
+  "name": "胭脂客",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 10,
+  "serviceCount": 0,
+  "count": 10,
+  "chunks": [
+    {
+      "id": "n_tsq:天生桥是天然的还是人工的？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_tsq",
+      "scope": "node",
+      "question": "天生桥是天然的还是人工的？",
+      "answer": "天生桥与明代人工开凿的胭脂河相连。开河时工匠用火烧水激的方法破岩，在河道上保留巨石作为桥梁，因此它的形成与人工开河工程有关。",
+      "keys": [
+        "天然",
+        "人工",
+        "怎么形成",
+        "形成",
+        "开凿"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_tsq:胭脂河的水为什么是红的？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_tsq",
+      "scope": "node",
+      "question": "胭脂河的水为什么是红的？",
+      "answer": "这里首先要区分河水和两岸岩土。南京大学转载的报道解释，胭脂河两岸岩土呈暗红色，与其中铁元素氧化有关；不能据此说河水本身一直是红色。",
+      "keys": [
+        "为什么红",
+        "为什么是红",
+        "红色",
+        "红的",
+        "胭脂之名",
+        "名字"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_tsq:去天生桥要注意什么？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_tsq",
+      "scope": "node",
+      "question": "去天生桥要注意什么？",
+      "answer": "出发前确认景区当日开放、停止入园及票务公告；如果计划乘船，另向景区确认当天是否运营、班次和费用。游览时按开放路线行走，不进入封闭河岸。",
+      "keys": [
+        "注意",
+        "游船",
+        "门票",
+        "开放",
+        "时间"
+      ],
+      "kind": "guidance",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_wx:周邦彦和溧水有什么关系？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_wx",
+      "scope": "node",
+      "question": "周邦彦和溧水有什么关系？",
+      "answer": "周邦彦曾任溧水县令，《满庭芳·夏日溧水无想山作》与当地山水相连。词的开篇是“风老莺雏，雨肥梅子，午阴嘉树清圆”。可以从这首词认识无想山的人文故事。",
+      "keys": [
+        "周邦彦",
+        "满庭芳",
+        "县令"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "金陵图书馆：夏日溧水无想山作",
+          "url": "https://www.jllib.cn/zy/gbgk/jtzc/202104/P020210422372176308406.pdf",
+          "publishedAt": "2017"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_wx:韩熙载是谁？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_wx",
+      "scope": "node",
+      "question": "韩熙载是谁？",
+      "answer": "韩熙载是南唐大臣，也是《韩熙载夜宴图》的主人公。溧水区政府简介列有无想山的韩熙载读书台，可作为人文寻访线索；这些资料不能证明他亲自改了山名。",
+      "keys": [
+        "韩熙载是谁",
+        "夜宴图",
+        "人物"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "故宫博物院：顾闳中韩熙载夜宴图卷",
+          "url": "https://www.dpm.org.cn/collection/paint/228200.html"
+        },
+        {
+          "label": "溧水区政府：区情简介（周园、无想山及东屏湖背景）",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/201806/t20180614_1173572.html"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_wx:无想山值得爬多久、怎么玩？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_wx",
+      "scope": "node",
+      "question": "无想山值得爬多久、怎么玩？",
+      "answer": "可以先预留半天作为个人行程参考，围绕开放步道、无想寺及摩崖石刻安排，按体力和天气调整。带长辈孩子先确认步道坡度、休息点与接驳条件；不保证有观光车，也不把整个景区及所有项目一概说成免费。",
+      "keys": [
+        "多久",
+        "怎么玩",
+        "爬山",
+        "爬多久",
+        "路线"
+      ],
+      "kind": "guidance",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_wx:无想山有哪些文化看点？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_wx",
+      "scope": "node",
+      "question": "无想山有哪些文化看点？",
+      "answer": "溧水区政府介绍了古无想寺、韩熙载读书台、摩崖石刻等人文遗迹，以及韩熙载、周邦彦等人物与这里的联系。可以把这些作为游览时了解历史的线索；各点位能否进入，请确认景区当天开放信息。",
+      "keys": [
+        "文化",
+        "看点",
+        "遗迹",
+        "石刻",
+        "古迹"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-03",
+      "sources": [
+        {
+          "label": "溧水区政府：区情简介",
+          "url": "https://www.njls.gov.cn/zjls/qqjj/"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_tsq:胭脂河开凿与漕运有什么关系？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_tsq",
+      "scope": "node",
+      "question": "胭脂河开凿与漕运有什么关系？",
+      "answer": "南京大学转载报道说明，明初开凿胭脂河与南京的粮食、物资运输有关：它把江南水路与南京联系起来，减少绕行长江的风险。可以把天生桥放在开河与漕运的背景中认识；历史通航不代表景区今天有固定游船班次。",
+      "keys": [
+        "漕运",
+        "粮食运输",
+        "开河目的"
+      ],
+      "kind": "fact",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_tsq:天生桥行程里的停留时间怎样填写？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_tsq",
+      "scope": "node",
+      "question": "天生桥行程里的停留时间怎样填写？",
+      "answer": "先区分步行看河谷、听文化讲解与乘船三种个人需求，再确认开放路线、预约和当天运营。现有已核材料没有一个人人适用的游览时长；在行程中填自己的停留估计，并把交通、排队和乘船安排另外核对。",
+      "keys": [
+        "停留时间",
+        "停留多久",
+        "游览时长"
+      ],
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京大学转载新华日报：胭脂河两岸的石头为什么是红的",
+          "url": "https://www.nju.edu.cn/info/3191/218951.htm",
+          "publishedAt": "2021-03-05"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "n_wx:无想山公共交通资料有哪些时效限制？",
+      "expertId": "03_yanzhike",
+      "nodeId": "n_wx",
+      "scope": "node",
+      "question": "无想山公共交通资料有哪些时效限制？",
+      "answer": "2025年12月区交通运输局答复列出G1连接无想山、傅家边等景区，并说明G5自2024年10月26日起调整为周末和节假日运营。这是当时的线路说明，不能保证出行日站点、班次或运营仍相同；先确定日期和实际入口，再核对最新公告及地图路线。",
+      "keys": [
+        "公共交通资料",
+        "时效限制",
+        "G1",
+        "G5"
+      ],
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "溧水区交通运输局：2025公交旅游线路提案答复",
+          "url": "https://www.njls.gov.cn/zwgk/qzxta/lszxschy/202512/t20251201_5701112.html",
+          "publishedAt": "2025-12-01"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

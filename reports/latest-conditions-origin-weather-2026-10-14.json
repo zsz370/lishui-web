@@ -1,0 +1,261 @@
+{
+  "kind": "weather",
+  "speaker": {
+    "id": "01_huaiyuanjie",
+    "name": "淮源姐",
+    "category": "guide",
+    "color": "#325b46",
+    "domain": "你的溧水旅行向导",
+    "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+    "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+    "destination": "/guide",
+    "action": "和淮源姐聊聊",
+    "transparent": true,
+    "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+    "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+    "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+    "portraitMotion": {
+      "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+      "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+    }
+  },
+  "content": "按你提到的日期逐天查询。\n溧水城区\n2026-10-14：晴，14.84—24.52℃，降水概率0%。\n2026-10-15：多云，16.24—23.27℃，降水概率80%。\n2026-10-16：小雨，18.6—26.31℃，降水概率53%。\n按3天的预报准备衣物和雨具，户外活动留意临近预警。",
+  "serviceId": "weather",
+  "source": "本次答复的参考资料",
+  "sourceUrl": "https://developer.qweather.com/attribution.html",
+  "evidenceGroups": [
+    {
+      "id": "realtime",
+      "title": "实时工具",
+      "sources": [
+        {
+          "label": "和风天气",
+          "url": "https://developer.qweather.com/attribution.html"
+        }
+      ],
+      "note": "日期按北京时间解析，天气只列实际返回的预报。"
+    }
+  ],
+  "links": [],
+  "sources": [
+    {
+      "label": "和风天气",
+      "url": "https://developer.qweather.com/attribution.html"
+    }
+  ],
+  "choiceGroups": [],
+  "collaboration": {
+    "experts": [
+      {
+        "taskId": "weather",
+        "agentId": "expert_weather",
+        "status": "completed",
+        "tools": [
+          "weather_forecast"
+        ],
+        "dependsOn": []
+      }
+    ],
+    "groups": [
+      {
+        "id": "realtime",
+        "title": "实时工具",
+        "sources": [
+          {
+            "label": "和风天气",
+            "url": "https://developer.qweather.com/attribution.html"
+          }
+        ],
+        "note": "日期按北京时间解析，天气只列实际返回的预报。",
+        "notes": [
+          "日期按北京时间解析，天气只列实际返回的预报。"
+        ]
+      }
+    ]
+  },
+  "operations": {
+    "trace": [
+      {
+        "taskId": "weather",
+        "agentId": "expert_weather",
+        "status": "completed",
+        "tools": [
+          "weather_forecast"
+        ],
+        "dependsOn": [],
+        "startedAt": "2026-10-14T05:55:27.403Z",
+        "checkedAt": "2026-10-14T05:55:27.476Z",
+        "durationMs": 73
+      }
+    ],
+    "context": {
+      "hotelPreference": {
+        "sort": "comfort",
+        "keyword": "",
+        "excludeKeywords": [],
+        "excludeNames": []
+      },
+      "departureDate": "2026-10-15",
+      "returnDate": "2026-10-16",
+      "weatherDate": "2026-10-14",
+      "weatherDateAssumed": false,
+      "weatherDates": [
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16"
+      ],
+      "travelDates": [
+        "2026-10-15",
+        "2026-10-16"
+      ],
+      "stayDatesReset": false,
+      "location": "lishui",
+      "locationAssumed": false,
+      "mode": "transit",
+      "to": "en",
+      "correction": false,
+      "companions": "general"
+    },
+    "guide": "01_huaiyuanjie"
+  },
+  "replies": [
+    {
+      "kind": "weather",
+      "speaker": {
+        "id": "01_huaiyuanjie",
+        "name": "淮源姐",
+        "category": "guide",
+        "color": "#325b46",
+        "domain": "你的溧水旅行向导",
+        "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+        "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+        "destination": "/guide",
+        "action": "和淮源姐聊聊",
+        "transparent": true,
+        "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+        "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+        "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+        "portraitMotion": {
+          "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+          "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+        }
+      },
+      "content": "按你提到的日期逐天查询。\n溧水城区\n2026-10-14：晴，14.84—24.52℃，降水概率0%。\n2026-10-15：多云，16.24—23.27℃，降水概率80%。\n2026-10-16：小雨，18.6—26.31℃，降水概率53%。\n按3天的预报准备衣物和雨具，户外活动留意临近预警。",
+      "serviceId": "weather",
+      "source": "本次答复的参考资料",
+      "sourceUrl": "https://developer.qweather.com/attribution.html",
+      "evidenceGroups": [
+        {
+          "id": "realtime",
+          "title": "实时工具",
+          "sources": [
+            {
+              "label": "和风天气",
+              "url": "https://developer.qweather.com/attribution.html"
+            }
+          ],
+          "note": "日期按北京时间解析，天气只列实际返回的预报。"
+        }
+      ],
+      "links": [],
+      "sources": [
+        {
+          "label": "和风天气",
+          "url": "https://developer.qweather.com/attribution.html"
+        }
+      ],
+      "choiceGroups": [],
+      "collaboration": {
+        "experts": [
+          {
+            "taskId": "weather",
+            "agentId": "expert_weather",
+            "status": "completed",
+            "tools": [
+              "weather_forecast"
+            ],
+            "dependsOn": []
+          }
+        ],
+        "groups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "和风天气",
+                "url": "https://developer.qweather.com/attribution.html"
+              }
+            ],
+            "note": "日期按北京时间解析，天气只列实际返回的预报。",
+            "notes": [
+              "日期按北京时间解析，天气只列实际返回的预报。"
+            ]
+          }
+        ]
+      },
+      "operations": {
+        "trace": [
+          {
+            "taskId": "weather",
+            "agentId": "expert_weather",
+            "status": "completed",
+            "tools": [
+              "weather_forecast"
+            ],
+            "dependsOn": [],
+            "startedAt": "2026-10-14T05:55:27.403Z",
+            "checkedAt": "2026-10-14T05:55:27.476Z",
+            "durationMs": 73
+          }
+        ],
+        "context": {
+          "hotelPreference": {
+            "sort": "comfort",
+            "keyword": "",
+            "excludeKeywords": [],
+            "excludeNames": []
+          },
+          "departureDate": "2026-10-15",
+          "returnDate": "2026-10-16",
+          "weatherDate": "2026-10-14",
+          "weatherDateAssumed": false,
+          "weatherDates": [
+            "2026-10-14",
+            "2026-10-15",
+            "2026-10-16"
+          ],
+          "travelDates": [
+            "2026-10-15",
+            "2026-10-16"
+          ],
+          "stayDatesReset": false,
+          "location": "lishui",
+          "locationAssumed": false,
+          "mode": "transit",
+          "to": "en",
+          "correction": false,
+          "companions": "general"
+        },
+        "guide": "01_huaiyuanjie"
+      }
+    }
+  ],
+  "diagnostics": {
+    "requestId": "9652ecba-cbd2-4154-94d6-80e0a8898fa4",
+    "durationMs": 78,
+    "operations": [
+      {
+        "operation": "tool_budget",
+        "method": "weather",
+        "status": "started",
+        "count": 1
+      },
+      {
+        "operation": "weather",
+        "durationMs": 73,
+        "status": "completed"
+      }
+    ]
+  }
+}

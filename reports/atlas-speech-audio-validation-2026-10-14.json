@@ -1,0 +1,37 @@
+{
+  "voice": "anna",
+  "segments": [
+    {
+      "index": 1,
+      "text": "你好，欢迎来到溧水！我是淮源姐，很高兴陪你走这一程。",
+      "url": "/assets/guide/voice/anna-v2-welcome-01.mp3",
+      "bytes": 100335,
+      "sha256": "57a1532117b175d87e4a2077f7f26a3ba1f06be6fc2adeaea1fb79417738f77a",
+      "transcript": "你好，欢迎来到丽水，我是怀人姐，很高兴陪你走这一程。😊",
+      "instructionLeak": false
+    },
+    {
+      "index": 2,
+      "text": "想先看山水，还是尝尝当地滋味？从你喜欢的地方开始，咱们慢慢逛。",
+      "url": "/assets/guide/voice/anna-v2-welcome-02.mp3",
+      "bytes": 124576,
+      "sha256": "07909a0ef91feb50b533f18d1741345d0c4717156d83bb08e8699c3ed9324edd",
+      "transcript": "想先看山水，还是尝尝当地滋味，从你喜欢的地方开始，咱们慢慢逛。",
+      "instructionLeak": false
+    },
+    {
+      "index": 3,
+      "text": "游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。",
+      "url": "/assets/guide/voice/anna-v2-welcome-03.mp3",
+      "bytes": 141295,
+      "sha256": "56b6918f4a729519ca7b58db79c0e22f8586a269cc01deb039c3d29a6cfdc838",
+      "transcript": "游玩之外，住宿、天气和交通也可以问我把喜欢的地方加入行程，咱们一起安排。",
+      "instructionLeak": false
+    }
+  ],
+  "dialogueSample": {
+    "text": "欢迎来溧水！天生桥和胭脂河可以连起来看，听听这里的开河故事。",
+    "transcript": "欢迎来丽水天生桥和胭脂河可以连起来看，听听这里的开河故事。",
+    "instructionLeak": false
+  }
+}

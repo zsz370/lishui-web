@@ -1,0 +1,29 @@
+{
+  "release": "20261012-entrance-df6a93a54a60",
+  "backup": "/var/backups/lishui-guide/20261012-entrance-df6a93a54a60-static-v2/site",
+  "staticFilesChecked": 99,
+  "previousHashedAssetsRetained": 752,
+  "originHTTP": {
+    "/": 200,
+    "/guide": 200,
+    "/atlas": 200,
+    "/nodes/n_tsq": 200,
+    "/itinerary": 200,
+    "/login": 200,
+    "/culture/dragon": 200,
+    "/assets/fonts/lishui-entrance-serif.woff2": 200,
+    "/assets/EntranceCover-BpeAzHle.js": 200,
+    "/assets/EntranceCover-DHwP8vmb.css": 200
+  },
+  "nginxUnchanged": true,
+  "cyberFilesUnchanged": true,
+  "cyberFilesChecked": 532,
+  "cyberProcessesUnchanged": true,
+  "port3000Unchanged": true,
+  "apiProcessUnchanged": true,
+  "serverSourceUnchanged": true,
+  "speechVoice": "anna",
+  "apiReady": true,
+  "atomicStaticExchange": true,
+  "frontendOnly": true
+}

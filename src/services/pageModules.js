@@ -1,6 +1,6 @@
 const loaders={
  '/guide':()=>import('../pages/Guide.jsx'),'/nodes':()=>import('../pages/Nodes.jsx'),'/nodes/detail':()=>import('../pages/NodeDetail.jsx'),'/atlas':()=>import('../pages/Atlas.jsx'),
- '/itinerary':()=>import('../pages/Itinerary.jsx'),'/login':()=>import('../pages/Account.jsx'),'/services':()=>import('../pages/Services.jsx'),'/culture/dragon':()=>import('../pages/DragonExperience.jsx'),
+ '/itinerary':()=>import('../pages/Itinerary.jsx'),'/login':()=>import('../pages/Account.jsx'),'/services':()=>import('../pages/Services.jsx'),'/culture/dragon':()=>import('../pages/DragonExperience.jsx'),'/about':()=>import('../pages/About.jsx'),
 };
 const pending=new Map();
 export function loadPage(path){

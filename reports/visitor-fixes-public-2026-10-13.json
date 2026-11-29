@@ -1,0 +1,32 @@
+{
+  "site": "https://lsguide.cn",
+  "release": "20261013-visitor-fixes-5df3a23c7d",
+  "publicHTMLCurrent": true,
+  "assetHashesMatched": 11,
+  "assets": {
+    "/assets/Account-Bh3H63r2.js": true,
+    "/assets/Account-ujPEh9ez.css": true,
+    "/assets/chat-BaMlgoUS.js": true,
+    "/assets/display/hero-lakeside-960.webp": true,
+    "/assets/EntranceCover-maO5XIpC.js": true,
+    "/assets/EntranceCover-nGfLhQ_i.css": true,
+    "/assets/Guide-BFvpSnkF.js": true,
+    "/assets/Guide-BUKBD_jC.css": true,
+    "/assets/index-AUDwVOfo.js": true,
+    "/assets/index-CcHc7ZG_.css": true,
+    "/assets/personas/transparent/01_huaiyuanjie-avatar.webp": true
+  },
+  "publicFoodPassed": true,
+  "foodTopics": [
+    "洪蓝手抓鸡",
+    "洪蓝牛肉",
+    "明觉香菜",
+    "洪蓝玉带糕"
+  ],
+  "publicWeekendPassed": true,
+  "weekendDates": [
+    "2026-10-17",
+    "2026-10-18"
+  ],
+  "weekendKind": "weather"
+}

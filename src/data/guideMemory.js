@@ -45,6 +45,7 @@ export function rememberGuideInput(preferences, question, node, today, history =
   const dialogue = dialogueContext(input);
   const ctx = extractTripContext(input, node||dialogue.node, today ? {today} : undefined);
   const values = { ...current }, patch = {};
+  if(ctx.stayDatesReset){delete values.checkInDate;delete values.checkOutDate;}
   if(dialogue.task==='conversation')return{preferences:current,planPatch:patch};
   if (dialogue.correction && !ctx.destination) delete values.destination;
   if (destinationStatement(question,dialogue.task)&&ctx.destination || dialogue.correction && ctx.destination) values.destination = ctx.destination;
@@ -67,5 +68,5 @@ export function rememberGuideInput(preferences, question, node, today, history =
   return { preferences: normalizeGuidePreferences(values), planPatch: patch };
 }
 export function snapshotGuideRequest(value) {
-  return { question: value.question, nodeId:value.nodeId, serviceId:value.serviceId, expertId:value.expertId, preferences:{...normalizeGuidePreferences(value.preferences)}, history:(value.history||[]).map(({role,content})=>({role,content})) };
+  return { question: value.question, nodeId:value.nodeId, serviceId:value.serviceId, expertId:value.expertId, preferences:{...normalizeGuidePreferences(value.preferences)}, history:(value.history||[]).map(({role,content})=>({role,content})),...(value.conversationState?{conversationState:structuredClone(value.conversationState)}:{}),...(value.conversationId?{conversationId:value.conversationId,turnId:value.turnId}:{}) };
 }

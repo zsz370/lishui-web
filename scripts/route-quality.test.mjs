@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { once } from 'node:events';
 import { createChat, validateChat } from '../server/chat.mjs';
 import { createApi } from '../server/index.mjs';
-import { getConfig } from '../server/core.mjs';
+import { getConfig, today, addDays } from '../server/core.mjs';
 import { getNode } from '../src/data/nodes.js';
 import { emptyPlan } from '../src/data/itinerary.js';
 import { readChatEvents } from '../src/services/chatStream.js';
@@ -42,9 +42,9 @@ test('国庆不是今天，不凭节日标签查询今日天气或假设入住�
 
 test('明确日期加两天一夜可接回住宿，入住退房算一晚，总预算不变成每晚房价',async()=>{
  let query;const chat=createChat({stays:async received=>{query=received;return{hotels:[],provider:'测试',checkedAt:'2026-10-08'};}},knowledge);
- const history=[user('2026年10月10日出发，溧水两天一夜，三人，总预算2000元')];
+ const departure=addDays(today(),1),history=[user(`${departure}出发，溧水两天一夜，三人，总预算2000元`)];
  const reply=await chat(input('按这个行程找住宿',{history}));
- assert.equal(query.checkInDate,'2026-10-10');assert.equal(query.checkOutDate,'2026-10-11');assert.equal(query.maxPrice,undefined);assert.equal(reply.operations.context.tripBudget,2000);
+ assert.equal(query.checkInDate,departure);assert.equal(query.checkOutDate,addDays(departure,1));assert.equal(query.maxPrice,undefined);assert.equal(reply.operations.context.tripBudget,2000);
 });
 
 test('亲子一天→少走路→两天自驾修订保留三人和节日，并移除过期的一天条件',async()=>{

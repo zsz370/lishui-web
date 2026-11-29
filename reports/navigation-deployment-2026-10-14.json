@@ -1,0 +1,28 @@
+{
+  "frontendRelease": "20261014-navigation-fast-a594a74f6f",
+  "apiRelease": "20261014-ordered-tasks-99acde3144",
+  "backup": "/var/backups/lishui-guide/20261014-navigation-fast-a594a74f6f",
+  "filesChanged": [
+    "src/components/Layout.jsx",
+    "src/main.jsx"
+  ],
+  "staticFilesChecked": 107,
+  "previousHashedAssetsRetained": 1225,
+  "originHTTP": {
+    "/": 200,
+    "/guide": 200,
+    "/nodes": 200,
+    "/itinerary": 200,
+    "/login": 200
+  },
+  "node20TestsPassed": 986,
+  "apiNotRestarted": true,
+  "nginxUnchanged": true,
+  "privateConfigUnchanged": true,
+  "otherSiteUnchanged": true,
+  "api": {
+    "MainPID": "2539455",
+    "WorkingDirectory": "/home/zhangpanhh/apps/lishui-web/releases/20261014-ordered-tasks-99acde3144",
+    "ActiveState": "active"
+  }
+}

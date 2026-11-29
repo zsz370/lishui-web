@@ -33,14 +33,14 @@ test('周末两天场景派出四位专家并汇总；缺日期不查房价，�
   assert.deepEqual(result.operations.trace.map(task=>task.agentId),['expert_weather','expert_stay','expert_culture','expert_route','expert_planning']);
   assert(events.slice(0,3).every(event=>event.status==='running'));
   assert.equal(result.operations.trace.find(task=>task.taskId==='stay').status,'needs_input');
-  assert.match(result.content,/第一天.*第二天/s);assert.match(result.content,/待核.*不保证有演出/s);
+  assert.match(result.content,/第一天.*第二天/s);assert.match(result.content,/现场活动.*公布的时间/s);assert.doesNotMatch(result.content,/待核/);
   assert(!result.choiceGroups.some(group=>group.id==='companions'));
   assert.deepEqual(result.collaboration.groups,[]);
 });
 
 test('两天排版兜底不新增事实，默认预报日期不冒充用户出发日期',()=>{
   const reply=planningExpression('还缺出发地。','周末两天',[]);
-  assert.match(reply,/第一天：.*第二天：.*待核：/s);assert.match(reply,/不保证有演出/);
+  assert.match(reply,/第一天：.*第二天：/s);assert.doesNotMatch(reply,/待核|不保证有演出/);
   assert.match(reply,/还缺出发地/);assert.doesNotMatch(reply,/\d/);
   assert.equal(explicitConditions({weatherDate:'2026-10-07',weatherDateAssumed:true}).weatherDate,undefined);
   assert.equal(explicitConditions({weatherDate:'2026-10-10',weatherDateAssumed:false}).weatherDate,'2026-10-10');
@@ -91,8 +91,8 @@ test('来源分节只包含选中的证据；联网待核与真实天气分开�
 test('人格不能绕过数字、引用和传说校验，不向游客展示不合格生成结果',async()=>{
   const chunk={question:'故事',answer:'地方传说，尚无史料确证。',kind:'legend',score:.9,sources:[{label:'测试来源',url:'https://example.org/reviewed'}]};
   for(const generated of ['虚构99元。[K1]尚无史料确证。','资料。[K999]尚无史料确证。','地方传说。[K1]']) {
-    const result=await createChat({generate:async()=>'{"selectedIds":["K1"]}',generateStream:async()=>generated},{retrieve:async()=>[chunk]})(validateChat({nodeId:'n_tsq',question:'请说说相关的传说脉络'}));
-    assert.equal(result.kind,'unavailable');assert.doesNotMatch(result.content,/虚构99|K999/);assert.match(result.content,/核对/);
+    const result=await createChat({generate:async()=>'{"selectedIds":["K1"]}',generateStream:async()=>generated},{retrieve:async()=>[chunk]})(validateChat({nodeId:'n_tsq',question:'相关传说脉络是什么？'}));
+    assert.equal(result.kind,'unavailable');assert.doesNotMatch(result.content,/虚构99|K999/);assert.match(result.content,/重试/);
   }
 });
 

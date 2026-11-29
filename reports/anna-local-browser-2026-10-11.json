@@ -1,0 +1,52 @@
+[
+  {
+    "case": "欢迎语推进第三段",
+    "pressed": "true",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+    "text": "淮源姐\n\n游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。\n\nⅡ\n停止介绍\n重播字幕\n数字人形象与语音为 AI 生成 · 点击后播放语音"
+  },
+  {
+    "case": "欢迎语自然结束",
+    "pressed": "false",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-idle.webp",
+    "text": "淮源姐\n\n游玩之外，住宿、天气和交通也可以问我。把喜欢的地方加入行程，咱们一起安排。\n\n▷\n听欢迎介绍\n重播字幕\n数字人形象与语音为 AI 生成 · 点击后播放语音"
+  },
+  {
+    "case": "欢迎语手动停止",
+    "pressed": "false",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-idle.webp"
+  },
+  {
+    "case": "天生桥答复播放结束后",
+    "pressed": "false",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-idle.webp",
+    "status": "你的溧水旅行向导"
+  },
+  {
+    "case": "393px手机播放完整已审答复与补充",
+    "pageWidth": 378,
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+    "status": "正在朗读",
+    "text": "淮源姐\n\n如果喜欢建筑和收藏，周园可以纳入考虑。它以佛教文化和徽派建筑为主题，展示石雕、木雕、古床和古典家具等。出发前确认当天展陈、开放和预约即可。\n\n周园主要看哪些建筑与藏品？\n\n可以围绕徽派建筑、佛教文化，以及石雕、木雕、古床和古典家具来参观。\n\n亲子逛周园可以从哪里看起？\n\n可以从门窗、梁柱和庭院布局看起，再比较石雕、木雕的材质与纹样。按孩子的兴趣少选几类藏品，不触摸展品。\n\n停止朗读\n协作说明\n参考资料",
+    "viewportWidth": 378
+  },
+  {
+    "case": "手动停止",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-idle.webp",
+    "status": "你的溧水旅行向导"
+  },
+  {
+    "case": "缩短首段后的手机播放",
+    "firstPlayingMs": 2547,
+    "pageWidth": 378,
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+    "status": "正在朗读",
+    "viewportWidth": 378
+  },
+  {
+    "case": "分段答复自然结束后",
+    "pressed": "false",
+    "stage": "/assets/personas/transparent/01_huaiyuanjie-idle.webp",
+    "status": "你的溧水旅行向导"
+  }
+]

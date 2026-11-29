@@ -1,0 +1,52 @@
+# Repository example only. Adapt TLS paths, log paths and upstream before use.
+# If Cloudflare proxies the site, configure ngx_http_realip_module with the
+# current Cloudflare ranges so X-Real-IP is the visitor, not an edge address.
+server {
+    listen 443 ssl http2;
+    server_name lsguide.cn www.lsguide.cn;
+
+    # ssl_certificate     /etc/letsencrypt/live/lsguide.cn/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/lsguide.cn/privkey.pem;
+
+    root /var/www/lsguide.cn/current/dist;
+    index index.html;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'" always;
+
+    client_max_body_size 24k;
+
+    location /api/ {
+        proxy_pass http://127.0.0.1:8787;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header Connection "";
+        proxy_buffering off;
+        proxy_cache off;
+        proxy_read_timeout 110s;
+        proxy_send_timeout 110s;
+    }
+
+    location /assets/ {
+        try_files $uri =404;
+        expires 30d;
+        add_header Cache-Control "public, max-age=2592000, immutable";
+        access_log off;
+    }
+
+    location = /index.html {
+        expires -1;
+        add_header Cache-Control "no-store";
+    }
+
+    # Required for direct links such as /guide, /atlas, /login and /nodes/:id.
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

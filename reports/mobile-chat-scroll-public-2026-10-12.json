@@ -1,0 +1,30 @@
+{
+  "homeStatus": 200,
+  "homepageReferencesCurrentBuild": true,
+  "assets": [
+    {
+      "path": "/assets/index-Bkw927Pg.js",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 472468
+    },
+    {
+      "path": "/assets/index-nhFRRFTc.css",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 158061
+    },
+    {
+      "path": "/assets/Guide-BUKBD_jC.css",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 7053
+    },
+    {
+      "path": "/assets/Guide-BVxpvqsl.js",
+      "status": 200,
+      "sha256MatchesBuild": true,
+      "bytes": 23760
+    }
+  ]
+}

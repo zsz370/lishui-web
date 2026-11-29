@@ -1,0 +1,142 @@
+[
+  {
+    "width": 360,
+    "label": "首页",
+    "active": "/",
+    "heading": [
+      "山水之间遇见美溧"
+    ],
+    "loading": false,
+    "path": "/"
+  },
+  {
+    "width": 360,
+    "label": "问淮源姐",
+    "active": "/guide",
+    "heading": [
+      "这一程，和淮源姐聊聊。"
+    ],
+    "loading": false,
+    "path": "/guide"
+  },
+  {
+    "width": 360,
+    "label": "探索",
+    "active": "/nodes",
+    "heading": [
+      "探索溧水"
+    ],
+    "loading": false,
+    "path": "/nodes"
+  },
+  {
+    "width": 360,
+    "label": "行程",
+    "active": "/itinerary",
+    "heading": [
+      "我的溧水行程"
+    ],
+    "loading": false,
+    "path": "/itinerary"
+  },
+  {
+    "width": 360,
+    "label": "登录",
+    "active": "/login",
+    "heading": [
+      "登录遇见美溧"
+    ],
+    "loading": false,
+    "path": "/login"
+  },
+  {
+    "width": 360,
+    "label": "探索",
+    "active": "/nodes",
+    "heading": [
+      "探索溧水"
+    ],
+    "loading": false,
+    "path": "/nodes"
+  },
+  {
+    "width": 360,
+    "label": "首页",
+    "active": "/",
+    "heading": [
+      "山水之间遇见美溧"
+    ],
+    "loading": false,
+    "path": "/"
+  },
+  {
+    "width": 390,
+    "label": "首页",
+    "active": "/",
+    "heading": [
+      "山水之间遇见美溧"
+    ],
+    "loading": false,
+    "path": "/"
+  },
+  {
+    "width": 390,
+    "label": "问淮源姐",
+    "active": "/guide",
+    "heading": [
+      "这一程，和淮源姐聊聊。"
+    ],
+    "loading": false,
+    "path": "/guide"
+  },
+  {
+    "width": 390,
+    "label": "探索",
+    "active": "/nodes",
+    "heading": [
+      "探索溧水"
+    ],
+    "loading": false,
+    "path": "/nodes"
+  },
+  {
+    "width": 390,
+    "label": "行程",
+    "active": "/itinerary",
+    "heading": [
+      "我的溧水行程"
+    ],
+    "loading": false,
+    "path": "/itinerary"
+  },
+  {
+    "width": 390,
+    "label": "登录",
+    "active": "/login",
+    "heading": [
+      "登录遇见美溧"
+    ],
+    "loading": false,
+    "path": "/login"
+  },
+  {
+    "width": 390,
+    "label": "探索",
+    "active": "/nodes",
+    "heading": [
+      "探索溧水"
+    ],
+    "loading": false,
+    "path": "/nodes"
+  },
+  {
+    "width": 390,
+    "label": "首页",
+    "active": "/",
+    "heading": [
+      "山水之间遇见美溧"
+    ],
+    "loading": false,
+    "path": "/"
+  }
+]

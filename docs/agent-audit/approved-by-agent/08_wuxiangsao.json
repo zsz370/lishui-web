@@ -1,0 +1,65 @@
+{
+  "version": "2026-10-04",
+  "expertId": "08_wuxiangsao",
+  "name": "无想嫂",
+  "scope": "已审节点与服务QA；按角色/节点/服务检索。建议不代表场所设施与当前经营承诺",
+  "nodeCount": 0,
+  "serviceCount": 3,
+  "count": 3,
+  "chunks": [
+    {
+      "id": "service:stay:预订溧水住宿前要核对什么？",
+      "expertId": "08_wuxiangsao",
+      "serviceId": "stay",
+      "scope": "service",
+      "question": "预订溧水住宿前要核对什么？",
+      "answer": "先核对入住和退房日期、人数、房型、总价及退订规则，保存预订页面和订单。需要电梯、儿童床或接驳时，另向住宿方确认；介绍和报价不能证明库存与设施已经落实。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:stay:看到住宿报价就代表订到了吗？",
+      "expertId": "08_wuxiangsao",
+      "serviceId": "stay",
+      "scope": "service",
+      "question": "看到住宿报价就代表订到了吗？",
+      "answer": "查询报价只用于比较。应在正规预订渠道核对房型、日期和费用，完成订单并确认预订结果后再安排行程；本网页的查询不会锁房或提交付款。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "service:stay:酒店取消规则应该在哪里查？",
+      "expertId": "08_wuxiangsao",
+      "serviceId": "stay",
+      "scope": "service",
+      "question": "酒店取消规则应该在哪里查？",
+      "answer": "在原预订页面和订单条款查看退订时限、费用与违约责任，保存相关页面，再联系原平台或酒店核实。不能把一家酒店的规则套用到其他订单，也不能承诺必定免费取消。",
+      "kind": "guidance",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "大兴安岭地区市场监管局：网上预订住宿消费提示（通用建议）",
+          "url": "https://www.dxal.gov.cn/dxal/c100025/202501/c13_302931.shtml",
+          "publishedAt": "2025-01-21"
+        }
+      ],
+      "status": "approved"
+    }
+  ]
+}

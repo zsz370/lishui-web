@@ -1,0 +1,231 @@
+{
+  "version": "2026-10-07-usability-retirement",
+  "reason": "用户撤下节点及问答；原稿与旧审核状态保留用于历史审计，不属于当前语料。",
+  "count": 11,
+  "items": [
+    {
+      "nodeId": "f_le",
+      "q": "溧水老鹅怎么做？",
+      "keys": [
+        "老鹅",
+        "溧水",
+        "红烧",
+        "盐水"
+      ],
+      "a": "分红烧与盐水两派，是本地宴席上的硬菜；爬完无想山下山的路上，很多人会顺道尝一口。",
+      "status": "pending",
+      "reason": "“红烧与盐水两派”及具体地方工艺缺已核来源。",
+      "blockedKeys": [],
+      "id": "f_le:溧水老鹅怎么做？",
+      "reviewedAt": "2026-10-03",
+      "sources": []
+    },
+    {
+      "nodeId": "f_yt",
+      "q": "东屏湖鱼头煲是什么？",
+      "keys": [
+        "鱼头煲",
+        "东屏湖",
+        "鳙鱼",
+        "湖鲜"
+      ],
+      "a": "用东屏湖鳙鱼头炖的浓汤砂锅，汤白味鲜，是溧水湖鲜里的招牌之一。",
+      "status": "pending",
+      "reason": "鱼种和原料产地绑定缺证据，不应把菜名当作供应链溯源。",
+      "blockedKeys": [],
+      "id": "f_yt:东屏湖鱼头煲是什么？",
+      "reviewedAt": "2026-10-03",
+      "sources": []
+    },
+    {
+      "id": "c_xz:虾子灯列入哪一级、哪一类非遗？",
+      "nodeId": "c_xz",
+      "q": "虾子灯列入哪一级、哪一类非遗？",
+      "a": "南京市政府2023年第五批正式名录列有虾子灯，编号NJⅢ-33，类别为传统舞蹈，申报地区为溧水区。该名录支持项目身份，不说明具体起源、道具结构、传统队形或当前演出安排。",
+      "keys": [
+        "哪一级",
+        "哪一类",
+        "虾子灯级别",
+        "传统舞蹈"
+      ],
+      "sourceIds": [
+        "city"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "南京市政府：宁政发〔2023〕11号正式名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html",
+          "publishedAt": "2023-01-20"
+        }
+      ]
+    },
+    {
+      "id": "c_dw:打五件属于舞蹈还是曲艺？",
+      "nodeId": "c_dw",
+      "q": "打五件属于舞蹈还是曲艺？",
+      "a": "江苏省政府2023年第五批正式名录把打五件列在曲艺类，编号JSⅤ-25，申报地区为南京市溧水区。认识这项表演时应使用正式类别，不把它仅因有锣鼓就归作舞蹈；具体唱段和本次节目需另核资料。",
+      "keys": [
+        "属于",
+        "曲艺",
+        "打五件类别",
+        "舞蹈还是"
+      ],
+      "sourceIds": [
+        "province"
+      ],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-04",
+      "sources": [
+        {
+          "label": "江苏省政府：苏政发〔2023〕100号正式名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf",
+          "publishedAt": "2023-11-03"
+        }
+      ]
+    },
+    {
+      "id": "c_xz:看虾子灯可以先留意什么？",
+      "nodeId": "c_xz",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "看虾子灯可以先留意什么？",
+      "answer": "可以先观察现场道具、舞步和队伍变化，了解灯舞与身体动作的联系。具体起源和传统队形仍待核，不把别的灯舞故事套过来。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        }
+      ]
+    },
+    {
+      "id": "c_xz:名录里的虾子灯能说明哪些信息？",
+      "nodeId": "c_xz",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "名录里的虾子灯能说明哪些信息？",
+      "answer": "能确认虾子灯是溧水申报的南京市级传统舞蹈项目，列入2023年第五批正式名录。名录不能直接说明今天在哪里演出，现场观看要另查活动安排。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市政府：2023年第五批非遗名录",
+          "url": "https://www.nanjing.gov.cn/xxgkn/zfgb/202302/t20230227_3837570.html"
+        }
+      ]
+    },
+    {
+      "id": "c_dsh:柘塘打社火和其他地方的社火一样吗？",
+      "nodeId": "c_dsh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "柘塘打社火和其他地方的社火一样吗？",
+      "answer": "这里介绍的是溧水柘塘一带的传统舞蹈。不同地区的社火形式不宜直接等同，本地故事和表演细节要结合当地介绍了解。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_dsh:打社火在非遗名录中怎样记载？",
+      "nodeId": "c_dsh",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "打社火在非遗名录中怎样记载？",
+      "answer": "南京市文旅局名录记载柘塘打社火为省级传统舞蹈项目，列入时间是2009年6月。想看现场时，还需确认当次活动地点与节目。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "南京市文旅局：非遗项目名录",
+          "url": "https://wlj.nanjing.gov.cn/zwfw/bszlxz/202101/P020210105390071400964.pdf"
+        },
+        {
+          "label": "溧水区政府：民俗风情",
+          "url": "https://www.njls.gov.cn/zjls/yzls/msfq/"
+        }
+      ]
+    },
+    {
+      "id": "c_dw:打五件的名字与什么表演形式有关？",
+      "nodeId": "c_dw",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "打五件的名字与什么表演形式有关？",
+      "answer": "名字关联使用五种打击乐器的表演形式，伴奏与演唱共同表达内容。欣赏时可以同时听打击节奏与唱段。",
+      "keys": [],
+      "kind": "fact",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京国家农高区：打五件表演形式",
+          "url": "https://www.njgjngq.com/shengtailvyou/220-cn.html"
+        }
+      ]
+    },
+    {
+      "id": "c_dw:欣赏打五件有哪些要点？",
+      "nodeId": "c_dw",
+      "expertId": "01_huaiyuanjie",
+      "topic": "民俗",
+      "scope": "node",
+      "question": "欣赏打五件有哪些要点？",
+      "answer": "可以听不同打击声怎样配合演唱，留意节奏与唱段之间的关系。具体乐器组合、方言内容和节目，结合当次演出或传承人的介绍了解。",
+      "keys": [],
+      "kind": "guidance",
+      "status": "approved",
+      "reviewedAt": "2026-10-07",
+      "sources": [
+        {
+          "label": "江苏省政府：2023年省级非遗及扩展项目名录",
+          "url": "https://www.jiangsu.gov.cn/attach/0/9b994b75d7bf46d89e72fbc8834f76c8.pdf"
+        },
+        {
+          "label": "南京国家农高区：打五件表演形式",
+          "url": "https://www.njgjngq.com/shengtailvyou/220-cn.html"
+        }
+      ]
+    },
+    {
+      "id": "c_xz:虾子灯有哪些传统队形？",
+      "nodeId": "c_xz",
+      "scope": "node",
+      "question": "虾子灯有哪些传统队形？",
+      "originalAnswer": "",
+      "sources": [],
+      "status": "pending",
+      "reason": "正式名录仅支持项目身份，缺保护单位或传承资料说明传统队形。"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "checkedAt": "2026-10-13T05:32:25.127Z",
+  "base": "http://127.0.0.1:8787",
+  "scope": "真实模型与工具、顺序SSE请求；匿名多轮复用前端状态机制。自动检查与人工审阅分开。",
+  "results": [
+    {
+      "id": "route",
+      "category": "公共交通",
+      "question": "从南京南站坐公共交通去天生桥怎么走？",
+      "keywords": [
+        "南京南站",
+        "天生桥"
+      ],
+      "kind": [
+        "agent",
+        "transport",
+        "needs_input",
+        "multi",
+        "guide"
+      ],
+      "durationMs": 453,
+      "firstProgressMs": 23,
+      "firstAnswerMs": 452,
+      "checks": {
+        "answered": true,
+        "keywords": true,
+        "forbidden": true,
+        "kind": true,
+        "depth": true,
+        "preset": true,
+        "days": true,
+        "excluded": true,
+        "required": true,
+        "speaker": true
+      },
+      "passed": true,
+      "result": {
+        "kind": "agent",
+        "speaker": {
+          "id": "01_huaiyuanjie",
+          "name": "淮源姐",
+          "category": "guide",
+          "color": "#325b46",
+          "domain": "你的溧水旅行向导",
+          "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+          "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+          "destination": "/guide",
+          "action": "和淮源姐聊聊",
+          "transparent": true,
+          "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+          "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+          "portraitMotion": {
+            "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+            "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+          }
+        },
+        "content": "目的地候选：天生桥景区\n洪蓝街道天生桥路500号。导航前请核对正式入口。\n从南京南站出发，公共交通参考：55.1公里，约108分钟。\n地铁S1号线(机场线)(南京南站--空港新城江宁) → 地铁S9号线(宁高线)(翔宇路南--高淳) → 石湫-万达定制公交(S9石湫站南--S7幸庄站·万达广场)\n路线是查询时的参考；末班车、实时班次和现场接驳需向运营方确认。",
+        "serviceId": "transport",
+        "source": "本次答复的参考资料",
+        "sourceUrl": "https://www.amap.com/",
+        "links": [
+          {
+            "label": "在地图查看天生桥景区",
+            "url": "https://uri.amap.com/marker?position=118.988289%2C31.644353&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BA"
+          }
+        ],
+        "mapData": {
+          "provider": "高德地图",
+          "checkedAt": "2026-10-13T05:32:24.880Z",
+          "places": [
+            {
+              "id": "B00190D1IQ",
+              "name": "天生桥景区",
+              "address": "洪蓝街道天生桥路500号",
+              "location": "118.988289,31.644353",
+              "citycode": "025",
+              "adcode": "320117",
+              "region": "江苏省 · 南京市 · 溧水区",
+              "url": "https://uri.amap.com/marker?position=118.988289%2C31.644353&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BA"
+            },
+            {
+              "id": "B0J6A5YRX6",
+              "name": "天生桥景区-天生桥",
+              "address": "天生桥大道504号",
+              "location": "118.984981,31.643455",
+              "citycode": "025",
+              "adcode": "320117",
+              "region": "江苏省 · 南京市 · 溧水区",
+              "url": "https://uri.amap.com/marker?position=118.984981%2C31.643455&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BA-%E5%A4%A9%E7%94%9F%E6%A1%A5"
+            },
+            {
+              "id": "B00190AH01",
+              "name": "天生桥景区P1停车场",
+              "address": "洪蓝镇凤凰井南京天生桥风景名胜区",
+              "location": "118.986049,31.641407",
+              "citycode": "025",
+              "adcode": "320117",
+              "region": "江苏省 · 南京市 · 溧水区",
+              "url": "https://uri.amap.com/marker?position=118.986049%2C31.641407&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BAP1%E5%81%9C%E8%BD%A6%E5%9C%BA"
+            },
+            {
+              "id": "BZAKQG005H",
+              "name": "天生桥大道",
+              "address": "溧水区",
+              "location": "118.996519,31.641566",
+              "citycode": "025",
+              "adcode": "320117",
+              "region": "江苏省 · 南京市 · 溧水区",
+              "url": "https://uri.amap.com/marker?position=118.996519%2C31.641566&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E5%A4%A7%E9%81%93"
+            },
+            {
+              "id": "BZAKQH00CC",
+              "name": "天生桥收费站(S55宁宣高速出口)",
+              "address": "溧水区",
+              "location": "119.011384,31.638901",
+              "citycode": "025",
+              "adcode": "320117",
+              "region": "江苏省 · 南京市 · 溧水区",
+              "url": "https://uri.amap.com/marker?position=119.011384%2C31.638901&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%94%B6%E8%B4%B9%E7%AB%99%28S55%E5%AE%81%E5%AE%A3%E9%AB%98%E9%80%9F%E5%87%BA%E5%8F%A3%29"
+            }
+          ]
+        },
+        "evidenceGroups": [
+          {
+            "id": "realtime",
+            "title": "实时工具",
+            "sources": [
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "note": "地点与路线为本次工具参考，末班与实时接驳待核。"
+          }
+        ],
+        "choiceGroups": [],
+        "sources": [
+          {
+            "label": "高德地图",
+            "url": "https://www.amap.com/"
+          }
+        ],
+        "collaboration": {
+          "experts": [
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "status": "completed",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": []
+            }
+          ],
+          "groups": [
+            {
+              "id": "realtime",
+              "title": "实时工具",
+              "sources": [
+                {
+                  "label": "高德地图",
+                  "url": "https://www.amap.com/"
+                }
+              ],
+              "note": "地点与路线为本次工具参考，末班与实时接驳待核。",
+              "notes": [
+                "地点与路线为本次工具参考，末班与实时接驳待核。"
+              ]
+            }
+          ]
+        },
+        "operations": {
+          "trace": [
+            {
+              "taskId": "transport",
+              "agentId": "expert_route",
+              "status": "completed",
+              "tools": [
+                "map_search",
+                "route_plan"
+              ],
+              "dependsOn": [],
+              "startedAt": "2026-10-13T05:32:24.695Z",
+              "checkedAt": "2026-10-13T05:32:25.125Z",
+              "durationMs": 430
+            }
+          ],
+          "context": {
+            "hotelPreference": {
+              "sort": "comfort",
+              "keyword": "",
+              "excludeKeywords": [],
+              "excludeNames": []
+            },
+            "origin": "南京南站",
+            "destination": "天生桥",
+            "weatherDate": "2026-10-13",
+            "weatherDateAssumed": true,
+            "location": "lishui",
+            "locationAssumed": false,
+            "mode": "transit",
+            "to": "en",
+            "correction": false,
+            "companions": "general"
+          },
+          "guide": "01_huaiyuanjie"
+        },
+        "replies": [
+          {
+            "kind": "agent",
+            "speaker": {
+              "id": "01_huaiyuanjie",
+              "name": "淮源姐",
+              "category": "guide",
+              "color": "#325b46",
+              "domain": "你的溧水旅行向导",
+              "tagline": "山水、乡味、乡里故事，陪你慢慢认识溧水。",
+              "intro": "想看山水、尝乡味，还是安排吃住行？我可以讲这里的故事和看点，帮你查天气、路线和住宿，再按你的兴趣把行程理清楚。",
+              "destination": "/guide",
+              "action": "和淮源姐聊聊",
+              "transparent": true,
+              "portrait": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "avatar": "/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+              "motionPoster": "/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+              "portraitMotion": {
+                "idle": "/assets/personas/transparent/01_huaiyuanjie-idle.webm",
+                "speaking": "/assets/personas/transparent/01_huaiyuanjie-speaking.webm"
+              }
+            },
+            "content": "目的地候选：天生桥景区\n洪蓝街道天生桥路500号。导航前请核对正式入口。\n从南京南站出发，公共交通参考：55.1公里，约108分钟。\n地铁S1号线(机场线)(南京南站--空港新城江宁) → 地铁S9号线(宁高线)(翔宇路南--高淳) → 石湫-万达定制公交(S9石湫站南--S7幸庄站·万达广场)\n路线是查询时的参考；末班车、实时班次和现场接驳需向运营方确认。",
+            "serviceId": "transport",
+            "source": "本次答复的参考资料",
+            "sourceUrl": "https://www.amap.com/",
+            "links": [
+              {
+                "label": "在地图查看天生桥景区",
+                "url": "https://uri.amap.com/marker?position=118.988289%2C31.644353&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BA"
+              }
+            ],
+            "mapData": {
+              "provider": "高德地图",
+              "checkedAt": "2026-10-13T05:32:24.880Z",
+              "places": [
+                {
+                  "id": "B00190D1IQ",
+                  "name": "天生桥景区",
+                  "address": "洪蓝街道天生桥路500号",
+                  "location": "118.988289,31.644353",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=118.988289%2C31.644353&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BA"
+                },
+                {
+                  "id": "B0J6A5YRX6",
+                  "name": "天生桥景区-天生桥",
+                  "address": "天生桥大道504号",
+                  "location": "118.984981,31.643455",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=118.984981%2C31.643455&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BA-%E5%A4%A9%E7%94%9F%E6%A1%A5"
+                },
+                {
+                  "id": "B00190AH01",
+                  "name": "天生桥景区P1停车场",
+                  "address": "洪蓝镇凤凰井南京天生桥风景名胜区",
+                  "location": "118.986049,31.641407",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=118.986049%2C31.641407&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%99%AF%E5%8C%BAP1%E5%81%9C%E8%BD%A6%E5%9C%BA"
+                },
+                {
+                  "id": "BZAKQG005H",
+                  "name": "天生桥大道",
+                  "address": "溧水区",
+                  "location": "118.996519,31.641566",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=118.996519%2C31.641566&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E5%A4%A7%E9%81%93"
+                },
+                {
+                  "id": "BZAKQH00CC",
+                  "name": "天生桥收费站(S55宁宣高速出口)",
+                  "address": "溧水区",
+                  "location": "119.011384,31.638901",
+                  "citycode": "025",
+                  "adcode": "320117",
+                  "region": "江苏省 · 南京市 · 溧水区",
+                  "url": "https://uri.amap.com/marker?position=119.011384%2C31.638901&name=%E5%A4%A9%E7%94%9F%E6%A1%A5%E6%94%B6%E8%B4%B9%E7%AB%99%28S55%E5%AE%81%E5%AE%A3%E9%AB%98%E9%80%9F%E5%87%BA%E5%8F%A3%29"
+                }
+              ]
+            },
+            "evidenceGroups": [
+              {
+                "id": "realtime",
+                "title": "实时工具",
+                "sources": [
+                  {
+                    "label": "高德地图",
+                    "url": "https://www.amap.com/"
+                  }
+                ],
+                "note": "地点与路线为本次工具参考，末班与实时接驳待核。"
+              }
+            ],
+            "choiceGroups": [],
+            "sources": [
+              {
+                "label": "高德地图",
+                "url": "https://www.amap.com/"
+              }
+            ],
+            "collaboration": {
+              "experts": [
+                {
+                  "taskId": "transport",
+                  "agentId": "expert_route",
+                  "status": "completed",
+                  "tools": [
+                    "map_search",
+                    "route_plan"
+                  ],
+                  "dependsOn": []
+                }
+              ],
+              "groups": [
+                {
+                  "id": "realtime",
+                  "title": "实时工具",
+                  "sources": [
+                    {
+                      "label": "高德地图",
+                      "url": "https://www.amap.com/"
+                    }
+                  ],
+                  "note": "地点与路线为本次工具参考，末班与实时接驳待核。",
+                  "notes": [
+                    "地点与路线为本次工具参考，末班与实时接驳待核。"
+                  ]
+                }
+              ]
+            },
+            "operations": {
+              "trace": [
+                {
+                  "taskId": "transport",
+                  "agentId": "expert_route",
+                  "status": "completed",
+                  "tools": [
+                    "map_search",
+                    "route_plan"
+                  ],
+                  "dependsOn": [],
+                  "startedAt": "2026-10-13T05:32:24.695Z",
+                  "checkedAt": "2026-10-13T05:32:25.125Z",
+                  "durationMs": 430
+                }
+              ],
+              "context": {
+                "hotelPreference": {
+                  "sort": "comfort",
+                  "keyword": "",
+                  "excludeKeywords": [],
+                  "excludeNames": []
+                },
+                "origin": "南京南站",
+                "destination": "天生桥",
+                "weatherDate": "2026-10-13",
+                "weatherDateAssumed": true,
+                "location": "lishui",
+                "locationAssumed": false,
+                "mode": "transit",
+                "to": "en",
+                "correction": false,
+                "companions": "general"
+              },
+              "guide": "01_huaiyuanjie"
+            }
+          }
+        ],
+        "diagnostics": {
+          "requestId": "ab785800-3fdc-401f-b951-cdebc78b4100",
+          "durationMs": 432,
+          "operations": [
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 1
+            },
+            {
+              "operation": "tool_budget",
+              "method": "places",
+              "status": "started",
+              "count": 2
+            },
+            {
+              "operation": "places",
+              "durationMs": 185,
+              "status": "completed"
+            },
+            {
+              "operation": "places",
+              "durationMs": 222,
+              "status": "completed"
+            },
+            {
+              "operation": "tool_budget",
+              "method": "route",
+              "status": "started",
+              "count": 3
+            },
+            {
+              "operation": "route",
+              "durationMs": 207,
+              "status": "completed"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "running"
+        },
+        {
+          "taskId": "transport",
+          "agentId": "expert_route",
+          "status": "completed"
+        }
+      ],
+      "manualReview": "pending"
+    }
+  ]
+}

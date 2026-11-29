@@ -21,7 +21,7 @@ test('语音开始/结束控制形象，多个播报来源不会互相误清状�
 test('准备声音时保持站立，真实start进入讲话，最后end与取消自动切回',()=>{
   const activity=createGuideSpeechActivity(),spoken=[],timers=new Map();let next=0;
   const synthesis={getVoices:()=>[{name:'测试中文',lang:'zh-CN',localService:true}],speak:utterance=>spoken.push(utterance),cancel:()=>{}};
-  const speech=createAnswerSpeech({activity,synthesis,Utterance:class {constructor(text){this.text=text;}},schedule:(fn)=>{timers.set(++next,fn);return next;},unschedule:id=>timers.delete(id)});
+  const speech=createAnswerSpeech({mode:'local',activity,synthesis,Utterance:class {constructor(text){this.text=text;}},schedule:(fn)=>{timers.set(++next,fn);return next;},unschedule:id=>timers.delete(id)});
   speech.play(1,'你好。欢迎。');assert(!activity.getSnapshot());spoken[0].onstart();assert(activity.getSnapshot());
   spoken[0].onend();assert(activity.getSnapshot());spoken[1].onstart();spoken[1].onend();assert(!activity.getSnapshot());
   speech.play(2,'再次开始。');spoken[2].onstart();assert(activity.getSnapshot());speech.stop();assert(!activity.getSnapshot());

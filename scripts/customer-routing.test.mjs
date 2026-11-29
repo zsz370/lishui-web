@@ -77,7 +77,7 @@ test('P4 季节词不会覆盖具体节点事实、酒店、班次、人物或�
 test('P5 动态问题无证据或只有未选中证据，都提供票价待核提示、主题卡片与引导',async()=>{
  for(const retrieve of [async()=>[],async()=>[{...reviewedChunks.find(chunk=>chunk.nodeId==='n_fjb'),score:1}]]){
   const reply=await createChat(providers,{retrieve})(input('傅家边门票多少钱'));
-  assert.equal(reply.kind,'unavailable');assert.match(reply.content,/待核.*当前票价.*请向景区或运营方核对当日公告/);noFailure(reply);assert.equal(reply.relatedTopics[0].nodeId,'n_fjb');assert(reply.suggest.length);assert.doesNotMatch(reply.content,/\d+元|免费/);
+  assert.equal(reply.kind,'unavailable');assert.match(reply.content,/当前票价.*确认/);assert.doesNotMatch(reply.content,/待核|不明确/);noFailure(reply);assert.equal(reply.relatedTopics[0].nodeId,'n_fjb');assert(reply.suggest.length);assert.doesNotMatch(reply.content,/\d+元|免费/);
  }
 });
 test('P5 非动态未知保留原话术并提供继续了解入口，不把无证据变成成功',async()=>{
@@ -85,7 +85,7 @@ test('P5 非动态未知保留原话术并提供继续了解入口，不把无�
 });
 test('P5 有相关网页但没有现行票价证据，也保留待核边界和后续入口',async()=>{
  const reply=await createChat({...providers,search:async()=>[{label:'未审测试网页',url:'https://example.org/fjb',excerpt:'傅家边游览资料，请向园区核对具体活动。'}],generate:async()=>JSON.stringify({selectedIds:['W1']})},{retrieve:async()=>[]})(input('傅家边门票多少钱'));
- assert.equal(reply.kind,'rag');assert.match(reply.content,/待核.*当前票价/);assert(reply.relatedTopics.length);assert(reply.suggest.length);assert.doesNotMatch(reply.content,/\d+元|免费/);
+ assert.equal(reply.kind,'rag');assert.match(reply.content,/当前票价.*确认/);assert.doesNotMatch(reply.content,/待核|不明确/);assert(reply.relatedTopics.length);assert(reply.suggest.length);assert.doesNotMatch(reply.content,/\d+元|免费/);
 });
 const customerCases=[
  ['有没有推荐',['planning','guide']],['溧水，自然，2000以内，明天出发',['planning','guide','needs_input']],['能帮我完成三日游溧水的规划吗',['planning']],['溧水十月有什么值得去的',['guide']],['傅家边门票多少钱',['unavailable']],
