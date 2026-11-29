@@ -1,4 +1,4 @@
--- Read-only preflight: run after BOTH migrations. Never grants access or reads user rows.
+-- Read-only preflight: run after ALL migrations (including account_data_purge). Never grants access or reads user rows.
 begin;
 set transaction read only;
 do $$
