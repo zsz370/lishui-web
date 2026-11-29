@@ -101,3 +101,47 @@
 - 账号仍不支持自助注销和邮箱找回密码；本次只补充了修改密码和数据逐项永久删除，注销需要额外的服务端删除流程与平台策略。
 - 浏览器测试使用本机 Edge，CI 使用 Chromium；Safari 与真实低端手机仍需人工验收。
 - 39 条 lint warning 主要是历史代码的未使用变量和 Hook 依赖，未在本次集中重构，避免扩大改动面。
+
+## 2026-11-29 生产部署结果
+
+- 发布版本：`20261129-p0p1-hardening-cc50c7b4f5`
+- 上一版本：`20261014-atlas-speech-9c75858eb6`
+- API 工作目录：`/home/zhangpanhh/apps/lishui-web/releases/20261129-p0p1-hardening-cc50c7b4f5`
+- 回滚备份：`/var/backups/lishui-guide/20261129-p0p1-hardening-cc50c7b4f5`
+- 发布包：510 个文件，tar SHA256 `1ecd328a13aaedc1b11894a3fb1057e494821fa3af3a0eadb1600a3330f8869d`
+- 静态站：`/var/www/lsguide`，入口资源 `/assets/index-C4ZYh67m.js`
+- 首次部署在 smoke test 阶段因 root 无法覆盖 `/tmp` 下属于其他用户的旧临时文件而失败，脚本已自动回滚；改为 `mktemp` 临时目录后第二次部署成功。
+
+### 生产复核
+
+| 检查 | 结果 |
+| --- | --- |
+| `systemctl is-active lishui-guide-api` | active |
+| 服务 WorkingDirectory | 新版本目录 |
+| `/health` | 200 |
+| `/ready` | 200；知识库、LLM、账号、对话签名均 configured |
+| 无 Origin 的 `POST /api/chat` | 403 `ORIGIN_DENIED` |
+| 带 `Origin: https://lsguide.cn` 的 `POST /api/chat` | 200，返回已审 preset |
+| 公网 `/`、`/about`、`/guide`、`/atlas`、`/itinerary`、`/login` | 200 |
+| 公网入口资源与 `/sitemap.xml` | 200 |
+| 公网 `/api/account/session` | 200，configured true |
+| 公网 `POST /api/chat` | 200，已审 preset |
+| 公网 `POST /api/chat/stream` | 200，ready + result SSE |
+| 新账号接口未登录访问 | `password`、`cards/:id/purge`、`conversations/:id/purge` 均 401 |
+| Nginx 站点配置 mtime | 2026-10-06，本次未修改 |
+| cyberemotionlab 配置 mtime | 2026-10-22，本次未修改 |
+| 3000 端口原站点 | 仍在监听 |
+| 生产浏览器 smoke | 7/7 通过，控制台无错误 |
+
+生产浏览器 smoke 覆盖：首页、关于页隐私标题、旧隐私文案移除、导游页真实 SSE 问答、行程页、登录页。脚本为 `scripts/production-smoke.mjs`。
+
+### 仍需真实账号验证
+
+以下项目需要登录真实账号，未使用生产测试账号，避免留下无法自助注销的测试用户：
+
+1. 修改密码，退出后用新密码重新登录；
+2. 保存一张行程卡，移入回收站后永久删除；
+3. 创建一段登录态对话，移入回收站后永久删除；
+4. 另一浏览器登录，确认删除前可见、删除后不可见。
+
+如果永久删除返回 503 `ACCOUNT_DATA_PERMISSION`，说明 Supabase 第三个迁移尚未执行或权限未生效；数据不会被误删。
