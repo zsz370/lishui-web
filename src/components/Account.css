@@ -53,3 +53,49 @@
 .app-shell .account-experience details p { line-height:1.9; margin-block:12px; }
 
 .account-danger-action { color:#8b4539; }
+
+/* —— 登录/账号页 2026-12 画报式双栏 —— */
+.app-shell .account-auth-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  min-height: 590px;
+  margin-top: 8px;
+  overflow: hidden;
+  border: 1px solid var(--site-line);
+  border-radius: 22px;
+  background: var(--site-card);
+  box-shadow: var(--site-shadow-lg);
+}
+.app-shell .account-auth-visual { position: relative; min-height: 100%; overflow: hidden; background: linear-gradient(160deg, #2b5042, #17352b); }
+.app-shell .account-auth-photo { position: absolute; inset: 0; }
+.app-shell .account-auth-photo .experience-photo { height: 100%; }
+.app-shell .account-auth-photo img { object-position: 58% center; transform: scale(1.02); }
+.app-shell .account-auth-visual::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15, 31, 25, 0.18) 0%, rgba(15, 31, 25, 0.36) 48%, rgba(15, 31, 25, 0.86) 100%); pointer-events: none; }
+.app-shell .account-auth-copy { position: absolute; z-index: 1; inset: auto 0 0; padding: 42px 44px; color: #f8f6ef; }
+.app-shell .account-auth-copy .section-overline { color: rgba(248, 246, 239, 0.76); letter-spacing: .16em; font-size: 11px; }
+.app-shell .account-auth-copy h1 { font-family: var(--site-serif); font-size: clamp(34px, 3.6vw, 48px); font-weight: 500; line-height: 1.3; letter-spacing: .03em; margin: 6px 0 14px; }
+.app-shell .account-auth-copy > p { max-width: 34ch; color: rgba(248, 246, 239, 0.86); font-size: 15px; line-height: 1.9; }
+.app-shell .account-auth-copy ul { display: grid; gap: 9px; margin-top: 24px; padding: 0; list-style: none; }
+.app-shell .account-auth-copy li { display: flex; align-items: flex-start; gap: 9px; color: rgba(248, 246, 239, 0.82); font-size: 13px; line-height: 1.7; }
+.app-shell .account-auth-copy li::before { content: ''; flex-shrink: 0; width: 6px; height: 6px; margin-top: 7px; border-radius: 50%; background: #d8b98d; }
+.app-shell .account-auth-card { display: flex; flex-direction: column; justify-content: center; padding: 46px 46px 42px; background: linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(246, 248, 243, 0.9)); }
+.app-shell .account-auth-card .account-tabs { border-bottom-color: var(--site-line); }
+.app-shell .account-auth-card .account-tabs button { font-family: var(--site-serif); font-size: 18px; color: var(--site-muted); }
+.app-shell .account-auth-card .account-tabs button[aria-pressed='true'] { color: var(--site-ink); border-bottom-color: var(--site-accent); }
+.app-shell .account-auth-card .account-form { max-width: none; gap: 18px; padding-block: 24px 0; }
+.app-shell .account-auth-card .plan-field label { color: var(--site-muted); font-size: 13px; }
+.app-shell .account-auth-card .plan-field input { background: rgba(255, 255, 255, 0.78); border: 1px solid var(--site-line); border-radius: var(--site-radius-control); padding: 11px 13px; }
+.app-shell .account-auth-card .plan-field input:focus { border-color: var(--site-ink); box-shadow: 0 0 0 3px rgba(35, 72, 61, 0.08); outline: none; }
+.app-shell .account-auth-card .experience-button { width: 100%; margin-top: 6px; }
+.app-shell .account-library .account-cards article { border-radius: var(--site-radius-card); background: var(--site-card); box-shadow: var(--site-shadow-sm); border-color: var(--site-line); }
+.app-shell .account-profile { border-radius: var(--site-radius-card); background: linear-gradient(135deg, rgba(238, 243, 238, 0.9), rgba(244, 239, 229, 0.55)); box-shadow: var(--site-shadow-sm); }
+.app-shell .account-empty { border-radius: var(--site-radius-card); }
+@media (max-width: 860px) {
+  .app-shell .account-auth-layout { grid-template-columns: 1fr; min-height: 0; }
+  .app-shell .account-auth-visual { min-height: 250px; }
+  .app-shell .account-auth-copy { padding: 24px 26px; }
+  .app-shell .account-auth-copy h1 { font-size: 32px; }
+  .app-shell .account-auth-copy > p { font-size: 13px; }
+  .app-shell .account-auth-copy ul { display: none; }
+  .app-shell .account-auth-card { padding: 28px 24px 30px; }
+}

@@ -118,3 +118,66 @@
   .atlas-pagination button { padding: 10px 12px; font-size: 12px; }.atlas-pagination p span { display: none; }.atlas-directory ol { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { .atlas-figure .experience-photo img { transition: none; }.atlas-page button:active { transform: none; } }
+
+/* —— 图鉴 2026-12：视图切换、吸顶分类与书脊 —— */
+.atlas-view-bar {
+  position: sticky;
+  top: 78px;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 24px;
+  padding: 10px 12px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius-card);
+  background: rgba(250, 251, 248, 0.88);
+  box-shadow: var(--site-shadow-sm);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.atlas-view-switch { display: inline-flex; gap: 4px; padding: 3px; border-radius: 999px; background: var(--site-surface); }
+.atlas-view-switch button { min-height: 38px; padding: 7px 16px; border-radius: 999px; color: var(--site-muted); font-size: 13px; }
+.atlas-view-switch button[aria-pressed='true'] { background: var(--site-card); color: var(--site-ink); box-shadow: var(--site-shadow-sm); font-weight: 500; }
+.atlas-category-anchors { display: flex; gap: 4px 16px; overflow-x: auto; scrollbar-width: none; }
+.atlas-category-anchors a { display: inline-flex; align-items: center; min-height: 38px; color: var(--site-muted); font-size: 13px; white-space: nowrap; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 5px; }
+.atlas-category-anchors a:hover { color: var(--site-ink); text-decoration-color: var(--site-line-strong); }
+.atlas-category-row { scroll-margin-top: 150px; }
+.atlas-page .atlas-book { position: relative; border-radius: var(--site-radius-card); border-color: var(--site-line); background: var(--site-card); box-shadow: var(--site-shadow-md); overflow: hidden; }
+.atlas-page .atlas-book::after { content: ''; position: absolute; top: 0; bottom: 0; left: 40%; width: 22px; transform: translateX(-50%); pointer-events: none; background: linear-gradient(90deg, rgba(35, 72, 61, 0), rgba(35, 72, 61, 0.1), rgba(255, 255, 255, 0.55), rgba(35, 72, 61, 0.08), rgba(35, 72, 61, 0)); }
+.atlas-page .atlas-book-figure { border-right: 1px solid var(--site-line); }
+.atlas-page .atlas-book-copy { padding: 34px 38px; }
+.atlas-page .atlas-book-mark { color: var(--site-accent); letter-spacing: .12em; }
+.atlas-page .atlas-book-folio { color: var(--site-muted); }
+.atlas-page .atlas-book-copy h3 { font-family: var(--site-serif); font-weight: 500; }
+.atlas-page .atlas-category-heading { border-bottom-color: var(--site-line); }
+.atlas-page .atlas-card-photo { border-radius: var(--site-radius-card); }
+.atlas-page .atlas-category-grid li { border-radius: var(--site-radius-card); }
+@media (max-width: 767px) {
+  .atlas-view-bar { top: 64px; flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
+  .atlas-category-anchors { width: 100%; }
+  .atlas-page .atlas-book::after { display: none; }
+  .atlas-page .atlas-book-figure { border-right: 0; border-bottom: 1px solid var(--site-line); }
+  .atlas-page .atlas-book-copy { padding: 22px; }
+}
+
+/* 图鉴顶部工具条再紧凑一些 */
+.atlas-page .atlas-heading { margin-bottom: 16px; }
+.atlas-page .atlas-tools { margin: 10px 0 16px; }
+.atlas-page .atlas-view-bar { margin-bottom: 14px; }
+.app-shell.travel-redesign .atlas-page .atlas-search {
+  width: min(360px, 100%);
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid var(--site-line);
+  border-radius: 999px;
+  background: var(--site-card);
+  box-shadow: var(--site-shadow-sm);
+}
+.app-shell.travel-redesign .atlas-page .atlas-search input { width: 100%; font-size: 13px; }
+.atlas-page .atlas-book-figure { padding: 22px; }
+@media (max-width: 767px) {
+  .app-shell.travel-redesign .atlas-page .atlas-search { width: 100%; }
+  .atlas-page .atlas-book-figure { padding: 0; }
+}

@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { ItineraryProvider } from './data/store.jsx';
 import App from './App.jsx';
+import './styles/tokens.css';
 import './index.css';
 import './styles/Experience.css';
 import './styles/Services.css';

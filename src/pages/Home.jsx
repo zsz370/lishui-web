@@ -59,7 +59,7 @@ export default function Home({ designPreview = false }) {
     </section>
     <section className="journal-section home-guide-section" id="home-questions" aria-labelledby="questions-title">
       <header className="journal-heading"><h2 id="questions-title">先问一个感兴趣的问题</h2><p>先听一个回答，再带着自己的问题继续聊。</p></header>
-      <div className="home-question-board">{homeQuestions.map(qa=><article key={qa.id}><Link className="question-photo" to={'/nodes/'+qa.nodeId}><Photo src={nodePhotos[qa.nodeId]} alt={getNode(qa.nodeId).name}/></Link><details><summary>{qa.q}<Plus size={19} aria-hidden="true"/></summary><div><p>{visitorAnswer(qa)}</p><Link to={guideLink({nodeId:qa.nodeId,question:qa.q})}>继续问这个地方<ChatCircleDots size={18} aria-hidden="true"/></Link></div></details></article>)}</div><Link className="journal-text-link" to="/guide">和淮源姐聊聊</Link>
+      <div className="home-question-board">{homeQuestions.map(qa=>{const qaNode=getNode(qa.nodeId);return <article key={qa.id}><Link className="question-photo" to={'/nodes/'+qa.nodeId}><Photo src={nodePhotos[qa.nodeId]} alt={qaNode.name}/></Link><span className="question-category">{qaNode.cat}</span><details><summary>{qa.q}<Plus size={19} aria-hidden="true"/></summary><div><p>{visitorAnswer(qa)}</p><Link to={guideLink({nodeId:qa.nodeId,question:qa.q})}>继续问这个地方<ChatCircleDots size={18} aria-hidden="true"/></Link></div></details></article>})}</div><Link className="journal-text-link" to="/guide">和淮源姐聊聊</Link>
     </section>
     <section className="journal-section" id="home-preparation" aria-labelledby="preparation-title">
       <header className="journal-heading"><h2 id="preparation-title">出发前，确认这些小事</h2><p>停车、照护和行李，提前确认会更从容。具体设施以场所答复为准。</p></header>

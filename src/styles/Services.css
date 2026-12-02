@@ -107,3 +107,53 @@
 @media (min-width: 768px) and (max-width: 1023px) {
   .service-content-layout { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* —— 旅途服务页 2026-12：统一纸卡与选中态 —— */
+.services-experience .service-menu a {
+  border-color: var(--site-line);
+  border-radius: var(--site-radius-card);
+  background: var(--site-card);
+  color: var(--site-muted);
+  box-shadow: var(--site-shadow-sm);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, background-color 180ms ease;
+}
+.services-experience .service-menu a:hover { transform: translateY(-2px); border-color: var(--site-line-strong); box-shadow: var(--site-shadow-md); color: var(--site-ink); }
+.services-experience .service-menu a.is-selected { background: linear-gradient(145deg, var(--site-ink) 0%, var(--site-ink-deep) 100%); border-color: var(--site-ink); color: #fff; box-shadow: 0 12px 26px -12px rgba(35, 72, 61, 0.45); }
+.services-experience .service-guide-heading {
+  padding: 18px 20px;
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius-card);
+  background: linear-gradient(135deg, rgba(238, 243, 238, 0.9), rgba(250, 251, 248, 0.92));
+  box-shadow: var(--site-shadow-sm);
+}
+.services-experience .service-guide-heading h2 { font-family: var(--site-serif); font-weight: 500; color: var(--site-ink); }
+.services-experience .service-guide-heading p { color: var(--site-muted); }
+.services-experience .service-guide-heading > a { color: var(--site-ink); text-decoration: underline; text-underline-offset: 4px; }
+.services-experience .service-information { border-color: var(--site-line); border-radius: var(--site-radius-card); background: var(--site-card); box-shadow: var(--site-shadow-sm); }
+.services-experience .stay-planner h3,
+.services-experience .service-reading h3 { font-family: var(--site-serif); font-weight: 500; color: var(--site-ink); }
+.services-experience .stay-planner > p,
+.services-experience .service-reading li { color: var(--site-muted); }
+.services-experience .stay-fields { gap: 18px 14px; }
+.services-experience .stay-fields label { color: var(--site-muted); }
+.services-experience .stay-fields select,
+.services-experience .service-panel-toolbar select { border-color: var(--site-line); border-radius: var(--site-radius-control); background: var(--site-surface); color: var(--site-ink); }
+.services-experience .stay-results { border-top-color: var(--site-line); }
+.services-experience .stay-results li { padding: 18px; border: 1px solid var(--site-line); border-radius: 10px; background: var(--site-card); margin-top: 10px; }
+.services-experience .stay-results li > span { color: var(--site-accent); font-size: 11px; }
+.services-experience .stay-results h5 { font-family: var(--site-serif); font-weight: 500; color: var(--site-ink); }
+.services-experience .stay-results li p { color: var(--site-muted); }
+.services-experience .weather-days > div { border: 1px solid var(--site-line); border-radius: 10px; background: var(--site-surface); }
+.services-experience .weather-days strong { color: var(--site-ink); }
+.services-experience .weather-current strong { font-family: var(--site-serif); color: var(--site-ink); }
+.services-experience .weather-loading { border-radius: var(--site-radius-card); background: var(--site-surface); color: var(--site-muted); }
+.services-experience .service-panel-toolbar select { min-height: 42px; }
+.services-experience .service-panel-toolbar button { color: var(--site-ink); }
+.services-experience .travel-shortcuts { border-radius: var(--site-radius-lg); background: linear-gradient(135deg, rgba(238, 243, 238, 0.9), rgba(244, 239, 229, 0.55)); border: 1px solid var(--site-line); box-shadow: var(--site-shadow-sm); }
+.services-experience .travel-shortcut-links a { border: 1px solid var(--site-line); border-radius: var(--site-radius-card); background: var(--site-card); color: var(--site-muted); }
+.services-experience .travel-shortcut-links a:hover { color: var(--site-ink); box-shadow: var(--site-shadow-sm); }
+@media (max-width: 767px) {
+  .services-experience .service-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services-experience .service-guide-heading { flex-wrap: wrap; }
+  .services-experience .service-guide-heading > a { margin-left: 0; }
+}

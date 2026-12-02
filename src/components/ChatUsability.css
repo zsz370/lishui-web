@@ -33,3 +33,82 @@
   .guide-conversation.is-keyboard-open .guide-composer { margin-bottom:10px; }
   body.chat-keyboard-open .mobile-tabbar { display:none; }
 }
+
+/* —— 对话页 2026-12 视觉刷新：消息卡、玻璃舞台与说话波纹 —— */
+.app-shell.travel-redesign .guide-dialogue {
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.98), rgba(245, 247, 242, 0.96));
+  border-color: var(--site-line);
+  box-shadow: var(--site-shadow-md);
+}
+.app-shell.travel-redesign .guide-dialogue-messages {
+  background:
+    radial-gradient(ellipse 60% 30% at 88% 0%, rgba(164, 192, 170, 0.12), transparent 65%),
+    linear-gradient(180deg, rgba(238, 243, 238, 0.32), transparent 30%);
+}
+.app-shell.travel-redesign .guide-assistant-message {
+  margin: 18px 0 24px;
+  padding: 16px 18px;
+  background: var(--site-card);
+  border: 1px solid var(--site-line);
+  border-radius: var(--site-radius-card);
+  box-shadow: var(--site-shadow-sm);
+}
+.app-shell.travel-redesign .guide-assistant-message.is-incomplete {
+  border-color: rgba(158, 116, 72, 0.35);
+  background: rgba(246, 239, 228, 0.6);
+}
+.app-shell.travel-redesign .guide-user-message {
+  border-radius: 14px 14px 4px 14px;
+  background: linear-gradient(145deg, var(--site-ink) 0%, var(--site-ink-deep) 100%);
+  box-shadow: 0 8px 20px -10px rgba(35, 72, 61, 0.35);
+}
+.app-shell.travel-redesign .guide-message-author {
+  color: var(--site-accent);
+  font-size: 12px;
+  letter-spacing: .06em;
+}
+.app-shell.travel-redesign .guide-message-text {
+  color: var(--site-ink);
+  font-size: 16px;
+  line-height: 1.95;
+}
+.app-shell.travel-redesign .guide-presence {
+  background: rgba(250, 251, 248, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  border-radius: var(--site-radius-stage);
+  box-shadow: 0 20px 48px -20px rgba(21, 43, 35, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px) saturate(1.05);
+  -webkit-backdrop-filter: blur(18px) saturate(1.05);
+  overflow: hidden;
+}
+.app-shell.travel-redesign .guide-presence .guide-portrait { position: relative; }
+.app-shell.travel-redesign .guide-presence .guide-portrait::after {
+  content: '';
+  position: absolute;
+  inset: 14% 8% 18%;
+  border-radius: 50%;
+  border: 1px solid rgba(158, 116, 72, 0.28);
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .app-shell.travel-redesign .guide-presence.is-speaking .guide-portrait::after {
+    animation: guide-speaking-ring 2.4s ease-out infinite;
+  }
+  @keyframes guide-speaking-ring {
+    0% { opacity: .55; transform: scale(.92); }
+    70% { opacity: 0; transform: scale(1.1); }
+    100% { opacity: 0; transform: scale(1.1); }
+  }
+}
+.app-shell.travel-redesign .guide-dialogue-top { border-bottom: 1px solid var(--site-line); background: rgba(255, 253, 248, 0.6); }
+.app-shell.travel-redesign .guide-composer { background: rgba(255, 253, 248, 0.94); border: 1px solid var(--site-line-strong); border-radius: var(--site-radius-control); box-shadow: var(--site-shadow-sm); }
+.app-shell.travel-redesign .guide-composer:focus-within { border-color: var(--site-ink); box-shadow: 0 0 0 3px rgba(35, 72, 61, 0.09), var(--site-shadow-sm); }
+@media (max-width: 767px) {
+  .app-shell.travel-redesign .guide-presence { grid-template-columns: 64px minmax(0, 1fr) auto; padding: 12px 14px; border-radius: 16px; }
+  .app-shell.travel-redesign .guide-presence .guide-portrait { width: 64px; height: 64px; }
+  .app-shell.travel-redesign .guide-presence h2 { font-size: 19px; }
+  .app-shell.travel-redesign .guide-presence p { font-size: 12.5px; }
+  .app-shell.travel-redesign .guide-assistant-message { padding: 13px 14px; margin: 14px 0 20px; border-radius: 12px; }
+  .app-shell.travel-redesign .guide-message-text { font-size: 15.5px; }
+}

@@ -1,7 +1,7 @@
 /* 原品牌固定浅色；以照片、烟火棕和湖绿区分内容用途。
    层级仍沿用：正文0、页头30、键盘聊天35、手机导航40、跳转50。 */
-:root { --travel-ink:#284736; --travel-muted:#52664f; --travel-paper:#f6f3ec; --travel-line:#d4d6c8; --travel-fire:#7d5735; --travel-warm:#eee4d5; color-scheme:light; }
-body { color:var(--travel-ink); background:var(--travel-paper); font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',system-ui,sans-serif; }
+/* 颜色与字体统一由 tokens.css 提供。 */
+body { color:var(--site-ink); background:var(--site-paper); font-family:var(--site-sans); }
 .app-shell .app-main { max-width:1320px; padding:25px 32px 46px; }
 .app-shell .app-header-inner { max-width:1320px; min-height:72px; padding:10px 32px; }
 .app-shell .app-header { background:#fffdf8; border-color:var(--travel-line); }

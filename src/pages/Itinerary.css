@@ -123,3 +123,66 @@
 .plan-export-mode label { display: flex; align-items: center; gap: 10px; }
 .plan-export-mode input[type="checkbox"] { width: 20px; height: 20px; min-height: 20px; flex-shrink: 0; accent-color: #456b3b; }
 .plan-export-mode p { margin-top: 8px; color: #596d4f; }
+
+/* —— 行程页 2026-12：统一纸卡与时间轴 —— */
+.itinerary-experience .plan-scenes {
+  background: linear-gradient(135deg, rgba(238, 243, 238, 0.92), rgba(244, 239, 229, 0.6));
+  border: 1px solid var(--site-line);
+  border-left: 0;
+  border-radius: var(--site-radius-card);
+  box-shadow: var(--site-shadow-sm);
+}
+.itinerary-experience .plan-scenes h2,
+.itinerary-experience .plan-section-heading h2,
+.itinerary-experience .plan-review h2 { font-family: var(--site-serif); font-weight: 500; color: var(--site-ink); }
+.itinerary-experience .plan-scenes button {
+  background: var(--site-card);
+  border-color: var(--site-line);
+  border-radius: var(--site-radius-control);
+  color: var(--site-ink);
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+.itinerary-experience .plan-scenes button:hover { border-color: var(--site-line-strong); box-shadow: var(--site-shadow-sm); transform: translateY(-1px); }
+.itinerary-experience .plan-basics { border-top-color: var(--site-line); }
+.itinerary-experience .plan-field label,
+.itinerary-experience .plan-place-picker > label { color: var(--site-muted); }
+.itinerary-experience :is(.plan-field input, .plan-field select, .plan-place-search input) {
+  border-color: var(--site-line);
+  border-radius: var(--site-radius-control);
+  background: var(--site-card);
+  color: var(--site-ink);
+}
+.itinerary-experience :is(.plan-field input, .plan-field select, .plan-place-search input):focus {
+  border-color: var(--site-ink);
+  box-shadow: 0 0 0 3px rgba(35, 72, 61, 0.08);
+  outline: none;
+}
+.itinerary-experience .plan-place-search button { border-color: var(--site-line); border-radius: var(--site-radius-control); background: var(--site-surface); color: var(--site-ink); }
+.itinerary-experience .plan-stop {
+  border-color: var(--site-line);
+  border-radius: var(--site-radius-card);
+  background: var(--site-card);
+  box-shadow: var(--site-shadow-sm);
+}
+.itinerary-experience .plan-timeline { position: relative; }
+.itinerary-experience .plan-timeline::before { content: ''; position: absolute; left: 14px; top: 10px; bottom: 10px; width: 1px; background: linear-gradient(to bottom, transparent, rgba(158, 116, 72, 0.34) 6%, rgba(158, 116, 72, 0.34) 94%, transparent); }
+.itinerary-experience .plan-day-heading { position: relative; z-index: 1; display: inline-flex; align-items: center; min-height: 36px; padding: 4px 14px 4px 12px; margin: 12px 0 10px; border: 1px solid var(--site-line); border-radius: 999px; background: var(--site-paper); color: var(--site-accent); font-family: var(--site-serif); font-size: 14px; font-weight: 500; letter-spacing: .05em; }
+.itinerary-experience .plan-leg { border-left-color: rgba(158, 116, 72, 0.3); }
+.itinerary-experience .plan-order { color: var(--site-accent); font-family: var(--site-serif); }
+.itinerary-experience .plan-stop-heading h3 { font-family: var(--site-serif); font-weight: 500; color: var(--site-ink); }
+.itinerary-experience .plan-stop-summary { color: var(--site-muted); }
+.itinerary-experience .plan-stop-controls button { border-color: var(--site-line); border-radius: var(--site-radius-control); color: var(--site-muted); }
+.itinerary-experience .plan-stop-controls button:hover { background: var(--site-surface); color: var(--site-ink); }
+.itinerary-experience .plan-stop-footer { border-top-color: var(--site-line); }
+.itinerary-experience .plan-review > section { border-top: 0; border: 1px solid var(--site-line); border-radius: var(--site-radius-card); background: linear-gradient(160deg, rgba(238, 243, 238, 0.8), rgba(250, 251, 248, 0.9)); box-shadow: var(--site-shadow-sm); }
+.itinerary-experience .plan-cost-total { border-bottom-color: var(--site-line); }
+.itinerary-experience .plan-cost-total strong { font-family: var(--site-serif); color: var(--site-ink); }
+.itinerary-experience .plan-route-strip { border-left-color: rgba(158, 116, 72, 0.4); }
+.itinerary-experience .plan-route-strip span::before { background: var(--site-accent); }
+.itinerary-experience .plan-conflicts { border-left-color: var(--site-accent); border-radius: var(--site-radius-control); background: var(--site-accent-soft); }
+.itinerary-experience .experience-empty { border-radius: var(--site-radius-card); border-color: var(--site-line); background: var(--site-card); }
+.itinerary-experience .itinerary-copy { border-color: var(--site-line-strong); border-radius: var(--site-radius-control); }
+@media (max-width: 767px) {
+  .itinerary-experience .plan-timeline::before { left: 11px; }
+  .itinerary-experience .plan-stop { padding: 16px; }
+}

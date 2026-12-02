@@ -1,4 +1,4 @@
-:root { --travel-ink: #2e4535; --travel-muted: #788271; --travel-line: #dfe4d7; --travel-paper: #f5f6f1; }
+/* 颜色与字体统一由 tokens.css 提供。 */
 .app-shell { min-height: 100dvh; display: flex; flex-direction: column; }
 .app-header { position: sticky; top: 0; z-index: 30; border-bottom: 1px solid #dfe4d777; background: #fffffff0; backdrop-filter: blur(16px); }
 .app-header-inner { max-width: 1152px; margin: 0 auto; padding: 12px 16px; display: flex; align-items: center; gap: 20px; }
@@ -28,10 +28,11 @@ button:disabled { cursor: default; }
 .section-heading > a, .section-heading > button { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 11px; color: #5b6b4f; }
 .section-heading > p { font-size: 11px; color: #919984; }
 .section-overline { font-size: 10px; letter-spacing: 1.5px; color: #839173; margin-bottom: 9px; }
-.experience-photo { display: block; position: relative; width: 100%; height: 100%; overflow: hidden; background: #e5e9de; }
-.experience-photo img { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 240ms ease; }
+.experience-photo { display: block; position: relative; width: 100%; height: 100%; overflow: hidden; background: #e5eae2; }
+.experience-photo img { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 260ms ease; }
 .experience-photo.is-ready img { opacity: 1; }
-.photo-loading { position: absolute; inset: 0; background: linear-gradient(110deg, #e7ebdf, #f3f4ed 45%, #e7ebdf); }
+.photo-loading { position: absolute; inset: 0; background: linear-gradient(105deg, #e5ebe2 25%, #f2f5ee 48%, #e5ebe2 72%); background-size: 220% 100%; animation: photo-shimmer 1.8s ease-in-out infinite; }
+@keyframes photo-shimmer { 0% { background-position: 120% 0; } 100% { background-position: -100% 0; } }
 .photo-fallback { height: 100%; min-height: 160px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; background: #e9eddf; color: #8a957b; font-size: 11px; text-align: center; padding: 20px; }
 .guide-avatar { position: relative; display: block; flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; border: 3px solid #fffdf8; background: #e7ebdf; overflow: hidden; }
 .guide-avatar > .guide-media { position: absolute; left: -85%; top: -31%; width: 270%; height: 405%; display: block; }

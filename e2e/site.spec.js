@@ -46,3 +46,56 @@ test('访客可以通过 SSE 完成一轮问答', async ({ page }) => {
   await page.getByRole('button', { name: '发送问题' }).click();
   await expect(page.getByText('你好，我是淮源姐。想聊什么都可以。').first()).toBeVisible();
 });
+
+test('登录页使用画报式双栏布局', async ({ page }) => {
+  await page.goto('/login');
+  await expect(page.locator('.account-auth-layout')).toBeVisible();
+  await expect(page.locator('.account-auth-visual h1')).toHaveText('登录遇见美溧');
+  await expect(page.locator('.account-auth-card .account-form')).toBeVisible();
+});
+
+test('图鉴可在画册翻阅与全览网格之间切换', async ({ page }) => {
+  await page.goto('/atlas');
+  await expect(page.locator('.atlas-book').first()).toBeVisible();
+  await page.getByRole('button', { name: '全览网格' }).click();
+  await expect(page).toHaveURL(/view=all/);
+  await expect(page.locator('.atlas-category-grid').first()).toBeVisible();
+  await page.getByRole('button', { name: '画册翻阅' }).click();
+  await expect(page.locator('.atlas-book').first()).toBeVisible();
+});
+
+test('对话内嵌住宿、地图与行程卡，且不重复时段前缀', async ({ page }) => {
+  const result = {
+    kind: 'planning',
+    speaker: { id: '01_huaiyuanjie', name: '淮源姐' },
+    content: '可以先看天生桥的河谷，再到无想山慢慢走。',
+    source: '知识库行程推荐', sources: [], links: [],
+    stayData: { provider: '飞猪 FlyAI', checkedAt: new Date().toISOString(), query: { checkInDate: '2026-12-05', checkOutDate: '2026-12-06' }, ratingUnavailable: false, hotels: [
+      { name: '全季南京溧水酒店', price: '¥268', score: 4.8, hotelType: '舒适型', address: '溧水区永阳街道', url: 'https://example.com/hotel' }
+    ] },
+    mapData: { provider: '高德地图', places: [{ name: '天生桥景区', address: '溧水区洪蓝街道', region: '南京 · 溧水', url: 'https://example.com/map' }] },
+    recommendedPlan: { title: '溧水两天一夜慢游', days: 2, nights: 1, date: '2026-12-05', stops: [
+      { nodeId: 'n_tsq', day: 1, period: '上午', role: 'visit', note: '上午：看桥与河谷' },
+      { nodeId: 'n_wx', day: 2, period: '上午', role: 'visit', note: '上午：人文山水' }
+    ] }
+  };
+  await page.route('**/api/chat/stream', route => {
+    const events = [
+      ['ready', { requestId: 'rich', startedAt: new Date().toISOString() }],
+      ['answer', { type: 'complete', taskId: 'planning_summary', reply: result }],
+      ['result', result]
+    ];
+    const body = events.map(item => 'event: ' + item[0] + '\ndata: ' + JSON.stringify(item[1]) + '\n\n').join('');
+    route.fulfill({ status: 200, contentType: 'text/event-stream', body });
+  });
+  await page.goto('/guide');
+  await page.getByLabel('向淮源姐提问').fill('帮我安排两天，顺便看看住宿');
+  await page.getByRole('button', { name: '发送问题' }).click();
+  await expect(page.getByText('住宿候选')).toBeVisible();
+  await expect(page.getByText('全季南京溧水酒店')).toBeVisible();
+  await expect(page.getByText('地图定位')).toBeVisible();
+  await expect(page.getByText('天生桥景区')).toBeVisible();
+  await expect(page.getByText('溧水两天一夜慢游')).toBeVisible();
+  await expect(page.getByText('上午：看桥与河谷')).toHaveCount(1);
+  await expect(page.getByText('上午：上午：看桥与河谷')).toHaveCount(0);
+});

@@ -27,6 +27,18 @@ export default [
     },
   },
   {
+    files: ['e2e/**/*.js'],
+    languageOptions: {
+      ecmaVersion: 'latest',
+      sourceType: 'module',
+      globals: { ...globals.node, ...globals.browser },
+    },
+    rules: {
+      'no-empty': ['error', { allowEmptyCatch: true }],
+      'no-unused-vars': unused,
+    },
+  },
+  {
     files: ['server/**/*.{mjs,cjs}', 'scripts/**/*.mjs', 'config/**/*.js', 'vite.config.js', 'playwright.config.js', 'eslint.config.js'],
     languageOptions: {
       ecmaVersion: 'latest',

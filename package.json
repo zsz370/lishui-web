@@ -36,7 +36,7 @@
     "test:guide": "node --test scripts/single-guide.test.mjs",
     "test:dialogue": "node --test scripts/dialogue-context.test.mjs scripts/review-dialogue.test.mjs",
     "test:review": "node --test scripts/review-dialogue.test.mjs scripts/review-integrity.test.mjs",
-    "lint": "eslint src server scripts config vite.config.js eslint.config.js playwright.config.js",
+    "lint": "eslint src server scripts config e2e vite.config.js eslint.config.js playwright.config.js",
     "test:e2e": "playwright test",
     "test:a11y": "playwright test e2e/accessibility.spec.js",
     "test:all": "npm run lint && node scripts/run-all-tests.mjs && npm run build",

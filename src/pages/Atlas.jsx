@@ -76,6 +76,14 @@ export default function Atlas() {
     focusReader.current = focus;
     update(browsingCategory, query, id);
   }
+  function setView(mode) {
+    const next = new URLSearchParams();
+    if (mode === 'all') next.set('view', 'all');
+    if (browsingCategory) next.set('cat', browsingCategory);
+    if (query) next.set('q', query);
+    if (requested) next.set('entry', requested);
+    setParams(next);
+  }
   function turn(direction) {
     const target = entries[index + direction];
     if (target) select(target.id, true);
@@ -92,6 +100,13 @@ export default function Atlas() {
   return <div className="atlas-page">
     <header className="atlas-heading"><div><p className="section-overline">山水与烟火，翻一页遇见</p><h1>溧水风物图鉴</h1><p>山水、美食、民俗、街区，沿着四类风物慢慢看。</p></div><span><BookOpen size={24} weight="light" aria-hidden="true" />{atlasEntries.length}项风物 · 四类慢读</span></header>
     <div className="atlas-navigation"><a className="page-guide-jump" href="#atlas-guide">边翻边问导游</a><JourneyThread /></div>
+    <div className="atlas-view-bar">
+      <div className="atlas-view-switch" role="group" aria-label="选择图鉴视图">
+        <button type="button" aria-pressed={bookOverview} onClick={()=>setView('book')}>画册翻阅</button>
+        <button type="button" aria-pressed={fullCatalog} onClick={()=>setView('all')}>全览网格</button>
+      </div>
+      <nav className="atlas-category-anchors" aria-label="图鉴分类">{atlasCategories.filter(name=>name!=='全部').map(name=><a key={name} href={'#atlas-'+name}>{name}</a>)}</nav>
+    </div>
     <div className="atlas-tools">
       {query && <p className="atlas-result-count" role="status">找到{entries.length}项相关风物</p>}
       <div className="atlas-search"><label htmlFor="atlas-query" className="sr-only">搜索图鉴</label><MagnifyingGlass size={18} aria-hidden="true" /><input id="atlas-query" type="search" autoComplete="off" value={search.value} onChange={search.onChange} onCompositionStart={search.onCompositionStart} onCompositionEnd={search.onCompositionEnd} />{search.value && <button type="button" aria-label="清空图鉴搜索" onClick={search.clear}><X size={16} aria-hidden="true" /></button>}</div>

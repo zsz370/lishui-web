@@ -1,0 +1,60 @@
+/* 全站唯一设计令牌：颜色、字体、圆角、阴影与阅读节奏。 */
+@font-face {
+  font-family: 'Lishui Site Serif';
+  src: url('/assets/fonts/lishui-site-serif.woff2') format('woff2');
+  font-display: swap;
+  font-weight: 400 700;
+}
+
+:root {
+  --site-ink: #23483d;
+  --site-ink-deep: #17352b;
+  --site-muted: #536a60;
+  --site-paper: #fafbf8;
+  --site-card: #fffdf8;
+  --site-surface: #eef3ee;
+  --site-surface-warm: #f4efe5;
+  --site-accent: #9e7448;
+  --site-accent-soft: #f6efe4;
+  --site-line: rgba(35, 72, 61, 0.13);
+  --site-line-strong: rgba(35, 72, 61, 0.24);
+  --site-radius-card: 12px;
+  --site-radius-control: 8px;
+  --site-radius-stage: 20px;
+  --site-radius-sm: 8px;
+  --site-radius-md: 12px;
+  --site-radius-lg: 20px;
+  --site-radius: 12px;
+  --site-shadow-sm: 0 2px 10px -3px rgba(35, 72, 61, 0.06), 0 1px 3px rgba(35, 72, 61, 0.04);
+  --site-shadow-md: 0 10px 30px -12px rgba(35, 72, 61, 0.08), 0 3px 10px -4px rgba(35, 72, 61, 0.05);
+  --site-shadow-lg: 0 24px 56px -18px rgba(35, 72, 61, 0.16), 0 8px 20px -6px rgba(35, 72, 61, 0.06);
+  --site-serif: 'Lishui Site Serif', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
+  --site-sans: 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+
+  /* 旧变量别名，避免历史样式继续各自定义墨绿与圆角。 */
+  --travel-ink: var(--site-ink);
+  --travel-muted: var(--site-muted);
+  --travel-line: var(--site-line);
+  --travel-paper: var(--site-paper);
+  --travel-fire: var(--site-accent);
+  --travel-warm: var(--site-surface-warm);
+  --line: var(--site-line);
+  --site-mist: var(--site-surface);
+
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--site-sans);
+  background: var(--site-paper);
+  color: var(--site-ink);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+:is(h1, h2, h3, .font-cn) {
+  font-family: var(--site-serif);
+  font-weight: 500;
+}

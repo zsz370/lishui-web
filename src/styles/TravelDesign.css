@@ -1,7 +1,7 @@
 /* 全站沿用溧水品牌与固定浅色模式。布局层不改变数据、路由或安全校验。
    层级：正文0，粘性页头30，手机导航沿用40，键盘跳转50。 */
-:root { --travel-ink: #284736; --travel-muted: #52664f; --travel-line: #cad4c2; --travel-paper: #f6f3ec; color-scheme: light; }
-body { background: #f6f3ec; font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; }
+/* 颜色与字体统一由 tokens.css 提供。 */
+body { background: var(--site-paper); font-family: var(--site-sans); }
 .app-main { max-width: 1240px; padding: 26px 28px 45px; }
 .app-header { background: #fffdf8; backdrop-filter: none; border-color: #cad4c2; }
 .app-header-inner { max-width: 1240px; min-height: 72px; padding: 12px 28px; }

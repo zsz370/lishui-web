@@ -15,8 +15,8 @@ export default {
         },
       },
       fontFamily: {
-        cn: ['"Noto Serif SC"', '"Source Han Serif SC"', '"Microsoft YaHei"', 'serif'],
-        ui: ['"Noto Sans SC"', '"Source Han Sans SC"', '"Microsoft YaHei"', 'system-ui', 'sans-serif'],
+        cn: ['"Lishui Site Serif"', '"Noto Serif SC"', '"Source Han Serif SC"', '"Songti SC"', 'serif'],
+        ui: ['"PingFang SC"', '"Noto Sans SC"', '"Source Han Sans SC"', '"Microsoft YaHei"', 'system-ui', 'sans-serif'],
       },
     },
   },
