@@ -3,9 +3,13 @@ import { basename, extname, join, relative } from 'node:path';
 import sharp from 'sharp';
 
 const root = process.cwd();
-const sourceDirs = ['public/nodes', 'public/assets/catalog'];
+const sourceDirs = [
+  { dir: 'public/nodes', widths: [360, 720, 1080] },
+  { dir: 'public/assets/catalog', widths: [360, 720, 1080] },
+  // AI 长卷背景与票根底纹需要更宽的档位，桌面首屏按 1600w 供给。
+  { dir: 'public/assets/ai', widths: [640, 960, 1600] },
+];
 const outputDir = join(root, 'public/assets/display');
-const widths = [360, 720, 1080];
 const photos = {};
 
 await mkdir(outputDir, { recursive: true });
@@ -17,7 +21,7 @@ function fileNameFor(assetPath, width) {
     .replace(/\.(jpe?g|png|webp)$/i, `-${width}.webp`);
 }
 
-for (const directory of sourceDirs) {
+for (const { dir: directory, widths } of sourceDirs) {
   for (const name of (await readdir(join(root, directory))).sort()) {
     if (!/\.(jpe?g|png|webp)$/i.test(name)) continue;
     const absolute = join(root, directory, name);

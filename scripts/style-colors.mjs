@@ -44,6 +44,8 @@ export function collectColorCounts() {
     root.walkDecls(decl => {
       const value = stripExempt(decl.value || '');
       for (const match of value.match(COLOR_PATTERN) || []) {
+        // rgb(var(--token) / 0.2) 这类令牌化写法不是颜色字面量。
+        if (match.includes('var(')) continue;
         const key = normalizeColor(match);
         counts.set(key, (counts.get(key) || 0) + 1);
       }

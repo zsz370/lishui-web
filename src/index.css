@@ -38,3 +38,6 @@ body {
 .photo-bleed { margin-inline: calc(var(--app-gutter) * -1); }
 .photo-caption { margin-top: 8px; color: var(--site-muted); font-size: var(--site-fs-label); line-height: 1.7; }
 .detail-photo-figure { margin: 0; }
+
+/* AI 生成素材标注：压在图片右下角，小字。 */
+.ai-credit { position: absolute; right: 12px; bottom: 8px; color: var(--site-on-ink); font-size: var(--site-fs-label); line-height: 1.6; text-shadow: 0 1px 2px rgb(var(--site-ink-rgb) / 0.45); pointer-events: none; }

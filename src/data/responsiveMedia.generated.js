@@ -191,5 +191,35 @@ export const generatedPhotos = {
     "srcSet": "/assets/display/assets-catalog-street-wuxiang-town-360.webp 360w, /assets/display/assets-catalog-street-wuxiang-town-720.webp 720w, /assets/display/assets-catalog-street-wuxiang-town-1080.webp 1080w, /assets/catalog/street-wuxiang-town.jpg 1260w",
     "width": 1260,
     "height": 1681
+  },
+  "/assets/ai/ai-scroll-cliff.jpg": {
+    "src": "/assets/display/assets-ai-ai-scroll-cliff-960.webp",
+    "srcSet": "/assets/display/assets-ai-ai-scroll-cliff-640.webp 640w, /assets/display/assets-ai-ai-scroll-cliff-960.webp 960w, /assets/display/assets-ai-ai-scroll-cliff-1600.webp 1600w, /assets/ai/ai-scroll-cliff.jpg 2560w",
+    "width": 2560,
+    "height": 1440
+  },
+  "/assets/ai/ai-scroll-field.jpg": {
+    "src": "/assets/display/assets-ai-ai-scroll-field-960.webp",
+    "srcSet": "/assets/display/assets-ai-ai-scroll-field-640.webp 640w, /assets/display/assets-ai-ai-scroll-field-960.webp 960w, /assets/display/assets-ai-ai-scroll-field-1600.webp 1600w, /assets/ai/ai-scroll-field.jpg 2560w",
+    "width": 2560,
+    "height": 1440
+  },
+  "/assets/ai/ai-scroll-lake.jpg": {
+    "src": "/assets/display/assets-ai-ai-scroll-lake-960.webp",
+    "srcSet": "/assets/display/assets-ai-ai-scroll-lake-640.webp 640w, /assets/display/assets-ai-ai-scroll-lake-960.webp 960w, /assets/display/assets-ai-ai-scroll-lake-1600.webp 1600w, /assets/ai/ai-scroll-lake.jpg 2560w",
+    "width": 2560,
+    "height": 1440
+  },
+  "/assets/ai/ai-scroll-valley.jpg": {
+    "src": "/assets/display/assets-ai-ai-scroll-valley-960.webp",
+    "srcSet": "/assets/display/assets-ai-ai-scroll-valley-640.webp 640w, /assets/display/assets-ai-ai-scroll-valley-960.webp 960w, /assets/display/assets-ai-ai-scroll-valley-1600.webp 1600w, /assets/ai/ai-scroll-valley.jpg 2560w",
+    "width": 2560,
+    "height": 1440
+  },
+  "/assets/ai/ai-ticket-texture.jpg": {
+    "src": "/assets/display/assets-ai-ai-ticket-texture-960.webp",
+    "srcSet": "/assets/display/assets-ai-ai-ticket-texture-640.webp 640w, /assets/display/assets-ai-ai-ticket-texture-960.webp 960w, /assets/display/assets-ai-ai-ticket-texture-1600.webp 1600w, /assets/ai/ai-ticket-texture.jpg 2560w",
+    "width": 2560,
+    "height": 1440
   }
 };
