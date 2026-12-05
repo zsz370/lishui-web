@@ -37,11 +37,12 @@ export default function Home({ designPreview = false }) {
       <header className="journal-heading"><h2 id="discover-title">从一处喜欢的地方开始</h2><p>看山水、尝乡味、听故事，或在街巷里慢慢走。</p></header>
       <div className="home-topic-switch" role="group" aria-label="选择探索主题">{homeTopics.map(item => <button type="button" key={item.id} aria-pressed={topicId === item.id} onClick={() => setTopicId(item.id)}><TopicIcon name={item.icon} size={23} /><span>{item.name}<small>{item.count}处内容</small></span></button>)}</div>
       <div className="home-discovery-grid" aria-label={topic.name+'推荐内容'}>
-        {topic.previews.map((group, index) => <article key={group.id} className={index === 0 ? 'discovery-lead' : 'discovery-small'}>
-          <Link className="discovery-image" to={'/nodes/'+group.node.id}><Photo src={group.cover} alt={group.node.name+'资料配图'} /></Link>
-          <div className="discovery-copy"><p className="discovery-category">{group.name}</p><h3><Link to={'/nodes/'+group.node.id}>{group.node.name}</Link></h3><p>{group.node.summary}</p><button type="button" onClick={() => save(group.node)} disabled={has(group.node.id)}>{has(group.node.id) ? <Check size={17} aria-hidden="true" /> : <Plus size={17} aria-hidden="true" />}{has(group.node.id) ? '已加入我的行程' : '加入我的行程'}</button></div>
+        {topic.previews.map((group, index) => <article key={group.id} className={(index === 0 ? 'discovery-lead' : 'discovery-small') + ' ticket-paper'}>
+          <Link className="discovery-image ticket-stamp" data-stamp={group.name} to={'/nodes/'+group.node.id}><Photo src={group.cover} alt={group.node.name+'资料配图'} /></Link>
+          <div className="discovery-copy"><p className="discovery-category">{group.name}</p><h3><Link to={'/nodes/'+group.node.id}>{group.node.name}</Link></h3><p>{group.node.summary}</p><button type="button" onClick={() => save(group.node)} disabled={has(group.node.id)}>{has(group.node.id) ? <Check size={17} aria-hidden="true" /> : <Plus size={17} aria-hidden="true" />}{has(group.node.id) ? '已加入我的行程' : '加入我的行程'}</button><span className="ticket-stub" data-ticket={'溧水风物 · '+group.name+' · '+String(index+1).padStart(2,'0')} aria-hidden="true" /></div>
         </article>)}
       </div>
+      <p className="ticket-note">卡片底纹：AI 生成</p>
       <Link className="journal-text-link" to={collectionUrl(topic.id)}>浏览{topic.name}</Link>
     </section>
     <section className="journal-section home-route-section" id="home-routes" aria-labelledby="routes-title">

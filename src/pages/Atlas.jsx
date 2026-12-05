@@ -28,7 +28,7 @@ function AtlasBook({ category, entries }) {
   return <>
     <article className="atlas-book" tabIndex={0} aria-label={category+'图鉴，可用左右方向键翻页'} onKeyDown={keyboard}>
       <figure className="atlas-book-figure"><p className="atlas-book-mark">溧水风物 · {category}</p><Link to={'/nodes/'+entry.id}><Photo src={entry.photo} alt={entry.name+'资料配图'} /></Link><figcaption>{entry.name}</figcaption></figure>
-      <div className="atlas-book-copy"><p className="atlas-book-folio">{category}<span>{String(index+1).padStart(2,'0')} / {entries.length}</span></p><h3><Link to={'/nodes/'+entry.id}>{entry.name}</Link></h3><div className="atlas-book-description">{entry.introduction.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div><Link className="atlas-read-button" to={'/nodes/'+entry.id}>打开风物名片</Link></div>
+      <div className="atlas-book-copy"><p className="atlas-book-folio">{category}<span>{String(index+1).padStart(2,'0')} / {entries.length}</span></p><h3><Link to={'/nodes/'+entry.id}>{entry.name}</Link></h3><div className="atlas-book-description">{entry.introduction.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div><Link className="atlas-read-button" to={'/nodes/'+entry.id}>打开风物名片</Link><span className="ticket-stub" data-ticket={'溧水风物 · '+category+' · '+String(index+1).padStart(2,'0')} aria-hidden="true" /></div>
     </article>
     <div className="atlas-pagination atlas-book-pagination"><button type="button" aria-label={category+'上一页'} disabled={index===0} onClick={()=>turn(-1)}><ArrowLeft size={17} aria-hidden="true" />上一页</button><p role="status" aria-live="polite" aria-atomic="true">{entry.name}<span>第{index+1} / {entries.length}页</span></p><button type="button" aria-label={category+'下一页'} disabled={index===entries.length-1} onClick={()=>turn(1)}>下一页<ArrowRight size={17} aria-hidden="true" /></button></div>
   </>;
@@ -118,7 +118,7 @@ export default function Atlas() {
       {bookOverview ? <AtlasBook category={name} entries={group} /> : group.length ? <ul className="atlas-category-grid">{group.map(entry => <li key={entry.id}>
         <Link className="atlas-card-photo" to={'/nodes/'+entry.id}><Photo src={entry.photo} alt={entry.name+'资料配图'} /></Link>
         <div className="atlas-card-copy"><h3><Link to={'/nodes/'+entry.id}>{entry.name}</Link></h3><p>{entry.introduction[0]}</p>
-          <button type="button" className="atlas-read-button" aria-expanded={entry.id === current?.id} aria-controls={entry.id === current?.id ? 'atlas-current-reader' : undefined} onClick={() => select(entry.id, true)}>读完整介绍 <BookOpen size={17} aria-hidden="true" /></button></div>
+          <button type="button" className="atlas-read-button" aria-expanded={entry.id === current?.id} aria-controls={entry.id === current?.id ? 'atlas-current-reader' : undefined} onClick={() => select(entry.id, true)}>读完整介绍 <BookOpen size={17} aria-hidden="true" /></button><span className="ticket-stub" data-ticket={'溧水风物 · '+name+' · '+String(group.indexOf(entry)+1).padStart(2,'0')} aria-hidden="true" /></div>
       </li>)}</ul> : <p className="atlas-category-empty">这一类没有匹配的风物。</p>}
       {current?.cat === name && <div id="atlas-current-reader" className="atlas-expanded-reader">
       <section className="atlas-reader" tabIndex={0} aria-label="图鉴阅读区，可用左右方向键翻阅" onKeyDown={keyboard}>

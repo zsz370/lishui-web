@@ -10,7 +10,7 @@
 .atlas-category-heading h2 { font-family:var(--site-serif,SimSun,serif); font-size:var(--site-fs-h2); font-weight:400; }
 .atlas-category-heading span,.atlas-result-count { font-size:var(--site-fs-note); color:var(--site-muted,#526848); }
 .atlas-category-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px 24px; }
-.atlas-category-grid li { min-width:0; }
+.atlas-category-grid li { min-width:0; padding:14px 14px 6px; background-color:var(--site-card); border:1px solid var(--site-line); border-radius:var(--site-radius-card); }
 .atlas-book { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); max-width:1060px; margin-inline:auto; border:1px solid var(--site-line,#d7dfcf); border-radius:5px; background:var(--site-paper,#fffdf7); box-shadow:0 5px 18px #30433309; }
 .atlas-book-figure { display:flex; flex-direction:column; justify-content:center; min-width:0; padding:26px; border-right:1px solid var(--site-line,#d7dfcf); background:var(--site-surface,#f0f3eb); }
 .atlas-book-mark { font-size:var(--site-fs-num); color:var(--site-muted,#526848); margin-bottom:18px; letter-spacing:.08em; }
