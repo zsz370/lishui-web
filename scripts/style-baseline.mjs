@@ -96,6 +96,7 @@ try {
       await mockApi(page);
       await page.goto(base + route, { waitUntil: 'load' });
       await dismissEntrance(page);
+      await page.locator('.entrance-dialog').waitFor({ state: 'hidden', timeout: 8000 }).catch(() => {});
       await page.evaluate(() => document.fonts.ready);
       await page.evaluate(settleLazyImages);
       await page.waitForTimeout(600);

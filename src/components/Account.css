@@ -66,7 +66,7 @@
   background: var(--site-card);
   box-shadow: var(--site-shadow-lg);
 }
-.app-shell .account-auth-visual { position: relative; min-height: 100%; overflow: hidden; background: linear-gradient(160deg, #2b5042, #17352b); }
+.app-shell .account-auth-visual { position: relative; min-height: 100%; overflow: hidden; background: linear-gradient(160deg, #2b5042, var(--site-ink-deep)); }
 .app-shell .account-auth-photo { position: absolute; inset: 0; }
 .app-shell .account-auth-photo .experience-photo { height: 100%; }
 .app-shell .account-auth-photo img { object-position: 58% center; transform: scale(1.02); }
@@ -85,7 +85,7 @@
 .app-shell .account-auth-card .account-form { max-width: none; gap: 18px; padding-block: 24px 0; }
 .app-shell .account-auth-card .plan-field label { color: var(--site-muted); font-size: var(--site-fs-num); }
 .app-shell .account-auth-card .plan-field input { background: rgba(255, 255, 255, 0.78); border: 1px solid var(--site-line); border-radius: var(--site-radius-control); padding: 11px 13px; }
-.app-shell .account-auth-card .plan-field input:focus { border-color: var(--site-ink); box-shadow: 0 0 0 3px rgba(35, 72, 61, 0.08); outline: none; }
+.app-shell .account-auth-card .plan-field input:focus { border-color: var(--site-ink); box-shadow: 0 0 0 3px rgb(var(--site-ink-rgb) / 0.08); outline: none; }
 .app-shell .account-auth-card .experience-button { width: 100%; margin-top: 6px; }
 .app-shell .account-library .account-cards article { border-radius: var(--site-radius-card); background: var(--site-card); box-shadow: var(--site-shadow-sm); border-color: var(--site-line); }
 .app-shell .account-profile { border-radius: var(--site-radius-card); background: linear-gradient(135deg, rgba(238, 243, 238, 0.9), rgba(244, 239, 229, 0.55)); box-shadow: var(--site-shadow-sm); }

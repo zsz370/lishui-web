@@ -40,7 +40,7 @@
 .plan-rich-day li strong { display: block; font-size: var(--site-fs-num); font-weight: 600; }
 .plan-rich-day li small { display: block; margin-top: 2px; color: var(--site-muted); font-size: var(--site-fs-label); line-height: 1.6; }
 .plan-rich-day li > a { flex-shrink: 0; min-height: 32px; color: var(--site-ink); font-size: var(--site-fs-note); text-decoration: underline; text-underline-offset: 3px; }
-.rich-plan-adopt { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin-top: 12px; padding: 8px 14px; border: 1px solid var(--site-ink); border-radius: var(--site-radius-control); background: var(--site-ink); color: #fff; font-size: var(--site-fs-num); }
+.rich-plan-adopt { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin-top: 12px; padding: 8px 14px; border: 1px solid var(--site-ink); border-radius: var(--site-radius-control); background: var(--site-ink); color: var(--site-on-ink); font-size: var(--site-fs-num); }
 .rich-plan-adopt:disabled { opacity: .55; }
 @media (max-width: 767px) {
   .rich-card { padding: 13px; }

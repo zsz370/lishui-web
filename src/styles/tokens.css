@@ -18,6 +18,13 @@
   --site-accent-soft: #f6efe4;
   --site-line: rgba(35, 72, 61, 0.13);
   --site-line-strong: rgba(35, 72, 61, 0.24);
+  --site-ink-rgb: 35 72 61;
+  --site-on-ink: #fffdf8;
+  --site-accent-strong: #7d5735;
+  --site-accent-2: var(--site-accent); /* 预留点缀色，本轮不使用 */
+  --site-focus: #356956;
+  --site-disabled: #dce4dc;
+  --site-photo-bg: #e9eddf;
   --site-radius-card: 12px;
   --site-radius-control: 8px;
   --site-radius-stage: 20px;

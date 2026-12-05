@@ -2,26 +2,26 @@
 .plan-scenes h2, .plan-section-heading h2, .plan-review h2 { font-size: var(--site-fs-body); font-weight: 600; color: #334c35; }
 .plan-scenes p { max-width: 54ch; font-size: var(--site-fs-label); color: #5f705a; line-height: 1.9; margin-top: 8px; }
 .plan-scenes > div:last-child { display: flex; flex-direction: column; gap: 8px; }
-.plan-scenes button { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 9px 15px; background: #fffdf5; border: 1px solid #d0dbc5; border-radius: 6px; font-size: var(--site-fs-note); color: #3a563e; }
+.plan-scenes button { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 44px; padding: 9px 15px; background: var(--site-card); border: 1px solid #d0dbc5; border-radius: 6px; font-size: var(--site-fs-note); color: #3a563e; }
 .plan-section-heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
 .plan-section-heading span, .plan-section-heading > a { color: #61735b; font-size: var(--site-fs-note); }
 .plan-section-heading a { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; }
-.plan-basics { border-top: 1px solid #d7dfce; padding: 25px 0 24px; }
+.plan-basics { border-top: 1px solid var(--site-line); padding: 25px 0 24px; }
 .plan-fields { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .plan-field, .plan-place-picker { min-width: 0; }
 .plan-field label, .plan-place-picker > label { display: block; margin-bottom: 8px; font-size: var(--site-fs-label); color: #4d624a; }
-.plan-field input, .plan-field select, .plan-place-search input { width: 100%; min-width: 0; min-height: 44px; border: 1px solid #c8d2bd; border-radius: 6px; background: #fffef9; padding: 10px; font-size: var(--site-fs-body); color: #324733; }
+.plan-field input, .plan-field select, .plan-place-search input { width: 100%; min-width: 0; min-height: 44px; border: 1px solid #c8d2bd; border-radius: 6px; background: var(--site-card); padding: 10px; font-size: var(--site-fs-body); color: #324733; }
 .plan-field input::placeholder, .plan-place-search input::placeholder { color: #737f6c; font-size: var(--site-fs-note); }
 .plan-field select:focus-visible, .plan-rain-choice input:focus-visible { outline: 2px solid #9b824f; outline-offset: 4px; }
 .plan-endpoints { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 22px 0; }
 .plan-place-search { display: flex; gap: 8px; }
-.plan-place-search button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-width: 88px; flex-shrink: 0; border: 1px solid #c8d2bd; border-radius: 6px; padding: 8px; font-size: var(--site-fs-note); color: #38543b; background: #eef2e7; }
+.plan-place-search button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-width: 88px; flex-shrink: 0; border: 1px solid #c8d2bd; border-radius: 6px; padding: 8px; font-size: var(--site-fs-note); color: #38543b; background: var(--site-surface); }
 .plan-place-search button:disabled { opacity: .55; }
 .plan-source-note { font-size: var(--site-fs-label); color: #62735a; line-height: 1.9; margin-top: 13px; }
 .plan-place-confirmed { display: flex; align-items: flex-start; gap: 6px; color: #385a3d; font-size: var(--site-fs-label); margin-top: 10px; line-height: 1.7; }
 .plan-place-confirmed svg { margin-top: 2px; flex-shrink: 0; }
 .plan-place-confirmed small, .plan-place-results small { display: block; font-size: var(--site-fs-label); color: #66755e; }
-.plan-place-results { border: 1px solid #cdd7c3; border-radius: 6px; margin-top: 8px; background: #fffef9; }
+.plan-place-results { border: 1px solid #cdd7c3; border-radius: 6px; margin-top: 8px; background: var(--site-card); }
 .plan-place-results li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px; border-bottom: 1px solid #e0e6d7; }
 .plan-place-results li:last-child { border: 0; }
 .plan-place-results strong { font-size: var(--site-fs-label); color: #3b5138; }
@@ -30,7 +30,7 @@
 .plan-query-loading { color: #647b59; font-size: var(--site-fs-label); padding-top: 10px; }
 .plan-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; margin-top: 10px; align-items: start; }
 .plan-stops { min-width: 0; }
-.plan-route-toolbar { border-top: 1px solid #d7dfce; padding: 18px 0 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.plan-route-toolbar { border-top: 1px solid var(--site-line); padding: 18px 0 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .plan-route-toolbar p { font-size: var(--site-fs-label); line-height: 1.9; color: #62735a; flex-basis: 100%; }
 .plan-timeline { list-style: none; padding: 0; }
 .plan-leg { margin: 18px 0; padding: 0 0 0 16px; border-left: 2px solid #c9d5bc; overflow-wrap: anywhere; }
@@ -41,7 +41,7 @@
 .plan-unknown { color: #956132; }
 .plan-leg summary { margin-top: 6px; font-size: var(--site-fs-note); color: #566d4c; cursor: pointer; }
 .plan-leg details p { margin-top: 8px; }
-.plan-stop { border: 1px solid #d4dec9; border-radius: 10px; padding: 20px; background: #fffdf6; min-width: 0; }
+.plan-stop { border: 1px solid #d4dec9; border-radius: 10px; padding: 20px; background: var(--site-card); min-width: 0; }
 .plan-stop-heading { display: flex; align-items: flex-start; gap: 12px; }
 .plan-order { font-family: Georgia, serif; font-size: var(--site-fs-card-title); color: #8b987c; line-height: 1; margin-top: 4px; }
 .plan-stop-heading > div:nth-child(2) { flex: 1; min-width: 0; }
@@ -49,9 +49,9 @@
 .plan-stop-heading p { font-size: var(--site-fs-num); margin-top: 7px; color: #48633e; }
 .plan-stop-heading small { display: block; font-size: var(--site-fs-label); margin-top: 4px; color: #65735b; }
 .plan-stop-controls { display: flex; gap: 2px; }
-.plan-stop-controls button { width: 36px; height: 40px; display: grid; place-items: center; color: #5f7351; border: 1px solid #dce4d2; border-radius: 5px; }
+.plan-stop-controls button { width: 36px; height: 40px; display: grid; place-items: center; color: #5f7351; border: 1px solid var(--site-disabled); border-radius: 5px; }
 .plan-stop-controls button:disabled { opacity: .3; }
-.plan-stop-summary { font-size: var(--site-fs-note); line-height: 1.9; color: #627157; margin: 15px 0; }
+.plan-stop-summary { font-size: var(--site-fs-label); line-height: 1.9; color: #627157; margin: 15px 0; }
 .plan-stop-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
 .plan-stop-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
 .plan-stop-footer { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 15px; margin-top: 16px; border-top: 1px solid #e2e8d9; padding-top: 12px; font-size: var(--site-fs-label); color: #4b6442; }
@@ -60,7 +60,7 @@
 .plan-stop-footer details a { display: block; max-width: 40ch; margin: 6px 0; text-decoration: underline; line-height: 1.8; }
 .plan-return-leg > p { color: #40593d; font-size: var(--site-fs-num); padding-left: 16px; }
 .plan-review { min-width: 0; display: flex; flex-direction: column; gap: 22px; }
-.plan-review > section { border-top: 2px solid #6c835a; background: #eef2e7; padding: 20px; }
+.plan-review > section { border-top: 2px solid #6c835a; background: var(--site-surface); padding: 20px; }
 .plan-cost-total { display: flex; gap: 12px; align-items: center; padding: 18px 0; border-bottom: 1px solid #d4dfc8; }
 .plan-cost-total strong { font-size: var(--site-fs-h3); font-weight: 500; color: #3c593b; }
 .plan-cost-total span { color: #536847; font-size: var(--site-fs-label); }
@@ -90,8 +90,8 @@
 .itinerary-secondary-actions { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 16px; margin-top:8px; }
 .itinerary-secondary-actions .account-plan-save { flex:1; }
 .itinerary-more { position:relative; }
-.itinerary-more summary { min-height:44px; padding:10px 0; color:#52664f; cursor:pointer; }
-.itinerary-more>div { position:absolute; right:0; top:100%; z-index:2; min-width:160px; padding:8px 12px; border:1px solid #cad4c2; border-radius:6px; background:#fffdf8; box-shadow:0 6px 16px #203f341a; }
+.itinerary-more summary { min-height:44px; padding:10px 0; color:var(--site-muted); cursor:pointer; }
+.itinerary-more>div { position:absolute; right:0; top:100%; z-index:2; min-width:160px; padding:8px 12px; border:1px solid var(--site-line); border-radius:6px; background:var(--site-card); box-shadow:0 6px 16px #203f341a; }
 .itinerary-more button { display:block; width:100%; text-align:left; }
 .itinerary-experience .itinerary-local-note { color: #617355; font-size: var(--site-fs-label); }
 .itinerary-experience .itinerary-local-note.plan-field-error { color: #9b472c; }
@@ -117,9 +117,9 @@
 .plan-place-region > summary { display: list-item; width: fit-content; max-width: 100%; min-height: 44px; padding: 8px 0; color: #596e4f; cursor: pointer; overflow-wrap: anywhere; }
 .plan-place-region > div { display: grid; gap: 6px; margin-bottom: 12px; }
 .plan-place-region label { color: #596e4f; }
-.plan-place-region input { width: 100%; border: 1px solid #c7d3bb; border-radius: 6px; padding: 10px 12px; background: #fffdf6; }
+.plan-place-region input { width: 100%; border: 1px solid #c7d3bb; border-radius: 6px; padding: 10px 12px; background: var(--site-card); }
 .plan-place-region small { color: #637657; }
-.plan-export-mode { padding: 20px; border: 1px solid #d1dcc5; border-radius: 10px; background: #eef2e7; margin-top: 24px; }
+.plan-export-mode { padding: 20px; border: 1px solid #d1dcc5; border-radius: 10px; background: var(--site-surface); margin-top: 24px; }
 .plan-export-mode label { display: flex; align-items: center; gap: 10px; }
 .plan-export-mode input[type="checkbox"] { width: 20px; height: 20px; min-height: 20px; flex-shrink: 0; accent-color: #456b3b; }
 .plan-export-mode p { margin-top: 8px; color: #596d4f; }
@@ -154,7 +154,7 @@
 }
 .itinerary-experience :is(.plan-field input, .plan-field select, .plan-place-search input):focus {
   border-color: var(--site-ink);
-  box-shadow: 0 0 0 3px rgba(35, 72, 61, 0.08);
+  box-shadow: 0 0 0 3px rgb(var(--site-ink-rgb) / 0.08);
   outline: none;
 }
 .itinerary-experience .plan-place-search button { border-color: var(--site-line); border-radius: var(--site-radius-control); background: var(--site-surface); color: var(--site-ink); }
