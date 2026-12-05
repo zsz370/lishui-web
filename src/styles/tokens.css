@@ -31,6 +31,16 @@
   --site-serif: 'Lishui Site Serif', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
   --site-sans: 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
 
+  /* 字阶：正文 16、说明 14、标题三级、卡片标题 20、标签 12、紧凑数字 13。 */
+  --site-fs-body: 16px;
+  --site-fs-note: 14px;
+  --site-fs-h1: clamp(32px, 3.6vw, 48px);
+  --site-fs-h2: 36px;
+  --site-fs-h3: 28px;
+  --site-fs-card-title: 20px;
+  --site-fs-label: 12px;
+  --site-fs-num: 13px;
+
   /* 旧变量别名，避免历史样式继续各自定义墨绿与圆角。 */
   --travel-ink: var(--site-ink);
   --travel-muted: var(--site-muted);

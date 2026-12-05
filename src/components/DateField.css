@@ -4,7 +4,7 @@
 .date-field-picker > svg { pointer-events: none; }
 .app-shell .plan-field.date-field .date-field-picker > input { position: absolute; inset: 0; width: 44px; height: 100%; min-height: 44px; padding: 0; border: 0; opacity: 0; cursor: pointer; }
 .date-field-picker:focus-within { outline: 2px solid currentColor; outline-offset: -4px; border-radius: 6px; }
-.date-field .date-field-error { margin-top: 6px; color: #963c25; font-size: 12px; line-height: 1.6; }
+.date-field .date-field-error { margin-top: 6px; color: #963c25; font-size: var(--site-fs-label); line-height: 1.6; }
 @media (max-width: 600px) {
   .plan-fields > .date-field, .plan-stop-fields > .date-field { grid-column: 1 / -1; }
 }

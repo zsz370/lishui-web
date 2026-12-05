@@ -1,4 +1,4 @@
-.guide-context select { max-width:min(100%,360px); min-height:44px; margin-left:8px; padding:6px 10px; color:inherit; background:transparent; border:1px solid #cad4c2; border-radius:6px; font-size:14px; }
+.guide-context select { max-width:min(100%,360px); min-height:44px; margin-left:8px; padding:6px 10px; color:inherit; background:transparent; border:1px solid #cad4c2; border-radius:6px; font-size:var(--site-fs-body); }
 .guide-dialogue-top button,.guide-answer-actions button,.guide-query-state button,.guide-retry button,.guide-context button { min-height:44px; min-width:44px; }
 .guide-dialogue-top,.guide-message-author,.guide-presence small,.guide-answer-actions small,.guide-query-state,.guide-stream-state,.guide-input-note { color:#52664f; }
 .guide-answer-actions button,.guide-retry button { color:#284736; }
@@ -6,20 +6,20 @@
 .guide-answer-links a { display:inline-flex; align-items:center; min-height:44px; }
 .guide-choice-groups { display:grid; gap:18px; margin-top:18px; }
 .guide-choice-group { min-width:0; border:0; }
-.guide-choice-group legend { font-size:15px; line-height:1.85; margin-bottom:8px; }
+.guide-choice-group legend { font-size:var(--site-fs-body); line-height:1.85; margin-bottom:8px; }
 .guide-choice-group>div,.guide-follow-up { display:flex; flex-wrap:wrap; gap:8px; }
-.guide-choice-group button,.guide-follow-up button { min-height:44px; padding:9px 13px; border:1px solid #879c7d; border-radius:8px; background:#edf0e6; font-size:14px; color:#284736; }
+.guide-choice-group button,.guide-follow-up button { min-height:44px; padding:9px 13px; border:1px solid #879c7d; border-radius:8px; background:#edf0e6; font-size:var(--site-fs-note); color:#284736; }
 .guide-choice-group form { display:flex; align-items:end; flex-wrap:wrap; gap:8px; margin-top:12px; }
-.guide-choice-group label { display:grid; gap:6px; font-size:13px; color:#52664f; }
+.guide-choice-group label { display:grid; gap:6px; font-size:var(--site-fs-num); color:#52664f; }
 .guide-choice-group input { width:170px; min-height:44px; border:1px solid #879c7d; border-radius:8px; padding:8px; color:#284736; background:#fffdf8; }
 .guide-choice-group button:disabled,.guide-related-topics button:disabled,.guide-follow-up button:disabled { opacity:.5; }
 .guide-related-topics { display:grid; gap:14px; margin-top:18px; }
 .guide-related-topics section { padding:15px; border:1px solid #cad4c2; border-radius:8px; background:#edf0e6; }
-.guide-related-topics h3 { font-size:17px; font-weight:600; margin-bottom:6px; }
+.guide-related-topics h3 { font-size:var(--site-fs-card-title); font-weight:600; margin-bottom:6px; }
 .guide-related-topics h3 a { display:inline-flex; align-items:center; min-height:44px; }
-.guide-related-topics button { display:block; text-align:left; font-size:14px; line-height:1.8; min-height:44px; text-decoration:underline; color:#284736; }
+.guide-related-topics button { display:block; text-align:left; font-size:var(--site-fs-note); line-height:1.8; min-height:44px; text-decoration:underline; color:#284736; }
 .guide-follow-up { margin-top:12px; }
-.guide-new-content { flex-shrink:0; min-height:44px; margin:0 22px 10px; border:1px solid #879c7d; border-radius:8px; color:#284736; background:#edf0e6; font-size:14px; }
+.guide-new-content { flex-shrink:0; min-height:44px; margin:0 22px 10px; border:1px solid #879c7d; border-radius:8px; color:#284736; background:#edf0e6; font-size:var(--site-fs-note); }
 .guide-dialogue-messages { overscroll-behavior-y:auto; overflow-anchor:none; -webkit-overflow-scrolling:touch; }
 @media(max-width:767px) {
   .guide-dialogue { height:min(560px,70dvh); min-height:0; }
@@ -64,12 +64,12 @@
 }
 .app-shell.travel-redesign .guide-message-author {
   color: var(--site-accent);
-  font-size: 12px;
+  font-size: var(--site-fs-label);
   letter-spacing: .06em;
 }
 .app-shell.travel-redesign .guide-message-text {
   color: var(--site-ink);
-  font-size: 16px;
+  font-size: var(--site-fs-body);
   line-height: 1.95;
 }
 .app-shell.travel-redesign .guide-presence {
@@ -107,8 +107,8 @@
 @media (max-width: 767px) {
   .app-shell.travel-redesign .guide-presence { grid-template-columns: 64px minmax(0, 1fr) auto; padding: 12px 14px; border-radius: 16px; }
   .app-shell.travel-redesign .guide-presence .guide-portrait { width: 64px; height: 64px; }
-  .app-shell.travel-redesign .guide-presence h2 { font-size: 19px; }
-  .app-shell.travel-redesign .guide-presence p { font-size: 12.5px; }
+  .app-shell.travel-redesign .guide-presence h2 { font-size: var(--site-fs-card-title); }
+  .app-shell.travel-redesign .guide-presence p { font-size: var(--site-fs-label); }
   .app-shell.travel-redesign .guide-assistant-message { padding: 13px 14px; margin: 14px 0 20px; border-radius: 12px; }
-  .app-shell.travel-redesign .guide-message-text { font-size: 15.5px; }
+  .app-shell.travel-redesign .guide-message-text { font-size: var(--site-fs-body); }
 }
