@@ -34,7 +34,10 @@ export default function NodeDetail() {
     <JourneyThread step="discover" />
     <div className="detail-layout">
       <section className="detail-story" aria-label={`${node.name}简介`}>
-        <div className="detail-photo"><Photo src={nodePhotos[node.id]} alt={node.name} eager /></div>
+        <figure className="detail-photo-figure">
+          <div className="detail-photo"><Photo src={nodePhotos[node.id]} alt={node.name} eager /></div>
+          {(node.photoCaption || node.photoCredit) && <figcaption className="photo-caption">{[node.photoCaption, node.photoCredit].filter(Boolean).join(' · ')}</figcaption>}
+        </figure>
         <div className="detail-story-copy"><p className="section-overline">{group?.name || node.cat} · 简介</p><h1>{node.name}</h1>
           <div className="detail-description">{introduction.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
           <div className="detail-reading">{reading.map(section=><section key={section.id}><h2>{section.title}</h2><p>{section.content}</p></section>)}</div>

@@ -48,6 +48,12 @@
   --site-fs-label: 12px;
   --site-fs-num: 13px;
 
+  /* 图片：统一裁切比例；出血用负外边距抵消页面边距。 */
+  --site-ratio-hero: 16 / 9;
+  --site-ratio-card: 4 / 3;
+  --site-ratio-thumb: 1 / 1;
+  --app-gutter: 40px;
+
   /* 旧变量别名，避免历史样式继续各自定义墨绿与圆角。 */
   --travel-ink: var(--site-ink);
   --travel-muted: var(--site-muted);
@@ -60,6 +66,10 @@
 
   color-scheme: light;
 }
+
+@media (max-width: 1100px) { :root { --app-gutter: 28px; } }
+@media (max-width: 767px) { :root { --app-gutter: 18px; } }
+@media (max-width: 360px) { :root { --app-gutter: 16px; } }
 
 body {
   font-family: var(--site-sans);

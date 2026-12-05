@@ -25,12 +25,16 @@ body {
   font-family: var(--site-serif);
 }
 
-.card {
-}
+.card { @apply bg-white/85 backdrop-blur rounded-xl shadow-sm border border-ls-ink/10 overflow-hidden; }
 
-.tag {
-}
-.tag-gj { }
-.tag-sj { }
-.tag-shi { }
-.tag-plain { }
+.tag { @apply inline-block px-2 py-0.5 text-xs rounded-full; }
+.tag-gj { @apply bg-red-100 text-red-800; }
+.tag-sj { @apply bg-amber-100 text-amber-800; }
+.tag-shi { @apply bg-sky-100 text-sky-800; }
+.tag-plain { @apply bg-slate-100 text-slate-700; }
+
+/* 图片：统一裁切比例、出血与图注。比例通过 --photo-ratio 传入，默认不改变现有高度。 */
+.photo-frame { display: block; aspect-ratio: var(--photo-ratio, auto); height: auto; }
+.photo-bleed { margin-inline: calc(var(--app-gutter) * -1); }
+.photo-caption { margin-top: 8px; color: var(--site-muted); font-size: var(--site-fs-label); line-height: 1.7; }
+.detail-photo-figure { margin: 0; }

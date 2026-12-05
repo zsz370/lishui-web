@@ -3,6 +3,7 @@ import { nodeIntroductions } from './nodeIntroductions.js';
 // 内容节点：山水 / 美食 / 民俗非遗 / 街区 / 服务配套
 // 级别按官方正式名录复核；不使用未经同口径汇总的当前非遗总数。
 // 图片放 public/nodes/，命名同 id。当前留空则显示占位色块。
+// 可选字段 photoCaption / photoCredit：图注与图片来源，缺失时详情页不渲染图注。
 const nodeRecords = [
   // —— 山水形胜（首页 4 个主打节点）——
   { id: 'n_tsq', name: '天生桥·胭脂河', cat: '山水', main: true, expert: '01_huaiyuanjie',
