@@ -1,20 +1,18 @@
-.travel-shortcuts { margin: 32px 0 0; padding: 26px; border-radius: 16px; background: var(--site-photo-bg); }
+.travel-shortcuts { margin: 32px 0 0; }
 .travel-shortcuts.is-compact { background: #edf0e5; }
 .travel-shortcuts .section-heading h2 { font-size: var(--site-fs-card-title); }
 .travel-shortcuts .section-heading { margin-bottom: 17px; }
-.travel-shortcut-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-.travel-shortcut-links a { display: flex; align-items: center; gap: 12px; padding: 14px; background: var(--site-card); border-radius: 10px; color: #5f7452; font-size: var(--site-fs-note); min-height: 50px; }
+.travel-shortcut-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.travel-shortcut-links a { display: flex; align-items: center; gap: 12px; }
 .travel-shortcut-links a:active, .service-menu a:active { transform: scale(.98); }
 .services-experience .explore-heading > a { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; font-size: var(--site-fs-note); color: #819271; }
-.service-menu { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 27px; }
-.service-menu a { display: flex; align-items: center; gap: 13px; padding: 16px 20px; background: var(--site-card); border: 1px solid #e0e6d7; border-radius: 11px; font-size: var(--site-fs-note); color: #7b8e69; min-height: 54px; transition: background 150ms ease, transform 150ms ease; }
-.service-menu a.is-selected { background: var(--site-ink); color: var(--site-on-ink); border-color: var(--site-ink); }
-.service-guide-heading { display: flex; align-items: center; gap: 12px; border-top: 1px solid #dfe5d7; padding-top: 24px; margin-bottom: 21px; }
-.service-guide-heading h2 { font-family: 'Noto Serif SC', SimSun, serif; font-weight: 500; font-size: var(--site-fs-card-title); }
-.service-guide-heading p { font-size: var(--site-fs-label); color: #8a977e; line-height: 1.9; margin-top: 5px; }
+.service-menu { display: grid; margin: 0 0 27px; }
+.service-menu a { display: flex; align-items: center; gap: 13px; }
+.service-guide-heading { display: flex; align-items: center; border-top: 1px solid #dfe5d7; }
+.service-guide-heading p { line-height: 1.9; margin-top: 5px; }
 .service-guide-heading > a { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; flex-shrink: 0; min-height: 40px; font-size: var(--site-fs-note); color: #7a906b; }
-.service-content-layout { display: grid; grid-template-columns: 1.08fr 1fr; gap: 23px; align-items: start; }
-.service-information { min-width: 0; padding: 27px; border: 1px solid var(--site-line); border-radius: 16px; background: var(--site-card); }
+.service-content-layout { display: grid; align-items: start; }
+.service-information { min-width: 0; }
 .service-conversation { min-width: 0; }
 .service-conversation .agent-chat-panel { height: 580px; }
 .service-boundary-note, .service-source-note { font-size: var(--site-fs-label); line-height: 1.9; color: #909b84; margin-top: 22px; }
@@ -25,7 +23,7 @@
 .service-panel-toolbar select, .stay-fields select { display: block; width: 100%; border: 1px solid var(--site-disabled); border-radius: 7px; padding: 10px 11px; margin-top: 8px; font-size: var(--site-fs-body); background: #f5f7ee; color: #526949; min-height: 42px; }
 .service-panel-toolbar button { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; font-size: var(--site-fs-note); color: #7c916b; }
 .service-panel-toolbar button:disabled { opacity: .5; }
-.weather-loading { min-height: 235px; display: grid; align-content: center; justify-items: center; gap: 16px; color: #98a386; background: #f1f3e8; border-radius: 12px; margin-top: 22px; font-size: var(--site-fs-label); }
+.weather-loading { min-height: 235px; display: grid; align-content: center; justify-items: center; gap: 16px; margin-top: 22px; }
 .weather-error { padding: 30px 0; }
 .weather-error h3 { font-size: var(--site-fs-body); margin-bottom: 12px; }
 .weather-error p { font-size: var(--site-fs-label); line-height: 1.9; color: #8b987c; }
@@ -69,28 +67,15 @@
 .service-phrases span { display: block; font-size: var(--site-fs-label); color: #8c9c7d; }
 .service-reference { display: inline-flex; align-items: center; gap: 8px; font-size: var(--site-fs-label); color: #8fa07d; margin-top: 15px; }
 .service-reading > .experience-text-button { display: inline-flex; gap: 8px; align-items: center; }
-.chat-answer-text { display: block; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.85; margin-top: 5px; }
-.chat-answer-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: var(--site-fs-label); color: #82976c; padding-top: 6px; }
-.chat-starter-prompts { display: flex; flex-wrap: wrap; gap: 6px; padding: 9px 13px; border-top: 1px solid #e6ebde; }
-.chat-starter-prompts button { border-radius: 15px; background: #eff3e7; color: #7b9169; padding: 7px 9px; min-height: 30px; font-size: var(--site-fs-note); text-align: left; }
-.chat-starter-prompts button:disabled { opacity: .5; }
 @media (max-width: 767px) {
-  .travel-shortcuts { padding: 23px 18px; margin-top: 25px; }
   .travel-shortcuts .section-heading { align-items: flex-start; gap: 10px; }
   .travel-shortcuts .section-heading h2 { font-family: 'Microsoft YaHei', sans-serif; font-size: var(--site-fs-body); line-height: 1.6; }
   .travel-shortcuts .section-heading > a { font-size: var(--site-fs-note); white-space: nowrap; gap: 4px; }
-  .travel-shortcut-links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .travel-shortcut-links a { padding: 12px; gap: 8px; font-size: var(--site-fs-note); }
+  .travel-shortcut-links a { gap: 8px; }
   .travel-shortcut-links svg { width: 20px; }
-  .service-menu { gap: 8px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .service-menu a { flex-direction: column; justify-content: center; gap: 8px; text-align: center; padding: 13px 5px; font-size: var(--site-fs-note); min-height: 78px; }
-  .service-guide-heading { gap: 9px; }
-  .service-guide-heading h2 { font-family: 'Microsoft YaHei', sans-serif; font-size: var(--site-fs-card-title); }
-  .service-guide-heading p { font-size: var(--site-fs-label); }
+  .service-menu a { text-align: center; }
   .service-guide-heading > a { font-size: var(--site-fs-note); gap: 3px; }
   .service-guide-heading .guide-avatar { width: 41px; height: 41px; border-width: 2px; }
-  .service-content-layout { grid-template-columns: minmax(0, 1fr); gap: 21px; }
-  .service-information { padding: 22px 18px; }
   .service-conversation .agent-chat-panel { height: min(530px, calc(100dvh - 170px)); }
   .weather-current { gap: 10px; }
   .weather-current > svg { width: 24px; }
@@ -102,10 +87,6 @@
   .stay-fields { gap: 14px 10px; }
   .stay-fields select { font-size: var(--site-fs-body); padding-left: 7px; padding-right: 5px; }
   .service-reading li { font-size: var(--site-fs-label); }
-}
-
-@media (min-width: 768px) and (max-width: 1023px) {
-  .service-content-layout { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* —— 旅途服务页 2026-12：统一纸卡与选中态 —— */

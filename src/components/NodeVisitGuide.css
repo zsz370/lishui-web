@@ -1,6 +1,5 @@
 .node-visit-guide { margin-top: 28px; padding-top: 24px; border-top: 1px solid #dce2d5; }
 .node-visit-guide h2 { margin: 7px 0 9px; font-size: var(--site-fs-card-title); font-weight: 600; color: #354b35; }
-.visit-guide-date { color: #697762; font-size: var(--site-fs-label); line-height: 1.8; }
 .visit-guide-items { margin-top: 15px; }
 .visit-guide-items details { border-bottom: 1px solid #e3e7dd; }
 .visit-guide-items summary { cursor: pointer; padding: 14px 4px; font-size: var(--site-fs-note); line-height: 1.7; }
