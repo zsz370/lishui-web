@@ -11,6 +11,7 @@ export function agentFailureCode(error) {
     case 'Unknown citation': return 'unknown_citation';
     case 'Missing legend boundary': return 'missing_legend_boundary';
     case 'Unsupported claim': return 'unsupported_claim';
+    case 'Repetitive advice phrasing': return 'repetitive_advice';
     case 'Invalid selection': return 'invalid_selection';
     default: return error instanceof SyntaxError?'invalid_json':'invalid_response';
   }

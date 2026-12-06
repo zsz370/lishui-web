@@ -9,6 +9,7 @@ import { visitorAnswer } from '../src/data/visitorAnswerCopy.js';
 import { requestHistory } from '../src/services/conversationContext.js';
 import { overviewChunks, overviewEvidenceText } from '../server/knowledgeOverview.mjs';
 import { createChat, validateChat } from '../server/chat.mjs';
+import { repeatedAdvicePhrasing } from '../server/answerEvidence.mjs';
 import { answerChunks } from '../server/answerStream.mjs';
 import { getConfig } from '../server/core.mjs';
 import { createApi } from '../server/index.mjs';
@@ -103,8 +104,9 @@ test('引用编号剥离时一并去掉前面的空格',()=>{
 test('宽泛介绍先给整体印象，不追加无关提议，边界句不写成审核备注',()=>{
  const region=knowledgeAnswerStyle(answerProfile(input('介绍溧水')));
  assert.match(region,/整体印象/);assert.match(region,/不追加与本次问题无关的主动提议/);assert.match(region,/不写成审核备注/);
+ assert.match(region,/全篇观察或选择建议最多两处/);assert.match(region,/必须保留该边界/);assert.match(region,/不因此新增否定结论/);
  const node=knowledgeAnswerStyle(answerProfile(input('介绍天生桥')));
- assert.doesNotMatch(node,/整体印象/);assert.match(node,/不写成审核备注/);
+ assert.doesNotMatch(node,/整体印象/);assert.match(node,/不写成审核备注/);assert.match(node,/必须保留该边界/);
 });
 
 test('一次性答复也按块流式发出，最终内容一致',async t=>{
@@ -119,5 +121,39 @@ test('切块只做切分，不改写内容',()=>{
  assert.equal(answerChunks(content).join(''),content);
  assert.equal(answerChunks('').length,0);
  assert(answerChunks(content,8).every(chunk=>chunk.length<=8));
+});
+
+
+test('建议句式检测：总量与同句式次数',()=>{
+ assert.equal(repeatedAdvicePhrasing('去的时候可以看岩壁。\n去的时候可以看山林。\n去的时候可以看湖面。'),true);
+ assert.equal(repeatedAdvicePhrasing('去的时候可以看岩壁。\n可以留意石刻。\n可以观察水面。'),false);
+ assert.equal(repeatedAdvicePhrasing('天生桥与胭脂河相连。\n无想山有周邦彦的故事。'),false);
+});
+function styleProviders(texts){
+ const calls=[];
+ return {calls,providers:{
+  search:async()=>[],
+  generate:async messages=>{const data=JSON.parse(messages.at(-1).content);return JSON.stringify({selectedIds:(data.evidence||[]).slice(0,5).map(item=>item.id)});},
+  generateStream:async(messages,settings)=>{
+   const data=JSON.parse(messages.at(-1).content);calls.push(data.revision||'');
+   const needsLegend=(data.evidence||[]).some(item=>item.kind==='legend');
+   const text=texts[Math.min(calls.length-1,texts.length-1)]+(needsLegend?'\n尚无史料确证。':'');
+   settings.onDelta(text);return text;
+  },
+ }};
+}
+const repetitive='天生桥与胭脂河相连。\n去的时候可以看岩壁。\n无想山有周邦彦的故事。\n去的时候可以看山林。\n石臼湖因形似石臼得名。\n去的时候可以看湖面。';
+const calm='天生桥与胭脂河相连。\n无想山有周邦彦的故事。\n石臼湖因形似石臼得名。\n去的时候可以看湖面。';
+test('观察建议重复时重写一次，重写后采用新文本',async()=>{
+ const {calls,providers}=styleProviders([repetitive,calm]);
+ const reply=await createChat(providers,empty)(input('介绍溧水'));
+ assert.equal(calls.length,2);assert.match(calls[1],/最多两处/);
+ assert.match(reply.content,/石臼湖因形似石臼得名/);assert.equal((reply.content.match(/去的时候可以/g)||[]).length,1);
+});
+test('重写后仍重复则回退首次已校验文本，不删句也不报错',async()=>{
+ const {calls,providers}=styleProviders([repetitive,repetitive]);
+ const reply=await createChat(providers,empty)(input('介绍溧水'));
+ assert.equal(calls.length,2);assert.match(reply.content,/去的时候可以看岩壁/);
+ assert.doesNotMatch(reply.content,/这次讲解没能完成/);
 });
 

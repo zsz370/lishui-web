@@ -13,6 +13,20 @@ export function staleCurrentAssertion(answer,evidence,now=Date.now()) {
   const date=Date.parse(item.publishedAt||'');return Number.isFinite(date)&&date<=now&&now-date<=30*86400000;
  });
 }
+// 观察建议句式检测：只统计引导语，不删句不改字，避免破坏引用、数字与边界校验。
+const adviceLead = /去的时候可以|到了可以|可以留意|可以观察|可以先观察|可以比较|可以关注|不妨留意|值得留意/;
+export function repeatedAdvicePhrasing(answer, { maxAdvice = 3, maxSameForm = 2 } = {}) {
+  const sentences = String(answer || '').match(/[^。！？；\n]+[。！？；]?/g) || [];
+  const forms = new Map();
+  for (const sentence of sentences) {
+    const lead = sentence.match(adviceLead)?.[0];
+    if (lead) forms.set(lead, (forms.get(lead) || 0) + 1);
+  }
+  const counts = [...forms.values()];
+  const total = counts.reduce((sum, count) => sum + count, 0);
+  return total > maxAdvice || Math.max(0, ...counts) > maxSameForm;
+}
+
 // Critical visit decisions require explicit wording, rather than stylistic inference.
 // Each source is checked separately so an uncertainty reminder is not a facility claim.
 export function unsupportedVisitAssertion(answer,evidence) {
