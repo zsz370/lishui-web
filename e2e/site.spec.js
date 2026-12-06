@@ -33,6 +33,12 @@ test('移动端页面没有横向溢出', async ({ page }) => {
   }
 });
 
+test('对话页顶部有风景头图，标题压在图上', async ({ page }) => {
+  await page.goto('/guide');
+  await expect(page.locator('.page-hero .section-bg')).toBeVisible();
+  await expect(page.locator('.page-hero h1')).toHaveText('这一程，和淮源姐聊聊。');
+});
+
 test('减少动态时数字人使用静态海报', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/guide');

@@ -12,7 +12,7 @@
 .guide-presence .portrait-motion-toggle { justify-self: start; }
 
 /* —— 左栏对话 —— */
-.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: clamp(520px, calc(100dvh - 320px), 760px); }
+.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: clamp(340px, calc(100dvh - var(--guide-hero, 0px) - 260px), 760px); }
 .guide-dialogue-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; flex-shrink: 0; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-dialogue-tools { display: flex; align-items: center; gap: 24px; }
 .guide-dialogue-messages { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior-y: auto; overflow-anchor: none; -webkit-overflow-scrolling: touch; }

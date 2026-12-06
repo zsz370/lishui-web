@@ -105,7 +105,7 @@
 
 ### 问淮源姐 `/guide`
 
-无玻璃、无浮层。左栏对话（消息之间只用细线分隔），右栏角色（无边框）；输入框只有下边线。保留「向淮源姐提问」标签、「发送问题」按钮与 `.guide-presence .guide-portrait img` 结构。
+无玻璃、无浮层。顶部是巨幅风景背景（`.page-hero`，标题与工具链接压在图上）；下方左栏对话（消息之间只用细线分隔），右栏角色（无边框）；输入框只有下边线。保留「向淮源姐提问」标签、「发送问题」按钮与 `.guide-presence .guide-portrait img` 结构。
 
 ### 我的行程 `/itinerary`
 
@@ -113,7 +113,7 @@
 
 ### 出行服务 `/services`、文化小体验 `/culture/dragon`、登录 `/login`、关于 `/about`
 
-同一套版式：一句 + 分栏内容。登录页保留 `.account-auth-layout`、`.account-auth-visual h1`（文案「登录遇见美溧」）、`.account-auth-card .account-form`。
+同一套版式：顶部巨幅风景背景（`.page-hero`）+ 一句 + 分栏内容。登录页保留 `.account-auth-layout`、`.account-auth-card .account-form`，页面标题「登录遇见美溧」在头图内。
 
 ## 6 验收
 
