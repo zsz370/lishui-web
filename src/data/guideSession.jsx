@@ -122,7 +122,7 @@ export function GuideSessionProvider({children}) {
         if(conversation.current)attempt.conversationId=conversation.current;
       }
       // Guest IDs are local only; they do not request authenticated persistence.
-      const wire={...attempt,bubbleTurnId:undefined,...!attempt.conversationId?{turnId:undefined}:{}};
+      const wire={...attempt,bubbleTurnId:undefined,conversationTurns:history.current.length,...!attempt.conversationId?{turnId:undefined}:{}};
       latest.current=attempt;persist();
       const result=await ask({...wire,signal:controller.signal,onProgress:e=>{if(active()&&e?.taskId)setTasks(old=>[...old.filter(x=>x.taskId!==e.taskId),e]);},onAnswer:e=>{
         if(!active()||!e.taskId)return;

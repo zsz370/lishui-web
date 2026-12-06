@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-06T04:27:31.311Z",
+  "clips": [
+    {
+      "name": "01_huaiyuanjie-idle",
+      "file": "01_huaiyuanjie-idle.webp",
+      "source": "output/persona-motion/idle.mp4",
+      "width": 274,
+      "height": 720,
+      "frames": 20,
+      "fps": 10,
+      "bytes": 378906,
+      "quality": 78,
+      "figure": {
+        "width": 248,
+        "height": 691,
+        "left": 13,
+        "top": 15
+      },
+      "motion": {
+        "min": 1.097,
+        "max": 2.702,
+        "seam": 2.932
+      }
+    },
+    {
+      "name": "01_huaiyuanjie-speaking",
+      "file": "01_huaiyuanjie-speaking.webp",
+      "source": "output/persona-motion/speaking.mp4",
+      "width": 274,
+      "height": 720,
+      "frames": 20,
+      "fps": 10,
+      "bytes": 423648,
+      "quality": 78,
+      "figure": {
+        "width": 253,
+        "height": 691,
+        "left": 11,
+        "top": 15
+      },
+      "motion": {
+        "min": 1.743,
+        "max": 5.49,
+        "seam": 2.387
+      }
+    },
+    {
+      "name": "01_huaiyuanjie-idle-sm",
+      "file": "01_huaiyuanjie-idle-sm.webp",
+      "source": "output/persona-motion/idle.mp4",
+      "width": 182,
+      "height": 480,
+      "frames": 20,
+      "fps": 10,
+      "bytes": 237902,
+      "quality": 76,
+      "figure": {
+        "width": 165,
+        "height": 461,
+        "left": 9,
+        "top": 9
+      },
+      "motion": {
+        "min": 1.103,
+        "max": 2.908,
+        "seam": 3.182
+      }
+    },
+    {
+      "name": "01_huaiyuanjie-speaking-sm",
+      "file": "01_huaiyuanjie-speaking-sm.webp",
+      "source": "output/persona-motion/speaking.mp4",
+      "width": 182,
+      "height": 480,
+      "frames": 20,
+      "fps": 10,
+      "bytes": 251996,
+      "quality": 76,
+      "figure": {
+        "width": 169,
+        "height": 461,
+        "left": 7,
+        "top": 9
+      },
+      "motion": {
+        "min": 1.771,
+        "max": 5.868,
+        "seam": 2.526
+      }
+    }
+  ]
+}

@@ -13,6 +13,12 @@
 .app-shell .guide-collaboration a { display: block; width: fit-content; max-width: 100%; min-height: 44px; padding: 10px 0; font-size: var(--fs-small); overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 4px; }
 .app-shell .guide-collaboration [data-source='web'] { padding-left: 16px; border-left: 1px solid var(--line); }
 
+/* —— 本次查了什么：完成后保留的工具轨迹，默认收起 —— */
+.app-shell .guide-tool-summary ul { display: grid; gap: 4px; margin: 0 0 8px; padding: 0; list-style: none; }
+.app-shell .guide-tool-summary li { display: flex; flex-wrap: wrap; gap: 0 6px; font-size: var(--fs-small); line-height: 1.65; color: var(--ink-soft); }
+.app-shell .guide-tool-summary li span + span::before { content: '·'; margin-right: 6px; }
+.app-shell .guide-tool-summary li[data-status='failed'], .app-shell .guide-tool-summary li[data-status='needs_input'] { color: var(--ink); }
+
 .app-shell .about-experts { padding: 24px 0; border-top: 1px solid var(--line); }
 .app-shell .about-experts > p { max-width: 65ch; margin: 12px 0 20px; line-height: 1.9; }
 .app-shell .about-experts dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 30px; }

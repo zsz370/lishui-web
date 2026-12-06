@@ -11,6 +11,7 @@ import { keyboardViewport, nearMessageEnd, messageScrollUpdate } from '../servic
 import { useItinerary } from '../data/store.jsx';
 import { adoptRecommendation } from '../services/itineraryRecommendation.js';
 import GuidePortrait from './GuidePortrait.jsx';
+import { guideMotionPreference, useGuideMotionPaused } from '../services/guideMotionPreference.js';
 import GuideChoices from './GuideChoices.jsx';
 import { answerDetailSections, spokenAnswerText } from '../services/answerText.js';
 import { useAccount } from '../data/account.jsx';
@@ -25,7 +26,8 @@ export default function ChatPanel() {
   const scroll=useRef(null), messageContent=useRef(null), speechController=useRef(null), panel=useRef(null), atEnd=useRef(session.scrollState.current.pinned), forceEnd=useRef(false), firstScroll=useRef(true);
   const [params,setParams]=useSearchParams(), [newContent,setNewContent]=useState(false);
   const [speech,setSpeech]=useState({status:'idle',messageId:null});
-  const [viewport,setViewport]=useState({active:false,height:0,top:0}),[motionPaused,setMotionPaused]=useState(false);
+  const [viewport,setViewport]=useState({active:false,height:0,top:0});
+  const motionPaused=useGuideMotionPaused();
   useLayoutEffect(()=>{
     const element=scroll.current, saved={...session.scrollState.current};
     if(!element)return;
@@ -95,7 +97,7 @@ export default function ChatPanel() {
       {session.retry&&!session.pending&&<div className="guide-retry"><button type="button" aria-label="使用上次的条件重试这个问题" onClick={()=>{forceEnd.current=true;session.send(session.retry.question,{retry:true});}}>重试这个问题</button></div>}
       <form className="guide-composer" onSubmit={e=>{e.preventDefault();send();}}><label className="sr-only" htmlFor="huaiyuan-question">向淮源姐提问</label><textarea id="huaiyuan-question" rows={2} maxLength={1000} disabled={session.initializing} value={session.question} onChange={e=>session.setQuestion(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing&&e.keyCode!==229){e.preventDefault();send();}}}/><button type="submit" className="ink-button guide-send" disabled={session.initializing||session.pending||!session.question.trim()} aria-label="发送问题"><PaperPlaneRight size={22} aria-hidden="true"/></button></form><p className={'guide-input-note'+(session.memorySaved?'':' is-storage-error')}><span className="guide-keyboard-hint">Enter 发送，Shift + Enter 换行。</span>{session.memorySaved?'':'当前浏览器无法保存，请及时导出行程。'}</p>
     </div>
-    <aside className={'guide-presence'+(speech.status==='playing'?' is-speaking':'')}><GuidePortrait persona={host} animate={!motionPaused} /><h2>淮源姐</h2><p>{session.pending?'正在为你整理答复':speech.status==='playing'?'正在朗读':'你的溧水旅行向导'}</p><small>数字人形象为AI生成</small><button type="button" className="text-link portrait-motion-toggle" aria-pressed={motionPaused} onClick={()=>setMotionPaused(value=>!value)}>{motionPaused?"恢复动态形象":"暂停动态形象"}</button></aside>
+    <aside className={'guide-presence'+(speech.status==='playing'?' is-speaking':'')}><GuidePortrait persona={host} state={session.pending?'speaking':'idle'} /><h2>淮源姐</h2><p>{session.pending?'正在为你整理答复':speech.status==='playing'?'正在朗读':'你的溧水旅行向导'}</p><small>数字人形象为AI生成</small><button type="button" className="text-link portrait-motion-toggle" aria-pressed={motionPaused} onClick={()=>guideMotionPreference.set(!motionPaused)}>{motionPaused?"恢复动态形象":"暂停动态形象"}</button></aside>
   </div>;
 }
 function Message({message:m,speech,onPlay,onStop,pending,onSend,onChoose,onAdopt,plan}) {
@@ -108,7 +110,7 @@ function Message({message:m,speech,onPlay,onStop,pending,onSend,onChoose,onAdopt
  const links=(Array.isArray(m.links)?m.links:[]).filter(l=>l&&typeof l.url==='string'&&l.url&&!usedUrls.has(l.url));
  // 追问按钮在查询中只做视觉禁用：真禁用会让键盘焦点掉回 body。
  const ask=(question,options)=>{if(!pending)onSend(question,options);};
- return <article className={'guide-assistant-message'+(m.incomplete?' is-incomplete':'')}><p className="guide-message-author">淮源姐{m.kind==='casual'&&typeof m.source==='string'&&m.source.includes('AI生成')?' · AI生成':''}</p><div className="guide-message-text">{String(m.content??'').replace(/\[(?:K|W)\d+\]/g,'')}</div>
+ return <article className={'guide-assistant-message'+(m.incomplete?' is-incomplete':'')}><p className="guide-message-author">淮源姐{m.kind==='casual'&&typeof m.source==='string'&&m.source.includes('AI生成')?' · AI生成':''}</p>{m.diagnostics?.contextCompressed?.droppedTurns>0&&<p className="guide-compressed-note">已压缩更早的 {m.diagnostics.contextCompressed.droppedTurns} 条对话</p>}<div className="guide-message-text">{String(m.content??'').replace(/\[(?:K|W)\d+\]/g,'')}</div>
   {!m.incomplete&&answerDetailSections(m).map(section=><div className="guide-message-text" key={section.qaId||section.title}><p className="guide-detail-title">{section.title}</p><p>{section.content}</p></div>)}
   {!m.isDraft&&!m.incomplete&&<RichMessage message={m} onAdopt={onAdopt} pending={pending} />}
   {m.isDraft&&!m.draftComplete&&<small className="guide-stream-state">正在回答…</small>}

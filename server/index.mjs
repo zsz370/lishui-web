@@ -14,6 +14,8 @@ import { canDisplayAnswerEvent } from '../src/services/chatDisplay.js';
 import { createSpeech, speechConfig } from './speech.mjs';
 import { createConversationStore, conversationSigningKey, conversationUUID } from './conversation-store.mjs';
 import { normalizeDialogueState } from '../src/services/dialogueState.js';
+import { agentAudit, summarizeResult } from './agent-audit.mjs';
+import { conversationSummary } from '../src/services/conversationSummary.js';
 
 export function createApi({config,providers,knowledge,accounts,speech,conversationKey=conversationSigningKey(),log=console.log}) {
   const limits=new Map(),ipInflight=new Map(),ipDaily=new Map(); let inflight=0,dailyDay=today(),dailyCount=0;
@@ -22,7 +24,7 @@ export function createApi({config,providers,knowledge,accounts,speech,conversati
   const readiness=()=>{const index=knowledge.status(),llm={provider:"SiliconFlow",model:config.llm.model,configured:!!config.llm.key},account={configured:!!accounts?.configured,secure:accounts?.secure!==false},conversations={configured:!!conversationStore.configured};return{ready:!!index.ready&&!!llm.configured&&account.configured&&conversations.configured,index,llm,accounts:account,conversations,tools:{webSearch:!!config.bocha.key,weather:!!config.weather.key&&!!config.weather.host,map:!!config.amapKey,translation:!!config.baidu.appId&&!!config.baidu.secret,stays:!!config.stay.key},speech:speech?.status()||{configured:false,voice:"anna"}}};
   return createServer(async(req,res)=>{
     const requestId=randomUUID(),started=Date.now();res.setHeader('X-Request-Id',requestId);res.setHeader('Content-Type','application/json; charset=utf-8');res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('X-Frame-Options','DENY');res.setHeader('Referrer-Policy','strict-origin-when-cross-origin');res.setHeader('Permissions-Policy','camera=(), microphone=(), geolocation=()');res.setHeader('Cross-Origin-Resource-Policy','same-origin');
-    let counted=false, streaming=false, deadline, heartbeat;const metrics=[];
+    let counted=false, streaming=false, deadline, heartbeat, auditConversation, auditTurn, auditResult;const metrics=[];
     const controller=new AbortController();
     req.on('aborted',()=>controller.abort());
     res.on('close',()=>{if(!res.writableEnded)controller.abort();});
@@ -53,6 +55,7 @@ export function createApi({config,providers,knowledge,accounts,speech,conversati
       let bytes=0;const bodyChunks=[];for await(const chunk of req){bytes+=chunk.length;if(bytes>24000) throw new AppError('BODY_TOO_LARGE','请求过长',413);bodyChunks.push(chunk);}
       const body=Buffer.concat(bodyChunks).toString('utf8');
       let input;try{input=JSON.parse(body);}catch{throw new AppError('INVALID_INPUT','JSON格式不正确');}
+      auditConversation=input?.conversationId;auditTurn=input?.turnId;
       if(!input||typeof input!=='object'||Array.isArray(input)) throw new AppError('INVALID_INPUT','请求格式不正确');
       inflight++;counted=true;dailyCount++;ipDaily.set(ip,(ipDaily.get(ip)||0)+1);ipInflight.set(ip,(ipInflight.get(ip)||0)+1);
       if(url.pathname==='/api/speech'){
@@ -98,16 +101,17 @@ export function createApi({config,providers,knowledge,accounts,speech,conversati
         streaming=true;res.setHeader('Content-Type','text/event-stream; charset=utf-8');res.setHeader('X-Accel-Buffering','no');res.flushHeaders();
         event('ready',{requestId,startedAt:new Date().toISOString()});
         heartbeat=setInterval(()=>{if(!res.destroyed&&!res.writableEnded)res.write(': keepalive\n\n');},10000);heartbeat.unref();
-        result=await runChat(valid,{onProgress:(entry)=>event('progress',entry),onAnswer:(entry)=>{if(canDisplayAnswerEvent(entry))event('answer',entry);}});
+        result=await runChat(valid,{onProgress:(entry)=>{agentAudit.append({requestId,conversation:auditConversation,turnId:auditTurn,phase:entry.status==='running'?'run':'done',...entry});event('progress',entry);},onAnswer:(entry)=>{if(canDisplayAnswerEvent(entry))event('answer',entry);}});
       }
-      else if(url.pathname==='/api/chat') result=await runChat(validateChat(input));
+      else if(url.pathname==='/api/chat') result=await runChat(validateChat(input),{onProgress:(entry)=>agentAudit.append({requestId,conversation:auditConversation,turnId:auditTurn,phase:entry.status==='running'?'run':'done',...entry})});
       else if(url.pathname==='/api/weather') result=await activeProviders.weather(textField(input.location||'lishui','地点',20));
       else if(url.pathname==='/api/stays') result=await activeProviders.stays(input);
       else if(url.pathname==='/api/translate') result=await activeProviders.translate(input.q,input.to,input.from);
       else if(url.pathname==='/api/places') result=await activeProviders.places(input.keywords,input.city);
       else result=await activeProviders.route(input.origin,input.destination,input.mode,{originCity:input.originCity,destinationCity:input.destinationCity});
       controller.signal.throwIfAborted();
-      const payload={...result,diagnostics:{requestId,durationMs:Date.now()-started,operations:metrics}};
+      auditResult=result;
+      const payload={...result,diagnostics:{requestId,durationMs:Date.now()-started,operations:metrics,contextCompressed:conversationSummary({state:input?.conversationState,history:Array.isArray(input?.history)?input.history.slice(-6):[],turns:input?.conversationTurns}).diagnostics}};
       if(streaming){event('result',payload);res.end();}else send(200,payload);
     } catch(error) {
       if(res.destroyed) return;
@@ -118,6 +122,8 @@ export function createApi({config,providers,knowledge,accounts,speech,conversati
     finally {
       clearTimeout(deadline);clearInterval(heartbeat);if(counted){inflight--;const ip=clientAddress(req,config.trustLoopbackProxy),active=(ipInflight.get(ip)||1)-1;if(active>0)ipInflight.set(ip,active);else ipInflight.delete(ip);}
       if(metrics.length)log(JSON.stringify({event:'agent_quality',requestId,cancelled:controller.signal.aborted,durationMs:Date.now()-started,operations:metrics}));
+      agentAudit.append({requestId,conversation:auditConversation,turnId:auditTurn,taskId:'request',phase:controller.signal.aborted?'cancelled':'done',status:res.statusCode,durationMs:Date.now()-started,resultSummary:summarizeResult(auditResult)});
+      agentAudit.flush();
       log(JSON.stringify({requestId,method:req.method,path:(req.url||'').split('?')[0],status:res.statusCode,durationMs:Date.now()-started,cancelled:controller.signal.aborted}));
     }
   });

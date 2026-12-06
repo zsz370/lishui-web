@@ -10,6 +10,15 @@ export const host = {
   avatar: '/assets/personas/transparent/01_huaiyuanjie-avatar.webp',
   motionPoster: '/assets/personas/transparent/01_huaiyuanjie-poster.webp',
   dock: '/assets/personas/transparent/01_huaiyuanjie-dock.webp',
+  // 透明动图：站立与说话两段；窄屏用低分辨率版本。
+  portraitMotion: {
+    idle: '/assets/personas/transparent/01_huaiyuanjie-idle.webp',
+    speaking: '/assets/personas/transparent/01_huaiyuanjie-speaking.webp',
+  },
+  portraitMotionCompact: {
+    idle: '/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp',
+    speaking: '/assets/personas/transparent/01_huaiyuanjie-speaking-sm.webp',
+  },
 };
 export const personas = [host];
 export const getPersona = (id = HOST_ID) => id === HOST_ID ? host : undefined;

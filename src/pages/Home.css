@@ -15,6 +15,7 @@
 .home-guide-copy { display: grid; gap: 20px; justify-items: start; }
 .home-guide-questions { display: grid; gap: 12px; margin-top: 16px; }
 .home-guide-figure { margin: 0; }
+.home-guide-figure .guide-media { display: block; width: 100%; }
 .home-guide-figure img { width: 100%; height: auto; }
 
 .home-itinerary { display: grid; gap: 20px; justify-items: start; }

@@ -29,7 +29,7 @@ test('扩展知识统一归属、向量与事实对应、童谣未被放行',asy
 test('发布角色素材仅含透明淮源姐，旧角色和不透明备选未混入',async()=>{
   const root=new URL('../public/assets/personas/',import.meta.url);
   async function walk(dir){const result=[];for(const e of await readdir(dir,{withFileTypes:true})){if(e.isDirectory())result.push(...await walk(new URL(e.name+'/',dir)));else result.push(e.name);}return result;}
-  const files=await walk(root);assert.deepEqual(files.sort(),[`${HOST_ID}-avatar.webp`,`${HOST_ID}-dock.webp`,`${HOST_ID}-poster.webp`]);assert.equal(personas[0].transparent,true);
+  const files=await walk(root);assert.deepEqual(files.sort(),[`${HOST_ID}-avatar.webp`,`${HOST_ID}-dock.webp`,`${HOST_ID}-idle-sm.webp`,`${HOST_ID}-idle.webp`,`${HOST_ID}-poster.webp`,`${HOST_ID}-speaking-sm.webp`,`${HOST_ID}-speaking.webp`,'motion-manifest.json']);assert.equal(personas[0].transparent,true);
 });
 
 test('常见吃法、非遗级别与地名变体直接复用已有证据，不能按地名误答',async()=>{

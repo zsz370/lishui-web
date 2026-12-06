@@ -40,6 +40,14 @@ test('减少动态时数字人使用静态海报', async ({ page }) => {
   await expect(portrait).toHaveAttribute('src', /poster\.webp/);
 });
 
+test('默认展示站立动图，暂停后回到静态海报', async ({ page }) => {
+  await page.goto('/guide');
+  const portrait = page.locator('.guide-presence .guide-portrait img').first();
+  await expect(portrait).toHaveAttribute('src', /idle\.webp/);
+  await page.getByRole('button', { name: '暂停动态形象' }).click();
+  await expect(portrait).toHaveAttribute('src', /poster\.webp/);
+});
+
 test('访客可以通过 SSE 完成一轮问答', async ({ page }) => {
   await page.goto('/guide');
   await page.getByLabel('向淮源姐提问').fill('你好');

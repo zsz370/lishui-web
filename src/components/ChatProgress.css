@@ -36,6 +36,7 @@
 .guide-detail-title { font-family: var(--serif); }
 .guide-stream-state { font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-speech-caption { max-width: var(--measure); padding-left: 16px; border-left: 1px solid var(--accent); font-family: var(--serif); color: var(--ink-soft); }
+.guide-compressed-note { font-size: var(--fs-small); color: var(--ink-soft); letter-spacing: .08em; }
 
 /* —— 追问选项、相关主题与继续提问：下划线文字链接 —— */
 .guide-choice-groups { display: grid; gap: 24px; }

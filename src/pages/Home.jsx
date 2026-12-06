@@ -6,6 +6,7 @@ import { homeQuestions } from '../data/homeDiscovery.js';
 import { useItinerary } from '../data/store.jsx';
 import { responsiveHero } from '../data/responsiveMedia.js';
 import { Reveal, RevealLines } from '../components/Reveal.jsx';
+import GuideMedia from '../components/GuideMedia.jsx';
 import './Home.css';
 
 // 首页只有 4 屏：首屏大图、四类风物、问淮源姐、我的行程。规范见 DESIGN.md。
@@ -64,7 +65,7 @@ export default function Home() {
           </ul>
         </div>
         <figure className="home-guide-figure">
-          <img src={host.motionPoster} alt="淮源姐的数字人形象" width="320" height="840" loading="lazy" />
+          <GuideMedia persona={host} alt="淮源姐的数字人形象" />
         </figure>
       </Reveal>
     </section>

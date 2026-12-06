@@ -29,9 +29,24 @@ for (const name of ['poster', 'dock', 'avatar']) test(`淮源姐${name}形象为
   assert(bytes.length < 400_000);
 });
 
-test('形象不再使用动画素材，未知角色不拼造媒体路径', () => {
-  assert.equal(guideAnimationSource(host), undefined);
-  assert.equal(guideAnimationSource(host, true), undefined);
+test('动态形象是带透明通道的 20 帧循环动图，体积在预算内', async () => {
+  for (const [name, limit] of [['idle', 600_000], ['speaking', 600_000], ['idle-sm', 350_000], ['speaking-sm', 350_000]]) {
+    const bytes = await readFile(new URL(`../public/assets/personas/transparent/01_huaiyuanjie-${name}.webp`, import.meta.url));
+    const chunks = webpChunks(bytes);
+    const header = chunks.find(chunk => chunk.name === 'VP8X');
+    assert(header, `${name} VP8X header`);
+    assert(header.data[0] & 0x10, `${name} Alpha flag`);
+    assert(header.data[0] & 0x02, `${name} 动画标记`);
+    assert.equal(chunks.filter(chunk => chunk.name === 'ANMF').length, 20, `${name} 帧数`);
+    assert(bytes.length <= limit, `${name} 体积 ${bytes.length}`);
+  }
+});
+
+test('动图按说话状态与屏幕尺寸选择，未知角色不拼造媒体路径', () => {
+  assert.equal(guideAnimationSource(host), '/assets/personas/transparent/01_huaiyuanjie-idle.webp');
+  assert.equal(guideAnimationSource(host, true), '/assets/personas/transparent/01_huaiyuanjie-speaking.webp');
+  assert.equal(guideAnimationSource(host, false, true), '/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp');
+  assert.equal(guideAnimationSource(host, true, true), '/assets/personas/transparent/01_huaiyuanjie-speaking-sm.webp');
   assert.equal(guideAnimationSource({}), undefined);
 });
 test('手机和桌面在底部阅读时，流式增量与最终答案持续跟随', () => {

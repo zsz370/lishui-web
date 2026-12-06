@@ -151,6 +151,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* —— 数字人形象：静立微浮，边缘干净不加工 —— */
 .guide-media img, .guide-dock-figure img, .guide-avatar img, .home-guide-figure img { animation: persona-float 7s ease-in-out infinite; }
 @keyframes persona-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+/* 动态形象自带呼吸与口型，不再叠加浮动 */
+.guide-media img.guide-motion-image, .guide-dock-figure img.guide-motion-image, .guide-avatar img.guide-motion-image, .home-guide-figure img.guide-motion-image { animation: none; }
 
 /* —— 按钮与链接 —— */
 .ink-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 12px 28px; background: var(--ink); color: var(--on-ink); font-size: var(--fs-body); letter-spacing: .1em; }
@@ -175,7 +177,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* —— 右下角向导：无边框、无背景，只有角色与一句入口 —— */
 .guide-dock { position: fixed; right: 24px; bottom: 0; z-index: 20; display: flex; align-items: flex-end; gap: 16px; pointer-events: none; }
 .guide-dock > * { pointer-events: auto; }
-.guide-dock-figure { width: 190px; margin: 0; }
+.guide-dock-figure { width: 190px; margin: 0; aspect-ratio: 531 / 900; overflow: hidden; }
+.guide-dock-figure .guide-media { display: block; width: 100%; }
 .guide-dock-figure img { width: 100%; height: auto; }
 .guide-dock-link { margin-bottom: 44px; font-size: var(--fs-body); letter-spacing: .16em; border-bottom: 1px solid var(--ink); padding-bottom: 2px; }
 .guide-dock-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
