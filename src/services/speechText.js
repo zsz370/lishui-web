@@ -1,7 +1,7 @@
 // Formatting for audio only; the displayed, reviewed answer remains unchanged.
 export function speechText(value) {
   return String(value || '')
-    .replace(/\[(?:K|W)\d+\]/g, '')
+    .replace(/[ \t]*\[(?:K|W)\d+\]/g, '')
     .replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/g, '$1')
     .replace(/https?:\/\/[^\s<>，。；！？”）]+/g, '')
     .replace(/<\|[^>]*\|>|\[(?:laughter|breath|S\d+)\]/gi, '')

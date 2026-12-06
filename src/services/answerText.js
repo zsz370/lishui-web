@@ -6,4 +6,4 @@ export function answerDetailSections(reply) {
 export function visibleAnswerText(reply) {
   return [typeof reply?.content==='string'?reply.content:'',...answerDetailSections(reply).map(section=>`${section.title}\n${section.content}`)].filter(Boolean).join('\n\n');
 }
-export const spokenAnswerText = reply => visibleAnswerText(reply).replace(/\[(?:K|W)\d+\]/g,'');
+export const spokenAnswerText = reply => visibleAnswerText(reply).replace(/[ \t]*\[(?:K|W)\d+\]/g,'');

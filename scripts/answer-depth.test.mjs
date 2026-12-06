@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { once } from 'node:events';
-import { answerProfile } from '../src/services/answerDepth.js';
+import { answerProfile, knowledgeAnswerStyle } from '../src/services/answerDepth.js';
 import { visibleAnswerText, spokenAnswerText } from '../src/services/answerText.js';
 import { approvedQA } from '../src/data/presetQA.js';
 import { approvedServiceQA } from '../src/data/foundationQA.js';
@@ -9,6 +9,7 @@ import { visitorAnswer } from '../src/data/visitorAnswerCopy.js';
 import { requestHistory } from '../src/services/conversationContext.js';
 import { overviewChunks, overviewEvidenceText } from '../server/knowledgeOverview.mjs';
 import { createChat, validateChat } from '../server/chat.mjs';
+import { answerChunks } from '../server/answerStream.mjs';
 import { getConfig } from '../server/core.mjs';
 import { createApi } from '../server/index.mjs';
 import { readChatEvents } from '../src/services/chatStream.js';
@@ -94,3 +95,29 @@ test('补充不重复开放预约提醒，主答案仍保留原文',async()=>{co
 test('补充摘录保留已审传说的实质边界',async()=>{const qa=approvedQA.find(row=>row.nodeId==='n_wx'&&/值得/.test(row.q)),r=await createChat({},empty)(input(qa.q));const legend=r.detailSections.find(section=>section.kind==='legend');assert(legend);assert.match(legend.content,/尚无.*史料.*确证/);assert.deepEqual(legend.sources,approvedQA.find(row=>row.id===legend.qaId).sources);});
 test('原答与补充都用于朗读和后续历史，历史仍不超过六条',async()=>{const r=await createChat({},empty)(input('周园值得去吗？'));const full=visibleAnswerText(r);assert(full.startsWith(r.content));assert(full.includes(r.detailSections[0].content));assert.equal(spokenAnswerText(r),full);const history=requestHistory([{role:'user',content:'周园值得去吗？'},{role:'expert',...r}],{question:'这里有哪些藏品？'});assert(history.length<=6);assert.equal(history[1].content,full);assert.equal(r.content,visitorAnswer(approvedQA.find(q=>q.q==='周园值得去吗？')));});
 test('SSE保留附加字段且知识增量未核验时不展示',async t=>{const f=fixture(),server=createApi({config:{...getConfig({}),rateLimit:100},providers:f.providers,knowledge:empty,log:()=>{}});server.listen(0,'127.0.0.1');await once(server,'listening');t.after(()=>{server.closeAllConnections();server.close();});const r=await fetch(`http://127.0.0.1:${server.address().port}/api/chat/stream`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:'周园值得去吗？'})});const answer=await readChatEvents(r);assert.equal(answer.kind,'preset');assert(answer.detailSections.length);assert.equal(canDisplayAnswerEvent({taskId:'knowledge',type:'delta',delta:'未校验事实'}),false);assert.equal(canDisplayAnswerEvent({taskId:'conversation',type:'delta',delta:'你好'}),true);});
+
+test('引用编号剥离时一并去掉前面的空格',()=>{
+ const content='天生桥与人工开河有关 [K1]。去的时候可以看岩壁 [W2]。';
+ assert.equal(spokenAnswerText({content}),'天生桥与人工开河有关。去的时候可以看岩壁。');
+});
+test('宽泛介绍先给整体印象，不追加无关提议，边界句不写成审核备注',()=>{
+ const region=knowledgeAnswerStyle(answerProfile(input('介绍溧水')));
+ assert.match(region,/整体印象/);assert.match(region,/不追加与本次问题无关的主动提议/);assert.match(region,/不写成审核备注/);
+ const node=knowledgeAnswerStyle(answerProfile(input('介绍天生桥')));
+ assert.doesNotMatch(node,/整体印象/);assert.match(node,/不写成审核备注/);
+});
+
+test('一次性答复也按块流式发出，最终内容一致',async t=>{
+ const f=fixture(),server=createApi({config:{...getConfig({}),rateLimit:100},providers:f.providers,knowledge:empty,log:()=>{}});
+ server.listen(0,'127.0.0.1');await once(server,'listening');t.after(()=>{server.closeAllConnections();server.close();});
+ const r=await fetch(`http://127.0.0.1:${server.address().port}/api/chat/stream`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:'周园值得去吗？'})});
+ const chunks=[],deltas=[];const answer=await readChatEvents(r,()=>{},e=>{if(e.type==='chunk')chunks.push(e.delta);if(e.type==='delta')deltas.push(e.delta);});
+ assert.equal(answer.kind,'preset');assert(chunks.length>1);assert.equal(chunks.join(''),answer.content);assert.equal(deltas.length,0);
+});
+test('切块只做切分，不改写内容',()=>{
+ const content='天生桥与胭脂河相连，开河时工匠用火烧水激的方法破岩。\n第2天 · 上午｜无想山\n去的时候可以看。';
+ assert.equal(answerChunks(content).join(''),content);
+ assert.equal(answerChunks('').length,0);
+ assert(answerChunks(content,8).every(chunk=>chunk.length<=8));
+});
+
