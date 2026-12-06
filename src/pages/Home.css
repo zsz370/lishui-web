@@ -1,5 +1,5 @@
 /* 首页 4 屏。规范见 DESIGN.md：全出血大图、目录行、背景照片、无卡片无渐变。 */
-.home-hero { position: relative; min-height: 92vh; display: grid; overflow: hidden; }
+.home-hero { position: relative; min-height: 76vh; display: grid; overflow: hidden; }
 .home-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% center; }
 .home-hero-content { position: relative; display: grid; justify-items: center; align-content: center; gap: 28px; padding: var(--gutter); text-align: center; color: var(--on-ink); background: color-mix(in srgb, var(--ink) 30%, transparent); }
 .home-hero-content h1 { font-size: var(--fs-display); letter-spacing: .06em; }
@@ -21,7 +21,7 @@
 .home-itinerary { display: grid; gap: 20px; justify-items: start; }
 
 @media (max-width: 767px) {
-  .home-hero { min-height: 80vh; }
+  .home-hero { min-height: 68vh; }
   .home-topics, .home-guide { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .home-topic-figure { margin: 0 calc(var(--gutter) * -1); }
   .home-topic-figure img { height: 56vh; }

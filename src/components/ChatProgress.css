@@ -1,5 +1,5 @@
 /* 问淮源姐对话：左栏对话、右栏角色，消息之间只有一条细线。规范见 DESIGN.md。 */
-.guide-conversation { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; align-items: start; }
+.guide-conversation { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; align-items: stretch; }
 
 /* —— 右栏角色：无边框、无背景 —— */
 .guide-presence { display: grid; gap: 12px; align-content: start; min-width: 0; }
@@ -12,10 +12,11 @@
 .guide-presence .portrait-motion-toggle { justify-self: start; }
 
 /* —— 左栏对话 —— */
-.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: clamp(340px, calc(100dvh - var(--guide-hero, 0px) - 260px), 760px); }
+/* 对话区与右侧角色等高：角色图不动，对话区跟着长高，消息区内部滚动 */
+.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: auto; min-height: clamp(560px, calc(100dvh - var(--guide-hero, 0px) - 200px), 920px); }
 .guide-dialogue-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; flex-shrink: 0; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-dialogue-tools { display: flex; align-items: center; gap: 24px; }
-.guide-dialogue-messages { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior-y: auto; overflow-anchor: none; -webkit-overflow-scrolling: touch; }
+.guide-dialogue-messages { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior-y: auto; overflow-anchor: none; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .guide-dialogue-messages > div > * { padding: 28px 0; }
 .guide-dialogue-messages > div > * + * { border-top: 1px solid var(--line); }
 .guide-dialogue-messages > div > .guide-response-draft { padding: 0; }
@@ -66,14 +67,17 @@
 .guide-retry button { min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
 
 /* —— 输入：只有下边线 —— */
-.guide-composer { display: flex; align-items: flex-end; gap: 16px; flex-shrink: 0; margin-top: 16px; border-bottom: 1px solid var(--ink); }
-.guide-composer textarea { flex: 1; min-width: 0; min-height: 56px; padding: 12px 0; border: 0; border-radius: 0; background: transparent; font: inherit; color: inherit; resize: none; }
+/* 输入框吸底：长对话滚动时始终可输入 */
+.guide-composer { display: flex; align-items: flex-end; gap: 16px; flex-shrink: 0; margin-top: 16px; padding-top: 12px; border-bottom: 1px solid var(--ink); background: var(--paper); position: sticky; bottom: 0; }
+.guide-composer:focus-within { border-bottom: 2px solid var(--accent); }
+.guide-composer textarea { flex: 1; min-width: 0; min-height: 72px; padding: 12px 0; border: 0; border-radius: 0; background: transparent; font: inherit; color: inherit; resize: none; }
+.guide-composer textarea:focus-visible { outline: none; }
 .guide-composer .guide-send { flex-shrink: 0; min-width: 48px; padding: 12px 14px; }
 .guide-input-note { flex-shrink: 0; margin-top: 8px; font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-input-note.is-storage-error { color: var(--ink); }
 
 @media (max-width: 767px) {
-  .guide-conversation { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .guide-conversation { grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: start; }
   /* 手机端让对话随内容自然展开，由页面滚动，避免开场白被内部滚动截断 */
   .guide-dialogue { height: auto; }
   .guide-dialogue-messages { overflow: visible; }
