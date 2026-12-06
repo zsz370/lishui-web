@@ -3,6 +3,7 @@ import { getNode } from '../data/nodes.js';
 import { getPersona, guideLink } from '../data/personas.js';
 import { getNodeCollection, getTopic, getGroup, collectionUrl } from '../data/collections.js';
 import { nodePhotos } from '../data/nodeMedia.js';
+import { responsivePhotos } from '../data/responsiveMedia.js';
 import NodeVisitGuide from '../components/NodeVisitGuide.jsx';
 import { useItinerary } from '../data/store.jsx';
 import { nodeReading } from '../services/nodeReading.js';
@@ -31,12 +32,13 @@ export default function NodeDetail() {
   if (params.get('from')) searchOrigin.set('topic', params.get('from'));
   const back = searchQuery ? `/nodes?${searchOrigin}` : topic ? collectionUrl(topic.id, group?.id) : '/nodes';
   const introduction = node.introduction;
+  const heroPath = nodePhotos[node.id], heroPhoto = responsivePhotos[heroPath];
   const reading = nodeReading(node.id);
   const sources = [...new Map([...node.introductionSources, ...reading.flatMap(section => section.sources)].map(source => [source.url, source])).values()];
   const related = topic ? [...new Set(topic.groups.flatMap(item => item.nodeIds))].filter(nodeId => nodeId !== id).slice(0, 3).map(getNode).filter(Boolean) : [];
   return <div className="node-detail">
     <section className="section page-hero node-detail-hero">
-      <img className="section-bg" src={nodePhotos[node.id]} alt="" fetchpriority="high" />
+      <img className="section-bg" src={heroPhoto?.src || heroPath} srcSet={heroPhoto?.srcSet} sizes={heroPhoto?.srcSet ? '100vw' : undefined} alt="" fetchpriority="high" />
       <div className="section-inner">
         <Link className="text-link" to={back}>回到{searchQuery ? '搜索结果' : topic?.name || '探索栏目'}</Link>
         <div className="section-head node-detail-title">
