@@ -100,7 +100,7 @@ test('过长接驳减少换点，最终SSE与保存的方案一致',async()=>{
  const quick=await createChat(toolProviders('晴',1200),empty)(q);
  const long=await createChat(toolProviders('晴',72000),empty)(q,{onAnswer:e=>{if(e.type==='delta')deltas.push(e.delta)}});
  assert(long.recommendedPlan.stops.filter(s=>s.role==='visit').length<quick.recommendedPlan.stops.filter(s=>s.role==='visit').length);
- assert.match(long.content,/接驳偏长/);assert.equal(deltas.join(''),long.content);assert.equal(long.operations.trace.find(e=>e.taskId==='planning_summary').review.revisions,1);
+ assert.doesNotMatch(long.content,/接驳偏长|按本次查询调整/);assert.equal(deltas.join(''),long.content);assert.equal(long.operations.trace.find(e=>e.taskId==='planning_summary').review.revisions,1);
 });
 test('三日方案每天的景点接驳均进入查询，保留原条件',async()=>{
  const q=input('明天出发，溧水三天两夜自驾游，总预算2000以内');let calls=0;

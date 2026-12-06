@@ -100,6 +100,13 @@ export async function answerRecommendation(input, providers, { signal, onProgres
     entry.checkedAt=new Date().toISOString();entry.durationMs=Date.parse(entry.checkedAt)-Date.parse(entry.startedAt);onProgress({...entry});return result;
   };
   const extra=await recommendationTools(input,prepared,choices,providers,runTool,{signal});
+  // 用户没问路线时，不把「返回了多个入口」写进行程正文；候选仍留在工具记录里，不静默选点。
+  const askedTransport=/怎么去|怎么走|怎么到|怎么坐|交通|路线|接驳|多远|多久|打车|公交|地铁|班次|末班|停车/.test([input.question,...(input.history||[]).filter(message=>message.role==='user').slice(-3).map(message=>message.content)].join('；'));
+  if(!askedTransport){
+    const dropAmbiguous=content=>content.split('\n').filter(line=>!/返回了多个入口/.test(line)).join('\n');
+    extra.content=dropAmbiguous(extra.content);
+    for(const item of extra.results)if(item.kind==='transport')item.content=dropAmbiguous(item.content);
+  }
   const reviewed=reviewRecommendation(prepared,choices,extra);prepared=reviewed.prepared;choices=reviewed.slots;
   if(reviewed.changed){
     result=recommendationReply(prepared,choices);
@@ -109,7 +116,7 @@ export async function answerRecommendation(input, providers, { signal, onProgres
     for(const item of extra.results)if(item.kind==='transport'){
       const routes=item.routes.filter(route=>active.has(route.fromNodeId)&&active.has(route.toNodeId));
       item.discardedRoutes=item.routes.filter(route=>!routes.includes(route));item.routes=routes;
-      item.content=routes.length?'\n保留站点的交通参考\n'+routes.map(route=>`第${route.day}天参考约${route.minutes}分钟、${route.kilometers}公里。`).join('\n'):'';
+      item.content=routes.length?'\n行程里保留下来的两站\n'+routes.map(route=>`第${route.day}天参考约${route.minutes}分钟、${route.kilometers}公里。`).join('\n'):'';
     }
     extra.content=extra.results.map(item=>item.content).join('');
   }
@@ -122,7 +129,7 @@ export async function answerRecommendation(input, providers, { signal, onProgres
   result.sources=[...new Map(result.sources.map(source=>[source.url,source])).values()];
   result.links=[...new Map(result.links.map(link=>[link.url,link])).values()];
   result.toolResults=extra.results;
-  const reply = { ...result,choiceGroups:extra.results.flatMap(item=>item.choiceGroups||[]), operations: { trace,context:extra.context }, collaboration: collectCollaboration([result], trace) };
+  const reply = { ...result,choiceGroups:extra.results.flatMap(item=>askedTransport||item.kind!=='transport'?item.choiceGroups||[]:[]), operations: { trace,context:extra.context }, collaboration: collectCollaboration([result], trace) };
   publish({ type: 'complete', reply });
   return reply;
 }
