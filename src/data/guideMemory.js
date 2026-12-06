@@ -68,5 +68,5 @@ export function rememberGuideInput(preferences, question, node, today, history =
   return { preferences: normalizeGuidePreferences(values), planPatch: patch };
 }
 export function snapshotGuideRequest(value) {
-  return { question: value.question, nodeId:value.nodeId, serviceId:value.serviceId, expertId:value.expertId, preferences:{...normalizeGuidePreferences(value.preferences)}, history:(value.history||[]).map(({role,content})=>({role,content})),...(value.conversationState?{conversationState:structuredClone(value.conversationState)}:{}),...(value.conversationId?{conversationId:value.conversationId,turnId:value.turnId}:{}) };
+  return { question: value.question, nodeId:value.nodeId, serviceId:value.serviceId, expertId:value.expertId, preferences:{...normalizeGuidePreferences(value.preferences)}, history:(value.history||[]).map(({role,content})=>({role,content})),...(Number.isSafeInteger(value.conversationTurns)?{conversationTurns:value.conversationTurns}:{}),...(Number.isSafeInteger(value.historyMessages)?{historyMessages:value.historyMessages}:{}),...(value.conversationState?{conversationState:structuredClone(value.conversationState)}:{}),...(value.conversationId?{conversationId:value.conversationId,turnId:value.turnId}:{}) };
 }

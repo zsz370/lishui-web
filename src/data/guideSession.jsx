@@ -98,7 +98,9 @@ export function GuideSessionProvider({children}) {
     const remembered=rememberGuideInput({...scoped.preferences,...options.preferences},q,undefined,undefined,scoped.history);
     // 重试沿用同一份请求和同一条用户气泡；服务端轮次必须换新编号，才能避开已完成轮次的缓存。
     const bubbleTurnId=options.retry&&latest.current?(latest.current.bubbleTurnId||latest.current.turnId):undefined;
-    let attempt=options.retry&&latest.current?{...latest.current,bubbleTurnId}:snapshotGuideRequest({...scoped,preferences:remembered.preferences,history:requestHistory(scoped.history,scoped),conversationState:state.current});
+    // 压缩提示只统计本轮之前的对话；当前这条用户消息不算「更早」。
+    const priorMessages=history.current.length,priorTurns=history.current.filter(item=>item.role==='user').length;
+    let attempt=options.retry&&latest.current?{...latest.current,bubbleTurnId}:snapshotGuideRequest({...scoped,preferences:remembered.preferences,history:requestHistory(scoped.history,scoped),conversationState:state.current,conversationTurns:priorTurns,historyMessages:priorMessages});
     attempt={...attempt,turnId:options.retry?crypto.randomUUID():attempt.turnId||crypto.randomUUID()};
     if(!options.retry){state.current=rememberDialogueQuestion(state.current,attempt);setScope(old=>({...old,preferences:remembered.preferences}));updatePlan({...remembered.planPatch,...options.planPatch});}
     setResumeAvailable(false);
@@ -122,7 +124,7 @@ export function GuideSessionProvider({children}) {
         if(conversation.current)attempt.conversationId=conversation.current;
       }
       // Guest IDs are local only; they do not request authenticated persistence.
-      const wire={...attempt,bubbleTurnId:undefined,conversationTurns:history.current.length,...!attempt.conversationId?{turnId:undefined}:{}};
+      const wire={...attempt,bubbleTurnId:undefined,conversationTurns:attempt.conversationTurns??priorTurns,historyMessages:attempt.historyMessages??priorMessages,...!attempt.conversationId?{turnId:undefined}:{}};
       latest.current=attempt;persist();
       const result=await ask({...wire,signal:controller.signal,onProgress:e=>{if(active()&&e?.taskId)setTasks(old=>[...old.filter(x=>x.taskId!==e.taskId),e]);},onAnswer:e=>{
         if(!active()||!e.taskId)return;

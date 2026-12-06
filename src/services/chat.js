@@ -15,7 +15,7 @@ import { casualReply, conversationIntent, casualFallback } from './casualConvers
 import { isItineraryRecommendation, prepareRecommendation, recommendationReply } from './itineraryRecommendation.js';
 import { requestHistory } from './conversationContext.js';
 
-export async function ask({ nodeId, question, expertId, serviceId, history, preferences, conversationState, conversationId, turnId, conversationTurns, signal, onProgress, onAnswer }) {
+export async function ask({ nodeId, question, expertId, serviceId, history, preferences, conversationState, conversationId, turnId, conversationTurns, historyMessages, signal, onProgress, onAnswer }) {
   signal?.throwIfAborted();
   question = String(question || '').trim();
   const plan = planChat({ question, nodeId, expertId, serviceId, history });
@@ -32,7 +32,7 @@ export async function ask({ nodeId, question, expertId, serviceId, history, pref
   if (backendEnabled) {
     return enhanceGuideReply(await apiChatStream({ nodeId, question, expertId,
       serviceId: mentioned ? undefined : serviceId, preferences,
-      conversationState,conversationId,turnId,conversationTurns,
+      conversationState,conversationId,turnId,conversationTurns,historyMessages,
       history: requestHistory(history,{question,nodeId,serviceId,preferences}).map(({ role, content }) => ({ role, content: content.slice(0, 4000) })),
     }, { signal, onProgress, onAnswer }),node?.id,question);
   }

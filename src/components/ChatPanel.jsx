@@ -110,7 +110,7 @@ function Message({message:m,speech,onPlay,onStop,pending,onSend,onChoose,onAdopt
  const links=(Array.isArray(m.links)?m.links:[]).filter(l=>l&&typeof l.url==='string'&&l.url&&!usedUrls.has(l.url));
  // 追问按钮在查询中只做视觉禁用：真禁用会让键盘焦点掉回 body。
  const ask=(question,options)=>{if(!pending)onSend(question,options);};
- return <article className={'guide-assistant-message'+(m.incomplete?' is-incomplete':'')}><p className="guide-message-author">淮源姐{m.kind==='casual'&&typeof m.source==='string'&&m.source.includes('AI生成')?' · AI生成':''}</p>{m.diagnostics?.contextCompressed?.droppedTurns>0&&<p className="guide-compressed-note">已压缩更早的 {m.diagnostics.contextCompressed.droppedTurns} 条对话</p>}<div className="guide-message-text">{String(m.content??'').replace(/\[(?:K|W)\d+\]/g,'')}</div>
+ return <article className={'guide-assistant-message'+(m.incomplete?' is-incomplete':'')}><p className="guide-message-author">淮源姐{m.kind==='casual'&&typeof m.source==='string'&&m.source.includes('AI生成')?' · AI生成':''}</p>{m.diagnostics?.contextCompressed?.droppedTurns>0&&<p className="guide-compressed-note">已压缩更早的 {m.diagnostics.contextCompressed.droppedTurns} 轮对话</p>}<div className="guide-message-text">{String(m.content??'').replace(/\[(?:K|W)\d+\]/g,'')}</div>
   {!m.incomplete&&answerDetailSections(m).map(section=><div className="guide-message-text" key={section.qaId||section.title}><p className="guide-detail-title">{section.title}</p><p>{section.content}</p></div>)}
   {!m.isDraft&&!m.incomplete&&<RichMessage message={m} onAdopt={onAdopt} pending={pending} />}
   {m.isDraft&&!m.draftComplete&&<small className="guide-stream-state">正在回答…</small>}

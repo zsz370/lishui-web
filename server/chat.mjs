@@ -61,6 +61,8 @@ export function validateChat(raw) {
   input.history=(raw.history||[]).filter((message)=>message && ['user','expert','assistant'].includes(message.role)).slice(-6).map((message)=>({role:message.role,content:textField(message.content,'历史消息',4000)}));
   if(raw.conversationTurns!==undefined && (!Number.isSafeInteger(raw.conversationTurns) || raw.conversationTurns<0)) throw new AppError('INVALID_INPUT','对话轮次格式不正确');
   input.conversationTurns=raw.conversationTurns;
+  if(raw.historyMessages!==undefined && (!Number.isSafeInteger(raw.historyMessages) || raw.historyMessages<0)) throw new AppError('INVALID_INPUT','对话消息数格式不正确');
+  input.historyMessages=raw.historyMessages;
   input.preferences={};
   for(const key of ['budget','companions','transport','area','checkInDate','checkOutDate','weatherDate','origin','destination','mode']) if(typeof raw.preferences?.[key]==='string' && raw.preferences[key].trim()) input.preferences[key]=textField(raw.preferences[key],key,['origin','destination'].includes(key)?120:40);
   return input;
@@ -73,8 +75,9 @@ export function extractContext(input,node) {
 export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
   return async function chat(input, { signal, onProgress = () => {}, onAnswer = () => {}, onMetric, disableKnowledge = false, conversationState, splitQuestions = true,requestNow=new Date() } = {}) {
     input={...input,requestDate:beijingDate(requestNow)};
-    const compressed=conversationSummary({state:conversationState,history:input.history,turns:input.conversationTurns});
-    if(compressed.text)input={...input,conversationSummary:compressed.text};
+    const compressed=conversationSummary({state:conversationState,history:input.history,turns:input.conversationTurns,messages:input.historyMessages});
+    // 只有真的撞到六条上限才注入摘要，避免把没被截断的旧条件反复带进新一轮。
+    if(compressed.text&&compressed.diagnostics.droppedTurns>0)input={...input,conversationSummary:compressed.text};
     const providers=sharedProviders||boundedAgentTools(resilientAgentProviders(baseProviders,{signal,onMetric}),{signal,onMetric});
     const checkCancelled = () => signal?.throwIfAborted();
     const progress = (entry) => { checkCancelled(); onProgress({ ...entry, label: taskLabel(entry.taskId) }); };

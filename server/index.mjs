@@ -111,7 +111,7 @@ export function createApi({config,providers,knowledge,accounts,speech,conversati
       else result=await activeProviders.route(input.origin,input.destination,input.mode,{originCity:input.originCity,destinationCity:input.destinationCity});
       controller.signal.throwIfAborted();
       auditResult=result;
-      const payload={...result,diagnostics:{requestId,durationMs:Date.now()-started,operations:metrics,contextCompressed:conversationSummary({state:input?.conversationState,history:Array.isArray(input?.history)?input.history.slice(-6):[],turns:input?.conversationTurns}).diagnostics}};
+      const payload={...result,diagnostics:{requestId,durationMs:Date.now()-started,operations:metrics,contextCompressed:conversationSummary({state:input?.conversationState,history:Array.isArray(input?.history)?input.history.slice(-6):[],turns:input?.conversationTurns,messages:input?.historyMessages}).diagnostics}};
       if(streaming){event('result',payload);res.end();}else send(200,payload);
     } catch(error) {
       if(res.destroyed) return;

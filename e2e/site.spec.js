@@ -55,6 +55,27 @@ test('访客可以通过 SSE 完成一轮问答', async ({ page }) => {
   await expect(page.getByText('你好，我是淮源姐。想聊什么都可以。').first()).toBeVisible();
 });
 
+test('只有真的压缩更早对话时才显示压缩提示', async ({ page }) => {
+  await page.route('**/api/chat/stream', route => {
+    const dropped = /压缩/.test(route.request().postDataJSON()?.question || '') ? 2 : 0;
+    const result = {
+      kind: 'guide', speaker: { id: '01_huaiyuanjie', name: '淮源姐' },
+      content: '这是答复正文。', sources: [], links: [],
+      diagnostics: { contextCompressed: { droppedTurns: dropped, droppedMessages: dropped * 2, since: 3 } },
+    };
+    const body = [['ready', { requestId: 'compress', startedAt: new Date().toISOString() }], ['result', result]]
+      .map(([type, data]) => `event: ${type}\ndata: ${JSON.stringify(data)}\n\n`).join('');
+    route.fulfill({ status: 200, contentType: 'text/event-stream', body });
+  });
+  await page.goto('/guide');
+  await page.getByLabel('向淮源姐提问').fill('第一个问题');
+  await page.getByRole('button', { name: '发送问题' }).click();
+  await expect(page.getByText('这是答复正文。').first()).toBeVisible();
+  await expect(page.locator('.guide-compressed-note')).toHaveCount(0);
+  await page.getByLabel('向淮源姐提问').fill('压缩');
+  await page.getByRole('button', { name: '发送问题' }).click();
+  await expect(page.getByText('已压缩更早的 2 轮对话')).toBeVisible();
+});
 test('登录页使用画报式双栏布局', async ({ page }) => {
   await page.goto('/login');
   await expect(page.locator('.account-auth-layout')).toBeVisible();
