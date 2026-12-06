@@ -47,24 +47,24 @@ const profiles = {
   lake: [['n_sj', 'f_nr', 's_wxsz'], ['n_djs', 's_hl', 'n_dp']],
 };
 const profileCopy = {
-  scenery: '以人文山水为主，每天最多两个主要游览点，午餐就近解决。',
-  city: '先逛城区街巷，再看文旅街区；跨日增加不同的游览主题。',
-  family: '围绕展品、建筑和湖景来玩，把午餐与休息穿插进去。',
-  culture: '看园林收藏、开河遗迹与寺院建筑，每站选一个主题细看。',
-  lake: '以湖景为主，搭配街区或展馆，避免整趟都在不同湖边来回跑。',
+  scenery: '这几天以山水人文为主，一天最多两个主要景点，午饭就近吃。',
+  city: '先逛城区街巷，再看文旅街区；多住几天就换着主题逛。',
+  family: '围绕展品、建筑和湖景来玩，午饭和休息穿插着安排。',
+  culture: '看园林收藏、开河遗迹和寺院建筑，每站挑一个主题细看。',
+  lake: '以湖景为主，配一段街区或展馆，别整趟都在不同湖边来回跑。',
 };
 // 编辑游览动作取自各节点已审简介，不补项目、设施、具体时刻或收费。
 export const activities = {
-  n_tsq: '把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。',
-  n_wx: '选山林慢步或人文寻访，留意沿途遗址说明与石刻。',
+  n_tsq: '先看石桥，再看两侧岩壁和河谷，连起来就是开河通航的故事。',
+  n_wx: '挑一段山林慢步，或者沿着遗址说明和石刻边走边看。',
   n_zy: '从门窗、梁柱和庭院布局看起，挑一两类雕刻或家具慢慢看。',
   n_dls: '放慢脚步看寺院建筑和山间环境，拍照遵守现场提示。',
   n_djs: '从展品了解国防知识，选一个感兴趣的主题参观。',
-  s_wxsz: '沿街巷慢步，留意唐风建筑与沿水空间。',
-  s_tj: '从通济街的街边店铺开始逛，把街巷游览与城区生活连起来。',
-  s_hl: '把购物或补给集中在这一站，不把商场反复排成全天的游览主题。',
-  n_sj: '看开阔湖面与远岸；湖岸观景和S9车窗看湖选一种作为主体验。',
-  n_dp: '在允许到达的岸边看湖，留意水面、远岸与光影。',
+  s_wxsz: '沿街巷慢慢走，看看唐风建筑和沿水的那一段。',
+  s_tj: '从街边店铺逛起，顺便看看本地人怎么生活。',
+  s_hl: '想逛店、想补给就放在这一站，别把它当成一整天的重头戏。',
+  n_sj: '湖面很开阔，远岸也好看；湖边走一走，或者坐S9从车窗看湖，挑一种就行。',
+  n_dp: '在能到的岸边看湖，水面、远岸和光影都值得看。',
 };
 
 export function prepareRecommendation(input) {
@@ -107,7 +107,7 @@ export function prepareRecommendation(input) {
   const title = `${context.holiday || context.month}溧水${durationTitle}${context.party && !['general','family','seniors'].includes(context.party) ? ' · '+context.party : ''}`;
   const trip=extractTripContext(input),given=[trip.departureDate&&`${trip.departureDate}出发${trip.returnDate&&trip.returnDate!==trip.departureDate?'，'+trip.returnDate+'返程':''}`,context.party&&!['general','family','seniors'].includes(context.party)&&`同行${context.party}`,trip.tripBudget!=null&&`这趟总预算${trip.tripBudget}元`].filter(Boolean);
   const follow=(input.history||[]).some(item=>item.role==='user'&&itineraryWords.test(item.content));
-  const header = title + '\n' + (follow?'按你刚补充的条件重新排。\n':'') + (given.length?`${given.join('，')}。\n`:'') + (context.durationGiven ? '' : '先按一天安排。') + profileCopy[context.profile] + (context.pace === 'light' ? '少走路版：游览只选一段，走累就休息，不追求全部打卡。' : '') + '\n';
+  const header = title + '\n' + (follow?'按你刚补充的条件重新排。\n':'') + (given.length?`${given.join('，')}。\n`:'') + (context.durationGiven ? '' : '你还没说天数，我先按一天排。') + profileCopy[context.profile] + (context.pace === 'light' ? '少走路版：每处只走一段，走累了就歇，不追求全打卡。' : '') + '\n';
   return { context, candidates, slots, title, header, overnightNode, revision, companions:trip.companions,travelDates:trip.travelDates,departureDate:trip.departureDate,returnDate:trip.returnDate };
 }
 
@@ -121,10 +121,10 @@ export function recommendationCanUse(slot, candidate, selected) {
 export function recommendationParagraph(slot, candidate, prepared) {
   const { context } = prepared;
   const prefix = context.days > 1 ? `第${slot.day}天 · ` : '';
-  if (slot.role === 'rest') return `\n${prefix}${slot.period}｜休息与自由活动\n这一段不再增加景点，留给休息、整理行李或返程。\n`;
+  if (slot.role === 'rest') return `\n${prefix}${slot.period}｜休息与自由活动\n这一段不再加景点，留给休息、整理行李或返程。\n`;
   const meal = slot.period === '午间';
   const title = meal && candidate.cat === '美食' ? '就近午餐 · ' + candidate.name : candidate.name;
-  const advice = meal ? candidate.cat === '美食' ? `在游览点周边选餐厅，不为吃饭专程绕去另一片区。菜单有${candidate.name}时可以尝尝，先问配料与份量，饭后留出休息时间。` : '把午餐、补给和休息放在这一段，吃完再开始下一站。' : activities[candidate.nodeId] || '选一个感兴趣的看点细看，把余下时间留给休息。';
+  const advice = meal ? candidate.cat === '美食' ? `午饭就在附近吃，不用为这一顿再跑一趟。菜单上有${candidate.name}可以尝尝，饭后歇一会儿。` : '这一段就用来吃饭、歇脚，补给也顺手在这儿买。' : activities[candidate.nodeId] || '选一个感兴趣的看点细看，把余下时间留给休息。';
   const focus = !meal && prepared.companions === 'family' ? candidate.nodeId === 'n_zy' ? '和孩子挑一个门窗纹样或雕刻细节，一起找找它在哪里出现。' : candidate.nodeId === 'n_djs' ? '和孩子选一个展品聊聊，不把整段变成赶项目。' : '让孩子选一个喜欢的景物，边看边聊，按体力决定何时结束。' : '';
   const light = !meal && context.pace === 'light' ? '只走自己体力能承受的一段，不安排登顶或长距离徒步。' : '';
   const night = context.nights && slot.day === 1 && slot.period === '下午' ? recommendationOvernight(prepared) : '';
@@ -133,18 +133,18 @@ export function recommendationParagraph(slot, candidate, prepared) {
 }
 
 export function recommendationOvernight({ context, overnightNode, companions }) {
-  const room = /3(?:人|位)|三人/.test(context.party) ? '三人优先比较核定可入住三人的家庭房；没有合适房型就选两间房，不默认双床房可以住三人。' : companions === 'family' ? '选房时一起比较床型、儿童入住要求与早餐，按实际同行人数订。' : '按同行人数比较房型、早餐与取消条款。';
-  const evening = overnightNode ? `\n第1天 · 晚间｜${overnightNode.name}\n晚餐后留一段短逛。${activities[overnightNode.nodeId] || '选一个感兴趣的看点。'}当天开放允许时再去，累了就直接回酒店休息。` : '\n第1天 · 晚间｜晚餐与休息\n晚餐放在住宿落脚点周边，晚上不再增加远处的景点。';
-  return `${evening}\n住宿建议｜溧水城区${context.nights > 1 ? '连住' + context.nights + '晚' : '住一晚'}\n建议选城区作落脚点，把晚餐与补给放在一起。${room}这是住宿选择建议，具体酒店与报价按入住日期查询。\n`;
+  const room = /3(?:人|位)|三人/.test(context.party) ? '三人先看核定可入住三人的家庭房；没有合适的就订两间房，别默认双床房能住三人。' : companions === 'family' ? '选房时一起比较床型、儿童入住要求和早餐，按实际同行人数订。' : '按同行人数比较房型、早餐与取消条款。';
+  const evening = overnightNode ? `\n第1天 · 晚间｜${overnightNode.name}\n晚餐后留一段短逛。${activities[overnightNode.nodeId] || '选一个感兴趣的看点。'}当天开放允许再去，累了就回酒店休息。` : '\n第1天 · 晚间｜晚餐与休息\n晚餐放在住宿落脚点周边，晚上不再加远处的景点。';
+  return `${evening}\n住宿建议｜溧水城区${context.nights > 1 ? '连住' + context.nights + '晚' : '住一晚'}\n建议住城区，晚餐和补给都方便。${room}具体酒店和报价，按入住日期再查。\n`;
 }
 
 export function recommendationReply(prepared, slots = prepared.slots) {
   const selected = slots.map(slot => ({ slot, candidate: prepared.candidates.find(candidate => candidate.nodeId === slot.nodeId) }));
   const sources = [...new Map([...selected.flatMap(({ candidate }) => candidate.sources), ...(prepared.overnightNode?.sources || []), ...(prepared.context.nights ? getNode('s_tj').introductionSources : [])].map(source => [source.url, source])).values()];
   const dayRoutes = Array.from({length:prepared.context.days}, (_,index) => { const visits=selected.filter(({slot})=>slot.day===index+1&&slot.role==='visit').map(({candidate})=>candidate.name);if(index===0&&prepared.overnightNode)visits.push(prepared.overnightNode.name+'（晚餐后可选）');return `第${index+1}天：${visits.length ? visits.join(' → ') : '休息与自由活动'}`; });
-  const transport = prepared.context.mode === 'driving' ? '自驾把景点间移动交给导航，午餐就近，不为打卡来回折返；停车位置按景区指引选择。' : prepared.context.mode === 'transit' || prepared.context.mode === 'walking' ? '城区街巷按步行体力选择一段；跨片区用公交、地铁或打车衔接，具体班次再按出发地查询。' : '交通方式还没指定，这份先给游玩顺序；自驾按导航衔接，无车则把跨片区接驳单独查好。';
-  const linkedLake = selected.some(({slot,candidate})=>candidate.nodeId==='n_djs'&&selected.some(other=>other.slot.day===slot.day&&other.candidate.nodeId==='n_dp')) ? '\n大金山国防园毗邻东屏湖，把展馆与湖景放在同一天，减少跨片区换点。' : '';
-  const ending = `\n路线串联\n${dayRoutes.join('\n')}${linkedLake}\n${transport}${prepared.context.pace === 'light' ? `${prepared.context.days > 1 ? '最后一天' : ''}下午可提前结束，把返程和休息放在游览前面。` : '最后一天下午按返程时间收尾，不再额外加点。'}${prepared.context.holiday ? '\n国庆出行建议把入园安排和住宿先落实，不把未公布的节庆表演当作必看项目。' : ''}`;
+  const transport = prepared.context.mode === 'driving' ? '自驾就把路上交给导航，午饭就近吃，别为打卡来回折返；停车按景区指引。' : prepared.context.mode === 'transit' || prepared.context.mode === 'walking' ? '街巷挑一段慢慢走；换片区就坐公交、地铁或打车，班次出发前再查。' : '你还没说怎么去，这份先给游玩顺序；自驾按导航走，没车就把跨片区的接驳单独查好。';
+  const linkedLake = selected.some(({slot,candidate})=>candidate.nodeId==='n_djs'&&selected.some(other=>other.slot.day===slot.day&&other.candidate.nodeId==='n_dp')) ? '\n大金山国防园毗邻东屏湖，我放在同一天，少跑一段。' : '';
+  const ending = `\n路线串联\n${dayRoutes.join('\n')}${linkedLake}\n${transport}${prepared.context.pace === 'light' ? `${prepared.context.days > 1 ? '最后一天' : ''}下午可以早点结束，把返程和休息放在游览前面。` : '最后一天下午看你的返程时间，别再往里加点了。'}${prepared.context.holiday ? '\n国庆出行，建议先把入园和住宿定下来；还没公布的节庆表演别当成必看。' : ''}`;
   const content = prepared.header + selected.map(({ slot, candidate }) => recommendationParagraph(slot, candidate, prepared)).join('') + ending;
   const planStops = selected.filter(({slot})=>slot.role!=='rest').map(({ slot, candidate }) => ({ nodeId: slot.nodeId, day: slot.day, period: slot.period, role: slot.role, note: `${slot.period}：${activities[candidate.nodeId] || candidate.fact}` }));
   if(prepared.overnightNode)planStops.splice(planStops.findLastIndex(stop=>stop.day===1)+1,0,{nodeId:prepared.overnightNode.nodeId,day:1,period:'晚间',role:'visit',note:`晚餐后可选：${activities[prepared.overnightNode.nodeId] || '按兴趣短逛。'}按当天开放与体力选择。`});

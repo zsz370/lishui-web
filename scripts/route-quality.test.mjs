@@ -69,8 +69,8 @@ test('批评上一份方案继续重排，不返回知识库无答案或另问�
 
 test('午餐是就近餐饮建议，不能把每道菜当成另一个景区或冒充已找到餐厅',async()=>{
  const reply=await createChat({},knowledge)(input(original));
- for(const stop of reply.recommendedPlan.stops.filter(stop=>stop.role==='meal'&&getNode(stop.nodeId).cat==='美食'))assert.match(reply.content,new RegExp('菜单有'+getNode(stop.nodeId).name+'时可以尝尝'));
- assert.match(reply.content,/不为吃饭专程绕去另一片区/);assert.doesNotMatch(reply.content,/推荐餐厅：|人均\d|我已预订/);
+ for(const stop of reply.recommendedPlan.stops.filter(stop=>stop.role==='meal'&&getNode(stop.nodeId).cat==='美食'))assert.match(reply.content,new RegExp('菜单上有'+getNode(stop.nodeId).name+'可以尝尝'));
+ assert.match(reply.content,/不用为这一顿再跑一趟/);assert.doesNotMatch(reply.content,/推荐餐厅：|人均\d|我已预订/);
 });
 
 test('模型反复选择商圈不能通过校验，兜底也有不同景点和晚间衔接',async()=>{

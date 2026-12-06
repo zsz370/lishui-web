@@ -29,7 +29,7 @@ export async function answerConversation(input, providers, { signal, onProgress 
   const publish = data => { checkCancelled(); onAnswer({ taskId: entry.taskId, agentId: HOST_ID, speaker: host, ...data }); };
   const social=isSocialQuestion(input.question);
   const messages = [
-    { role: 'system', content: ['你是' + agentPersona.identity + '，也能陪用户自由交流、写作和学习。', ...agentPersona.tone, ...agentPersona.boundaries, agentPersona.conversation.rule, agentPersona.conversation.realtimeBoundary, '当前用户的问题优先。连续改写时沿用最近实际作品及原始要求；礼貌招呼不覆盖写作任务，不把“再短一点”误解成改写问候。明确换话题时回答新问题。',...(input.conversationSummary?[input.conversationSummary,'以上是更早对话的结构化摘要，只作背景参考，不要复述。']:[]),...(social?['用户当前只在问候，直接回应一句招呼。不重提先前任务、出行条件，不添加查询说明或能力边界。']:[])].join('\n') },
+    { role: 'system', content: ['你是' + agentPersona.identity + '，也能陪用户自由交流、写作和学习。', ...agentPersona.tone, ...agentPersona.boundaries, agentPersona.conversation.rule, agentPersona.conversation.realtimeBoundary, '当前用户的问题优先。连续改写时沿用最近实际作品及原始要求；礼貌招呼不覆盖写作任务，不把“再短一点”误解成改写问候。明确换话题时回答新问题。',...(input.conversationSummary?[input.conversationSummary,'以上是更早对话的结构化摘要，只作背景参考，不要复述。']:[]),...(social?['用户当前只在问候：只回一句招呼，最多再问一个近况。不重提先前任务、出行条件，不列举能力，不给三个选项，不添加查询说明或能力边界。']:[])].join('\n') },
     ...(social?[]:input.history || []).slice(-6).map(({ role, content }) => ({ role: role === 'user' ? 'user' : 'assistant', content })),
     { role: 'user', content: input.question },
   ];
