@@ -11,6 +11,7 @@ import { placeComparisonIntent } from './placeComparison.js';
 
 import { itineraryWords,planningDirective } from './itineraryIntent.js';
 import { recommendationContext } from './recommendationContext.js';
+import { planDetailQuestion } from './planDetailIntent.js';
 export { recommendationContext } from './recommendationContext.js';
 const revisions = /^(?:那|再|改|换|继续|不去|不想去|去掉|增加|加入|带|我们|想|我想|慢|轻松|少走|多看)/;
 const externalFacts = /天气|气温|预报|房价|房态|订房|住宿|酒店|民宿|入住|退房|怎么去|怎么坐|换乘|班次|末班|门票|票价|开放时间|几点开|预约|演出|展演|灯会|大龙|庙会|马灯|翻译|英文|英语|急救|报警/;
@@ -24,6 +25,8 @@ export function isItineraryRecommendation(input) {
   const normalize = text => text.replace(/[\s，。？?!！]/g, '');
   if (queryServiceQA(input.question) || approvedQA.some(qa => normalize(qa.q) === normalize(question)) || /前要准备|准备哪些|准备什么|能进入|可以进入/.test(question)) return false;
   const context = dialogueContext(input);
+  // 上一份行程里的局部追问（三餐、某一站怎么玩）只答那一件事，不重排整份行程。
+  if (planDetailQuestion(input)) return false;
   if (placeComparisonIntent(question,context.mentioned.length ? context.mentioned : context.references)) return false;
   if (input.dialogueRoute === 'planning') return true;
   if(['conversation','weather'].includes(context.task))return false;
@@ -51,7 +54,7 @@ const profileCopy = {
   lake: '以湖景为主，搭配街区或展馆，避免整趟都在不同湖边来回跑。',
 };
 // 编辑游览动作取自各节点已审简介，不补项目、设施、具体时刻或收费。
-const activities = {
+export const activities = {
   n_tsq: '把石桥、两侧岩壁与河谷连起来看，认识开河通航的历史。',
   n_wx: '选山林慢步或人文寻访，留意沿途遗址说明与石刻。',
   n_zy: '从门窗、梁柱和庭院布局看起，挑一两类雕刻或家具慢慢看。',

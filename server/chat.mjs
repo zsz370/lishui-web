@@ -1,5 +1,6 @@
 import { queryVisitorQA } from '../src/data/visitorQuery.js';
 import { discoveryAdvice, foodDiscoveryAdvice, foodPreferenceAdvice } from '../src/services/discoveryAdvice.js';
+import { planDetailAnswer } from '../src/services/planDetailAnswer.js';
 import { nodes, getNode } from '../src/data/nodes.js';
 import { getPersona, HOST_ID, personas } from '../src/data/personas.js';
 import { answerTravelService } from '../src/services/travelAdvice.js';
@@ -101,6 +102,9 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
     if(conversationState)input=applyDialogueState(input,conversationState);
     const foodPreference=!disableKnowledge&&foodPreferenceAdvice(input);
     if(foodPreference)return foodPreference;
+    // 上一份行程里的局部追问只答那一件事，不再重出整份行程。
+    const detail=!disableKnowledge&&planDetailAnswer(input);
+    if(detail)return detail;
     const depth=answerProfile(input),expanded=!disableKnowledge&&depth.overview;
     if(depth.independentSubject)input={...input,nodeId:undefined,serviceId:undefined};
     if(expanded)input={...input,nodeId:depth.region?undefined:depth.nodeId,dialogueRoute:'knowledge'};

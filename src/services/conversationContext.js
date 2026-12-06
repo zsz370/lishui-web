@@ -5,6 +5,7 @@ import { hotelSearchIntent, hotelPreferenceFollowUp, hotelKeywordChoice } from '
 import { visibleAnswerText } from './answerText.js';
 import { calendarQuestion } from './calendarQuestion.js';
 import {planningDirective} from './itineraryIntent.js';
+import { planDetailQuestion } from './planDetailIntent.js';
 
 const aliases = { f_ydg: ['玉带糕'], f_ypg: ['云片糕'], f_szc: ['手抓鸡'], c_tj: ['明觉铁画'] };
 export const nodeNames = node => [...node.name.split(/[·／/]/), ...(aliases[node.id] || [])].filter(name => name.length > 1);
@@ -169,6 +170,11 @@ export function dialogueContext(input) {
 // Keep real user anchors inside the existing six-message request limit; never manufacture user history.
 export function requestHistory(history, input) {
   const complete = (history || []).filter(item => !item.incomplete && ['user', 'expert', 'assistant'].includes(item.role)).map(item=>item.role!=='user'&&item.detailSections?.length?{...item,content:visibleAnswerText(item),detailSections:undefined}:item);
+  // 局部追问必须能读到上一份行程原文，否则只能退回整份重排。
+  if (planDetailQuestion({ ...input, history: complete })) {
+    const plan = complete.findLast(isRecommendationMessage);
+    if (plan) { const others = complete.filter(item => item !== plan).slice(-5); return complete.filter(item => item === plan || others.includes(item)); }
+  }
   if(isStandaloneQuestion(input.question||''))return [];
   if(independentIntroduction(input.question||'')){
     const subject=introductionSubject(input.question),anchor=complete.findLast(item=>item.role==='user'&&independentIntroduction(item.content)&&introductionSubject(item.content)===subject);
