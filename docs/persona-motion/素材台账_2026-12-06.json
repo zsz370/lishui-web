@@ -41,8 +41,8 @@
     {
       "id": "01_huaiyuanjie-poster",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-poster.webp",
-      "bytes": 63648,
-      "sha256": "fc2a6d6a6efd17b17aa725664333be592f14f0a0627ab785c823cf6d2d452a8a",
+      "bytes": 70086,
+      "sha256": "7580240363996aaf80c5c0ef0b8b184497b3d45de769c63cb157277cd9e660af",
       "tool": "scripts/build-persona.mjs（sharp 抠像）",
       "date": "2026-12-06",
       "size": "457x1200",
@@ -51,8 +51,8 @@
     {
       "id": "01_huaiyuanjie-dock",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-dock.webp",
-      "bytes": 52532,
-      "sha256": "61a34294e0f574071086d4699d85f932e4e97d973f994c89f6f52c2521fc7327",
+      "bytes": 60016,
+      "sha256": "cc4ca6febcbc06e9ada5167f8d774f752be9c39d2474c7679732703a828ae537",
       "tool": "scripts/build-persona.mjs（sharp 抠像）",
       "date": "2026-12-06",
       "size": "531x900",
@@ -61,8 +61,8 @@
     {
       "id": "01_huaiyuanjie-avatar",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
-      "bytes": 12310,
-      "sha256": "0038e05d135d42eed10641782adf26028cb4c2a20b1bcd0bd6bdf0e7719a76b1",
+      "bytes": 11864,
+      "sha256": "ccfaa91406d22de033010b7c7afb13553a76eabe6993e3e85d53bd0c26ae7f60",
       "tool": "scripts/build-persona.mjs（sharp 抠像）",
       "date": "2026-12-06",
       "size": "256x256",
@@ -71,8 +71,8 @@
     {
       "id": "01_huaiyuanjie-idle",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-idle.webp",
-      "bytes": 378906,
-      "sha256": "ae46572c4fedf02b2f13328812679027094c29a07882afb4049a2d916f01a0ff",
+      "bytes": 362338,
+      "sha256": "624127c7ce26b1c7a19d21eb8cecfec79d7cc1a6108aa9012e64f7c83bcf49fb",
       "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
       "date": "2026-12-06",
       "size": "274x720，20 帧，10fps，循环",
@@ -82,8 +82,8 @@
     {
       "id": "01_huaiyuanjie-speaking",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
-      "bytes": 423648,
-      "sha256": "5cc5b470f4a50b00993ee294c209a832e2ca70e240ec7f6965a624a7d2d0c349",
+      "bytes": 420066,
+      "sha256": "7c53a0ad30023d24bc32b50ed60ee3b14dd5078db9b5706baa3b4815befa34df",
       "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
       "date": "2026-12-06",
       "size": "274x720，20 帧，10fps，循环",
@@ -93,8 +93,8 @@
     {
       "id": "01_huaiyuanjie-idle-sm",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp",
-      "bytes": 237902,
-      "sha256": "9a9629070e7aa7791603f5adaf3594ffdc0282c7ad1a87c753ea76870f88d267",
+      "bytes": 231506,
+      "sha256": "de629154c71e36d0b5446bb8117227dd2677c6c9c88dc5565d1220151c712fac",
       "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
       "date": "2026-12-06",
       "size": "182x480，20 帧，10fps，循环",
@@ -104,8 +104,8 @@
     {
       "id": "01_huaiyuanjie-speaking-sm",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-speaking-sm.webp",
-      "bytes": 251996,
-      "sha256": "ad05af71e899babfe3d310ec5bb6d373be43e672d6cc2758e916fff81ad94955",
+      "bytes": 255702,
+      "sha256": "da630b92e28149ed02d6015d01031549b4c048650862c0d118cc9bc512dbec6f",
       "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
       "date": "2026-12-06",
       "size": "182x480，20 帧，10fps，循环",
@@ -116,6 +116,7 @@
   "disclosure": [
     "数字人形象与两段视频均为 AI 生成；页面在角色下方标注「数字人形象为AI生成」。",
     "动图口型与实际语音、文本不逐字对应，仅提供说话时的自然口型与呼吸。",
-    "参考图原始提示词未在本轮会话留存，台账未凭记忆补写。"
+    "参考图原始提示词未在本轮会话留存，台账未凭记忆补写。",
+    "2026-12-06 复核：抠像改为局部背景场 + 软边 alpha + 内部色外扩（scripts/lib/persona-matte.mjs），已重新生成静态三档与四档动图；耳侧剩余浅色为源图中的耳饰与耳朵，非残留背景。"
   ]
 }

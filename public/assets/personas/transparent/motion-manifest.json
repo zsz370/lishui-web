@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:27:31.311Z",
+  "generatedAt": "2026-12-06T14:12:23.102Z",
   "clips": [
     {
       "name": "01_huaiyuanjie-idle",
@@ -9,7 +9,7 @@
       "height": 720,
       "frames": 20,
       "fps": 10,
-      "bytes": 378906,
+      "bytes": 362338,
       "quality": 78,
       "figure": {
         "width": 248,
@@ -18,9 +18,9 @@
         "top": 15
       },
       "motion": {
-        "min": 1.097,
-        "max": 2.702,
-        "seam": 2.932
+        "min": 1.122,
+        "max": 3.043,
+        "seam": 3.351
       }
     },
     {
@@ -31,7 +31,7 @@
       "height": 720,
       "frames": 20,
       "fps": 10,
-      "bytes": 423648,
+      "bytes": 420066,
       "quality": 78,
       "figure": {
         "width": 253,
@@ -40,9 +40,9 @@
         "top": 15
       },
       "motion": {
-        "min": 1.743,
-        "max": 5.49,
-        "seam": 2.387
+        "min": 2.05,
+        "max": 6.027,
+        "seam": 2.636
       }
     },
     {
@@ -53,7 +53,7 @@
       "height": 480,
       "frames": 20,
       "fps": 10,
-      "bytes": 237902,
+      "bytes": 231506,
       "quality": 76,
       "figure": {
         "width": 165,
@@ -62,9 +62,9 @@
         "top": 9
       },
       "motion": {
-        "min": 1.103,
-        "max": 2.908,
-        "seam": 3.182
+        "min": 1.107,
+        "max": 3.301,
+        "seam": 3.712
       }
     },
     {
@@ -75,7 +75,7 @@
       "height": 480,
       "frames": 20,
       "fps": 10,
-      "bytes": 251996,
+      "bytes": 255702,
       "quality": 76,
       "figure": {
         "width": 169,
@@ -84,9 +84,9 @@
         "top": 9
       },
       "motion": {
-        "min": 1.771,
-        "max": 5.868,
-        "seam": 2.526
+        "min": 2.14,
+        "max": 6.673,
+        "seam": 2.867
       }
     }
   ]
