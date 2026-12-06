@@ -20,23 +20,18 @@ function webpChunks(bytes) {
   return chunks;
 }
 
-for (const speaking of [false, true]) test(`淮源姐${speaking ? '讲话' : '站立'}动画有透明通道、无限循环且帧内容不同`, async () => {
-  const path = guideAnimationSource(host, speaking);
-  const chunks = webpChunks(await readFile(new URL('../public' + path, import.meta.url)));
-  const header = chunks.find(chunk => chunk.name === 'VP8X').data;
-  assert(header[0] & 0x10, 'Alpha flag');
-  assert(header[0] & 0x02, 'Animation flag');
-  assert.equal(chunks.find(chunk => chunk.name === 'ANIM').data.readUInt16LE(4), 0);
-  const frames = chunks.filter(chunk => chunk.name === 'ANMF');
-  assert(frames.length >= 30);
-  assert(frames.every(frame => frame.data.readUIntLE(12, 3) >= 50));
-  assert(!frames[0].data.equals(frames.at(-1).data), 'Animation must not be a repeated still');
-  assert((await readFile(new URL('../public' + path, import.meta.url))).length < 1_000_000);
+for (const name of ['poster', 'dock', 'avatar']) test(`淮源姐${name}形象为带透明通道的静态图`, async () => {
+  const bytes = await readFile(new URL(`../public/assets/personas/transparent/01_huaiyuanjie-${name}.webp`, import.meta.url));
+  const header = webpChunks(bytes).find(chunk => chunk.name === 'VP8X');
+  assert(header, 'VP8X header');
+  assert(header.data[0] & 0x10, 'Alpha flag');
+  assert(!(header.data[0] & 0x02), '静态图不带动画');
+  assert(bytes.length < 400_000);
 });
 
-test('讲话结束选回站立动画，不为未知角色拼造媒体路径', () => {
-  const idle = guideAnimationSource(host), talking = guideAnimationSource(host, true);
-  assert.notEqual(idle, talking); assert.equal(guideAnimationSource(host, false), idle);
+test('形象不再使用动画素材，未知角色不拼造媒体路径', () => {
+  assert.equal(guideAnimationSource(host), undefined);
+  assert.equal(guideAnimationSource(host, true), undefined);
   assert.equal(guideAnimationSource({}), undefined);
 });
 test('手机和桌面在底部阅读时，流式增量与最终答案持续跟随', () => {

@@ -160,8 +160,9 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
         try { dates(ctx.checkInDate,ctx.checkOutDate); } catch(error) { return serviceReply(id,error.message,{kind:'needs_input',choiceGroups:followUpChoices('stay',{...ctx,checkInDate:undefined},input,today())}); }
         const data=await providers.stays({destName:'南京市溧水区',checkInDate:ctx.checkInDate,checkOutDate:ctx.checkOutDate,maxPrice:ctx.maxPrice,poiName:ctx.destination,hotelPreference:ctx.hotelPreference,...(/民宿/.test(question)?{hotelTypes:'民宿'}:{})});
         stayResult=data;
-        const listings=data.hotels.map(stayHotelLine).join('\n\n');
-        return serviceReply(id,`${ctx.checkInDate}入住，${ctx.checkOutDate}退房${ctx.maxPrice?`，每晚预算${ctx.maxPrice}元以内`:''}。${staySearchDescription(data)}\n\n${listings||stayEmptyReason(data)}\n\n${data.ratingUnavailable&&data.hotels.length?'平台本轮未提供评分数值，可在酒店详情页比较住客评价。':''}平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。${ctx.companions==='seniors'?'带长辈还需向酒店确认电梯、入口台阶和浴室防滑。':''}\n查询时间：${data.checkedAt}`,{source:data.provider,links:data.hotels.filter((hotel)=>hotel.url).map((hotel)=>({label:hotel.name,url:hotel.url})),stayData:data,evidenceGroups:liveEvidence(data.hotels.filter(hotel=>hotel.url).map(hotel=>({label:hotel.name,url:hotel.url})),'按本次日期与预算查询；平台报价不代表锁房或库存承诺。')});
+        const hotels=Array.isArray(data?.hotels)?data.hotels.filter(hotel=>hotel&&typeof hotel==='object'):[];
+        const listings=hotels.map(stayHotelLine).join('\n\n');
+        return serviceReply(id,`${ctx.checkInDate}入住，${ctx.checkOutDate}退房${ctx.maxPrice?`，每晚预算${ctx.maxPrice}元以内`:''}。${staySearchDescription(data)}\n\n${listings||stayEmptyReason(data)}\n\n${data.ratingUnavailable&&hotels.length?'平台本轮未提供评分数值，可在酒店详情页比较住客评价。':''}平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。${ctx.companions==='seniors'?'带长辈还需向酒店确认电梯、入口台阶和浴室防滑。':''}\n查询时间：${data.checkedAt}`,{source:data.provider,links:hotels.filter((hotel)=>hotel.url).map((hotel)=>({label:hotel.name,url:hotel.url})),stayData:{...data,hotels},evidenceGroups:liveEvidence(hotels.filter(hotel=>hotel.url).map(hotel=>({label:hotel.name,url:hotel.url})),'按本次日期与预算查询；平台报价不代表锁房或库存承诺。')});
       }
       return answerTravelService(id,question,{history:input.history,preferences:input.preferences,node});
     }));

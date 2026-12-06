@@ -1,3 +1,4 @@
 .registration-links { display: flex; flex-wrap: wrap; align-items: center; column-gap: 18px; }
-.registration-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: inherit; font-size: var(--site-fs-note); white-space: nowrap; text-decoration: underline; text-underline-offset: 4px; }
+.registration-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: inherit; font-size: var(--fs-small); white-space: nowrap; text-decoration: underline; text-underline-offset: 4px; }
+.registration-links a:hover { color: var(--accent); }
 .registration-links img { width: 20px; height: 20px; flex-shrink: 0; object-fit: contain; }

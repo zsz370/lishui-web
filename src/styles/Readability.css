@@ -1,3 +1,0 @@
-/* 可读性补丁已并入覆盖层与页面样式，这里只保留跳转链接与键盘焦点。 */
-.page-guide-jump { display: inline-flex; align-items: center; gap: 6px; font-size: var(--site-fs-body); min-height: 44px; text-decoration: underline; color: #45683c; }
-:is(.explore-page, .atlas-page, .itinerary-experience) :is(button, input, select, a, summary):focus-visible { outline: 3px solid #947139; outline-offset: 3px; }

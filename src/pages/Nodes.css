@@ -1,0 +1,35 @@
+/* 发现溧水：一句引导 + 类别目录行 + 画册式分栏（左图右文，每组一行）。规范见 DESIGN.md。 */
+.nodes-head .section-head { margin-bottom: 40px; }
+
+.nodes-search { display: grid; gap: 8px; justify-items: start; max-width: 480px; margin-bottom: 56px; }
+.nodes-search .field { width: 100%; }
+
+.nodes-catalog .catalog-body { display: grid; gap: 8px; }
+.nodes-head-links { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 32px; }
+.nodes-head .note { margin-top: 24px; max-width: var(--measure); }
+
+.nodes-feature-figure { margin: 0; }
+.nodes-feature-figure .photo-wrap { display: block; }
+.nodes-feature-figure .photo-wrap img { width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.nodes-feature-copy { display: grid; gap: 20px; justify-items: start; }
+.nodes-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; }
+.nodes-guide-link { display: grid; gap: 8px; justify-items: start; }
+
+.nodes-album { border-top: 1px solid var(--line); }
+.nodes-album > li { border-bottom: 1px solid var(--line); }
+
+.node-card { padding: 56px 0; }
+.node-card .photo-wrap { display: block; }
+.node-card .photo-wrap img { width: 100%; height: auto; aspect-ratio: var(--ratio-photo); object-fit: cover; }
+.node-card-copy { display: grid; gap: 16px; justify-items: start; }
+
+.nodes-empty { display: grid; gap: 16px; justify-items: start; }
+.nodes-more { margin-top: 40px; }
+
+.nodes-page .text-link:disabled { color: var(--ink-soft); border-bottom-color: var(--line); cursor: default; }
+
+@media (max-width: 767px) {
+  .node-card { padding: 40px 0; }
+  .nodes-actions { gap: 20px; }
+  .nodes-head-links { gap: 20px; }
+}

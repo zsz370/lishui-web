@@ -5,11 +5,7 @@ import { ItineraryProvider } from './data/store.jsx';
 import App from './App.jsx';
 import './styles/tokens.css';
 import './index.css';
-import './styles/Experience.css';
-import './styles/Services.css';
-import './styles/TravelDesign.css';
-import './styles/Expedition.css';
-import './styles/WholeSiteDesign.css';
+import './styles/design.css';
 import { AccountProvider } from './data/account.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(

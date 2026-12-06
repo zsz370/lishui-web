@@ -1,4 +1,9 @@
-export const stayPrice = hotel => hotel.price ? /^\d+(?:\.\d{1,2})?$/.test(hotel.price) ? '¥'+hotel.price : hotel.price : '详情页查看报价';
+export const stayPrice = hotel => {
+  const price = hotel?.price;
+  const value = typeof price === 'string' || typeof price === 'number' ? String(price).trim() : '';
+  if (!value) return '详情页查看报价';
+  return /^\d+(?:\.\d{1,2})?$/.test(value) ? '¥' + value : value;
+};
 export function staySearchDescription(data) {
   const pref=data.query?.hotelPreference;
   if(!pref)return '';

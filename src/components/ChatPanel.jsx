@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { PaperPlaneRight, SpeakerHigh, Stop, ArrowClockwise } from '@phosphor-icons/react';
+import { PaperPlaneRight, SpeakerHigh, Stop } from '@phosphor-icons/react';
 import { host } from '../data/personas.js';
 import { useGuideSession } from '../data/guideSessionContext.js';
 import { dialogueContext } from '../services/conversationContext.js';
@@ -82,38 +82,45 @@ export default function ChatPanel() {
   const choose=choice=>send(choice.question,{preferences:choice.preferences,planPatch:choice.planPatch});
   const adopt=recommended=>{speechController.current?.stop();updatePlan(adoptRecommendation(recommended,plan));navigate('/itinerary');};
   return <div ref={panel} className={'guide-conversation'+(viewport.active?' is-keyboard-open':'')} style={{'--chat-visible-height':viewport.height+'px','--chat-viewport-top':viewport.top+'px'}}>
-    <aside className={'guide-presence'+(speech.status==='playing'?' is-speaking':'')}><GuidePortrait persona={host} animate={!motionPaused} /><h2>淮源姐</h2><p>{session.pending?'正在为你整理答复':speech.status==='playing'?'正在朗读':'你的溧水旅行向导'}</p><small>数字人形象为AI生成</small><button type="button" className="portrait-motion-toggle" aria-pressed={motionPaused} onClick={()=>setMotionPaused(value=>!value)}>{motionPaused?"恢复动态形象":"暂停动态形象"}</button></aside>
-    <div className="guide-dialogue"><div className="guide-dialogue-top"><span>从一个问题开始，慢慢聊。</span><div className="guide-dialogue-tools"><GuideHistory session={session} plan={plan}/><button type="button" onClick={()=>{speechController.current?.stop();session.clear();const next=new URLSearchParams(params);next.delete('node');next.delete('service');setParams(next,{replace:true});document.getElementById('huaiyuan-question')?.focus();}}>新对话</button></div></div>
+    <div className="guide-dialogue"><div className="guide-dialogue-top"><span>从一个问题开始，慢慢聊。</span><div className="guide-dialogue-tools"><GuideHistory session={session} plan={plan}/><button type="button" className="text-link" onClick={()=>{speechController.current?.stop();session.clear();const next=new URLSearchParams(params);next.delete('node');next.delete('service');setParams(next,{replace:true});document.getElementById('huaiyuan-question')?.focus();}}>新对话</button></div></div>
       <div className="guide-dialogue-messages" ref={scroll} onScroll={rememberScroll} role="log" tabIndex={0} aria-label="与淮源姐的对话记录" aria-live="polite" aria-busy={session.pending}>
         <div ref={messageContent}>
         {!session.messages.length&&<div className="guide-chat-welcome"><h2>{agentPersona.opening.welcome}</h2><p>{agentPersona.opening.capabilities}</p><p>{agentPersona.opening.invitation}</p><div>{agentPersona.opening.examples.map(q=><button type="button" key={q} onClick={()=>send(q)}>{q}</button>)}</div></div>}
         {session.messages.map((m,i)=><Message key={i} message={m} speech={speech.messageId===i?speech:null} onPlay={()=>speechController.current?.play(i,spokenAnswerText(m))} onStop={()=>speechController.current?.stop()} pending={session.pending} onSend={send} onChoose={choose} onAdopt={adopt} plan={plan}/>)}
         {session.drafts.length>0&&<div className="guide-response-draft">{session.drafts.map((m,i)=><Message key={i} message={m} pending />)}</div>}
-      {session.pending&&<div className="guide-query-state" role="status"><p>{session.tasks.some(task=>task.taskId==='conversation')?'正在回答…':session.drafts.length?'正在继续整理…':'正在理解你的问题…'}</p><ExpertProgress tasks={session.tasks}/><button type="button" onClick={session.cancel}>停止查询</button></div>}
+      {session.pending&&<div className="guide-query-state" role="status"><p>{session.tasks.some(task=>task?.taskId==='conversation')?'正在回答…':session.drafts.length?'正在继续整理…':'正在理解你的问题…'}</p><ExpertProgress tasks={session.tasks}/><button type="button" onClick={session.cancel}>停止查询</button></div>}
         </div>
       </div>
-      {newContent&&<button type="button" className="guide-new-content" onClick={latest}>查看最新内容</button>}
-      {session.retry&&!session.pending&&<div className="guide-retry"><button type="button" aria-label="使用上次的条件重试这个问题" onClick={()=>{forceEnd.current=true;session.send(session.retry.question,{retry:true});}}><ArrowClockwise size={16} aria-hidden="true"/>重试这个问题</button></div>}
-      <form className="guide-composer" onSubmit={e=>{e.preventDefault();send();}}><label className="sr-only" htmlFor="huaiyuan-question">向淮源姐提问</label><textarea id="huaiyuan-question" rows={2} maxLength={1000} disabled={session.initializing} value={session.question} onChange={e=>session.setQuestion(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing&&e.keyCode!==229){e.preventDefault();send();}}}/><button type="submit" disabled={session.initializing||session.pending||!session.question.trim()} aria-label="发送问题"><PaperPlaneRight size={22} aria-hidden="true"/></button></form><p className={'guide-input-note'+(session.memorySaved?'':' is-storage-error')}><span className="guide-keyboard-hint">Enter 发送，Shift + Enter 换行。</span>{session.memorySaved?'':'当前浏览器无法保存，请及时导出行程。'}</p>
+      {newContent&&<button type="button" className="guide-new-content text-link" onClick={latest}>查看最新内容</button>}
+      {session.retry&&!session.pending&&<div className="guide-retry"><button type="button" aria-label="使用上次的条件重试这个问题" onClick={()=>{forceEnd.current=true;session.send(session.retry.question,{retry:true});}}>重试这个问题</button></div>}
+      <form className="guide-composer" onSubmit={e=>{e.preventDefault();send();}}><label className="sr-only" htmlFor="huaiyuan-question">向淮源姐提问</label><textarea id="huaiyuan-question" rows={2} maxLength={1000} disabled={session.initializing} value={session.question} onChange={e=>session.setQuestion(e.target.value)} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing&&e.keyCode!==229){e.preventDefault();send();}}}/><button type="submit" className="ink-button guide-send" disabled={session.initializing||session.pending||!session.question.trim()} aria-label="发送问题"><PaperPlaneRight size={22} aria-hidden="true"/></button></form><p className={'guide-input-note'+(session.memorySaved?'':' is-storage-error')}><span className="guide-keyboard-hint">Enter 发送，Shift + Enter 换行。</span>{session.memorySaved?'':'当前浏览器无法保存，请及时导出行程。'}</p>
     </div>
+    <aside className={'guide-presence'+(speech.status==='playing'?' is-speaking':'')}><GuidePortrait persona={host} animate={!motionPaused} /><h2>淮源姐</h2><p>{session.pending?'正在为你整理答复':speech.status==='playing'?'正在朗读':'你的溧水旅行向导'}</p><small>数字人形象为AI生成</small><button type="button" className="text-link portrait-motion-toggle" aria-pressed={motionPaused} onClick={()=>setMotionPaused(value=>!value)}>{motionPaused?"恢复动态形象":"暂停动态形象"}</button></aside>
   </div>;
 }
 function Message({message:m,speech,onPlay,onStop,pending,onSend,onChoose,onAdopt,plan}) {
- if(m.role==='user')return <div className="guide-user-message">{m.content}</div>;
+ if(m.role==='user')return <div className="guide-user-message">{String(m.content??'')}</div>;
  const active=['starting','playing'].includes(speech?.status);
- const groups=(m.choiceGroups||[]).filter(group=>!(group.id==='trip-budget'&&plan?.budget));
- return <article className={'guide-assistant-message'+(m.incomplete?' is-incomplete':'')}><p className="guide-message-author">淮源姐{m.kind==='casual'&&m.source?.includes('AI生成')?' · AI生成':''}</p><div className="guide-message-text">{m.content.replace(/\[(?:K|W)\d+\]/g,'')}</div>
-  {!m.incomplete&&answerDetailSections(m).map(section=><div className="guide-message-text" key={section.qaId||section.title}><p className="mt-4 font-semibold">{section.title}</p><p>{section.content}</p></div>)}
+ const groups=(Array.isArray(m.choiceGroups)?m.choiceGroups:[]).filter(group=>group&&!(group.id==='trip-budget'&&plan?.budget));
+ const topics=(Array.isArray(m.relatedTopics)?m.relatedTopics:[]).filter(topic=>topic&&typeof topic.nodeId==='string'&&Array.isArray(topic.questions));
+ const suggest=(Array.isArray(m.suggest)?m.suggest:[]).filter(question=>typeof question==='string'&&question);
+ const usedUrls=new Set((Array.isArray(m.sources)?m.sources:[]).map(source=>source?.url));
+ const links=(Array.isArray(m.links)?m.links:[]).filter(l=>l&&typeof l.url==='string'&&l.url&&!usedUrls.has(l.url));
+ // 追问按钮在查询中只做视觉禁用：真禁用会让键盘焦点掉回 body。
+ const ask=(question,options)=>{if(!pending)onSend(question,options);};
+ return <article className={'guide-assistant-message'+(m.incomplete?' is-incomplete':'')}><p className="guide-message-author">淮源姐{m.kind==='casual'&&typeof m.source==='string'&&m.source.includes('AI生成')?' · AI生成':''}</p><div className="guide-message-text">{String(m.content??'').replace(/\[(?:K|W)\d+\]/g,'')}</div>
+  {!m.incomplete&&answerDetailSections(m).map(section=><div className="guide-message-text" key={section.qaId||section.title}><p className="guide-detail-title">{section.title}</p><p>{section.content}</p></div>)}
   {!m.isDraft&&!m.incomplete&&<RichMessage message={m} onAdopt={onAdopt} pending={pending} />}
   {m.isDraft&&!m.draftComplete&&<small className="guide-stream-state">正在回答…</small>}
+  {speech?.status==='playing'&&speech.fragment&&<p className="guide-speech-caption" aria-live="polite">{speech.fragment}</p>}
   {m.incomplete&&<p className="guide-stream-state">答复未完成，请重试后参考完整结果。</p>}
   {!m.isDraft&&!m.incomplete&&onSend&&<>
     {groups.length>0&&<GuideChoices groups={groups} pending={pending} onChoose={onChoose}/>}
-    {m.relatedTopics?.length>0&&<div className="guide-related-topics" aria-label="可以继续了解的主题">{m.relatedTopics.map(topic=><section key={topic.nodeId}><h3><Link to={topic.url}>{topic.title}</Link></h3>{topic.questions.map(question=><button type="button" key={question} disabled={pending} onClick={()=>onSend(question,{nodeId:topic.nodeId})}>{question}</button>)}</section>)}</div>}
-    {m.suggest?.length>0&&<div className="guide-follow-up" aria-label="继续提问">{m.suggest.map(question=><button type="button" key={question} disabled={pending} onClick={()=>onSend(question)}>{question}</button>)}</div>}
+    {topics.length>0&&<div className="guide-related-topics" aria-label="可以继续了解的主题">{topics.map(topic=><section key={topic.nodeId}><h3><Link to={topic.url}>{topic.title}</Link></h3>{topic.questions.filter(question=>typeof question==='string'&&question).map(question=><button type="button" key={question} aria-disabled={pending||undefined} onClick={()=>ask(question,{nodeId:topic.nodeId})}>{question}</button>)}</section>)}</div>}
+    {suggest.length>0&&<div className="guide-follow-up" aria-label="继续提问">{suggest.map(question=><button type="button" key={question} aria-disabled={pending||undefined} onClick={()=>ask(question)}>{question}</button>)}</div>}
   </>}
   {!m.isDraft&&!m.incomplete&&m.role!=='host'&&<div className="guide-answer-actions"><button type="button" aria-label={active?'停止朗读淮源姐答复':'朗读淮源姐答复'} aria-pressed={active} title={offlineDemo?'离线使用设备中文声音':'朗读时，这条答复会用于语音合成'} disabled={pending&&!active} onClick={active?onStop:onPlay}>{active?<Stop size={16} aria-hidden="true"/>:<SpeakerHigh size={16} aria-hidden="true"/>} {speech?.status==='starting'?'准备语音…':active?'停止朗读':offlineDemo?'设备朗读（离线）':'朗读答复'}</button>{speech?.status==='error'&&<small role="status">{speech.error}</small>}</div>}
   {!m.isDraft&&!m.incomplete&&m.role!=='host'&&<GuideCollaboration message={m}/>}
-  {!m.isDraft&&!m.incomplete&&m.links?.length>0&&<div className="guide-answer-links">{m.links.filter(l=>!m.sources?.some(s=>s.url===l.url)).map(l=>l.url.startsWith('/')?<Link key={l.url} to={l.url}>{l.label}</Link>:<a key={l.url} href={l.url} target="_blank" rel="noreferrer">{l.label}</a>)}</div>}
+  {links.length>0&&!m.isDraft&&!m.incomplete&&<div className="guide-answer-links">{links.map(l=>l.url.startsWith('/')?<Link key={l.url} to={l.url}>{l.label||l.url}</Link>:<a key={l.url} href={l.url} target="_blank" rel="noreferrer">{l.label||l.url}</a>)}</div>}
  </article>;
 }

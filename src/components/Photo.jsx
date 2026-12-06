@@ -12,7 +12,7 @@ function PhotoContent({ src, srcSet, width, height, fallbackSrc, alt, className,
   const [ready, setReady] = useState(false);
   const [useFallback, setUseFallback] = useState(false);
   return (
-    <span className={`experience-photo ${className} ${ready ? 'is-ready' : ''}`}>
+    <span className={`photo-wrap ${className} ${ready ? 'is-ready' : ''}`}>
       {!src || failed ? <span className="photo-fallback"><ImageSquare size={30} weight="light" aria-hidden="true" /><span>{fallback}</span></span> : <>
         {!ready && <span className="photo-loading" aria-hidden="true" />}
         <img decoding="async" src={useFallback ? fallbackSrc : src} srcSet={useFallback ? undefined : srcSet} sizes={srcSet ? sizes : undefined} width={width} height={height} alt={alt} loading={eager ? 'eager' : 'lazy'} onLoad={() => setReady(true)} onError={() => {

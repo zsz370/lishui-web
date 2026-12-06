@@ -6,8 +6,6 @@ const root = process.cwd();
 const sourceDirs = [
   { dir: 'public/nodes', widths: [360, 720, 1080] },
   { dir: 'public/assets/catalog', widths: [360, 720, 1080] },
-  // AI 长卷背景与票根底纹需要更宽的档位，桌面首屏按 1600w 供给。
-  { dir: 'public/assets/ai', widths: [640, 960, 1600] },
 ];
 const outputDir = join(root, 'public/assets/display');
 const photos = {};

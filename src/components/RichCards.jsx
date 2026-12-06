@@ -1,50 +1,58 @@
 import { Link } from 'react-router-dom';
-import { ArrowSquareOut, Bed, CalendarBlank, MapPin, MapTrifold, Plus, Star } from '@phosphor-icons/react';
 import { getNode } from '../data/nodes.js';
 import { stayPrice } from '../services/stayPresentation.js';
 import './RichCards.css';
 
+// 工具与模型返回的结构化数据不能直接渲染：只接受字符串/数字，其余一律当作缺失。
+const text = value => (typeof value === 'string' || typeof value === 'number') ? String(value) : '';
+const items = value => Array.isArray(value) ? value.filter(Boolean) : [];
+const webUrl = value => typeof value === 'string' && /^(?:https?:\/\/|\/)/.test(value) ? value : '';
+const dayOf = stop => { const day = Number(stop?.day); return Number.isFinite(day) && day > 0 ? Math.floor(day) : 1; };
+
 function StayCards({ data }) {
-  const hotels = Array.isArray(data?.hotels) ? data.hotels.filter(hotel => hotel && hotel.name).slice(0, 4) : [];
+  const hotels = items(data?.hotels).filter(hotel => text(hotel.name)).slice(0, 4);
   if (!hotels.length) return null;
-  return <section className="rich-card stay-rich" aria-label="住宿查询结果">
-    <header className="rich-card-head"><span><Bed size={17} aria-hidden="true" />住宿候选</span><small>{data.query?.checkInDate || ''}{data.query?.checkOutDate ? ` → ${data.query.checkOutDate}` : ''}</small></header>
-    <div className="stay-card-scroller">{hotels.map((hotel, index) => <article key={`${hotel.name}-${index}`} className="stay-rich-card">
-      <div className="stay-rich-top"><strong>{hotel.name}</strong><span className="stay-price">{stayPrice(hotel)}</span></div>
-      <div className="stay-rich-meta">{hotel.score != null && <span><Star size={13} aria-hidden="true" />{hotel.score}分</span>}{hotel.hotelType && <span>{hotel.hotelType}</span>}{hotel.brandName && <span>{hotel.brandName}</span>}</div>
-      {hotel.address && <p><MapPin size={13} aria-hidden="true" />{hotel.address}</p>}
-      {hotel.url && <a href={hotel.url} target="_blank" rel="noreferrer">查看房型与入住条件<ArrowSquareOut size={13} aria-hidden="true" /></a>}
+  return <section className="rich-result stay-result" aria-label="住宿查询结果">
+    <header className="rich-result-head"><span>住宿候选</span><small>{text(data.query?.checkInDate)}{text(data.query?.checkOutDate) ? ` → ${text(data.query.checkOutDate)}` : ''}</small></header>
+    <div className="stay-rows">{hotels.map((hotel, index) => <article key={`${text(hotel.name)}-${index}`} className="stay-row">
+      <div className="stay-row-top"><strong>{text(hotel.name)}</strong><span className="stay-price">{stayPrice(hotel)}</span></div>
+      <div className="stay-row-meta">{text(hotel.score) && <span>{text(hotel.score)}分</span>}{text(hotel.hotelType) && <span>{text(hotel.hotelType)}</span>}{text(hotel.brandName) && <span>{text(hotel.brandName)}</span>}</div>
+      {text(hotel.address) && <p>{text(hotel.address)}</p>}
+      {webUrl(hotel.url) && <a href={webUrl(hotel.url)} target="_blank" rel="noreferrer">查看房型与入住条件</a>}
     </article>)}</div>
-    <p className="rich-card-note">平台报价会变化，不代表已锁定客房；库存、早餐和取消政策请在详情页确认。</p>
+    <p className="rich-result-note">平台报价会变化，不代表已锁定客房；库存、早餐和取消政策请在详情页确认。</p>
   </section>;
 }
 
 function PlaceCards({ data }) {
-  const places = Array.isArray(data?.places) ? data.places.filter(place => place && place.name).slice(0, 3) : [];
+  const places = items(data?.places).filter(place => text(place.name)).slice(0, 3);
   if (!places.length) return null;
-  return <section className="rich-card place-rich" aria-label="地图地点结果">
-    <header className="rich-card-head"><span><MapPin size={17} aria-hidden="true" />地图定位</span><small>{data.provider || '高德地图'}</small></header>
-    <ul>{places.map((place, index) => <li key={`${place.name}-${index}`}>
-      <div><strong>{place.name}</strong>{place.address && <p>{place.address}</p>}{place.region && <small>{place.region}</small>}</div>
-      {place.url && <a href={place.url} target="_blank" rel="noreferrer" aria-label={`在地图查看${place.name}`}>地图<ArrowSquareOut size={13} aria-hidden="true" /></a>}
+  return <section className="rich-result place-result" aria-label="地图地点结果">
+    <header className="rich-result-head"><span>地图定位</span><small>{text(data.provider) || '高德地图'}</small></header>
+    <ul className="place-rows">{places.map((place, index) => <li key={`${text(place.name)}-${index}`} className="place-row">
+      <div><strong>{text(place.name)}</strong>{text(place.address) && <p>{text(place.address)}</p>}{text(place.region) && <small>{text(place.region)}</small>}</div>
+      {webUrl(place.url) && <a href={webUrl(place.url)} target="_blank" rel="noreferrer" aria-label={`在地图查看${text(place.name)}`}>地图</a>}
     </li>)}</ul>
-    <p className="rich-card-note">地点为本次查询参考，正式入口和实时接驳请以现场指引为准。</p>
+    <p className="rich-result-note">地点为本次查询参考，正式入口和实时接驳请以现场指引为准。</p>
   </section>;
 }
 
 function PlanCard({ plan, onAdopt, pending }) {
-  if (!plan || !Array.isArray(plan.stops) || !plan.stops.length) return null;
-  const days = [...new Set(plan.stops.map(stop => Number(stop.day) || 1))].sort((a, b) => a - b);
-  return <section className="rich-card plan-rich" aria-label="推荐行程">
-    <header className="rich-card-head"><span><MapTrifold size={17} aria-hidden="true" />{plan.title || '推荐行程'}</span><small>{plan.days || days.length}天{plan.nights ? `${plan.nights}晚` : ''}{plan.date ? ` · ${plan.date}` : ''}</small></header>
-    <div className="plan-rich-days">{days.map(day => <section key={day} className="plan-rich-day">
-      <h4><CalendarBlank size={14} aria-hidden="true" />第{day}天</h4>
-      <ol>{plan.stops.filter(stop => (Number(stop.day) || 1) === day).map((stop, index) => {
-        const node = stop.nodeId ? getNode(stop.nodeId) : undefined;
-        return <li key={`${stop.nodeId || 'stop'}-${index}`}><span className="plan-stop-dot" aria-hidden="true" /><div><strong>{node?.name || stop.period || '休息'}</strong><small>{(()=>{const p=stop.period||'',n=stop.note||'';return n&&p&&n.startsWith(p)?n:[p,n].filter(Boolean).join(' · ');})()}</small></div>{node && <Link to={`/nodes/${node.id}`}>名片</Link>}</li>;
+  const stops = items(plan?.stops);
+  if (!stops.length) return null;
+  const days = [...new Set(stops.map(dayOf))].sort((a, b) => a - b);
+  const nights = Number(plan.nights), dayCount = Number(plan.days);
+  return <section className="rich-result plan-result" aria-label="推荐行程">
+    <header className="rich-result-head"><span>{text(plan.title) || '推荐行程'}</span><small>{Number.isInteger(dayCount) && dayCount > 0 ? dayCount : days.length}天{Number.isInteger(nights) && nights > 0 ? `${nights}晚` : ''}{text(plan.date) ? ` · ${text(plan.date)}` : ''}</small></header>
+    <div className="plan-days">{days.map(day => <section key={day} className="plan-day">
+      <h3>第{day}天</h3>
+      <ol>{stops.filter(stop => dayOf(stop) === day).map((stop, index) => {
+        const node = getNode(stop.nodeId);
+        const period = text(stop.period), note = text(stop.note);
+        return <li key={`${text(stop.nodeId) || 'stop'}-${index}`}><div><strong>{node?.name || period || '休息'}</strong><small>{note && period && note.startsWith(period) ? note : [period, note].filter(Boolean).join(' · ')}</small></div>{node && <Link to={`/nodes/${node.id}`}>名片</Link>}</li>;
       })}</ol>
     </section>)}</div>
-    {onAdopt && <button type="button" className="rich-plan-adopt" disabled={pending} onClick={() => onAdopt(plan)}><Plus size={15} aria-hidden="true" />用这份推荐生成行程</button>}
+    {onAdopt && <button type="button" className="text-link rich-plan-adopt" disabled={pending} onClick={() => onAdopt(plan)}>用这份推荐生成行程</button>}
   </section>;
 }
 

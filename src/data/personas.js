@@ -9,7 +9,7 @@ export const host = {
   portrait: '/assets/personas/transparent/01_huaiyuanjie-poster.webp',
   avatar: '/assets/personas/transparent/01_huaiyuanjie-avatar.webp',
   motionPoster: '/assets/personas/transparent/01_huaiyuanjie-poster.webp',
-  portraitMotion: {idle:'/assets/personas/transparent/01_huaiyuanjie-idle.webm',speaking:'/assets/personas/transparent/01_huaiyuanjie-speaking.webm'},
+  dock: '/assets/personas/transparent/01_huaiyuanjie-dock.webp',
 };
 export const personas = [host];
 export const getPersona = (id = HOST_ID) => id === HOST_ID ? host : undefined;

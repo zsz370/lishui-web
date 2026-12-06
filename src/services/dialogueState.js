@@ -40,7 +40,7 @@ function normalizePlanning(raw={}) {
 // These are original user statements, not model-authored summaries or fact evidence.
 export function applyDialogueState(input, raw) {
   const state=normalizeDialogueState(raw);
-  const history=[...(input.history||[])];
+  const history=[...(Array.isArray(input.history)?input.history:[])];
   const anchors=state.anchors.filter(x=>!history.some(item=>item.role==='user'&&item.content===x.content)).map(x=>({role:'user',content:x.content}));
   const scoped={...input,dialogueState:state,preferences:{...state.preferences,...input.preferences}};
   return {...scoped,history:requestHistory([...anchors,...history],scoped)};
@@ -85,9 +85,10 @@ export function rememberDialogueAnswer(raw,reply,question) {
   if(reply?.contextState?.version===1&&reply.contextState.sequence===state.sequence)return normalizeDialogueState(reply.contextState);
   if(isSocialQuestion(question)||calendarQuestion(question)||reply?.incomplete||['unavailable','casual'].includes(reply?.kind))return state;
   const candidates=mentionedPlaces(visibleAnswerText(reply)).positive.map(node=>node.id).filter(id=>!state.rejectedIds.includes(id));
-  const pendingFields=(reply.choiceGroups||[]).map(group=>group.id);
+  const pendingFields=(Array.isArray(reply?.choiceGroups)?reply.choiceGroups:[]).filter(group=>group&&typeof group.id==='string').map(group=>group.id);
   const ordinalFocus=/第[一二三四五六七八九十\d]+(?:个|处|站)/.test(question)&&candidates.every(id=>state.topicIds.includes(id));
+  const hotels=Array.isArray(reply?.stayData?.hotels)?reply.stayData.hotels:[];
   return normalizeDialogueState({...state,pendingFields,
-    ...(reply.stayData?.hotels?{lastHotels:reply.stayData.hotels.map(hotel=>hotel.name)}:{}),
+    ...(hotels.length?{lastHotels:hotels.map(hotel=>hotel?.name).filter(name=>typeof name==='string'&&name.length<=120)}:{}),
     ...(candidates.length?(state.task==='knowledge'?{topicIds:ordinalFocus?state.topicIds:candidates}:{candidateIds:candidates}):{})});
 }

@@ -1,13 +1,14 @@
-.account-avatar { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; border-radius:50%; overflow:hidden; background:var(--site-surface); color:var(--site-ink); vertical-align:middle; }
-.account-avatar>img { display:block; width:100%; height:100%; object-fit:cover; }
-.account-avatar>span { font-size:inherit; font-weight:500; }
-.account-avatar-picker { min-width:0; border:0; }
-.account-avatar-picker legend { font-size:var(--site-fs-note); margin-bottom:14px; }
-.account-avatar-picker>div { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; }
-.account-avatar-picker button { display:flex; flex-direction:column; align-items:center; gap:8px; padding:10px 4px; min-height:44px; border:1px solid transparent; border-radius:8px; }
-.account-avatar-picker button[aria-pressed='true'] { border-color:var(--site-ink); background:var(--site-surface); }
-.account-avatar-picker button>span:last-child { font-size:var(--site-fs-note); line-height:1.5; }
-.account-avatar-picker button:focus-visible { outline:2px solid var(--site-ink); outline-offset:2px; }
-.account-profile-actions { display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
-.desktop-nav .account-avatar { margin-right:7px; }
-@media(max-width:600px) { .account-avatar-picker>div { grid-template-columns:repeat(3,minmax(0,1fr)); } .account-profile-actions { gap:12px; } .app-shell .account-profile { flex-wrap:wrap; } }
+/* 账号头像：方形裁切，无圆角。规范见 DESIGN.md。 */
+.account-avatar { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; background: var(--paper-deep); color: var(--ink); vertical-align: middle; }
+.account-avatar > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.account-avatar > span { font-family: var(--serif); font-size: inherit; font-weight: 500; }
+.account-avatar-picker { min-width: 0; margin: 0; padding: 0; border: 0; }
+.account-avatar-picker legend { padding: 0; margin-bottom: 12px; font-size: var(--fs-small); color: var(--ink-soft); }
+.account-avatar-picker > div { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.account-avatar-picker button { display: grid; gap: 8px; justify-items: center; min-height: 44px; padding: 8px 0; border-bottom: 1px solid transparent; }
+.account-avatar-picker button[aria-pressed='true'] { border-bottom-color: var(--ink); }
+.account-avatar-picker button > span:last-child { font-size: var(--fs-small); line-height: 1.5; }
+.desktop-nav .account-avatar { margin-right: 7px; }
+@media (max-width: 600px) {
+  .account-avatar-picker > div { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

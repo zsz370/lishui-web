@@ -6,7 +6,7 @@ export default function NodeVisitGuide({ nodeId }) {
   const guide = getVisitGuide(nodeId);
   if (!guide) return null;
   return <section className="node-visit-guide" aria-label="游览前确认">
-    <p className="section-overline">把介绍变成自己的安排</p>
+    <p className="eyebrow">把介绍变成自己的安排</p>
     <h2>出发前，先确认这几件事</h2>
     <div className="visit-guide-items">{guide.items.map(({ label, question, qa }) => <details key={question}>
       <summary><span>{label}</span><span>{question}</span></summary>

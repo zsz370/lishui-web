@@ -1,13 +1,15 @@
-.visitor-dialog { box-sizing:border-box; width:min(560px,calc(100% - 32px)); max-height:85dvh; margin:auto; padding:0; border:1px solid var(--site-line); border-radius:12px; color:var(--site-ink); background:var(--site-card); box-shadow:0 18px 70px #20332c30; }
-.visitor-dialog::backdrop { background:#20332c70; }
-.visitor-dialog>header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 20px; border-bottom:1px solid var(--site-line); }
-.visitor-dialog>header h2 { font-size:var(--site-fs-card-title); line-height:1.5; font-weight:500; }
-.visitor-dialog>header button { display:grid; place-items:center; flex-shrink:0; min-width:44px; min-height:44px; border-radius:6px; }
-.visitor-dialog button:focus-visible,.visitor-dialog a:focus-visible { outline:2px solid var(--site-ink); outline-offset:3px; }
-.visitor-dialog-content { padding:22px; }
-.visitor-dialog-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
-.visitor-dialog-actions button { min-height:44px; padding:10px 16px; border:1px solid #879c7d; border-radius:6px; }
-.visitor-dialog-actions button:first-child { color:var(--site-on-ink); background:var(--site-ink); }
-.visitor-dialog-actions button:disabled { opacity:.5; }
-.visitor-dialog p { font-size:var(--site-fs-note); line-height:1.9; }
-@media(max-width:600px) { .visitor-dialog-content { padding:18px; } .visitor-dialog>header { padding:12px 16px; } }
+/* 浮层：纸底、细线、无圆角、无投影。规范见 DESIGN.md。 */
+.visitor-dialog { box-sizing: border-box; width: min(560px, calc(100% - 32px)); max-height: 85dvh; margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 0; color: var(--ink); background: var(--paper); }
+.visitor-dialog::backdrop { background: color-mix(in srgb, var(--ink) 28%, transparent); }
+.visitor-dialog > header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; border-bottom: 1px solid var(--line); }
+.visitor-dialog > header h2 { font-size: var(--fs-title); line-height: 1.25; font-weight: 500; }
+.visitor-dialog > header button { display: grid; place-items: center; flex-shrink: 0; min-width: 44px; min-height: 44px; }
+.visitor-dialog-content { padding: 24px; }
+.visitor-dialog-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; margin-top: 24px; }
+.visitor-dialog-actions button { min-height: 44px; padding: 8px 0; border-bottom: 1px solid var(--ink); }
+.visitor-dialog-actions button:first-child { padding: 12px 28px; background: var(--ink); color: var(--on-ink); border-bottom-color: var(--ink); letter-spacing: .1em; }
+.visitor-dialog-actions button:disabled { color: var(--ink-soft); background: var(--paper-deep); border-bottom-color: var(--line); cursor: default; }
+@media (max-width: 600px) {
+  .visitor-dialog-content { padding: 20px; }
+  .visitor-dialog > header { padding: 16px 20px; }
+}

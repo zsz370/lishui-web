@@ -1,12 +1,13 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useDesignReview } from '../data/designReview.jsx';
 import { responsiveHero } from '../data/responsiveMedia.js';
 import RegistrationLinks from '../components/RegistrationLinks.jsx';
 import { shouldShowEntrance, ENTRANCE_DURATION } from './introPolicy.js';
-import { ENTRANCE_SCENES, ENTRANCE_SCENE_INTERVAL, readyEntranceScenes, nextEntranceScene, shouldRotateEntrance } from './introPolicy.js';
+import { RevealLines } from '../components/Reveal.jsx';
 import './EntranceCover.css';
 
-export default function EntranceCover({ preview = false, enabled = true, simulatePhotoFailure = false }) {
+// 进入页：一幅全出血图 + 一行字 + 一个入口，不轮播、不叠信息条。
+export default function EntranceCover({ preview = false, enabled = true }) {
   const { setEntryActive } = useDesignReview();
   const [open, setOpen] = useState(() => shouldShowEntrance({
     enabled,
@@ -17,12 +18,6 @@ export default function EntranceCover({ preview = false, enabled = true, simulat
     replay: preview,
   }));
   const [leaving, setLeaving] = useState(false);
-  const [scene, setScene] = useState('lakeside');
-  const [loaded, setLoaded] = useState([]);
-  const [failed, setFailed] = useState([]);
-  const [visible, setVisible] = useState(() => !document.hidden);
-  const [reduced, setReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  const ready = useMemo(() => readyEntranceScenes(loaded, failed), [loaded, failed]);
   const dialog = useRef(null);
   const timer = useRef(null);
   const finishing = useRef(false);
@@ -48,30 +43,7 @@ export default function EntranceCover({ preview = false, enabled = true, simulat
     };
   }, [open, setEntryActive]);
 
-  useEffect(() => {
-    if (!open) return undefined;
-    const media = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const updateVisibility = () => setVisible(!document.hidden);
-    const updateMotion = () => setReduced(media.matches);
-    document.addEventListener('visibilitychange', updateVisibility);
-    media.addEventListener('change', updateMotion);
-    updateVisibility();
-    return () => {
-      document.removeEventListener('visibilitychange', updateVisibility);
-      media.removeEventListener('change', updateMotion);
-    };
-  }, [open]);
-
-  useEffect(() => {
-    if (!open || leaving) return undefined;
-    if (ready.length && !ready.includes(scene)) {
-      setScene(nextEntranceScene(scene, ready));
-      return undefined;
-    }
-    if (!shouldRotateEntrance({ open, leaving, visible, reduced, ready })) return undefined;
-    const rotation = setTimeout(() => setScene(current => nextEntranceScene(current, ready)), ENTRANCE_SCENE_INTERVAL);
-    return () => clearTimeout(rotation);
-  }, [open, leaving, scene, ready, visible, reduced]);
+  useEffect(() => () => clearTimeout(timer.current), []);
 
   function finish() {
     setOpen(false);
@@ -97,30 +69,17 @@ export default function EntranceCover({ preview = false, enabled = true, simulat
   }
 
   if (!open) return null;
+  const photo = responsiveHero.lakeside;
   return <dialog ref={dialog} className={'entrance-dialog' + (leaving ? ' is-leaving' : '')}
     aria-labelledby="entrance-title" aria-modal="true"
     onCancel={event => { event.preventDefault(); leave(false); }}>
-    <div className={'entrance-landscape' + (failed.length === ENTRANCE_SCENES.length ? ' is-photo-failed' : '')} aria-hidden="true">
-      {ENTRANCE_SCENES.map(id => {
-        const photo = simulatePhotoFailure ? { src: '/assets/entrance-preview-missing.webp' } : responsiveHero[id];
-        return <img key={id} src={photo.src} srcSet={photo.srcSet} sizes="100vw" alt=""
-          data-scene={id} className={scene === id && ready.includes(id) ? 'is-current' : ''}
-          fetchpriority={id === 'lakeside' ? 'high' : 'auto'}
-          onLoad={() => setLoaded(previous => previous.includes(id) ? previous : [...previous, id])}
-          onError={() => setFailed(previous => previous.includes(id) ? previous : [...previous, id])} />;
-      })}
-    </div>
+    <img className="entrance-photo" src={photo.src} srcSet={photo.srcSet} sizes="100vw" alt="" fetchpriority="high" />
     <div className="entrance-content">
-      <p>遇见美溧</p>
-      <h1 id="entrance-title">山水之间<br />遇见美溧</h1>
-      <span>在秦淮源头，寻一段山水与烟火</span>
-      <button ref={enter} type="button" className="entrance-enter" onClick={() => leave(true)} disabled={leaving}>
-        进入溧水
-      </button>
+      <RevealLines as="h1" id="entrance-title" lines={['山水之间', '遇见美溧']} />
+      <p>在秦淮源头，寻一段山水与烟火</p>
+      <button ref={enter} type="button" className="enter-button" onClick={() => leave(true)} disabled={leaving}>进入溧水</button>
     </div>
-    <div className="entrance-bottom"><span>南京溧水文旅数字导游</span>
-      <RegistrationLinks className="entrance-records" />
-      <button type="button" onClick={() => leave(false)}>跳过开场</button>
-    </div>
+    <RegistrationLinks className="entrance-records" />
+    <button type="button" className="entrance-skip" onClick={() => leave(false)}>跳过开场</button>
   </dialog>;
 }

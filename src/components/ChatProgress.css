@@ -1,1 +1,82 @@
+/* 问淮源姐对话：左栏对话、右栏角色，消息之间只有一条细线。规范见 DESIGN.md。 */
+.guide-conversation { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; align-items: start; }
 
+/* —— 右栏角色：无边框、无背景 —— */
+.guide-presence { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.guide-presence .guide-portrait { width: 100%; }
+.guide-presence .guide-media, .guide-presence .photo-wrap { display: block; }
+.guide-presence .guide-portrait img { width: 100%; height: auto; }
+.guide-presence h2 { font-size: var(--fs-title); }
+.guide-presence p, .guide-presence small { font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-presence.is-speaking p { color: var(--ink); }
+.guide-presence .portrait-motion-toggle { justify-self: start; }
+
+/* —— 左栏对话 —— */
+.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: clamp(520px, calc(100dvh - 320px), 760px); }
+.guide-dialogue-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; flex-shrink: 0; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-dialogue-tools { display: flex; align-items: center; gap: 24px; }
+.guide-dialogue-messages { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior-y: auto; overflow-anchor: none; -webkit-overflow-scrolling: touch; }
+.guide-dialogue-messages > div > * { padding: 28px 0; }
+.guide-dialogue-messages > div > * + * { border-top: 1px solid var(--line); }
+.guide-dialogue-messages > div > .guide-response-draft { padding: 0; }
+.guide-response-draft > * { padding: 28px 0; }
+.guide-response-draft > * + * { border-top: 1px solid var(--line); }
+
+.guide-chat-welcome { display: grid; gap: 16px; justify-items: start; }
+.guide-chat-welcome h2 { font-size: var(--fs-title); }
+.guide-chat-welcome p { max-width: var(--measure); color: var(--ink-soft); }
+.guide-chat-welcome > div { display: grid; justify-items: start; }
+.guide-chat-welcome button { min-height: 44px; text-align: left; text-decoration: underline; text-underline-offset: 4px; }
+
+.guide-user-message { font-family: var(--serif); white-space: pre-wrap; }
+.guide-assistant-message { display: grid; gap: 12px; min-width: 0; }
+.guide-assistant-message > * { min-width: 0; }
+.guide-message-author { font-size: var(--fs-small); letter-spacing: .1em; color: var(--ink-soft); }
+.guide-message-text { max-width: var(--measure); white-space: pre-wrap; }
+.guide-detail-title { font-family: var(--serif); }
+.guide-stream-state { font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-speech-caption { max-width: var(--measure); padding-left: 16px; border-left: 1px solid var(--accent); font-family: var(--serif); color: var(--ink-soft); }
+
+/* —— 追问选项、相关主题与继续提问：下划线文字链接 —— */
+.guide-choice-groups { display: grid; gap: 24px; }
+.guide-choice-group { min-width: 0; margin: 0; padding: 0; border: 0; }
+.guide-choice-group legend { padding: 0; margin-bottom: 4px; }
+.guide-choice-group > div, .guide-follow-up { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.guide-choice-group button, .guide-follow-up button, .guide-related-topics button { min-height: 44px; text-align: left; text-decoration: underline; text-underline-offset: 4px; }
+.guide-choice-group button:disabled, .guide-choice-group button[aria-disabled="true"], .guide-follow-up button:disabled, .guide-follow-up button[aria-disabled="true"], .guide-related-topics button:disabled, .guide-related-topics button[aria-disabled="true"] { color: var(--ink-soft); text-decoration: none; cursor: default; }
+.guide-choice-group form { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 24px; margin-top: 8px; }
+.guide-choice-group label { display: grid; gap: 4px; font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-choice-group input { width: 170px; min-height: 44px; padding: 8px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; font: inherit; color: var(--ink); }
+
+.guide-related-topics { display: grid; gap: 16px; }
+.guide-related-topics section { display: grid; justify-items: start; }
+.guide-related-topics h3 { font-size: var(--fs-body); font-weight: 500; }
+.guide-related-topics h3 a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+
+.guide-answer-actions, .guide-answer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; }
+.guide-answer-actions button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+.guide-answer-actions small { font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-answer-links a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 4px; }
+
+.guide-query-state { display: grid; gap: 8px; justify-items: start; font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-query-state button { min-height: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.guide-new-content { align-self: start; flex-shrink: 0; }
+.guide-retry { display: flex; flex-shrink: 0; padding-top: 8px; }
+.guide-retry button { min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+
+/* —— 输入：只有下边线 —— */
+.guide-composer { display: flex; align-items: flex-end; gap: 16px; flex-shrink: 0; margin-top: 16px; border-bottom: 1px solid var(--ink); }
+.guide-composer textarea { flex: 1; min-width: 0; min-height: 56px; padding: 12px 0; border: 0; border-radius: 0; background: transparent; font: inherit; color: inherit; resize: none; }
+.guide-composer .guide-send { flex-shrink: 0; min-width: 48px; padding: 12px 14px; }
+.guide-input-note { flex-shrink: 0; margin-top: 8px; font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-input-note.is-storage-error { color: var(--ink); }
+
+@media (max-width: 767px) {
+  .guide-conversation { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  /* 手机端让对话随内容自然展开，由页面滚动，避免开场白被内部滚动截断 */
+  .guide-dialogue { height: auto; }
+  .guide-dialogue-messages { overflow: visible; }
+  .guide-presence { order: -1; grid-template-columns: 72px minmax(0, 1fr); gap: 4px 16px; align-items: end; }
+  .guide-presence .guide-portrait { grid-column: 1; grid-row: 1 / span 4; width: 72px; }
+  .guide-presence h2, .guide-presence p, .guide-presence small, .guide-presence .portrait-motion-toggle { grid-column: 2; }
+}

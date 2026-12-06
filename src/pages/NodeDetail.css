@@ -1,0 +1,33 @@
+/* 风物名片：干净大图 + 标题 + 窄栏正文 + 出处；相关风物为目录行。规范见 DESIGN.md。 */
+.node-detail-missing { display: grid; gap: 24px; justify-items: start; }
+
+.node-detail-figure { margin-block: 40px 0; }
+.node-detail-figure .photo-wrap { display: block; }
+.node-detail-figure .photo-wrap img { width: 100%; height: auto; aspect-ratio: var(--ratio-wide); object-fit: cover; }
+.node-detail-figure figcaption { max-width: 1280px; margin: 8px auto 0; padding-inline: var(--gutter); }
+
+.node-detail-title { margin-top: 56px; }
+.node-detail-body { display: grid; gap: 24px; max-width: var(--measure); }
+.node-detail-description { display: grid; gap: 16px; }
+.node-detail-reading { display: grid; gap: 12px; padding-top: 24px; border-top: 1px solid var(--line); }
+.node-detail-reading h2 { font-size: var(--fs-title); }
+.node-detail-reading p { color: var(--ink-soft); }
+
+.node-detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; padding-top: 8px; }
+
+.node-detail-extra,
+.node-detail-sources { border-bottom: 1px solid var(--line); }
+.node-detail-extra summary,
+.node-detail-sources summary { padding: 20px 0; cursor: pointer; }
+.node-detail-extra > p,
+.node-detail-extra > ul { display: grid; gap: 8px; padding-bottom: 20px; color: var(--ink-soft); }
+.node-detail-sources { display: grid; gap: 8px; justify-items: start; }
+.node-detail-sources .text-link { overflow-wrap: anywhere; }
+
+.node-detail-related .catalog-body { display: grid; gap: 8px; }
+
+@media (max-width: 767px) {
+  .node-detail-figure { margin-top: 32px; }
+  .node-detail-title { margin-top: 40px; }
+  .node-detail-actions { gap: 20px; }
+}

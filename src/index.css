@@ -2,50 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
-.offline-demo-notice { border: 1px solid rgb(var(--site-ink-rgb) / 0.15); border-left: 3px solid #4f724d; border-radius: var(--site-radius-sm); padding: 14px 18px; margin-bottom: 24px; background: #edf2ea; color: #284532; font-size: var(--site-fs-num); line-height: 1.9; box-shadow: var(--site-shadow-sm); }
-.offline-demo-notice strong { font-weight: 600; }
+/* 离线演示提示：与全站一致的纸底与细线。 */
+.offline-demo-notice { margin: 0 var(--gutter); padding: 24px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: var(--fs-small); line-height: 1.9; }
+.offline-demo-notice strong { display: block; color: var(--ink); font-family: var(--serif); font-size: var(--fs-body); font-weight: 500; }
 
-html,
-body,
-#root {
-  height: 100%;
-}
-
-body {
-  font-family: var(--site-sans);
-  background: var(--site-paper);
-  color: var(--site-ink);
-  font-variant-numeric: tabular-nums;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-}
-
-.font-cn {
-  font-family: var(--site-serif);
-}
-
-.card { @apply bg-white/85 backdrop-blur rounded-xl shadow-sm border border-ls-ink/10 overflow-hidden; }
-
-.tag { @apply inline-block px-2 py-0.5 text-xs rounded-full; }
-.tag-gj { @apply bg-red-100 text-red-800; }
-.tag-sj { @apply bg-amber-100 text-amber-800; }
-.tag-shi { @apply bg-sky-100 text-sky-800; }
-.tag-plain { @apply bg-slate-100 text-slate-700; }
-
-/* 图片：统一裁切比例、出血与图注。比例通过 --photo-ratio 传入，默认不改变现有高度。 */
+/* 图片：统一裁切比例与图注；比例通过 --photo-ratio 传入。 */
 .photo-frame { display: block; aspect-ratio: var(--photo-ratio, auto); height: auto; }
-.photo-bleed { margin-inline: calc(var(--app-gutter) * -1); }
-.photo-caption { margin-top: 8px; color: var(--site-muted); font-size: var(--site-fs-label); line-height: 1.7; }
+.photo-caption { margin-top: 8px; color: var(--ink-soft); font-size: var(--fs-small); line-height: 1.7; }
 .detail-photo-figure { margin: 0; }
 
-/* AI 生成素材标注：压在图片右下角，小字。 */
-.ai-credit { position: absolute; right: 12px; bottom: 8px; color: var(--site-on-ink); font-size: var(--site-fs-label); line-height: 1.6; text-shadow: 0 1px 2px rgb(var(--site-ink-rgb) / 0.45); pointer-events: none; }
-
-/* 票根：撕线 + 编号 + 条码装饰（空元素配伪元素，装饰性内容不进无障碍树） */
-.ticket-stub { position: relative; display: block; height: 40px; margin-top: 16px; }
-.ticket-stub::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: repeating-linear-gradient(90deg, var(--site-line-strong) 0 6px, transparent 6px 12px); }
-.ticket-stub::after { content: attr(data-ticket); position: absolute; left: 0; right: 0; top: 1px; height: 39px; display: flex; align-items: center; color: var(--site-muted); font-size: var(--site-fs-num); letter-spacing: 0.08em; background: repeating-linear-gradient(90deg, var(--site-ink) 0 1px, transparent 1px 3px) right center / 88px 16px no-repeat; }
-.ticket-paper { background-color: var(--site-card); border: 1px solid var(--site-line); border-radius: var(--site-radius-card); }
-.ticket-stamp::after { content: attr(data-stamp); position: absolute; right: 12px; top: 12px; padding: 3px 10px; border: 2px solid var(--site-accent); border-radius: var(--site-radius-full); color: var(--site-accent-strong); background-color: var(--site-card); font-size: var(--site-fs-label); letter-spacing: 0.12em; transform: rotate(-6deg); }
-.ticket-note { margin-top: 10px; color: var(--site-muted); font-size: var(--site-fs-label); }
+.page-loading { padding: var(--space-section) var(--gutter); color: var(--ink-soft); }

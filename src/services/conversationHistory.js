@@ -15,13 +15,14 @@ export async function changeConversationArchive(request, id, archived, active = 
 
 export function updateConversationLists(lists, changed) {
   const recent = items => items.sort((a, b) => String(b.updated_at).localeCompare(String(a.updated_at)));
-  const conversations = lists.conversations.filter(item => item.id !== changed.id);
-  const deletedConversations = lists.deletedConversations.filter(item => item.id !== changed.id);
+  const source = value => Array.isArray(value) ? value.filter(item => item && item.id) : [];
+  const conversations = source(lists.conversations).filter(item => item.id !== changed.id);
+  const deletedConversations = source(lists.deletedConversations).filter(item => item.id !== changed.id);
   (changed.archived_at ? deletedConversations : conversations).push(changed);
   return { conversations: recent(conversations), deletedConversations: recent(deletedConversations) };
 }
 
-export const missingCurrentConversation = (journal, conversations) => Boolean(journal.conversationId && !conversations.some(item => item.id === journal.conversationId));
+export const missingCurrentConversation = (journal, conversations) => Boolean(journal.conversationId && !(Array.isArray(conversations) ? conversations : []).some(item => item?.id === journal.conversationId));
 
 export async function purgeConversation(request, id, active = () => true) {
   if (!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(id || '')) throw Error('对话编号格式不正确。');

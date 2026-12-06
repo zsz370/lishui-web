@@ -1,0 +1,13 @@
+/* 问淮源姐页：一句标题、工具链接与对话。规范见 DESIGN.md。 */
+.guide-page { max-width: 1280px; margin: 0 auto; padding: 72px var(--gutter) var(--space-section); }
+.guide-page-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 64px; align-items: end; margin-bottom: 56px; }
+.guide-page-head .lead { margin-top: 16px; }
+.guide-page-tools { display: flex; flex-wrap: wrap; gap: 0 32px; }
+
+.guide-context { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-size: var(--fs-small); color: var(--ink-soft); }
+.guide-context button { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 767px) {
+  .guide-page { padding-top: 48px; }
+  .guide-page-head { grid-template-columns: minmax(0, 1fr); margin-bottom: 32px; }
+}

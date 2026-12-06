@@ -18,7 +18,7 @@ export default function DateField({ id, label, value, onChange, min, max }) {
   }
 
   const message = touched || parseDateInput(draft) !== null ? dateInputError(draft, { min, max }) : '';
-  return <div className="plan-field date-field">
+  return <div className="field date-field">
     <label htmlFor={id}>{label}</label>
     <div className="date-field-control">
       <input id={id} type="text" inputMode="numeric" autoComplete="off"

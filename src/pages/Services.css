@@ -1,0 +1,55 @@
+/* 出行服务页：一句 + 分栏内容；无卡片、无渐变。规范见 DESIGN.md。 */
+.services-menu { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.services-menu a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-soft); border-bottom: 1px solid transparent; }
+.services-menu a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.services-menu a.is-selected { color: var(--ink); border-bottom-color: var(--ink); }
+
+.services-info { display: grid; gap: 40px; }
+.services-reading { display: grid; gap: 32px; justify-items: start; }
+.services-points { width: 100%; border-top: 1px solid var(--line); }
+.services-points li { padding: 20px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+.services-block { display: grid; gap: 12px; justify-items: start; }
+.services-block h4 { font-family: var(--serif); font-size: var(--fs-body); font-weight: 500; }
+.services-phrases { width: 100%; border-top: 1px solid var(--line); }
+.services-phrases p { display: grid; gap: 4px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.services-phrases strong { font-family: var(--serif); font-weight: 500; }
+.services-phrases span { color: var(--ink-soft); font-size: var(--fs-small); }
+.services .note a { text-decoration: underline; text-underline-offset: 4px; }
+
+/* 天气 */
+.weather-panel { display: grid; gap: 32px; }
+.weather-live { display: grid; gap: 24px; }
+.weather-live > .text-link { justify-self: start; }
+.weather-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 24px 40px; }
+.weather-toolbar .field { flex: 1; min-width: 200px; }
+.weather-current { display: grid; gap: 8px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+.weather-current span { color: var(--ink-soft); font-size: var(--fs-small); letter-spacing: .1em; }
+.weather-current strong { font-family: var(--serif); font-size: var(--fs-title); font-weight: 500; line-height: 1.25; }
+.weather-error { display: grid; gap: 16px; justify-items: start; }
+.weather-error h3 { font-size: var(--fs-title); }
+.weather-days { border-top: 1px solid var(--line); }
+.weather-day { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.weather-day > span { min-width: 72px; font-family: var(--serif); }
+.weather-day > strong { flex: 1; font-weight: 500; }
+.weather-day > p { font-family: var(--serif); }
+.weather-day > small { color: var(--ink-soft); }
+
+/* 住宿 */
+.stay-planner { display: grid; gap: 32px; }
+.stay-planner .services-block p { color: var(--ink-soft); }
+.stay-form { display: grid; gap: 32px; justify-items: start; }
+.stay-fields { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
+.stay-results { display: grid; gap: 24px; }
+.stay-results h4 { font-family: var(--serif); font-size: var(--fs-title); font-weight: 500; }
+.stay-results ol { border-top: 1px solid var(--line); }
+.stay-results li { display: grid; gap: 8px; justify-items: start; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.stay-results li > span { font-family: var(--serif); color: var(--ink-soft); }
+.stay-results h5 { margin: 0; font-family: var(--serif); font-size: var(--fs-title); font-weight: 500; line-height: 1.25; }
+.stay-results li p { color: var(--ink-soft); }
+.stay-results li small { color: var(--ink-soft); font-size: var(--fs-small); }
+.stay-results li a { min-height: 44px; display: inline-flex; align-items: center; border-bottom: 1px solid var(--ink); }
+.stay-results li a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+@media (max-width: 767px) {
+  .stay-fields { grid-template-columns: minmax(0, 1fr); }
+}

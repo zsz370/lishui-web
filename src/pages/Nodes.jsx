@@ -1,20 +1,16 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ArrowLeft, MagnifyingGlass, X, BookOpen } from '@phosphor-icons/react';
 import { nodes, getNode } from '../data/nodes.js';
 import { topics, getTopic, getGroup, belongsToTopic, collectionUrl, detailUrl } from '../data/collections.js';
-import { getPersona, guideUrl } from '../data/personas.js';
+import { getPersona, guideLink } from '../data/personas.js';
 import { useItinerary } from '../data/store.jsx';
 import Photo from '../components/Photo.jsx';
-import { nodePhotos } from '../data/nodeMedia.js';
-import TopicIcon from '../components/TopicIcon.jsx';
-import GuideAvatar from '../components/GuideAvatar.jsx';
-import ServiceShortcuts from '../components/ServiceShortcuts.jsx';
-import PageGuide from '../components/PageGuide.jsx';
+import NodeCard from '../components/NodeCard.jsx';
 import { matchesNode, nodeSearchRank } from '../services/nodeSearch.js';
 import { useSearchDraft } from '../services/useSearchDraft.js';
+import './Nodes.css';
 
-
+// 发现溧水：顶部一句 + 类别目录行 + 画册式分栏（左图右文，每组一行）。规范见 DESIGN.md。
 export default function Nodes() {
   const [params, setParams] = useSearchParams();
   const topic = getTopic(params.get('topic'));
@@ -26,7 +22,7 @@ export default function Nodes() {
   const results = useMemo(() => {
     const keyword = query.trim().toLowerCase();
     if (!keyword) return [];
-    return nodes.filter(node => matchesNode(node,keyword)).sort((a,b)=>nodeSearchRank(b,keyword)-nodeSearchRank(a,keyword));
+    return nodes.filter(node => matchesNode(node, keyword)).sort((a, b) => nodeSearchRank(b, keyword) - nodeSearchRank(a, keyword));
   }, [query]);
   const updateQuery = (value) => {
     const next = new URLSearchParams(params);
@@ -36,7 +32,6 @@ export default function Nodes() {
   const search = useSearchDraft(query, updateQuery);
   const selectedNodes = (group?.nodeIds || []).map(getNode).filter(Boolean);
   const primary = selectedNodes[0];
-
   const guide = getPersona(primary?.expert || group?.expert);
   const primaryLink = primary ? detailUrl(primary.id, topic.id, group.id) : '/nodes';
   const searchDetailUrl = (nodeId) => {
@@ -44,59 +39,136 @@ export default function Nodes() {
     if (topic) origin.set('from', topic.id);
     return `/nodes/${nodeId}?${origin}`;
   };
+  const directory = nodes.filter(node => belongsToTopic(node, topic));
+  const joinAction = (node) => <button type="button" className="text-link" onClick={() => add(node.id)} disabled={has(node.id)}>{has(node.id) ? '已加入我的行程' : '+ 加入我的行程'}</button>;
 
   return (
-    <div className="explore-page">
-      <div className="explore-heading">
-        <div><p className="section-overline">跟着心意，认识溧水</p><h1>{topic ? topic.name : '探索溧水'}</h1><p>{topic ? topic.description : '先选一个主题。山水、乡味与故事，慢慢遇见。'}</p><a className="page-guide-jump" href="#explore-guide">让导游帮我选</a></div>
-        <div className="explore-search"><label className="sr-only" htmlFor="explore-query">搜索想去的地方或想尝的味道</label><MagnifyingGlass size={20} aria-hidden="true" /><input id="explore-query" type="search" autoComplete="off" value={search.value} onChange={search.onChange} onCompositionStart={search.onCompositionStart} onCompositionEnd={search.onCompositionEnd} />{search.value && <button type="button" aria-label="清空搜索" onClick={search.clear}><X size={16} aria-hidden="true" /></button>}</div>
-      </div>
-
-      <nav className="explore-topic-tabs" aria-label="探索栏目">
-        <Link to="/atlas"><BookOpen size={18} aria-hidden="true" />翻阅图鉴</Link>
-        <Link to="/nodes" className={!topic ? 'is-selected' : ''} aria-current={!topic ? 'page' : undefined}>全部栏目</Link>
-        {topics.map((item) => <Link key={item.id} to={collectionUrl(item.id)} className={topic?.id === item.id ? 'is-selected' : ''} aria-current={topic?.id === item.id ? 'page' : undefined}><TopicIcon name={item.icon} size={18} />{item.name}</Link>)}
-      </nav>
-
-      {query.trim() ? <section className="search-results" aria-label="搜索结果" aria-live="polite">
-        <div className="section-heading"><h2>找到 {results.length} 处相关内容</h2><button type="button" onClick={() => updateQuery('')}>回到栏目</button></div>
-        {results.length === 0 ? <div className="experience-empty"><MagnifyingGlass size={36} weight="light" aria-hidden="true" /><h2>暂时没有找到这段关键词</h2><p>试试“湖”“糕点”或一个地点的名字。</p><button type="button" className="experience-button" onClick={() => updateQuery('')}>按栏目慢慢逛</button></div> : <>
-          <div className="search-result-list">{results.slice(0, limit).map((node) => <Link key={node.id} to={searchDetailUrl(node.id)}><Photo src={nodePhotos[node.id]} alt={node.name}/><span className="result-category">{node.cat}</span><div><h3>{node.name}</h3><p>{node.summary}</p></div></Link>)}</div>
-          {results.length > limit && <button type="button" className="explore-more" onClick={() => setLimit((value) => value + 6)}>查看更多搜索结果</button>}
-        </>}
-      </section> : !topic ? <>
-        <div className="topic-overview">{topics.map((item, index) => <Link key={item.id} className={`topic-cover topic-cover-${index}`} to={collectionUrl(item.id)}>
-          <Photo src={item.cover} alt={`${item.name}栏目代表照片`} eager={index < 2} />
-          <div className="topic-cover-copy"><p>{item.eyebrow}</p><h2>{item.name}</h2><span>{item.description}</span><span className="topic-cover-action">走进这个栏目</span></div>
-        </Link>)}</div>
-        <ServiceShortcuts compact />
-        <div className="explore-soft-note"><p>不用一次看完所有风景。</p><span>选一个喜欢的栏目，让导游陪你从一段故事开始。</span></div>
-      </> : <>
-        <div className="collection-navigation"><Link to="/nodes"><ArrowLeft size={16} aria-hidden="true" />全部栏目</Link><div className="collection-group-tabs" aria-label={`${topic.name}主题`}>
-          {topic.groups.map((item) => <Link key={item.id} to={collectionUrl(topic.id, item.id)} className={group.id === item.id ? 'is-selected' : ''} aria-current={group.id === item.id ? 'page' : undefined}>{item.name}</Link>)}
-        </div></div>
-        <section className="collection-feature" aria-labelledby="collection-title">
-          <div className={`collection-cover ${group.coverType === 'portrait' ? 'collection-cover--portrait' : ''}`}>
-            <Photo src={group.cover} alt={group.coverType === 'portrait' ? `${guide?.name}的数字导游形象` : `${group.name}代表照片`} eager />
-            <span className="collection-cover-label">{group.coverType === 'portrait' ? '数字导游形象 · AI 生成' : topic.eyebrow}</span>
+    <div className="nodes-page">
+      <section className="section nodes-head">
+        <div className="section-inner">
+          <div className="section-head">
+            <p className="eyebrow">跟着心意，认识溧水</p>
+            <h1>{topic ? topic.name : '探索溧水'}</h1>
+            <p className="lead">{topic ? topic.description : '先选一个主题。山水、乡味与故事，慢慢遇见。'}</p>
           </div>
-          <div className="collection-intro"><p className="section-overline">{group.subtitle}</p><h2 id="collection-title">{group.name}</h2><p>{group.intro}</p>
-            {primary && <div className="collection-actions"><Link className="experience-button" to={primaryLink}>从{primary.name}开始</Link><button className="experience-text-button" type="button" onClick={() => add(primary.id)} disabled={has(primary.id)}>{has(primary.id) ? '已在我的行程' : '+ 加入我的行程'}</button></div>}
-            {guide && <Link to={`${primaryLink}#guide`} className="collection-guide"><GuideAvatar persona={guide} /><div><h3>{guide.name}陪你逛</h3><p>想了解更多？问问这位数字导游。</p></div></Link>}
+          <div className="nodes-search">
+            <div className="field">
+              <label htmlFor="explore-query">搜索想去的地方或想尝的味道</label>
+              <input id="explore-query" type="search" autoComplete="off" value={search.value} onChange={search.onChange} onCompositionStart={search.onCompositionStart} onCompositionEnd={search.onCompositionEnd} />
+            </div>
+            {search.value && <button type="button" className="text-link" onClick={search.clear}>清空搜索</button>}
           </div>
-        </section>
-        {selectedNodes.length > 1 && <section className="collection-related" aria-labelledby="related-title"><div className="section-heading"><h2 id="related-title">顺着这个主题，再认识一点</h2><p>按兴趣继续，不用一次看完</p></div><div className="collection-related-list">
-          {selectedNodes.slice(1, 3).map((node) => <Link key={node.id} to={detailUrl(node.id, topic.id, group.id)}><div><h3>{node.name}</h3><p>{node.summary}</p></div></Link>)}
+          <nav className="nodes-catalog" aria-label={topic ? `${topic.name}主题` : '探索栏目'}>
+            <ul className="catalog">
+              {(topic ? topic.groups : topics).map((item, index) => <li key={item.id}>
+                <Link className="catalog-row" to={topic ? collectionUrl(topic.id, item.id) : collectionUrl(item.id)} aria-current={topic && group?.id === item.id ? 'page' : undefined}>
+                  <span className="catalog-index">{String(index + 1).padStart(2, '0')}</span>
+                  <span className="catalog-body">
+                    <h3>{item.name}</h3>
+                    <p>{topic ? item.subtitle : item.description}</p>
+                  </span>
+                  <span className="catalog-arrow" aria-hidden="true">→</span>
+                </Link>
+              </li>)}
+            </ul>
+          </nav>
+          <div className="nodes-head-links">
+            {topic && <Link className="text-link" to="/nodes">全部栏目</Link>}
+            <Link className="text-link" to="/atlas">翻阅图鉴</Link>
+            <a className="text-link" href="#explore-guide">让导游帮我选</a>
+          </div>
+          {!topic && <p className="note">不用一次看完所有风景。选一个喜欢的栏目，让导游陪你从一段故事开始。</p>}
         </div>
-        {selectedNodes.length > 3 && <details className="collection-more"><summary>还有更多乡里故事，展开看看</summary><div>{selectedNodes.slice(3).map((node) => <Link key={node.id} to={detailUrl(node.id, topic.id, group.id)}><div><h3>{node.name}</h3><p>{node.summary}</p></div></Link>)}</div></details>}
+      </section>
+
+      {query.trim() ? <section className="section nodes-results" aria-label="搜索结果" aria-live="polite">
+        <div className="section-inner">
+          <div className="section-head">
+            <h2>找到 {results.length} 处相关内容</h2>
+            <button type="button" className="text-link" onClick={() => updateQuery('')}>回到栏目</button>
+          </div>
+          {results.length === 0 ? <div className="nodes-empty">
+            <h2>暂时没有找到这段关键词</h2>
+            <p className="lead">试试“湖”“糕点”或一个地点的名字。</p>
+            <button type="button" className="text-link" onClick={() => updateQuery('')}>按栏目慢慢逛</button>
+          </div> : <>
+            <ul className="nodes-album">
+              {results.slice(0, limit).map((node) => <li key={node.id}><NodeCard node={node} to={searchDetailUrl(node.id)} /></li>)}
+            </ul>
+            {results.length > limit && <button type="button" className="text-link nodes-more" onClick={() => setLimit((value) => value + 6)}>查看更多搜索结果</button>}
+          </>}
+        </div>
+      </section> : <>
+        {topic && <section className="section section--deep nodes-feature" aria-labelledby="collection-title">
+          <div className="section-inner">
+            <article className="columns-2">
+              <figure className="nodes-feature-figure">
+                <Photo className="photo photo--wide" src={group.cover} alt={group.coverType === 'portrait' ? `${guide?.name}的数字导游形象` : `${group.name}代表照片`} eager sizes="(max-width: 767px) 92vw, 600px" />
+                <figcaption className="note">{group.coverType === 'portrait' ? '数字导游形象 · AI 生成' : topic.eyebrow}</figcaption>
+              </figure>
+              <div className="nodes-feature-copy">
+                <p className="eyebrow">{group.subtitle}</p>
+                <h2 id="collection-title">{group.name}</h2>
+                <p className="lead">{group.intro}</p>
+                {primary && <div className="nodes-actions">
+                  <Link className="ink-button" to={primaryLink}>从{primary.name}开始</Link>
+                  <button type="button" className="text-link" onClick={() => add(primary.id)} disabled={has(primary.id)}>{has(primary.id) ? '已在我的行程' : '+ 加入我的行程'}</button>
+                </div>}
+                {guide && <div className="nodes-guide-link">
+                  <Link className="text-link" to={`${primaryLink}#guide`}>{guide.name}陪你逛</Link>
+                  <p className="note">想了解更多？问问这位数字导游。</p>
+                </div>}
+              </div>
+            </article>
+          </div>
         </section>}
 
+        {topic && selectedNodes.length > 0 && <section className="section nodes-group" aria-labelledby="related-title">
+          <div className="section-inner">
+            <div className="section-head">
+              <h2 id="related-title">顺着这个主题，再认识一点</h2>
+              <p className="lead">按兴趣继续，不用一次看完</p>
+            </div>
+            <ul className="nodes-album">
+              {selectedNodes.map((node) => <li key={node.id}><NodeCard node={node} to={detailUrl(node.id, topic.id, group.id)} action={joinAction(node)} /></li>)}
+            </ul>
+          </div>
+        </section>}
+
+        <section className="section nodes-directory" aria-labelledby="directory-title">
+          <div className="section-inner">
+            <div className="section-head">
+              <h2 id="directory-title">{topic ? `${topic.name}，继续发现` : '想看的地方，都在这里'}</h2>
+              <p className="lead">点开图片了解故事，喜欢的地方可以先加入行程。</p>
+            </div>
+            <ul className="nodes-album">
+              {directory.slice(0, limit).map((node) => <li key={node.id}><NodeCard node={node} to={`/nodes/${node.id}`} action={joinAction(node)} /></li>)}
+            </ul>
+            {limit < directory.length && <button type="button" className="text-link nodes-more" onClick={() => setLimit((value) => value + 6)}>继续看更多地点</button>}
+          </div>
+        </section>
       </>}
-      {!query.trim() && <section className="destination-directory" aria-labelledby="directory-title"><header className="journal-heading"><h2 id="directory-title">{topic ? `${topic.name}，继续发现` : '想看的地方，都在这里'}</h2><p>点开图片了解故事，喜欢的地方可以先加入行程。</p></header><div className="destination-grid">{nodes.filter(node => belongsToTopic(node, topic)).slice(0, limit).map((node, index) => <article key={node.id}><Link to={`/nodes/${node.id}`}><Photo src={nodePhotos[node.id]} alt={node.name} /><span>{node.cat}</span><h3>{node.name}</h3><p>{node.summary}</p></Link><button type="button" onClick={() => add(node.id)} disabled={has(node.id)}>{has(node.id) ? '已加入我的行程' : '+ 加入我的行程'}</button><span className="ticket-stub" data-ticket={'溧水风物 · '+node.cat+' · '+String(index+1).padStart(2,'0')} aria-hidden="true" /></article>)}</div>{limit < nodes.filter(node => belongsToTopic(node, topic)).length && <button type="button" className="directory-more" onClick={() => setLimit(value => value + 6)}>继续看更多地点</button>}</section>}
-      <PageGuide id="explore-guide" title="下一站，和导游一起选" description={primary ? `正在看${primary.name}。可以问这里的故事，也可以问美食、天气和交通。` : '先告诉我想看风景、尝乡味还是逛街区，淮源姐会陪你一起安排。'} node={primary} />
-      <section className="explore-atlas-entry" aria-labelledby="explore-atlas-title">
-        <div><p className="section-overline">翻一页，遇见另一种溧水</p><h2 id="explore-atlas-title">还有一些风物，等你慢慢发现。</h2><p>把山水、乡味、民俗与街区收进一本图鉴。看一张图，读一段介绍，找到下一处好奇。</p></div>
-        <Link to="/atlas"><BookOpen size={19} aria-hidden="true" /><span>探索更多<span className="explore-atlas-link-note">打开风物图鉴</span></span></Link>
+
+      <section className="section section--deep nodes-guide" id="explore-guide" aria-labelledby="nodes-guide-title">
+        <div className="section-inner">
+          <div className="section-head">
+            <p className="eyebrow">问淮源姐</p>
+            <h2 id="nodes-guide-title">下一站，和导游一起选</h2>
+            <p className="lead">{primary ? `正在看${primary.name}。可以问这里的故事，也可以问美食、天气和交通。` : '先告诉我想看风景、尝乡味还是逛街区，淮源姐会陪你一起安排。'}</p>
+          </div>
+          <Link className="text-link" to={guideLink({ nodeId: primary?.id })}>问淮源姐</Link>
+        </div>
+      </section>
+
+      <section className="section nodes-atlas" aria-labelledby="explore-atlas-title">
+        <div className="section-inner">
+          <div className="section-head">
+            <p className="eyebrow">翻一页，遇见另一种溧水</p>
+            <h2 id="explore-atlas-title">还有一些风物，等你慢慢发现。</h2>
+            <p className="lead">把山水、乡味、民俗与街区收进一本图鉴。看一张图，读一段介绍，找到下一处好奇。</p>
+          </div>
+          <Link className="text-link" to="/atlas">打开风物图鉴</Link>
+        </div>
       </section>
     </div>
   );

@@ -1,4 +1,4 @@
-/* 全站唯一设计令牌：颜色、字体、圆角、阴影与阅读节奏。 */
+/* 全站唯一设计令牌：暖米纸底、墨色文字、一个朱红强调色。规范见 DESIGN.md。 */
 @font-face {
   font-family: 'Lishui Site Serif';
   src: url('/assets/fonts/lishui-site-serif.woff2') format('woff2');
@@ -7,81 +7,88 @@
 }
 
 :root {
-  --site-ink: #23483d;
-  --site-ink-deep: #17352b;
-  --site-muted: #536a60;
-  --site-paper: #fafbf8;
-  --site-card: #fffdf8;
-  --site-surface: #eef3ee;
-  --site-surface-warm: #f4efe5;
-  --site-accent: #9e7448;
-  --site-accent-soft: #f6efe4;
-  --site-line: rgba(35, 72, 61, 0.13);
-  --site-line-strong: rgba(35, 72, 61, 0.24);
-  --site-ink-rgb: 35 72 61;
-  --site-on-ink: #fffdf8;
-  --site-accent-strong: #7d5735;
-  --site-accent-2: var(--site-accent); /* 预留点缀色，本轮不使用 */
-  --site-focus: #356956;
-  --site-disabled: #dce4dc;
-  --site-photo-bg: #e9eddf;
-  --site-radius-card: 12px;
-  --site-radius-control: 8px;
-  --site-radius-stage: 20px;
-  --site-radius-sm: 8px;
-  --site-radius-md: 12px;
-  --site-radius-lg: 20px;
-  --site-radius: 12px;
-  --site-shadow-sm: 0 2px 10px -3px rgba(35, 72, 61, 0.06), 0 1px 3px rgba(35, 72, 61, 0.04);
-  --site-shadow-md: 0 10px 30px -12px rgba(35, 72, 61, 0.08), 0 3px 10px -4px rgba(35, 72, 61, 0.05);
-  --site-shadow-lg: 0 24px 56px -18px rgba(35, 72, 61, 0.16), 0 8px 20px -6px rgba(35, 72, 61, 0.06);
-  --site-serif: 'Lishui Site Serif', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
-  --site-sans: 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  /* 颜色：3 色 + 1 强调 */
+  --paper: #f3efe6;
+  --paper-deep: #e9e3d6;
+  --ink: #22201c;
+  --ink-soft: #5f594e;
+  --line: rgba(34, 32, 28, 0.14);
+  --accent: #a3392b;
+  --on-ink: #f7f4ee;
 
-  /* 字阶：正文 16、说明 14、标题三级、卡片标题 20、标签 12、紧凑数字 13。 */
-  --site-fs-body: 16px;
-  --site-fs-note: 14px;
-  --site-fs-h1: clamp(32px, 3.6vw, 48px);
-  --site-fs-h2: 36px;
-  --site-fs-h3: 28px;
-  --site-fs-card-title: 20px;
-  --site-fs-label: 12px;
-  --site-fs-num: 13px;
+  /* 字体：标题宋体，正文系统无衬线 */
+  --serif: 'Lishui Site Serif', 'Songti SC', 'STSong', 'SimSun', serif;
+  --sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
 
-  /* 图片：统一裁切比例；出血用负外边距抵消页面边距。 */
-  --site-ratio-hero: 16 / 9;
-  --site-ratio-card: 4 / 3;
-  --site-ratio-thumb: 1 / 1;
-  --app-gutter: 40px;
+  /* 字号：5 级（标题三级 + 正文 + 品牌与标签） */
+  --fs-display: clamp(40px, 5.2vw, 72px);
+  --fs-title: clamp(24px, 2.4vw, 34px);
+  --fs-brand: 22px;
+  --fs-body: 16px;
+  --fs-small: 14px;
 
-  /* 旧变量别名，避免历史样式继续各自定义墨绿与圆角。 */
-  --travel-ink: var(--site-ink);
-  --travel-muted: var(--site-muted);
-  --travel-line: var(--site-line);
-  --travel-paper: var(--site-paper);
-  --travel-fire: var(--site-accent);
-  --travel-warm: var(--site-surface-warm);
-  --line: var(--site-line);
-  --site-mist: var(--site-surface);
+  /* 间距与尺寸 */
+  --space-section: 120px;
+  --gutter: 48px;
+  --measure: 34em;
+  --ratio-wide: 16 / 9;
+  --ratio-photo: 3 / 2;
+  --ratio-portrait: 4 / 5;
 
   color-scheme: light;
 }
 
-@media (max-width: 1100px) { :root { --app-gutter: 28px; } }
-@media (max-width: 767px) { :root { --app-gutter: 18px; } }
-@media (max-width: 360px) { :root { --app-gutter: 16px; } }
-
-body {
-  font-family: var(--site-sans);
-  background: var(--site-paper);
-  color: var(--site-ink);
-  font-variant-numeric: tabular-nums;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
+/* 旧令牌别名：只为尚未重写的组件兜底，重写后逐个删除。 */
+:root {
+  --site-ink: var(--ink);
+  --site-ink-deep: var(--ink);
+  --site-muted: var(--ink-soft);
+  --site-paper: var(--paper);
+  --site-card: var(--paper);
+  --site-surface: var(--paper-deep);
+  --site-surface-warm: var(--paper-deep);
+  --site-accent: var(--accent);
+  --site-accent-soft: var(--paper-deep);
+  --site-accent-strong: var(--accent);
+  --site-accent-2: var(--accent);
+  --site-line: var(--line);
+  --site-line-strong: var(--line);
+  --site-on-ink: var(--on-ink);
+  --site-ink-rgb: 34 32 28;
+  --site-focus: var(--accent);
+  --site-disabled: var(--paper-deep);
+  --site-photo-bg: var(--paper-deep);
+  --site-serif: var(--serif);
+  --site-sans: var(--sans);
+  --site-fs-body: var(--fs-body);
+  --site-fs-note: var(--fs-small);
+  --site-fs-h1: var(--fs-display);
+  --site-fs-h2: var(--fs-title);
+  --site-fs-h3: var(--fs-title);
+  --site-fs-card-title: var(--fs-title);
+  --site-fs-label: var(--fs-small);
+  --site-fs-num: var(--fs-small);
+  --site-radius-card: 0;
+  --site-radius-control: 0;
+  --site-radius-stage: 0;
+  --site-radius-sm: 0;
+  --site-radius-md: 0;
+  --site-radius-lg: 0;
+  --site-radius: 0;
+  --site-radius-full: 0;
+  --site-shadow-sm: none;
+  --site-shadow-md: none;
+  --site-shadow-lg: none;
+  --app-gutter: var(--gutter);
+  --travel-ink: var(--ink);
+  --travel-muted: var(--ink-soft);
+  --travel-line: var(--line);
+  --travel-paper: var(--paper);
+  --travel-fire: var(--accent);
+  --travel-warm: var(--paper-deep);
+  --line: var(--line);
+  --site-mist: var(--paper-deep);
 }
 
-:is(h1, h2, h3, .font-cn) {
-  font-family: var(--site-serif);
-  font-weight: 500;
-}
+@media (max-width: 1100px) { :root { --gutter: 32px; --app-gutter: 32px; } }
+@media (max-width: 767px) { :root { --gutter: 20px; --app-gutter: 20px; --space-section: 72px; } }

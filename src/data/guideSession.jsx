@@ -10,6 +10,7 @@ import { useItinerary } from './store.jsx';
 import { useAccount } from './account.jsx';
 import { readGuideMemory, saveGuideMemory, hasGuideMemory, normalizeGuidePreferences, rememberGuideInput, snapshotGuideRequest, planPreferences } from './guideMemory.js';
 
+const asList=value=>Array.isArray(value)?value:[];
 export function GuideSessionProvider({children}) {
   const {plan,updatePlan,hadSavedPlan}=useItinerary(),account=useAccount();
   const accountOwner=useRef(undefined),request=useRef({id:0,controller:null}),draft=useRef({}),history=useRef([]),latest=useRef(null),state=useRef(normalizeDialogueState()),conversation=useRef(null);
@@ -27,7 +28,7 @@ export function GuideSessionProvider({children}) {
   const cancel=()=>{if(!request.current.controller)return;request.current.id++;request.current.controller.abort();request.current.controller=null;history.current=[...history.current,...stoppedDrafts(),{role:'host',content:'已停止这次查询，可以调整问题后继续。',turnId:latest.current?.turnId,incomplete:true}];renderHistory();draft.current={};setDrafts([]);setPending(false);setRetry(latest.current);setTasks(old=>old.map(t=>t.status==='running'?{...t,status:'cancelled'}:t));};
   const reset=()=>{cancel();history.current=[];state.current=normalizeDialogueState();conversation.current=null;latest.current=null;scrollState.current={top:0,pinned:true};setMessages([]);setDrafts([]);setTasks([]);setRetry(null);setScope({preferences:{}});setQuestion('');setResumeAvailable(false);setSaveNotice('');};
   const clear=()=>{reset();persist();};
-  const setHistoryLists=next=>{lists.current=next;setConversations(next.conversations);setDeletedConversations(next.deletedConversations);};
+  const setHistoryLists=next=>{lists.current={conversations:asList(next.conversations),deletedConversations:asList(next.deletedConversations)};setConversations(lists.current.conversations);setDeletedConversations(lists.current.deletedConversations);};
   async function historyAction(action) {
     if(pending||!memoryReady||historyOperation.current.busy)return false;
     const owner=accountOwner.current,version=++historyOperation.current.version;
@@ -41,8 +42,9 @@ export function GuideSessionProvider({children}) {
     if(!account.user)return true;
     const [saved,deleted]=await Promise.all([account.request('conversations'),account.request('conversations?archive=true')]);
     if(!active())return false;
-    setHistoryLists({conversations:saved.conversations,deletedConversations:deleted.conversations});
-    if(missingCurrentConversation({conversationId:conversation.current},saved.conversations)){clear();setSaveNotice('这段对话已被删除，可以开始新对话。');}
+    const conversations=asList(saved?.conversations);
+    setHistoryLists({conversations,deletedConversations:asList(deleted?.conversations)});
+    if(missingCurrentConversation({conversationId:conversation.current},conversations)){clear();setSaveNotice('这段对话已被删除，可以开始新对话。');}
     return true;
   });
   const deleteConversation=id=>historyAction(async active=>{
@@ -60,7 +62,7 @@ export function GuideSessionProvider({children}) {
   const purgeConversation=id=>historyAction(async active=>{
     if(!id||!account.user)return false;
     const deleted=await purgeSavedConversation(account.request,id,active);if(!deleted)return false;
-    setHistoryLists({conversations:lists.current.conversations.filter(item=>item.id!==id),deletedConversations:lists.current.deletedConversations.filter(item=>item.id!==id)});
+    setHistoryLists({conversations:asList(lists.current.conversations).filter(item=>item?.id!==id),deletedConversations:asList(lists.current.deletedConversations).filter(item=>item?.id!==id)});
     if(conversation.current===id)clear();
     setDeletedLocal(null);setSaveNotice('对话已永久删除，无法恢复。');return true;
   });  const restoreConversation=id=>historyAction(async active=>{
@@ -70,16 +72,17 @@ export function GuideSessionProvider({children}) {
     setHistoryLists(updateConversationLists(lists.current,changed));setSaveNotice('对话已恢复，点击对话名称即可继续。');return true;
   });
   function restore(saved) {
-    history.current=saved.messages;state.current=saved.state;conversation.current=saved.conversationId;latest.current=saved.pending;
+    history.current=asList(saved.messages);state.current=saved.state;conversation.current=saved.conversationId;latest.current=saved.pending;
     setMessages([...history.current]);setRetry(saved.pending||null);setScope(old=>({...old,preferences:{...old.preferences,...state.current.preferences}}));persist();
   }
   async function loadCloud(id,version) {
     const saved=await account.request('conversations/'+id);
     if(version!==request.current.id)return;
-    if(saved.conversation.archived_at){if(conversation.current===id)clear();throw Error('这段对话已被删除，请先在回收站恢复。');}
-    const last=saved.turns.at(-1),completed=saved.turns.filter(turn=>turn.state_after).at(-1);
+    if(saved?.conversation?.archived_at){if(conversation.current===id)clear();throw Error('这段对话已被删除，请先在回收站恢复。');}
+    const turns=asList(saved?.turns);
+    const last=turns.at(-1),completed=turns.filter(turn=>turn?.state_after).at(-1);
     const recovered=last&&last.status!=='complete'?{...last.input,conversationId:id,turnId:last.id,conversationState:completed?.state_after||normalizeDialogueState()}:null;
-    restore({messages:messagesFromTurns(saved.turns),state:normalizeDialogueState(completed?.state_after),conversationId:id,pending:recovered});
+    restore({messages:messagesFromTurns(turns),state:normalizeDialogueState(completed?.state_after),conversationId:id,pending:recovered});
     setSaveNotice(last?.status==='pending'?'上次查询尚未结束，可稍后恢复结果。':'已恢复账号中的对话，可以接着聊。');
   }
   const openConversation=async id=>{if(pending||historyOperation.current.busy)return false;if(!id){clear();return true;}const version=++request.current.id;setMemoryReady(false);try{await loadCloud(id,version);return version===request.current.id;}catch(error){if(version===request.current.id)setSaveNotice(error.message);return false;}finally{if(version===request.current.id)setMemoryReady(true);}};
@@ -88,32 +91,40 @@ export function GuideSessionProvider({children}) {
     const q=String(text??question).trim();if(!memoryReady||!q||request.current.controller||historyOperation.current.busy)return;
     const controller=new AbortController(),id=++request.current.id;request.current.controller=controller;
     const active=()=>id===request.current.id&&!controller.signal.aborted;
-    setQuestion('');setPending(true);setTasks([]);setRetry(null);setDeletedLocal(null);draft.current={};setDrafts([]);setSaveNotice('');
+    // 只有从输入框提交才清空草稿；点击追问按钮不能丢掉正在写的内容。
+    if(text==null)setQuestion('');
+    setPending(true);setTasks([]);setRetry(null);setDeletedLocal(null);draft.current={};setDrafts([]);setSaveNotice('');
     const scoped=applyDialogueState({...scope,...options,question:q,history:history.current},state.current);
     const remembered=rememberGuideInput({...scoped.preferences,...options.preferences},q,undefined,undefined,scoped.history);
-    let attempt=options.retry&&latest.current?latest.current:snapshotGuideRequest({...scoped,preferences:remembered.preferences,history:requestHistory(scoped.history,scoped),conversationState:state.current});
-    attempt={...attempt,turnId:attempt.turnId||crypto.randomUUID()};
+    // 重试沿用同一份请求和同一条用户气泡；服务端轮次必须换新编号，才能避开已完成轮次的缓存。
+    const bubbleTurnId=options.retry&&latest.current?(latest.current.bubbleTurnId||latest.current.turnId):undefined;
+    let attempt=options.retry&&latest.current?{...latest.current,bubbleTurnId}:snapshotGuideRequest({...scoped,preferences:remembered.preferences,history:requestHistory(scoped.history,scoped),conversationState:state.current});
+    attempt={...attempt,turnId:options.retry?crypto.randomUUID():attempt.turnId||crypto.randomUUID()};
     if(!options.retry){state.current=rememberDialogueQuestion(state.current,attempt);setScope(old=>({...old,preferences:remembered.preferences}));updatePlan({...remembered.planPatch,...options.planPatch});}
     setResumeAvailable(false);
     const context=dialogueContext({...attempt,dialogueState:state.current});
     if(context.excluded.includes(attempt.nodeId)){attempt.nodeId=undefined;setScope(current=>({...current,nodeId:undefined}));}
     if(context.mentioned.length)attempt.serviceId=undefined;
     // A retry keeps the same request and user bubble. Failed or partial output is replaceable.
-    if(options.retry)history.current=history.current.filter(item=>item.turnId!==attempt.turnId||item.role==='user');
-    if(!history.current.some(item=>item.role==='user'&&item.turnId===attempt.turnId))history.current=[...history.current,{role:'user',content:q,turnId:attempt.turnId}];
+    if(options.retry){
+      const index=history.current.findIndex(item=>item.role==='user'&&item.turnId===bubbleTurnId);
+      history.current=index>=0?history.current.slice(0,index+1):history.current.filter(item=>item.role==='user'||item.turnId!==attempt.turnId);
+    }
+    const userTurnId=bubbleTurnId??attempt.turnId;
+    if(!history.current.some(item=>item.role==='user'&&item.turnId===userTurnId))history.current=[...history.current,{role:'user',content:q,turnId:userTurnId}];
     latest.current=attempt;renderHistory();
     try{
       if(account.user&&!attempt.conversationId){
         if(!conversation.current){
-          try{const created=await account.request('conversations',{body:{title:q.slice(0,80)},signal:controller.signal});if(!active())return;conversation.current=created.conversation.id;setHistoryLists({...lists.current,conversations:[created.conversation,...lists.current.conversations]});}
+          try{const created=await account.request('conversations',{body:{title:q.slice(0,80)},signal:controller.signal});if(!active())return;const createdId=created?.conversation?.id;if(createdId){conversation.current=createdId;setHistoryLists({...lists.current,conversations:[created.conversation,...asList(lists.current.conversations)]});}else setSaveNotice('账号保存暂时不可用，对话仍保留在本机。');}
           catch(error){if(!active())return;setSaveNotice('账号保存暂时不可用，对话仍保留在本机。');}
         }
         if(conversation.current)attempt.conversationId=conversation.current;
       }
       // Guest IDs are local only; they do not request authenticated persistence.
-      const wire={...attempt,...!attempt.conversationId?{turnId:undefined}:{}};
+      const wire={...attempt,bubbleTurnId:undefined,...!attempt.conversationId?{turnId:undefined}:{}};
       latest.current=attempt;persist();
-      const result=await ask({...wire,signal:controller.signal,onProgress:e=>{if(active())setTasks(old=>[...old.filter(x=>x.taskId!==e.taskId),e]);},onAnswer:e=>{
+      const result=await ask({...wire,signal:controller.signal,onProgress:e=>{if(active()&&e?.taskId)setTasks(old=>[...old.filter(x=>x.taskId!==e.taskId),e]);},onAnswer:e=>{
         if(!active()||!e.taskId)return;
         const prior=draft.current[e.taskId];draft.current[e.taskId]=e.type==='complete'?{role:'expert',...e.reply,isDraft:true,draftComplete:true}:{role:'expert',speaker:host,content:(prior?.content||'')+(e.delta||''),isDraft:true};setDrafts(Object.values(draft.current));
       }});
@@ -122,7 +133,7 @@ export function GuideSessionProvider({children}) {
       setScope(old=>({...old,preferences:{...state.current.preferences}}));
       history.current=[...history.current,{role:'expert',...result,speaker:host,turnId:attempt.turnId}];latest.current=null;renderHistory();
       if(result.conversation?.saved===false){latest.current=attempt;persist();setSaveNotice('答复已保留在本机，账号保存暂未确认。');}
-      if(result.kind==='unavailable'||result.operations?.trace?.some(t=>t.status==='failed')){latest.current={...attempt,turnId:crypto.randomUUID()};setRetry(latest.current);persist();}
+      if(result.kind==='unavailable'||result.operations?.trace?.some(t=>t?.status==='failed')){latest.current=attempt;setRetry(latest.current);persist();}
     }catch(error){
       if(!active())return;
       history.current=[...history.current,...stoppedDrafts(),{role:'host',content:error.message||'这次查询未完成，可以稍后重试。',turnId:attempt.turnId,incomplete:true}];renderHistory();setRetry(attempt);
@@ -140,9 +151,9 @@ export function GuideSessionProvider({children}) {
     setScope({preferences:memory.preferences});setQuestion(memory.draft);restore(journal);setResumeAvailable(!journal.messages.length&&(hasGuideMemory(memory)||hadSavedPlan));
     if(!owner){setMemoryReady(true);return;}
     account.request('conversations').then(async data=>{
-      if(version!==request.current.id)return;setHistoryLists({...lists.current,conversations:data.conversations});
-      if(missingCurrentConversation(journal,data.conversations)){clear();setSaveNotice('这段对话已被删除，可以开始新对话。');return;}
-      const current=data.conversations.find(item=>item.id===journal.conversationId)||(!journal.newConversation&&data.conversations[0]);
+      if(version!==request.current.id)return;const saved=asList(data?.conversations);setHistoryLists({...lists.current,conversations:saved});
+      if(missingCurrentConversation(journal,saved)){clear();setSaveNotice('这段对话已被删除，可以开始新对话。');return;}
+      const current=saved.find(item=>item?.id===journal.conversationId)||(!journal.newConversation&&saved[0]);
       if(current)await loadCloud(current.id,version);
     }).catch(error=>{if(version===request.current.id)setSaveNotice('账号对话暂时无法读取，先继续本机对话。');}).finally(()=>{if(version===request.current.id)setMemoryReady(true);});
   },[account.status,account.user?.id]);
