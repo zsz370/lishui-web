@@ -3,6 +3,10 @@
 .services-menu a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-soft); border-bottom: 1px solid transparent; }
 .services-menu a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .services-menu a.is-selected { color: var(--ink); border-bottom-color: var(--ink); }
+/* 分类菜单压在头图上时改用浅色，保证对比度 */
+.page-hero .services-menu { border-top-color: color-mix(in srgb, var(--on-ink) 40%, transparent); }
+.page-hero .services-menu a, .page-hero .services-menu a.is-selected { color: var(--on-ink); }
+.page-hero .services-menu a:hover, .page-hero .services-menu a.is-selected { border-bottom-color: var(--on-ink); }
 
 .services-info { display: grid; gap: 40px; }
 .services-reading { display: grid; gap: 32px; justify-items: start; }

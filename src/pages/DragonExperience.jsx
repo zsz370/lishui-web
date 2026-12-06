@@ -29,14 +29,20 @@ export default function DragonExperience() {
   };
   const clear = () => { try { localStorage.removeItem(DRAGON_RESULT_KEY); setPrevious(null); setNotice('已清除本地体验记录，当前页面的答题结果仍可查看。'); } catch { setNotice('浏览器暂不能清除记录，请在浏览器设置中管理本站数据。'); } };
   return <div className="dragon">
-    <section className="section">
+    <section className="section page-hero">
+      <img className="section-bg" src="/assets/catalog/culture-luoshan-dragon.png" alt="" fetchpriority="high" />
       <div className="section-inner">
         <div className="section-head">
           <p className="eyebrow">乡里故事 · 文化小任务</p>
           <h1>一条大龙，<br />三点认识。</h1>
           <p className="lead">从名录、龙身与传说，听懂骆山大龙。读一段材料，做一次选择，再听淮源姐解释。</p>
-          <p className="note">建议留出2—3分钟。这是文化辨识体验设计，不是完整传统工艺或仪式复原；资料规模不代表当年演出安排。</p>
         </div>
+      </div>
+    </section>
+
+    <section className="section">
+      <div className="section-inner">
+        <p className="note">建议留出2—3分钟。这是文化辨识体验设计，不是完整传统工艺或仪式复原；资料规模不代表当年演出安排。</p>
         <div className="dragon-symbol">
           <JourneyMark />
           <strong>遇见 · 理解 · 带走</strong>

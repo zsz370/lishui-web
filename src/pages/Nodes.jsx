@@ -44,13 +44,19 @@ export default function Nodes() {
 
   return (
     <div className="nodes-page">
-      <section className="section nodes-head">
+      <section className="section page-hero">
+        <img className="section-bg" src="/assets/catalog/street-wuxiang-town.jpg" alt="" fetchpriority="high" />
         <div className="section-inner">
           <div className="section-head">
             <p className="eyebrow">跟着心意，认识溧水</p>
             <h1>{topic ? topic.name : '探索溧水'}</h1>
             <p className="lead">{topic ? topic.description : '先选一个主题。山水、乡味与故事，慢慢遇见。'}</p>
           </div>
+        </div>
+      </section>
+
+      <section className="section nodes-head">
+        <div className="section-inner">
           <div className="nodes-search">
             <div className="field">
               <label htmlFor="explore-query">搜索想去的地方或想尝的味道</label>

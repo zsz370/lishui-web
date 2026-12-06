@@ -79,7 +79,7 @@ test('只有真的压缩更早对话时才显示压缩提示', async ({ page }) 
 test('登录页使用画报式双栏布局', async ({ page }) => {
   await page.goto('/login');
   await expect(page.locator('.account-auth-layout')).toBeVisible();
-  await expect(page.locator('.account-auth-visual h1')).toHaveText('登录遇见美溧');
+  await expect(page.locator('main h1')).toHaveText('登录遇见美溧');
   await expect(page.locator('.account-auth-card .account-form')).toBeVisible();
 });
 

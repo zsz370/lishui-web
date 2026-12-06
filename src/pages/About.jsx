@@ -11,7 +11,8 @@ const steps = [
 export default function About() {
   const lake = responsivePhotos['/assets/catalog/lake-dongping.webp'];
   return <div className="about">
-    <section className="section">
+    <section className="section page-hero">
+      <img className="section-bg" src={lake?.src || '/assets/catalog/lake-dongping.webp'} srcSet={lake?.srcSet} sizes="100vw" alt="" fetchpriority="high" />
       <div className="section-inner">
         <div className="section-head">
           <p className="eyebrow">遇见美溧</p>
@@ -19,7 +20,6 @@ export default function About() {
           <p className="lead">“遇见美溧”是一份陪你认识溧水的数字导览。愿你在秦淮源头，找到适合自己的逛法，也遇见喜欢的山水与烟火。</p>
           <p><Link className="ink-button" to="/nodes">开始探索</Link></p>
         </div>
-        <img className="photo photo--wide" src={lake?.src || '/assets/catalog/lake-dongping.webp'} srcSet={lake?.srcSet} sizes="(max-width: 767px) 92vw, 1184px" width={lake?.width} height={lake?.height} alt="东屏湖水面与湖畔树林" />
       </div>
     </section>
 

@@ -3,7 +3,6 @@ import { getNode } from '../data/nodes.js';
 import { getPersona, guideLink } from '../data/personas.js';
 import { getNodeCollection, getTopic, getGroup, collectionUrl } from '../data/collections.js';
 import { nodePhotos } from '../data/nodeMedia.js';
-import Photo from '../components/Photo.jsx';
 import NodeVisitGuide from '../components/NodeVisitGuide.jsx';
 import { useItinerary } from '../data/store.jsx';
 import { nodeReading } from '../services/nodeReading.js';
@@ -36,19 +35,20 @@ export default function NodeDetail() {
   const sources = [...new Map([...node.introductionSources, ...reading.flatMap(section => section.sources)].map(source => [source.url, source])).values()];
   const related = topic ? [...new Set(topic.groups.flatMap(item => item.nodeIds))].filter(nodeId => nodeId !== id).slice(0, 3).map(getNode).filter(Boolean) : [];
   return <div className="node-detail">
-    <section className="section node-detail-head">
+    <section className="section page-hero node-detail-hero">
+      <img className="section-bg" src={nodePhotos[node.id]} alt="" fetchpriority="high" />
       <div className="section-inner">
         <Link className="text-link" to={back}>回到{searchQuery ? '搜索结果' : topic?.name || '探索栏目'}</Link>
-      </div>
-      <figure className="node-detail-figure figure-bleed">
-        <Photo className="photo photo--wide" src={nodePhotos[node.id]} alt={node.name} eager sizes="100vw" />
-        {(node.photoCaption || node.photoCredit) && <figcaption className="note">{[node.photoCaption, node.photoCredit].filter(Boolean).join(' · ')}</figcaption>}
-      </figure>
-      <div className="section-inner">
         <div className="section-head node-detail-title">
           <p className="eyebrow">{group?.name || node.cat} · 简介</p>
           <h1>{node.name}</h1>
         </div>
+      </div>
+    </section>
+
+    <section className="section node-detail-head">
+      <div className="section-inner">
+        {(node.photoCaption || node.photoCredit) && <p className="note">{[node.photoCaption, node.photoCredit].filter(Boolean).join(' · ')}</p>}
         <div className="node-detail-body">
           <div className="node-detail-description">{introduction.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
           {reading.map(section => <section key={section.id} className="node-detail-reading"><h2>{section.title}</h2><p>{section.content}</p></section>)}

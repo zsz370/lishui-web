@@ -110,13 +110,19 @@ export default function Itinerary() {
   const tripDays = forecast && Date.now() - forecast.fetchedAt < 600000 ? forecast.days.filter((day) => day.date >= plan.date && day.date <= (plan.returnDate || plan.date)) : [];
   const rain = plan.weatherCondition === 'rain' || weather && (/雨|雪|雷/.test(weather.text) || weather.rain >= 50);
   return <div className="itinerary-page">
-    <section className="section itinerary-head">
+    <section className="section page-hero">
+      <img className="section-bg" src="/nodes/n_sj.jpg" alt="" fetchpriority="high" />
       <div className="section-inner">
         <div className="section-head">
           <p className="eyebrow">把喜欢的风景，放进这趟旅程</p>
           <h1>我的溧水行程</h1>
           <p className="lead">把想去的地方排好，带着行程出发。</p>
         </div>
+      </div>
+    </section>
+
+    <section className="section itinerary-head">
+      <div className="section-inner">
         <div className="itinerary-actions" role="group" aria-label="行程操作">
           <button type="button" className="text-link" onClick={copy}>复制行程</button>
           <button type="button" className="text-link" onClick={() => setShowText((shown) => !shown)}>{showText ? '收起行程文字' : '查看行程文字'}</button>

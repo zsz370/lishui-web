@@ -13,7 +13,8 @@ export default function Services() {
   const guide = getPersona(service.expert);
   const [preferences, setPreferences] = useState(stayDefaults);
   return <div className="services">
-    <section className="section">
+    <section className="section page-hero">
+      <img className="section-bg" src="/nodes/n_tsq.jpg" alt="" fetchpriority="high" />
       <div className="section-inner">
         <div className="section-head">
           <p className="eyebrow">玩得尽兴，也过得从容</p>

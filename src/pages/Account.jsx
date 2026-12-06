@@ -28,6 +28,16 @@ export default function Account(){
   const purgeCard=async card=>{if(busy||!window.confirm('永久删除「'+card.title+'」？此操作无法恢复。'))return;setBusy(true);setNotice('');try{await account.request('cards/'+card.id+'/purge',{body:{revision:card.updated_at}});setNotice('行程卡已永久删除。');await loadCards();}catch(error){setNotice(error.message);}finally{setBusy(false);}};
   const changePassword=async event=>{event.preventDefault();if(busy)return;if(!passwordPattern.test(newPassword)){setPasswordNotice(passwordHint);return;}if(newPassword!==confirmPassword){setPasswordNotice('两次输入的新密码不一致。');return;}setBusy(true);setPasswordNotice('');try{await account.request('password',{body:{password:newPassword}});setEditingPassword(false);setNewPassword('');setConfirmPassword('');setNotice('密码已修改，请记住新密码。');}catch(error){setPasswordNotice(error.message);}finally{setBusy(false);}};  const logout=async()=>{if(busy)return;setBusy(true);try{const result=await account.logout();setNotice(result.revoked?'已退出登录，账号里的行程卡仍然保留。':'已退出当前浏览器，远端会话撤销暂未得到确认。');}catch(error){setNotice(error.message);}finally{setBusy(false);}};
   return <div className="account">
+    {!account.user&&<section className="section page-hero">
+      <img className="section-bg" src="/assets/catalog/street-hello-city.jpg" alt="" fetchpriority="high" />
+      <div className="section-inner">
+        <div className="section-head">
+          <p className="eyebrow">遇见美溧</p>
+          <h1>登录遇见美溧</h1>
+          <p className="lead">把喜欢的风景、安排好的行程和与淮源姐的对话留在同一个账号里。</p>
+        </div>
+      </div>
+    </section>}
     <section className="section">
       <div className="section-inner">
         {account.status==='loading'&&<p className="account-notice" role="status">正在确认登录状态…</p>}
@@ -35,9 +45,6 @@ export default function Account(){
         {account.status==='ready'&&!account.configured&&<p className="account-notice" role="status">账号服务正在准备中。可以先在本机编辑行程，复制文字或导出行程卡。</p>}
         {!account.user&&<div className="account-auth-layout">
           <aside className="account-auth-visual" aria-label="遇见美溧账号说明">
-            <p className="eyebrow">遇见美溧</p>
-            <h1>登录遇见美溧</h1>
-            <p className="lead">把喜欢的风景、安排好的行程和与淮源姐的对话留在同一个账号里。</p>
             <ul className="account-auth-points"><li>行程卡保存后可在其他设备载入</li><li>登录对话自动保存，可从回收站恢复或永久删除</li><li>支持修改密码，登录状态到期后重新登录</li></ul>
           </aside>
           <section className="account-auth-card" aria-label="登录或注册表单">
