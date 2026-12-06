@@ -14,6 +14,7 @@ import { enhanceGuideReply, guideFallback } from './guideSuggestions.js';
 import { casualReply, conversationIntent, casualFallback } from './casualConversation.js';
 import { isItineraryRecommendation, prepareRecommendation, recommendationReply } from './itineraryRecommendation.js';
 import { requestHistory } from './conversationContext.js';
+import { planDetailAnswer } from './planDetailAnswer.js';
 
 export async function ask({ nodeId, question, expertId, serviceId, history, preferences, conversationState, conversationId, turnId, conversationTurns, historyMessages, signal, onProgress, onAnswer }) {
   signal?.throwIfAborted();
@@ -50,6 +51,9 @@ export async function ask({ nodeId, question, expertId, serviceId, history, pref
   };
   const foundation = queryServiceQA(question);
   if (foundation) return reviewedAnswer(foundation);
+  // 离线同样只答行程里的那一件事（只用已审节点数据，不依赖外部服务）。
+  const detail = planDetailAnswer({ question, history });
+  if (detail) return detail;
   const friendly = !plan.literalTranslation && !requested.length && plan.knowledgeTargets.length <= 1 && queryVisitorQA(node?.id, question);
   if (friendly) return reviewedAnswer(friendly, persona.id);
   const exact = hit && hit.q.replace(/[\s，。？?!！]/g, '') === question.replace(/[\s，。？?!！]/g, '');

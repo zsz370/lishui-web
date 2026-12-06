@@ -15,8 +15,10 @@ function reply(content, nodesUsed, suggest) {
   };
 }
 
-function pickSlot(previous, { day, period, station }) {
+function pickSlot(previous, { day, period, station, nodeId }) {
   const visits = previous.filter(item => item.role === 'visit');
+  // 点名行程内地点时按地点取站；该地点只在午间餐位时取不到，交给其它路径回答。
+  if (nodeId) return visits.find(item => item.nodeId === nodeId);
   if (station) return visits[station - 1];
   if (day || period) return visits.find(item => (!day || item.day === day) && (!period || item.period === period)) || visits.find(item => !day || item.day === day);
   return visits[0];
