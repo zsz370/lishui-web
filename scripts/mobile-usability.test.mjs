@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { host } from '../src/data/personas.js';
+import { host, PERSONA_ASSET_VERSION } from '../src/data/personas.js';
 import { guideAnimationSource } from '../src/services/guideAnimation.js';
 import { nearMessageEnd, messageScrollUpdate } from '../src/services/chatViewport.js';
 import { exportPageHeight, EXPORT_HEIGHT, EXPORT_FIRST_LINE, EXPORT_LINE_HEIGHT, EXPORT_BODY_SIZE, EXPORT_ROWS, paginateExport, restoreExportText, wrapExportText } from '../src/data/itineraryExport.js';
@@ -43,10 +43,11 @@ test('动态形象是带透明通道的 20 帧循环动图，体积在预算内'
 });
 
 test('动图按说话状态与屏幕尺寸选择，未知角色不拼造媒体路径', () => {
-  assert.equal(guideAnimationSource(host), '/assets/personas/transparent/01_huaiyuanjie-idle.webp');
-  assert.equal(guideAnimationSource(host, true), '/assets/personas/transparent/01_huaiyuanjie-speaking.webp');
-  assert.equal(guideAnimationSource(host, false, true), '/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp');
-  assert.equal(guideAnimationSource(host, true, true), '/assets/personas/transparent/01_huaiyuanjie-speaking-sm.webp');
+  const version = `?v=${PERSONA_ASSET_VERSION}`;
+  assert.equal(guideAnimationSource(host), `/assets/personas/transparent/01_huaiyuanjie-idle.webp${version}`);
+  assert.equal(guideAnimationSource(host, true), `/assets/personas/transparent/01_huaiyuanjie-speaking.webp${version}`);
+  assert.equal(guideAnimationSource(host, false, true), `/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp${version}`);
+  assert.equal(guideAnimationSource(host, true, true), `/assets/personas/transparent/01_huaiyuanjie-speaking-sm.webp${version}`);
   assert.equal(guideAnimationSource({}), undefined);
 });
 test('手机和桌面在底部阅读时，流式增量与最终答案持续跟随', () => {
