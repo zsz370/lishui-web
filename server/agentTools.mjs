@@ -1,5 +1,18 @@
 import { AppError, safeUrl } from './core.mjs';
+import { agentFailureCode } from './agentExecution.mjs';
 import { nodeNames, mentionedPlaces } from '../src/services/conversationContext.js';
+
+// 工具契约：给维护者看的入参/返回/错误说明，不改变去重、上限与缓存语义。
+// errors 只列 agentFailureCode 能映射出的失败码，便于轨迹与指标对齐。
+export const boundedToolMethods = ['search', 'weather', 'stays', 'places', 'route', 'translate'];
+export const agentToolContracts = [
+  { method: 'search', input: 'query: string', output: '[{label,url,excerpt,publishedAt?,checkedAt?}]', errors: ['upstream_failed', 'timeout', 'cancelled', 'tool_budget'] },
+  { method: 'weather', input: 'location: string', output: '{provider,sourceUrl,location,fetchedAt,days:[{date,text,min,max,rain}]}', errors: ['upstream_failed', 'timeout', 'cancelled', 'tool_budget'] },
+  { method: 'stays', input: '{destName,checkInDate,checkOutDate,maxPrice?,poiName?,hotelPreference?}', output: '{provider,checkedAt,query,hotels:[{name,address,price,score,url}],ratingUnavailable?}', errors: ['upstream_failed', 'timeout', 'cancelled', 'tool_budget'] },
+  { method: 'places', input: 'keywords: string, city?: string', output: '{checkedAt,places:[{name,address,location,citycode,url}]}', errors: ['upstream_failed', 'timeout', 'cancelled', 'tool_budget'] },
+  { method: 'route', input: 'origin, destination, mode, {originCity,destinationCity}', output: '{checkedAt,paths:[{distance,duration,steps,segments}]}', errors: ['upstream_failed', 'timeout', 'cancelled', 'tool_budget'] },
+  { method: 'translate', input: 'text, to, from?', output: '{content}', errors: ['upstream_failed', 'timeout', 'cancelled', 'tool_budget'] },
+];
 
 // Read-only tools share a request-local budget and identical in-flight calls.
 // No cross-request caching of prices, weather, dates or routes; errors are not cached.
@@ -12,9 +25,10 @@ export function boundedAgentTools(providers,{signal,onMetric=()=>{},maxCalls=16}
     if(count>=maxCalls)throw new AppError('TOOL_BUDGET','这轮查询次数已到上限，请分开问题继续查询。',503);
     count++;onMetric({operation:'tool_budget',method,status:'started',count});
     const work=Promise.resolve().then(()=>{signal?.throwIfAborted();return providers[method](...args);});calls.set(key,work);
-    try{const value=await work;signal?.throwIfAborted();return structuredClone(value);}catch(error){calls.delete(key);throw error;}
+    try{const value=await work;signal?.throwIfAborted();return structuredClone(value);}
+    catch(error){calls.delete(key);onMetric({operation:'tool_call',method,status:'failed',reason:agentFailureCode(error)});throw error;}
   };
-  return{...providers,...Object.fromEntries(['search','weather','stays','places','route','translate'].filter(method=>typeof providers[method]==='function').map(method=>[method,wrap(method)]))};
+  return{...providers,...Object.fromEntries(boundedToolMethods.filter(method=>typeof providers[method]==='function').map(method=>[method,wrap(method)]))};
 }
 
 export function knowledgeSearchQueries(question,node,region) {

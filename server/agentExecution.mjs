@@ -6,6 +6,7 @@ export function agentFailureCode(error) {
   if(error?.name==='AbortError')return 'cancelled';
   if(error?.name==='TimeoutError')return 'timeout';
   if(error?.code==='UPSTREAM_FAILED')return 'upstream_failed';
+  if(error?.code==='TOOL_BUDGET')return 'tool_budget';
   switch(error?.message){
     case 'Unsupported number': return 'unsupported_number';
     case 'Unknown citation': return 'unknown_citation';

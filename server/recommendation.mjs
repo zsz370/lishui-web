@@ -5,10 +5,11 @@ import { collectCollaboration } from '../src/services/guideCollaboration.js';
 import { personaSystemPrompt } from '../src/data/agentPersona.js';
 import { recommendationTools } from './recommendationTools.mjs';
 import { reviewRecommendation } from './recommendationReview.mjs';
+import { agentFailureCode } from './agentExecution.mjs';
 import {extractTripContext} from '../src/services/chatContext.js';
 import {recommendationContext} from '../src/services/recommendationContext.js';
 
-export async function answerRecommendation(input, providers, { signal, onProgress = () => {}, onAnswer = () => {}, disableKnowledge = false } = {}) {
+export async function answerRecommendation(input, providers, { signal, onProgress = () => {}, onAnswer = () => {}, onMetric, disableKnowledge = false } = {}) {
   if (disableKnowledge || !isItineraryRecommendation(input)) return null;
   const conditions=extractTripContext(input),duration=recommendationContext(input);
   if(conditions.dateAlternatives)return{kind:'needs_input',speaker:host,content:'你提到了两个可选日期。想哪天出发？选好后我按当天排完整行程。',choiceGroups:[{id:'trip-date',prompt:'选择出行日期',choices:conditions.dateAlternatives.map(date=>({label:date,question:date+'出发，帮我安排行程'}))}],sources:[],links:[]};
@@ -96,7 +97,7 @@ export async function answerRecommendation(input, providers, { signal, onProgres
   const runTool = async(id,tools,work)=>{
     const entry=start(id,tools,['knowledge']);let result;
     try {result=await work();check();entry.status=result?.choiceGroups?.length?'needs_input':result?'completed':'failed';}
-    catch {check();entry.status='failed';}
+    catch(error) {check();entry.status='failed';entry.failureCode=agentFailureCode(error);onMetric?.({operation:'agent_task',taskId:id,status:'failed',reason:entry.failureCode});}
     entry.checkedAt=new Date().toISOString();entry.durationMs=Date.parse(entry.checkedAt)-Date.parse(entry.startedAt);onProgress({...entry});return result;
   };
   const extra=await recommendationTools(input,prepared,choices,providers,runTool,{signal});

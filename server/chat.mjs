@@ -121,7 +121,7 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
     const routed=placeIntent||expanded&&!placeOrdinal(question)?{input}:await routeDialogue(input,providers,{signal});
     if(routed.reply){mark('dialogue-routing');return withRoute(routed.reply);}
     input=routed.input;
-    const recommendation=!expanded&&await answerRecommendation(input,providers,{signal,onProgress,onAnswer,disableKnowledge});
+    const recommendation=!expanded&&await answerRecommendation(input,providers,{signal,onProgress,onAnswer,onMetric,disableKnowledge});
     if(recommendation)return recommendation;
     const places=placeIntent&&placeRecommendation(input);
     if(places){mark('place-recommendation');return withRoute(places);}
@@ -154,7 +154,7 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
       const entry={taskId:id,agentId:agentId,status:'running',tools,dependsOn,startedAt:new Date().toISOString()};trace.push(entry);progress(entry);
       const publish = (data) => { checkCancelled(); onAnswer({ taskId: id, speaker: getPersona(HOST_ID), ...data }); };
       try { const result=await work((delta) => publish({ type: 'delta', delta })); checkCancelled(); entry.status=result.kind==='needs_input'?'needs_input':result.kind==='unavailable'?'failed':'completed'; publish({ type: 'complete', reply: result }); results.push(result);return result; }
-      catch(error) { checkCancelled();entry.status='failed';onMetric?.({operation:'agent_task',taskId:id,status:'failed',reason:agentFailureCode(error)});const content=id==='weather'&&ctx.weatherWeekend?`${weekendDescription(ctx.weatherWeekend)}。\n天气查询暂时没完成，可以点“重试”再查。`:agentPersona.refusals.failed;const result=reply(agentId,content,{kind:'unavailable',serviceId:id,source:'查询未完成'});publish({ type: 'complete', reply: result });results.push(result);return result; }
+      catch(error) { checkCancelled();const budget=error?.code==='TOOL_BUDGET';entry.status=budget?'needs_input':'failed';entry.failureCode=agentFailureCode(error);onMetric?.({operation:'agent_task',taskId:id,status:'failed',reason:entry.failureCode});const content=budget?error.message:id==='weather'&&ctx.weatherWeekend?`${weekendDescription(ctx.weatherWeekend)}。\n天气查询暂时没完成，可以点“重试”再查。`:agentPersona.refusals.failed;const result=reply(agentId,content,{kind:budget?'needs_input':'unavailable',serviceId:id,source:budget?'本轮查询次数已到上限':'查询未完成'});publish({ type: 'complete', reply: result });results.push(result);return result; }
       finally {entry.checkedAt=new Date().toISOString();entry.durationMs=Date.parse(entry.checkedAt)-Date.parse(entry.startedAt);if(!signal?.aborted)progress(entry);}
     };
     let stayResult=null;
@@ -180,8 +180,10 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
         const data=await providers.stays({destName:'南京市溧水区',checkInDate:ctx.checkInDate,checkOutDate:ctx.checkOutDate,maxPrice:ctx.maxPrice,poiName:ctx.destination,hotelPreference:ctx.hotelPreference,...(/民宿/.test(question)?{hotelTypes:'民宿'}:{})});
         stayResult=data;
         const hotels=Array.isArray(data?.hotels)?data.hotels.filter(hotel=>hotel&&typeof hotel==='object'):[];
-        const listings=hotels.map(stayHotelLine).join('\n\n');
-        return serviceReply(id,`${ctx.checkInDate}入住，${ctx.checkOutDate}退房${ctx.maxPrice?`，每晚预算${ctx.maxPrice}元以内`:''}。${staySearchDescription(data)}\n\n${listings||stayEmptyReason(data)}\n\n${data.ratingUnavailable&&hotels.length?'平台本轮未提供评分数值，可在酒店详情页比较住客评价。':''}平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。${ctx.companions==='seniors'?'带长辈还需向酒店确认电梯、入口台阶和浴室防滑。':''}\n查询时间：${data.checkedAt}`,{source:data.provider,links:hotels.filter((hotel)=>hotel.url).map((hotel)=>({label:hotel.name,url:hotel.url})),stayData:{...data,hotels},evidenceGroups:liveEvidence(hotels.filter(hotel=>hotel.url).map(hotel=>({label:hotel.name,url:hotel.url})),'按本次日期与预算查询；平台报价不代表锁房或库存承诺。')});
+        // 正文、链接与来源只列前 3 家，避免答复被候选撑大；stayData 仍保留全量候选。
+        const shown=hotels.slice(0,3);
+        const listings=shown.map(stayHotelLine).join('\n\n');
+        return serviceReply(id,`${ctx.checkInDate}入住，${ctx.checkOutDate}退房${ctx.maxPrice?`，每晚预算${ctx.maxPrice}元以内`:''}。${staySearchDescription(data)}\n\n${listings||stayEmptyReason(data)}${hotels.length>shown.length?`\n\n本次共返回${hotels.length}家，正文只列前${shown.length}家；可以让我换一批或按品牌、预算再筛。`:''}\n\n${data.ratingUnavailable&&hotels.length?'平台本轮未提供评分数值，可在酒店详情页比较住客评价。':''}平台报价会变化，不代表已锁定客房；房型库存、早餐、入住人数和取消政策请打开酒店详情确认。${ctx.companions==='seniors'?'带长辈还需向酒店确认电梯、入口台阶和浴室防滑。':''}\n查询时间：${data.checkedAt}`,{source:data.provider,links:shown.filter((hotel)=>hotel.url).map((hotel)=>({label:hotel.name,url:hotel.url})),stayData:{...data,hotels},evidenceGroups:liveEvidence(shown.filter(hotel=>hotel.url).map(hotel=>({label:hotel.name,url:hotel.url})),'按本次日期与预算查询；平台报价不代表锁房或库存承诺。')});
       }
       return answerTravelService(id,question,{history:input.history,preferences:input.preferences,node});
     }));
