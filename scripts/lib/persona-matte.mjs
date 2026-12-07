@@ -83,7 +83,7 @@ function fieldColor(info, x, y, out) {
 }
 
 // 输入为无 alpha 的 RGB 原始像素；返回带 alpha 的 RGBA、人物掩膜与包围盒。
-export function mattePersona(rgb, width, height, channels, { tolerance = 30, close = 2, erode = 1, softLow = 12, softHigh = 38, band = 2 } = {}) {
+export function mattePersona(rgb, width, height, channels, { tolerance = 30, close = 2, erode = 1, softLow = 12, softHigh = 38, band = 3 } = {}) {
   const total = width * height;
   const queue = new Int32Array(total);
   const flood = (distance) => {
@@ -148,7 +148,7 @@ export function mattePersona(rgb, width, height, channels, { tolerance = 30, clo
   mask = morph(morph(mask, width, height, close, 'dilate'), width, height, close, 'erode'); // 闭运算填掉针孔
   mask = morph(mask, width, height, erode, 'erode'); // 腐蚀去掉最外圈背景色
 
-  // 软边：只在掩膜内侧按颜色距离给连续 alpha，外侧一律透明，避免把浅色背景带进来。
+  // 软边：只在掩膜内侧按颜色距离给连续 alpha，外侧一律透明，避免把背景色带进来。
   const inner = morph(mask, width, height, band, 'erode');
   const alpha = new Uint8Array(total);
   for (let i = 0; i < total; i++) {
@@ -158,7 +158,8 @@ export function mattePersona(rgb, width, height, channels, { tolerance = 30, clo
     alpha[i] = Math.round(255 * ramp * ramp * (3 - 2 * ramp));
   }
 
-  // 去色溢：半透明边缘像素改用邻近内部像素的平均色；找不到内部色（细发丝、碎边）直接丢弃。
+  // 去溢色：边界环上的像素按「前景色 + 背景色」线性混合估计污染比例，
+  // 污染越重 alpha 越低，颜色一律改用邻近内部色，避免背景色轮廓（洋红边、白边）。
   const out = new Uint8Array(total * 4);
   for (let i = 0; i < total; i++) {
     out[i * 4] = rgb[i * channels]; out[i * 4 + 1] = rgb[i * channels + 1]; out[i * 4 + 2] = rgb[i * channels + 2]; out[i * 4 + 3] = alpha[i];
@@ -166,7 +167,7 @@ export function mattePersona(rgb, width, height, channels, { tolerance = 30, clo
   for (let y = 0; y < height; y++) {
     for (let x = 0; x < width; x++) {
       const index = y * width + x;
-      if (!alpha[index] || alpha[index] === 255) continue;
+      if (!mask[index] || inner[index]) continue;
       let r = 0, g = 0, b = 0, count = 0;
       for (const radius of [3, 6]) {
         for (let dy = -radius; dy <= radius; dy++) for (let dx = -radius; dx <= radius; dx++) {
@@ -178,7 +179,15 @@ export function mattePersona(rgb, width, height, channels, { tolerance = 30, clo
         if (count) break;
       }
       if (!count) { out[index * 4 + 3] = 0; continue; }
-      out[index * 4] = Math.round(r / count); out[index * 4 + 1] = Math.round(g / count); out[index * 4 + 2] = Math.round(b / count);
+      const fr = r / count, fg = g / count, fb = b / count;
+      fieldColor(field, x, y, local);
+      const bx = local[0] - fr, by = local[1] - fg, bz = local[2] - fb;
+      const denom = bx * bx + by * by + bz * bz;
+      const mix = denom > 1 ? Math.min(1, Math.max(0, ((rgb[index * channels] - fr) * bx + (rgb[index * channels + 1] - fg) * by + (rgb[index * channels + 2] - fb) * bz) / denom)) : 0;
+      const unmixed = Math.round(255 * (1 - mix));
+      if (unmixed < 24) { out[index * 4 + 3] = 0; continue; }
+      out[index * 4] = Math.round(fr); out[index * 4 + 1] = Math.round(fg); out[index * 4 + 2] = Math.round(fb);
+      out[index * 4 + 3] = Math.min(out[index * 4 + 3], unmixed);
     }
   }
 

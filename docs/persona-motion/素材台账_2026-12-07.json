@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-07",
+  "scope": "淮源姐数字人形象：静态三档与透明动图四档的生成来源、尺寸、用途与完整提示词",
+  "note": "中间产物（参考图、生成视频、抽帧序列）位于本地 output/，按规范不入库；此处记录其哈希与提示词以便复核。2026-12-06 的旧参考图（蓝灰渐变背景）与旧视频已被本轮替换，旧台账见 docs/persona-motion/素材台账_2026-12-06.json。",
+  "entries": [
+    {
+      "id": "persona-reference",
+      "file": "output/persona-clean.jpg",
+      "tool": "GenerateImage",
+      "date": "2026-12-07",
+      "size": "1440x2560",
+      "purpose": "淮源姐形象参考图（纯洋红背景，便于干净抠像）",
+      "prompt": "[PURPOSE]: 数字人形象参考图，用于抠像生成透明背景的静态图与动图，要求背景绝对纯净、边缘清晰。画面内容：一位二十多岁的中国年轻女性全身正面站立像，头顶到脚底完整入画，人物居中，四周留出充足空白。她梳黑色发髻，穿米白色中式立领上衣（上衣胸前有淡墨山水刺绣，刺绣细节清晰锐利），墨绿色百褶长裙，白色平底鞋，双手自然垂在身体两侧，表情亲切自然，五官清晰锐利。背景是绝对均匀的纯洋红色纯色背景（#FF00FF），完全平涂，没有渐变、没有暗角、没有阴影、没有地面线、没有光晕、没有雾气、没有反射。人物边缘与背景之间没有半透明过渡，没有抠图痕迹。画面中不出现任何文字、水印、标志或道具。光线为柔和均匀的正面光，肤色自然，服装颜色干净。写实摄影质感，高清，细节锐利。",
+      "bytes": 143406,
+      "sha256": "9efab2f58b8c0cb4cd965a8bc541b4e12525d5a53f7c972157fd9fc57086a610"
+    },
+    {
+      "id": "persona-motion-idle-source",
+      "file": "output/persona-motion/idle-v2.mp4",
+      "tool": "GenerateVideo",
+      "date": "2026-12-07",
+      "size": "720x1280，5.09 秒",
+      "reference": "output/persona-clean.jpg",
+      "purpose": "站立待机片段源视频",
+      "prompt": "以 <图片1> 为唯一人物与画面参考：同一位年轻女性，同款米白色中式立领上衣（胸前淡墨山水刺绣）、墨绿色百褶长裙、黑色发髻、白色平底鞋，全身正面站立，双手自然垂在身体两侧。固定机位、镜头完全静止，不推拉、不摇移、不变焦，构图与 <图片1> 完全一致：人物居中，头顶到脚底完整入画，四周留出与参考图相同的纯色背景。背景是与 <图片1> 完全相同的均匀纯洋红色纯色背景，全程保持平涂，不出现渐变、阴影、地面线、光晕、道具、文字或水印，人物身上不出现背景色反光。动作只有自然待机：平稳呼吸带来的肩部轻微起伏、裙摆极轻微摆动、自然眨眼、头部极小幅度的缓慢转动与柔和微笑；双脚与站位不动，双手始终垂在身体两侧，不抬手、不走动、不转身。首尾姿态一致，便于循环播放。写实摄影质感，柔和均匀的正面光线，五官与胸前刺绣保持清晰锐利，画面清晰稳定。",
+      "bytes": 1853115,
+      "sha256": "f0536a106f635ab2ac3fc526693bcb218e099683e8f3f3e7e1bb616abedbc33b"
+    },
+    {
+      "id": "persona-motion-speaking-source",
+      "file": "output/persona-motion/speaking-v2.mp4",
+      "tool": "GenerateVideo",
+      "date": "2026-12-07",
+      "size": "720x1280，5.09 秒",
+      "reference": "output/persona-clean.jpg",
+      "purpose": "说话片段源视频",
+      "prompt": "以 <图片1> 为唯一人物与画面参考：同一位年轻女性，同款米白色中式立领上衣（胸前淡墨山水刺绣）、墨绿色百褶长裙、黑色发髻、白色平底鞋，全身正面站立，双手自然垂在身体两侧。固定机位、镜头完全静止，不推拉、不摇移、不变焦，构图与 <图片1> 完全一致：人物居中，头顶到脚底完整入画，四周留出与参考图相同的纯色背景。背景是与 <图片1> 完全相同的均匀纯洋红色纯色背景，全程保持平涂，不出现渐变、阴影、地面线、光晕、道具、文字或水印，人物身上不出现背景色反光。她面向镜头持续自然地说话：嘴部连续开合、表情亲切、偶尔轻轻点头、自然眨眼、肩部随呼吸轻微起伏；双脚与站位不动，双手始终垂在身体两侧，不抬手、不走动、不转身。首尾姿态接近，便于循环播放。写实摄影质感，柔和均匀的正面光线，五官与胸前刺绣保持清晰锐利，画面清晰稳定。",
+      "bytes": 1522088,
+      "sha256": "43ea355f340cf9dd57f0e95d7036927985a5ce823ce51a7089f113c89e9ebe6a"
+    },
+    {
+      "id": "01_huaiyuanjie-poster",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-poster.webp",
+      "tool": "scripts/build-persona.mjs（sharp 抠像）",
+      "date": "2026-12-07",
+      "size": "399x1200",
+      "purpose": "全身静态形象；动图不可用或被暂停时的兜底",
+      "bytes": 66784,
+      "sha256": "c6d44754643205d59db7d114bb3314a9080e205e0c57a04b87ead9f344a69491"
+    },
+    {
+      "id": "01_huaiyuanjie-dock",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-dock.webp",
+      "tool": "scripts/build-persona.mjs（sharp 抠像）",
+      "date": "2026-12-07",
+      "size": "462x900",
+      "purpose": "四分之三身静态形象；右下角向导的兜底",
+      "bytes": 46742,
+      "sha256": "912b6509121f61528caae30ae5ccbb215b340958ce38fd77e6049dd5cc8a8c66"
+    },
+    {
+      "id": "01_huaiyuanjie-avatar",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-avatar.webp",
+      "tool": "scripts/build-persona.mjs（sharp 抠像）",
+      "date": "2026-12-07",
+      "size": "256x256",
+      "purpose": "头像",
+      "bytes": 11770,
+      "sha256": "9de1306038855969089707b7cb02dde902384f35be1bba9249193737a93bdc18"
+    },
+    {
+      "id": "01_huaiyuanjie-idle",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-idle.webp",
+      "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
+      "date": "2026-12-07",
+      "size": "274x720，20 帧，10fps，循环",
+      "purpose": "桌面端站立动图",
+      "bytes": 397188,
+      "sha256": "c61d429568b0b04534ed365d5f5c4c298f4f1722b76cdbc82264f5a0d44141b6"
+    },
+    {
+      "id": "01_huaiyuanjie-speaking",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-speaking.webp",
+      "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
+      "date": "2026-12-07",
+      "size": "274x720，20 帧，10fps，循环",
+      "purpose": "桌面端说话动图",
+      "bytes": 340084,
+      "sha256": "e6fb99cc18d27021c108b8435ccfa1104adac326df0c9a06e11c11d58ab547e6"
+    },
+    {
+      "id": "01_huaiyuanjie-idle-sm",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp",
+      "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
+      "date": "2026-12-07",
+      "size": "182x480，20 帧，10fps，循环",
+      "purpose": "窄屏站立动图",
+      "bytes": 232748,
+      "sha256": "b3eb94227a62bd0766411459515b90564d2eb842c23398fdbe4cb309e7ef5362"
+    },
+    {
+      "id": "01_huaiyuanjie-speaking-sm",
+      "file": "public/assets/personas/transparent/01_huaiyuanjie-speaking-sm.webp",
+      "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
+      "date": "2026-12-07",
+      "size": "182x480，20 帧，10fps，循环",
+      "purpose": "窄屏说话动图",
+      "bytes": 230040,
+      "sha256": "7506b0390385444bbd3fa444098c9f035fd962f37fb9a8638b231c5a4f9ced00"
+    }
+  ],
+  "disclosure": [
+    "数字人形象与两段视频均为 AI 生成；页面在角色下方标注「数字人形象为AI生成」。",
+    "本轮更换了参考图，人物形象与 2026-12-06 版本相比有细微差异（同一套服装设定，重新渲染）。",
+    "动图口型与实际语音、文本不逐字对应，仅提供说话时的自然口型与呼吸。",
+    "抠像方式：局部背景场 + 软边 alpha + 前景/背景线性解混去溢色（scripts/lib/persona-matte.mjs）。"
+  ]
+}

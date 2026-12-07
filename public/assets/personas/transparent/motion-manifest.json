@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-06T14:12:23.102Z",
+  "generatedAt": "2026-12-07T00:51:03.038Z",
   "clips": [
     {
       "name": "01_huaiyuanjie-idle",
       "file": "01_huaiyuanjie-idle.webp",
-      "source": "output/persona-motion/idle.mp4",
+      "source": "output/persona-motion/idle-v2.mp4",
       "width": 274,
       "height": 720,
       "frames": 20,
       "fps": 10,
-      "bytes": 362338,
+      "bytes": 397188,
       "quality": 78,
       "figure": {
-        "width": 248,
+        "width": 207,
         "height": 691,
-        "left": 13,
+        "left": 34,
         "top": 15
       },
       "motion": {
-        "min": 1.122,
-        "max": 3.043,
-        "seam": 3.351
+        "min": 1.029,
+        "max": 2.096,
+        "seam": 2.032
       }
     },
     {
       "name": "01_huaiyuanjie-speaking",
       "file": "01_huaiyuanjie-speaking.webp",
-      "source": "output/persona-motion/speaking.mp4",
+      "source": "output/persona-motion/speaking-v2.mp4",
       "width": 274,
       "height": 720,
       "frames": 20,
       "fps": 10,
-      "bytes": 420066,
+      "bytes": 340084,
       "quality": 78,
       "figure": {
-        "width": 253,
+        "width": 205,
         "height": 691,
-        "left": 11,
+        "left": 35,
         "top": 15
       },
       "motion": {
-        "min": 2.05,
-        "max": 6.027,
-        "seam": 2.636
+        "min": 0.671,
+        "max": 2.274,
+        "seam": 1.527
       }
     },
     {
       "name": "01_huaiyuanjie-idle-sm",
       "file": "01_huaiyuanjie-idle-sm.webp",
-      "source": "output/persona-motion/idle.mp4",
+      "source": "output/persona-motion/idle-v2.mp4",
       "width": 182,
       "height": 480,
       "frames": 20,
       "fps": 10,
-      "bytes": 231506,
+      "bytes": 232748,
       "quality": 76,
       "figure": {
-        "width": 165,
+        "width": 138,
         "height": 461,
-        "left": 9,
+        "left": 22,
         "top": 9
       },
       "motion": {
-        "min": 1.107,
-        "max": 3.301,
-        "seam": 3.712
+        "min": 1.077,
+        "max": 2.043,
+        "seam": 2.107
       }
     },
     {
       "name": "01_huaiyuanjie-speaking-sm",
       "file": "01_huaiyuanjie-speaking-sm.webp",
-      "source": "output/persona-motion/speaking.mp4",
+      "source": "output/persona-motion/speaking-v2.mp4",
       "width": 182,
       "height": 480,
       "frames": 20,
       "fps": 10,
-      "bytes": 255702,
+      "bytes": 230040,
       "quality": 76,
       "figure": {
-        "width": 169,
+        "width": 137,
         "height": 461,
-        "left": 7,
+        "left": 23,
         "top": 9
       },
       "motion": {
-        "min": 2.14,
-        "max": 6.673,
-        "seam": 2.867
+        "min": 0.921,
+        "max": 2.992,
+        "seam": 2.185
       }
     }
   ]
