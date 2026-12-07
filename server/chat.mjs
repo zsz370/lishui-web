@@ -85,12 +85,15 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
     const progress = (entry) => { checkCancelled(); onProgress({ ...entry, label: taskLabel(entry.taskId) }); };
     checkCancelled();
     const question=input.question;
-    if(emergency.test(question)) return answerTravelService('support',question);
+    // 本次实际经过的阶段 id：只存 id，不存问题或答复原文；前端与审计据此复原「为什么走这条路」。
+    const route=[];const mark=id=>{if(!route.includes(id))route.push(id);};
+    const withRoute=result=>({...result,operations:{...result.operations,route:[...route]}});
+    if(emergency.test(question)){mark('emergency');return withRoute(await answerTravelService('support',question));}
     // 完整已审问题先返回现有游客版原文，模型分流、历史和页面上下文不能改写它。
     const fixed=approvedQA.find(qa=>normalizeQuestion(qa.q)===normalizeQuestion(question));
     const foundation=queryServiceQA(question);
-    if(!disableKnowledge&&(fixed||foundation))return {...reviewedAnswer(fixed||foundation),speaker:getPersona(HOST_ID)};
-    const calendar=answerCalendar(question,requestNow);if(calendar)return calendar;
+    if(!disableKnowledge&&(fixed||foundation)){mark('reviewed');return withRoute({...reviewedAnswer(fixed||foundation),speaker:getPersona(HOST_ID)});}
+    const calendar=answerCalendar(question,requestNow);if(calendar){mark('calendar');return withRoute(calendar);}
     const questions=splitQuestions&&questionTasks(question);
     if(questions){
       const scoped=conversationState?applyDialogueState(input,conversationState):input;
@@ -99,16 +102,16 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
       return answerQuestionTasks(scoped,questions,(part,events)=>child(part,{signal,onMetric,disableKnowledge,...events,splitQuestions:false,requestNow}),{signal,onProgress,onAnswer});
     }
     const foods=!disableKnowledge&&foodDiscoveryAdvice(question,{mentioned:mentionedPlaces(question).positive});
-    if(foods)return foods;
+    if(foods){mark('food-discovery');return withRoute(foods);}
     if(conversationState)input=applyDialogueState(input,conversationState);
     // 指代歧义先问是哪一处，不替用户挑一个。
     const ambiguity=!disableKnowledge&&ambiguityProfile(input);
-    if(ambiguity?.referenceAmbiguity)return ambiguity.referenceReply;
+    if(ambiguity?.referenceAmbiguity){mark('reference-clarify');return withRoute(ambiguity.referenceReply);}
     const foodPreference=!disableKnowledge&&foodPreferenceAdvice(input);
-    if(foodPreference)return foodPreference;
+    if(foodPreference){mark('food-preference');return withRoute(foodPreference);}
     // 上一份行程里的局部追问只答那一件事，不再重出整份行程。
     const detail=!disableKnowledge&&planDetailAnswer(input);
-    if(detail)return detail;
+    if(detail){mark('plan-detail');return withRoute(detail);}
     const depth=answerProfile(input),expanded=!disableKnowledge&&depth.overview;
     if(depth.independentSubject)input={...input,nodeId:undefined,serviceId:undefined};
     if(expanded)input={...input,nodeId:depth.region?undefined:depth.nodeId,dialogueRoute:'knowledge'};
@@ -116,18 +119,18 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
     // 宽泛景点推荐无需让分类器决定事实；实际答案仍在行程推荐之后生成。
     const placeIntent=!expanded&&!disableKnowledge&&isPlaceRecommendation(input);
     const routed=placeIntent||expanded&&!placeOrdinal(question)?{input}:await routeDialogue(input,providers,{signal});
-    if(routed.reply)return routed.reply;
+    if(routed.reply){mark('dialogue-routing');return withRoute(routed.reply);}
     input=routed.input;
     const recommendation=!expanded&&await answerRecommendation(input,providers,{signal,onProgress,onAnswer,disableKnowledge});
     if(recommendation)return recommendation;
     const places=placeIntent&&placeRecommendation(input);
-    if(places)return places;
+    if(places){mark('place-recommendation');return withRoute(places);}
     let {node,expertId,services,knowledgeTargets,literalTranslation,mentioned,comparison}=planChat(input);
     if(comparison&&!disableKnowledge){
       const entry={taskId:'knowledge',agentId:expertForTask('knowledge'),tools:['knowledge_retrieval'],status:'running',startedAt:new Date().toISOString()};progress(entry);
       const result=comparePlaces(mentioned,question);entry.status='completed';entry.checkedAt=new Date().toISOString();entry.durationMs=Date.parse(entry.checkedAt)-Date.parse(entry.startedAt);progress(entry);
       onAnswer({taskId:'knowledge',type:'complete',speaker:getPersona(HOST_ID),reply:result});
-      return{...result,operations:{trace:[entry]},collaboration:collectCollaboration([result],[entry])};
+      return{...result,operations:{trace:[entry],route:['comparison']},collaboration:collectCollaboration([result],[entry])};
     }
     if(depth.nameOrigin&&!literalTranslation){node=undefined;services=[];knowledgeTargets=[{node:undefined,expertId:HOST_ID,question}];}
     if(expanded&&!literalTranslation){
@@ -135,17 +138,17 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
       if(depth.region||mentioned.length<=1)knowledgeTargets=[{node,expertId:HOST_ID,question}];
     }
     const discovery=!expanded&&!literalTranslation&&!disableKnowledge&&discoveryAdvice(question,{mentioned});
-    if(discovery)return discovery;
+    if(discovery){mark('discovery');return withRoute(discovery);}
     const ticket=!literalTranslation && !disableKnowledge && queryTicketQA(node?.id,question);
-    if(ticket && ticketOnlyQuestion(question) && knowledgeTargets.length<=1) return {...reviewedAnswer(ticket,node.expert),speaker:getPersona(HOST_ID)};
+    if(ticket && ticketOnlyQuestion(question) && knowledgeTargets.length<=1) {mark('ticket');return withRoute({...reviewedAnswer(ticket,node.expert),speaker:getPersona(HOST_ID)});}
     const friendly=!expanded&&!depth.nameOrigin&&!literalTranslation&&!disableKnowledge&&services.length===0&&knowledgeTargets.length<=1&&queryVisitorQA(node?.id,question);
-    if(friendly) return reviewedAnswer(friendly,HOST_ID);
+    if(friendly) {mark('visitor-qa');return withRoute(reviewedAnswer(friendly,HOST_ID));}
     const held=!literalTranslation && queryPendingQA(node?.id,question);
-    if(held) return reply(getNode(held.nodeId).expert,'这项内容还没有可靠资料支持，我不会随意编一段。可以先看看这里的风物介绍，或选一个有资料的故事继续聊。',{kind:'unavailable',source:'资料待核，未作为事实回答',...knowledgeSuggestions(held.nodeId)});
+    if(held) {mark('pending-qa');return withRoute(reply(getNode(held.nodeId).expert,'这项内容还没有可靠资料支持，我不会随意编一段。可以先看看这里的风物介绍，或选一个有资料的故事继续聊。',{kind:'unavailable',source:'资料待核，未作为事实回答',...knowledgeSuggestions(held.nodeId)}));}
     const conversational=await answerConversation(depth.independentSubject?{...input,history:requestHistory(input.history,input)}:input,providers,{signal,onProgress,onAnswer});
     if(conversational)return conversational;
     const ctx=extractContext(input,node), trace=[], results=[];
-    if(services.length===1&&services[0]==='planning'&&!knowledgeTargets.length) return answerTravelService('planning',question,{history:input.history,preferences:input.preferences,node});
+    if(services.length===1&&services[0]==='planning'&&!knowledgeTargets.length) {mark('planning-service');return withRoute(await answerTravelService('planning',question,{history:input.history,preferences:input.preferences,node}));}
     const task=async(id,agentId,tools,work,dependsOn=[])=>{
       checkCancelled();
       const entry={taskId:id,agentId:agentId,status:'running',tools,dependsOn,startedAt:new Date().toISOString()};trace.push(entry);progress(entry);
@@ -365,7 +368,7 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
     const body=parts.length===1?parts[0].content:combinedAnswerText(parts);
     const sources=sourcesOf(results.map((part)=>({...part,sources:part.sources||(part.sourceUrl?[{label:part.source||'查询来源',url:part.sourceUrl}]:[])})));
     const links=[...new Map(parts.flatMap((part)=>part.links||[]).map((link)=>[link.url,link])).values()];
-    const answer={...(parts.length===1?parts[0]:{}),...reply(HOST_ID,body||'可以告诉我想了解的地方或出行需求。',{kind:parts.some((part)=>part.kind==='unavailable')?'unavailable':parts.length===1?parts[0].kind:'guide',serviceId:services[0],sources,links,choiceGroups:[...new Map(parts.flatMap(part=>part.choiceGroups||[]).map(group=>[group.id,group])).values()],collaboration:collectCollaboration(results,trace),source:sources.length?'本次答复的参考资料':parts[0]?.source,sourceUrl:sources[0]?.url,operations:{trace,context:{...ctx,translationText:undefined},guide:HOST_ID}})};
+    const answer={...(parts.length===1?parts[0]:{}),...reply(HOST_ID,body||'可以告诉我想了解的地方或出行需求。',{kind:parts.some((part)=>part.kind==='unavailable')?'unavailable':parts.length===1?parts[0].kind:'guide',serviceId:services[0],sources,links,choiceGroups:[...new Map(parts.flatMap(part=>part.choiceGroups||[]).map(group=>[group.id,group])).values()],collaboration:collectCollaboration(results,trace),source:sources.length?'本次答复的参考资料':parts[0]?.source,sourceUrl:sources[0]?.url,operations:{trace,context:{...ctx,translationText:undefined},guide:HOST_ID,route:[...route,'tasks']}})};
     return {...answer,replies:[answer]};
   };
 }

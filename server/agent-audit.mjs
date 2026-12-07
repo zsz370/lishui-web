@@ -3,10 +3,11 @@
 import { appendFile, mkdir, readdir, rename, stat, unlink } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
+import { workflowStageIds } from '../config/workflow.plan.js';
 
 const DEFAULT_MAX_BYTES = 20 * 1024 * 1024;
 const DEFAULT_KEEP_DAYS = 14;
-const ALLOWED = ['ts', 'requestId', 'conversation', 'turnId', 'taskId', 'agentId', 'phase', 'tools', 'status', 'durationMs', 'resultSummary', 'approval'];
+const ALLOWED = ['ts', 'requestId', 'conversation', 'turnId', 'taskId', 'agentId', 'phase', 'tools', 'status', 'durationMs', 'resultSummary', 'approval', 'route'];
 
 // 只保留白名单字段，并对会话编号做哈希，避免把原文写进审计。
 export function sanitizeAuditRecord(record = {}, now = () => new Date()) {
@@ -14,6 +15,8 @@ export function sanitizeAuditRecord(record = {}, now = () => new Date()) {
   for (const key of ALLOWED) if (key !== 'ts' && record[key] !== undefined && record[key] !== null) clean[key] = record[key];
   if (clean.conversation) clean.conversation = createHash('sha256').update(String(clean.conversation)).digest('hex').slice(0, 12);
   if (Array.isArray(clean.tools)) clean.tools = clean.tools.map(String).slice(0, 8);
+  // 路径只存阶段 id，未知 id 直接丢弃，绝不写入问题或答复原文。
+  if (Array.isArray(clean.route)) clean.route = clean.route.map(String).filter((id) => workflowStageIds.has(id)).slice(0, 12);
   if (clean.resultSummary && typeof clean.resultSummary === 'object') clean.resultSummary = summarizeResult(clean.resultSummary);
   return clean;
 }

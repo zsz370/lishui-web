@@ -35,7 +35,7 @@ test('无法辨认账号归属的旧导游缓存不自动展示，也不删除�
 test('无docs、无私钥、无本地向量的新工作目录也能运行整套其他单元测试与导游审计',async()=>{
  await mkdir(join(root,'.web_review'),{recursive:true});const temp=await mkdtemp(join(root,'.web_review/review-cold-'));
  for(const folder of ['src','server','scripts','public'])await cp(join(root,folder),join(temp,folder),{recursive:true});
- await mkdir(join(temp,'config'));await cp(join(root,'config/agent-system.plan.js'),join(temp,'config/agent-system.plan.js'));
+ await mkdir(join(temp,'config'));for(const plan of ['agent-system.plan.js','workflow.plan.js'])await cp(join(root,'config/'+plan),join(temp,'config/'+plan));
  await cp(join(root,'package.json'),join(temp,'package.json'));
  await cp(join(root,'index.html'),join(temp,'index.html'));
  await assert.rejects(()=>access(join(temp,'docs')));await assert.rejects(()=>access(join(temp,'config/integrations.env.local')));await assert.rejects(()=>access(join(temp,'runtime.local')));

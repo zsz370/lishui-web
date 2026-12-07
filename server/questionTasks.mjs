@@ -44,7 +44,7 @@ export async function answerQuestionTasks(input,tasks,run,{signal,onProgress=()=
     if(routeServices(task.question).includes('weather'))weatherPeriod=extractTripContext({...partInput,dialogueState:partState}).weatherDates;
     try{
       const ambiguous=explicitPlaces.length>1&&!positive.length&&travel&&!pluralPlaceReference(task.question)&&/它|门票|票价|历史|名字|由来|看点|怎么去|怎么走/.test(task.question);
-      const reply=ambiguous?{kind:'needs_input',speaker:host,content:'你想了解哪一处？选一站，我接着回答。',sources:[],links:[],choiceGroups:[{id:'reference-place',prompt:'选择刚才提到的地点',choices:explicitPlaces.map(node=>({label:node.name,question:node.name+'，'+task.question}))}]}:await run(partInput,{
+      const reply=ambiguous?{kind:'needs_input',speaker:host,content:'你想了解哪一处？选一站，我接着回答。',sources:[],links:[],operations:{route:['reference-clarify']},choiceGroups:[{id:'reference-place',prompt:'选择刚才提到的地点',choices:explicitPlaces.map(node=>({label:node.name,question:node.name+'，'+task.question}))}]}:await run(partInput,{
         conversationState:partState,
         onProgress:event=>{const taskEvent={...event,taskId:rename(event.taskId),dependsOn:(event.dependsOn||[]).map(rename)};trace.push(taskEvent);onProgress(taskEvent);},
         onAnswer:event=>{
@@ -79,7 +79,7 @@ export async function answerQuestionTasks(input,tasks,run,{signal,onProgress=()=
     choiceGroups:unique(replies.flatMap(reply=>reply.choiceGroups||[]),group=>group.id),
     relatedTopics:unique(replies.flatMap(reply=>reply.relatedTopics||[]),topic=>topic.nodeId),suggest:[...new Set(replies.flatMap(reply=>reply.suggest||[]))].slice(0,6),
     ...plans.length===1?{recommendedPlan:plans[0].recommendedPlan}:{},
-    operations:{trace:finalTrace},collaboration:collectCollaboration(replies.map(reply=>({...reply,evidenceGroups:reply.evidenceGroups||reply.collaboration?.groups})),finalTrace),questionAnswers:answers,
+    operations:{trace:finalTrace,route:['split',...new Set(replies.flatMap(reply=>reply.operations?.route||[]))]},collaboration:collectCollaboration(replies.map(reply=>({...reply,evidenceGroups:reply.evidenceGroups||reply.collaboration?.groups})),finalTrace),questionAnswers:answers,
   };
   onAnswer({taskId:'conversation',type:'complete',speaker:host,reply:result});return result;
 }

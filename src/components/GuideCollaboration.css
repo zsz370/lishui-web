@@ -19,6 +19,9 @@
 .app-shell .guide-tool-summary li span + span::before { content: '·'; margin-right: 6px; }
 .app-shell .guide-tool-summary li[data-status='failed'], .app-shell .guide-tool-summary li[data-status='needs_input'] { color: var(--ink); }
 
+/* —— 本次怎么走的：只列阶段名，默认收起 —— */
+.app-shell .guide-route ol { display: grid; gap: 4px; margin: 0 0 8px; padding-left: 20px; font-size: var(--fs-small); line-height: 1.65; color: var(--ink-soft); }
+
 .app-shell .about-experts { padding: 24px 0; border-top: 1px solid var(--line); }
 .app-shell .about-experts > p { max-width: 65ch; margin: 12px 0 20px; line-height: 1.9; }
 .app-shell .about-experts dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 30px; }

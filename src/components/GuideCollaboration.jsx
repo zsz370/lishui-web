@@ -1,5 +1,6 @@
 import { collectCollaboration, taskPresentation } from '../services/guideCollaboration.js';
 import { durationLabel, toolSummary } from '../services/toolSummary.js';
+import { workflowStage } from '../../config/workflow.plan.js';
 import './GuideCollaboration.css';
 
 const list = value => Array.isArray(value) ? value.filter(Boolean) : [];
@@ -14,9 +15,12 @@ export function ExpertProgress({tasks}) {
 export default function GuideCollaboration({message}) {
   const {experts,groups}=message.collaboration || collectCollaboration([message]);
   const notes=list(experts),sections=list(groups),checked=toolSummary(message);
-  if (!notes.length && !sections.length && !checked.length) return null;
+  // 只显示阶段名，不显示问题或答复原文；未知 id 不展示。
+  const route=list(message.operations?.route).filter(id=>typeof id==='string'&&workflowStage(id)).map(id=>workflowStage(id).name);
+  if (!notes.length && !sections.length && !checked.length && !route.length) return null;
   return <section className="guide-collaboration" aria-label="协作说明">
     <h3>协作说明</h3>
+    {route.length>0&&<details className="guide-route"><summary>本次怎么走的（{route.length} 步）</summary><ol>{route.map((name,index)=><li key={`${index}-${name}`}>{name}</li>)}</ol></details>}
     {checked.length>0
       ? <details className="guide-tool-summary"><summary>本次查了什么（{checked.length} 项）</summary><ul>{checked.map(item=><li key={item.taskId} data-status={item.status}><span>{item.name}</span><span>{item.task}</span><span>{item.tools.length?item.tools.join('、'):'未调用外部工具'}</span><span>{item.statusLabel}</span>{durationLabel(item.durationMs)&&<span>{durationLabel(item.durationMs)}</span>}</li>)}</ul></details>
       : notes.length>0&&<ExpertProgress tasks={notes}/>}

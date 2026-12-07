@@ -43,7 +43,7 @@ export async function answerConversation(input, providers, { signal, onProgress 
     entry.status = 'completed';
     entry.checkedAt = new Date().toISOString();
     entry.durationMs = Date.parse(entry.checkedAt) - Date.parse(entry.startedAt);
-    const result = { kind: 'casual', speaker: host, content: content.trim(), source: '开放对话 · AI生成', sources: [], links: [], operations: { trace: [{ ...entry }] } };
+    const result = { kind: 'casual', speaker: host, content: content.trim(), source: '开放对话 · AI生成', sources: [], links: [], operations: { trace: [{ ...entry }], route: ['conversation'] } };
     publish({ type: 'complete', reply: result });
     onProgress({ ...entry });
     return result;

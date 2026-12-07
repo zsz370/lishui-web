@@ -129,7 +129,7 @@ export async function answerRecommendation(input, providers, { signal, onProgres
   result.sources=[...new Map(result.sources.map(source=>[source.url,source])).values()];
   result.links=[...new Map(result.links.map(link=>[link.url,link])).values()];
   result.toolResults=extra.results;
-  const reply = { ...result,choiceGroups:extra.results.flatMap(item=>askedTransport||item.kind!=='transport'?item.choiceGroups||[]:[]), operations: { trace,context:extra.context }, collaboration: collectCollaboration([result], trace) };
+  const reply = { ...result,choiceGroups:extra.results.flatMap(item=>askedTransport||item.kind!=='transport'?item.choiceGroups||[]:[]), operations: { trace,context:extra.context,route:['recommendation'] }, collaboration: collectCollaboration([result], trace) };
   publish({ type: 'complete', reply });
   return reply;
 }

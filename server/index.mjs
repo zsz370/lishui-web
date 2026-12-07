@@ -125,7 +125,7 @@ export function createApi({config,providers,knowledge,accounts,speech,conversati
     finally {
       clearTimeout(deadline);clearInterval(heartbeat);if(counted){inflight--;const ip=clientAddress(req,config.trustLoopbackProxy),active=(ipInflight.get(ip)||1)-1;if(active>0)ipInflight.set(ip,active);else ipInflight.delete(ip);}
       if(metrics.length)log(JSON.stringify({event:'agent_quality',requestId,cancelled:controller.signal.aborted,durationMs:Date.now()-started,operations:metrics}));
-      agentAudit.append({requestId,conversation:auditConversation,turnId:auditTurn,taskId:'request',phase:controller.signal.aborted?'cancelled':'done',status:res.statusCode,durationMs:Date.now()-started,resultSummary:summarizeResult(auditResult)});
+      agentAudit.append({requestId,conversation:auditConversation,turnId:auditTurn,taskId:'request',phase:controller.signal.aborted?'cancelled':'done',status:res.statusCode,durationMs:Date.now()-started,route:auditResult?.operations?.route,resultSummary:summarizeResult(auditResult)});
       agentAudit.flush();
       log(JSON.stringify({requestId,method:req.method,path:(req.url||'').split('?')[0],status:res.statusCode,durationMs:Date.now()-started,cancelled:controller.signal.aborted}));
     }
