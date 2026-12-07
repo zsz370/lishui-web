@@ -32,6 +32,29 @@ export function reviewedFocusedExplanation(selected,profile,{previousText=''}={}
   return [opening,...sections,ending].join('\n\n');
 }
 
+// 同一节点的资料行合并成一段，避免同一地点名反复出现；只做拼接，不改写任何字句。
+function mergeNodeLines(text) {
+  const merged = [];
+  for (const line of String(text || '').split('\n').filter((item) => item.trim())) {
+    const name = line.match(/^([^：:\n]{1,24})[：:]/)?.[1];
+    const last = merged.at(-1);
+    if (name && last?.name === name) last.text += line.slice(line.indexOf(name) + name.length + 1);
+    else merged.push({ name, text: name ? line.slice(line.indexOf(name) + name.length + 1) : line });
+  }
+  return merged.map((item) => (item.name ? `${item.name}：${item.text}` : item.text)).join('\n');
+}
+
+// 事实核对两次拒绝或核对器异常时的兜底：只用已审原文拼成可读讲解。
+// 开头与结尾是引导语，不含可被事实检验的断言；正文逐字取自已审资料并保留证据编号。
+export function overviewRecoveryAnswer(selected, question = '', { region } = {}) {
+  const sections = selected.map((item) => {
+    const heading = typeof item.id === 'string' && item.id.startsWith('overview:') ? item.id.slice('overview:'.length) : item.question;
+    return `${heading}\n${overviewEvidenceText(mergeNodeLines(item.originalText || item.text), question)}[${item.id}]`;
+  });
+  const opening = region === 'lishui' ? '溧水的资料我按主题整理如下，可以挑一个方向继续聊。' : region === 'nanjing' ? '南京的资料我按主题整理如下，可以挑一个方向继续聊。' : '先按已审资料把这处地方讲清楚。';
+  return [opening, ...sections, region ? '想先从哪一处开始聊？' : '想接着聊哪一项？'].join('\n\n');
+}
+
 export function overviewChunks(profile) {
   if(!profile.overview||profile.region==='nanjing')return [];
   if(profile.nodeId){
