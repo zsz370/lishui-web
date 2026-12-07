@@ -149,6 +149,12 @@ test('宽泛介绍重写超时仍给可读已审摘录，不只报讲解失败',
  const r=await createChat({generate:async()=>'{"selectedIds":["K1"]}',generateStream:async()=>{calls++;if(calls===1)return '天生桥有海底隧道。[K1]';throw timeout;},verifyEvidence:async()=>({supported:false,citationsSupported:false,unsupportedClaims:['海底隧道']})},empty)(input('介绍天生桥'));
  assert.equal(calls,2);assert.equal(r.kind,'rag');assert.doesNotMatch(r.content,/没能完成|海底隧道/);assert.match(r.content,/先按已审资料把这处地方讲清楚/);
 });
+test('宽泛介绍两轮成文都未通过校验时仍给已审摘录，kind 保持不可用并保留重试',async()=>{
+ let calls=0;
+ const r=await createChat({generate:async()=>'{"selectedIds":["K1"]}',generateStream:async()=>{calls++;return '天生桥门票999999元。[K1]';},search:async()=>[]},empty)(input('介绍天生桥'));
+ assert.equal(calls,2);assert.equal(r.kind,'unavailable');assert.doesNotMatch(r.content,/999999/);assert.match(r.content,/先按已审资料把这处地方讲清楚/);
+ assert.match(r.evidenceGroups[0].note,/正文为已审资料原文摘录/);
+});
 test('质量日志记录拒绝阶段，不记录原问题或网页正文',async t=>{
  const logs=[],config={...getConfig({}),llm:{key:'test'},rateLimit:100},knowledge={...empty,chunks:[],status:()=>({ready:true})};
  const providers={search:async()=>[page],generate:async()=>'{"selectedIds":["W1"]}',generateStream:async()=>page.excerpt+'[W1]',verifyEvidence:async()=>({supported:false,citationsSupported:false,unsupportedClaims:['fixture']})};
