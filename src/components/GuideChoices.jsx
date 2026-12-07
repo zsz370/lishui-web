@@ -2,7 +2,12 @@ import { useState } from 'react';
 import { customFollowUp } from '../services/followUpChoices.js';
 
 export default function GuideChoices({ groups, pending, onChoose }) {
-  return <div className="guide-choice-groups">{(Array.isArray(groups)?groups:[]).filter(group=>group&&typeof group.id==='string').map(group=><ChoiceGroup key={group.id} group={group} pending={pending} onChoose={onChoose}/>)}</div>;
+  const list=(Array.isArray(groups)?groups:[]).filter(group=>group&&typeof group.id==='string');
+  const primary=list.filter(group=>!group.secondary),secondary=list.filter(group=>group.secondary);
+  return <div className="guide-choice-groups">
+    {primary.map(group=><ChoiceGroup key={group.id} group={group} pending={pending} onChoose={onChoose}/>)}
+    {secondary.length>0&&<details className="guide-choice-more"><summary>还有 {secondary.length} 项可以补充</summary><div className="guide-choice-more-body">{secondary.map(group=><ChoiceGroup key={group.id} group={group} pending={pending} onChoose={onChoose}/>)}</div></details>}
+  </div>;
 }
 function ChoiceGroup({group,pending,onChoose}) {
   const [value,setValue]=useState('');

@@ -9,7 +9,7 @@ import { hotelSearchIntent } from './stayPreferences.js';
 const rules = [
   ['support', /丢失|丢了|遗失|失物|投诉|退票|退改|退款|求助|报警|急救|发票|厕所|洗手间|卫生间|母婴室|lost|refund|help/i],
   ['weather', /天气|气温|温度|预报|下雨|降雨|雨天|暴雨|雷雨|穿什么|带伞|冷不冷|热不热|weather|forecast|rain|temperature/i],
-  ['stay', /住宿|住哪|住在|住一|住两|住山|住湖|酒店|民宿|订房|家庭房|亲子房|过夜|露营|预算|\d{1,5}\s*(?:元|块)?以内|stay|hotel|accommodation/i],
+  ['stay', /住宿|住哪|住在|住一|住两|住山|住湖|住的地方|找住处|住处|酒店|民宿|订房|家庭房|亲子房|过夜|露营|预算|\d{1,5}\s*(?:元|块)?以内|stay|hotel|accommodation/i],
   ['transport', /交通|怎么去|怎么走|怎么到|怎么坐|地铁|高铁|S[179]|开车|自驾|停车|班车|接驳|机场|火车|末班|打车|换乘|train|metro|bus/i],
   ['etiquette', /礼仪|礼貌|禁忌|寺庙|寺院|拍照|英文|英语|翻译|双语|english|translate|photo|toilet/i],
   ['accessibility', /轮椅|无障碍|行动不便|坡道|老人|长辈|婴儿|推车|带娃|带孩子/],
@@ -23,7 +23,7 @@ export function routeServices(question, fallback) {
   let matches = rules.filter(([, pattern]) => pattern.test(question)).map(([id]) => id);
   if(hotelSearchIntent(question)&&!matches.includes('stay'))matches.unshift('stay');
   // 带主题的旅游预算不是每晚房价；明确住宿需求仍保留住宿任务。
-  if(matches.includes('planning')&&!/住宿|酒店|民宿|订房|住哪|想住|每晚|一晚|过夜|露营|hotel|stay|accommodation/i.test(question))matches=matches.filter(id=>id!=='stay');
+  if(matches.includes('planning')&&!/住宿|酒店|民宿|订房|住哪|想住|住的地方|找住处|住处|每晚|一晚|过夜|露营|hotel|stay|accommodation/i.test(question))matches=matches.filter(id=>id!=='stay');
   if (matches.includes('stay')) matches = matches.filter((id) => id !== 'accessibility');
   if (matches.includes('etiquette') && /英文|英语|翻译|english|translate/i.test(question) && !/丢失|丢了|投诉|退款/.test(question)) matches = matches.filter((id) => id !== 'support');
   // A rain query includes the forecast and adjustment advice in the weather response.

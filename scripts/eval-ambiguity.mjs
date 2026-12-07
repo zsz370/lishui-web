@@ -69,6 +69,7 @@ export function ambiguityMetrics(reply) {
   return {
     kind: reply?.kind || null,
     ask: groups.length,
+    asks: groups.map(group => group.id).sort(),
     primaryAsk: groups.filter(group => group.primary !== false).length,
     sources: (reply?.sources?.length || 0) > 0,
     length: bucket(visibleAnswerText(reply || {}).length),

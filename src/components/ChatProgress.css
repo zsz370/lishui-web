@@ -49,6 +49,10 @@
 .guide-choice-group form { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 24px; margin-top: 8px; }
 .guide-choice-group label { display: grid; gap: 4px; font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-choice-group input { width: 170px; min-height: 44px; padding: 8px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; font: inherit; color: var(--ink); }
+/* 次要补充项默认折叠：仍是文字链接，不加边框与底色。 */
+.guide-choice-more { min-width: 0; }
+.guide-choice-more > summary { min-height: 44px; display: flex; align-items: center; color: var(--ink-soft); cursor: pointer; }
+.guide-choice-more-body { display: grid; gap: 24px; }
 
 .guide-related-topics { display: grid; gap: 16px; }
 .guide-related-topics section { display: grid; justify-items: start; }

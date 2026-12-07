@@ -27,6 +27,7 @@ import { guideSuggestions } from '../src/services/guideSuggestions.js';
 import { answerProfile, knowledgeAnswerStyle, dynamicAnswerNotice } from '../src/services/answerDepth.js';
 import { overviewChunks, overviewEvidenceText, reviewedFocusedExplanation } from './knowledgeOverview.mjs';
 import { requestHistory,placeOrdinal,mentionedPlaces } from '../src/services/conversationContext.js';
+import { ambiguityProfile } from '../src/services/ambiguityProfile.js';
 import { conversationSummary } from '../src/services/conversationSummary.js';
 import { regionalReference } from './regionReferences.mjs';
 import { combinedAnswerText } from './chatPresentation.mjs';
@@ -100,6 +101,9 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
     const foods=!disableKnowledge&&foodDiscoveryAdvice(question,{mentioned:mentionedPlaces(question).positive});
     if(foods)return foods;
     if(conversationState)input=applyDialogueState(input,conversationState);
+    // 指代歧义先问是哪一处，不替用户挑一个。
+    const ambiguity=!disableKnowledge&&ambiguityProfile(input);
+    if(ambiguity?.referenceAmbiguity)return ambiguity.referenceReply;
     const foodPreference=!disableKnowledge&&foodPreferenceAdvice(input);
     if(foodPreference)return foodPreference;
     // 上一份行程里的局部追问只答那一件事，不再重出整份行程。
@@ -317,7 +321,7 @@ export function createChat(baseProviders,knowledge,{sharedProviders}={}) {
       const sources=sourcesOf(selected);
       const evidenceGroups=[...selected.some(item=>item.reviewed)?reviewedEvidence(sourcesOf(selected.filter(item=>item.reviewed))):[],...selected.some(item=>!item.reviewed)?[{id:'web',title:'联网待核',sources:sourcesOf(selected.filter(item=>!item.reviewed)),note:'未审联网补充，不能视为已查证；出行前请向景区或主办方核对。'}]:[]];
       if(generationFailed) for(const group of evidenceGroups) group.note+=' 本轮生成答复未通过核对，链接仅供阅读原资料。';
-      return reply(expertId,answer,{kind:generationFailed?'unavailable':'rag',nodeId:node?.id,nodeName:node?.name,...(dynamic&&!selected.some(item=>item.kind==='reference-price')?knowledgeSuggestions(node?.id):{}),source:'资料检索'+(selected.some((item)=>!item.reviewed)?' · 联网补充待核':''),sources,sourceUrl:sources[0]?.url,links:sources.map((source)=>({label:source.label,url:source.url})),evidenceGroups,retrieval:{approvedChunks:reference?0:chunks.length,webResults:web.length,searchFailed}});
+      return reply(expertId,answer,{kind:generationFailed?'unavailable':'rag',nodeId:node?.id,nodeName:node?.name,...(dynamic&&!selected.some(item=>item.kind==='reference-price')?knowledgeSuggestions(node?.id):{}),...(depth.kind==='broad'&&depth.region==='lishui'?{suggest:['山水','乡味','民俗'].map(theme=>`溧水有哪些${theme}值得看？`)}:{}),source:'资料检索'+(selected.some((item)=>!item.reviewed)?' · 联网补充待核':''),sources,sourceUrl:sources[0]?.url,links:sources.map((source)=>({label:source.label,url:source.url})),evidenceGroups,retrieval:{approvedChunks:reference?0:chunks.length,webResults:web.length,searchFailed}});
     }));
     await Promise.all(tasks.map((work)=>work()));
     checkCancelled();

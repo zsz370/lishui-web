@@ -2,11 +2,12 @@
   "A1": {
     "category": "broad-evaluative",
     "question": "溧水怎么样",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -14,11 +15,12 @@
   "A2": {
     "category": "broad-evaluative",
     "question": "溧水好玩吗",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -26,11 +28,12 @@
   "A3": {
     "category": "broad-evaluative",
     "question": "溧水值得去吗",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -38,11 +41,12 @@
   "A4": {
     "category": "broad-evaluative",
     "question": "溧水有什么",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -50,11 +54,12 @@
   "A5": {
     "category": "broad-evaluative",
     "question": "天生桥怎么样",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "medium",
     "tasks": [
       "knowledge"
     ]
@@ -62,11 +67,12 @@
   "A6": {
     "category": "broad-evaluative",
     "question": "无想山好玩吗",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -74,11 +80,12 @@
   "A7": {
     "category": "broad-evaluative",
     "question": "溧水好不好玩",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -86,11 +93,12 @@
   "A8": {
     "category": "broad-evaluative",
     "question": "周园好玩吗",
-    "kind": "unavailable",
+    "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
-    "sources": false,
-    "length": "tiny",
+    "sources": true,
+    "length": "long",
     "tasks": [
       "knowledge"
     ]
@@ -100,7 +108,12 @@
     "question": "想订住宿",
     "kind": "needs_input",
     "ask": 3,
-    "primaryAsk": 3,
+    "asks": [
+      "companions",
+      "stay-budget",
+      "stay-date"
+    ],
+    "primaryAsk": 1,
     "sources": false,
     "length": "tiny",
     "tasks": [
@@ -112,6 +125,7 @@
     "question": "帮我安排行程",
     "kind": "planning",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": true,
     "length": "medium",
@@ -125,6 +139,7 @@
     "question": "查天气",
     "kind": "unavailable",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -137,7 +152,11 @@
     "question": "怎么去最方便",
     "kind": "needs_input",
     "ask": 2,
-    "primaryAsk": 2,
+    "asks": [
+      "destination",
+      "origin"
+    ],
+    "primaryAsk": 1,
     "sources": false,
     "length": "tiny",
     "tasks": [
@@ -147,13 +166,18 @@
   "B5": {
     "category": "missing-required",
     "question": "想找住的地方",
-    "kind": "casual",
-    "ask": 0,
-    "primaryAsk": 0,
+    "kind": "needs_input",
+    "ask": 3,
+    "asks": [
+      "companions",
+      "stay-budget",
+      "stay-date"
+    ],
+    "primaryAsk": 1,
     "sources": false,
     "length": "tiny",
     "tasks": [
-      "conversation"
+      "stay"
     ]
   },
   "B6": {
@@ -161,7 +185,12 @@
     "question": "推荐个酒店",
     "kind": "needs_input",
     "ask": 3,
-    "primaryAsk": 3,
+    "asks": [
+      "companions",
+      "stay-budget",
+      "stay-date"
+    ],
+    "primaryAsk": 1,
     "sources": false,
     "length": "tiny",
     "tasks": [
@@ -173,6 +202,7 @@
     "question": "帮我规划一下",
     "kind": "planning",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": true,
     "length": "medium",
@@ -186,6 +216,7 @@
     "question": "想出去玩两天",
     "kind": "planning",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": true,
     "length": "long",
@@ -197,30 +228,35 @@
   "C1": {
     "category": "reference-ambiguity",
     "question": "它门票多少钱",
-    "kind": "preset",
-    "ask": 0,
-    "primaryAsk": 0,
-    "sources": true,
-    "length": "short",
+    "kind": "needs_input",
+    "ask": 1,
+    "asks": [
+      "reference-place"
+    ],
+    "primaryAsk": 1,
+    "sources": false,
+    "length": "tiny",
     "tasks": []
   },
   "C2": {
     "category": "reference-ambiguity",
     "question": "那儿怎么去",
     "kind": "needs_input",
-    "ask": 2,
-    "primaryAsk": 2,
+    "ask": 1,
+    "asks": [
+      "reference-place"
+    ],
+    "primaryAsk": 1,
     "sources": false,
     "length": "tiny",
-    "tasks": [
-      "transport"
-    ]
+    "tasks": []
   },
   "C3": {
     "category": "reference-ambiguity",
     "question": "这两个哪个好玩",
     "kind": "unavailable",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -231,32 +267,35 @@
   "C4": {
     "category": "reference-ambiguity",
     "question": "它有什么看点",
-    "kind": "rag",
-    "ask": 0,
-    "primaryAsk": 0,
-    "sources": true,
-    "length": "long",
-    "tasks": [
-      "knowledge"
-    ]
+    "kind": "needs_input",
+    "ask": 1,
+    "asks": [
+      "reference-place"
+    ],
+    "primaryAsk": 1,
+    "sources": false,
+    "length": "tiny",
+    "tasks": []
   },
   "C5": {
     "category": "reference-ambiguity",
     "question": "那里值得去吗",
-    "kind": "unavailable",
-    "ask": 0,
-    "primaryAsk": 0,
+    "kind": "needs_input",
+    "ask": 1,
+    "asks": [
+      "reference-place"
+    ],
+    "primaryAsk": 1,
     "sources": false,
     "length": "tiny",
-    "tasks": [
-      "knowledge"
-    ]
+    "tasks": []
   },
   "C6": {
     "category": "reference-ambiguity",
     "question": "它们离得远吗",
     "kind": "unavailable",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -269,6 +308,7 @@
     "question": "周园值得去吗？",
     "kind": "preset",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": true,
     "length": "short",
@@ -279,6 +319,7 @@
     "question": "天生桥是天然的还是人工的？",
     "kind": "preset",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": true,
     "length": "tiny",
@@ -289,6 +330,7 @@
     "question": "你好",
     "kind": "casual",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -301,6 +343,7 @@
     "question": "无想山有什么看点",
     "kind": "rag",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": true,
     "length": "long",
@@ -313,6 +356,7 @@
     "question": "洪蓝手抓鸡是什么",
     "kind": "unavailable",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -325,6 +369,7 @@
     "question": "溧水在哪里",
     "kind": "unavailable",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -337,6 +382,7 @@
     "question": "谢谢",
     "kind": "casual",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
@@ -349,6 +395,7 @@
     "question": "骆山大龙是什么",
     "kind": "unavailable",
     "ask": 0,
+    "asks": [],
     "primaryAsk": 0,
     "sources": false,
     "length": "tiny",
