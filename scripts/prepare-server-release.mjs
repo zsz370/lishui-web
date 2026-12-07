@@ -15,7 +15,7 @@ async function walk(folder) {
 }
 for (const folder of ['dist', 'server', 'src']) await walk(folder);
 for (const entry of await readdir(resolve(root, 'scripts'))) if (entry.endsWith('.test.mjs') || entry.endsWith('.json')) paths.push(`scripts/${entry}`);
-paths.push('scripts/dev-local.mjs', 'scripts/review-score.mjs', 'package.json', 'package-lock.json', 'config/agent-system.plan.js', 'config/workflow.plan.js', 'config/integrations.env.example', 'docs/corpus-audit/approved-corpus.json', 'docs/corpus-audit/normalized-qa.json', 'runtime.local/knowledge-index.json');
+paths.push('scripts/dev-local.mjs', 'scripts/review-score.mjs', 'scripts/start-offline-demo.mjs', 'package.json', 'package-lock.json', 'config/agent-system.plan.js', 'config/workflow.plan.js', 'config/integrations.env.example', 'docs/corpus-audit/approved-corpus.json', 'docs/corpus-audit/normalized-qa.json', 'runtime.local/knowledge-index.json');
 const files = [];
 const env = await readFile(resolve(root, 'config/integrations.env.local'), 'utf8');
 const values = env.split(/\r?\n/).map((line) => line.match(/^([A-Z_0-9]+)\s*=\s*(.+)$/)).filter(Boolean).filter((item) => /KEY|SECRET|PASSWORD/.test(item[1])).map((item) => item[2].trim().replace(/^["']|["']$/g, '')).filter((value) => value.length >= 8);
