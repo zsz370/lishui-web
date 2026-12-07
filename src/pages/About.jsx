@@ -92,17 +92,6 @@ export default function About() {
       </div>
     </section>
 
-    <section className="section section--deep" aria-labelledby="team-work">
-      <div className="section-inner columns-2">
-        <h2 id="team-work">团队与制作</h2>
-        <div className="section-head">
-          <p className="lead">队长张潘赫负责网页搭建、智能体搭建与部署上线工作；队员张晨钰负责知识库、图片资料、智能体形象与文案；陈施宇负责PPT制作和图片资料收集。团队说明本次作品由成员自行搭建，未复用旧参赛成果。</p>
-          <p className="lead">制作中使用Qoder辅助资料整理、查询、代码完善与形象修缮，并使用Codex协助本轮开发与验证。数字人形象为AI生成；地方事实与项目级别以对应出处为准，人工整理及制作过程记录持续归档。</p>
-          <p className="lead">淮源姐的答复支持主动朗读，在线时使用服务端合成的 anna 音色，离线演示使用设备本地中文声音；都不是团队成员或角色本人的录音。可随时停止或重播；语音不可用时仍可阅读原文。</p>
-        </div>
-      </div>
-    </section>
-
     <section className="section">
       <div className="section-inner">
         <p className="note">数字人形象、语音与部分答复由 AI 辅助生成，讲解与资料仅供游览参考；已审固定问答会单独标注来源。欢迎你带着好奇来，也带着自己的故事回去。</p>
