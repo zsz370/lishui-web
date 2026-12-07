@@ -1,5 +1,6 @@
 /* 问淮源姐对话：左栏对话、右栏角色，消息之间只有一条细线。规范见 DESIGN.md。 */
-.guide-conversation { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; align-items: stretch; }
+/* 对话区与右侧角色图片等高（图片高 280px × 720/274），不是与整栏等高 */
+.guide-conversation { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; align-items: start; --guide-portrait-h: calc(280px * 720 / 274); }
 
 /* —— 右栏角色：无边框、无背景 —— */
 .guide-presence { display: grid; gap: 12px; align-content: start; min-width: 0; }
@@ -12,8 +13,7 @@
 .guide-presence .portrait-motion-toggle { justify-self: start; }
 
 /* —— 左栏对话 —— */
-/* 对话区与右侧角色等高：角色图不动，对话区跟着长高，消息区内部滚动 */
-.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: auto; min-height: clamp(560px, calc(100dvh - var(--guide-hero, 0px) - 200px), 920px); }
+.guide-dialogue { display: flex; flex-direction: column; min-width: 0; height: var(--guide-portrait-h, 736px); }
 .guide-dialogue-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; flex-shrink: 0; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-dialogue-tools { display: flex; align-items: center; gap: 24px; }
 .guide-dialogue-messages { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior-y: auto; overflow-anchor: none; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
