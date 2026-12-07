@@ -144,6 +144,11 @@ test('宽泛介绍只选中未审网页时回到已审概览，不报讲解失�
  const r=await createChat({search:async()=>[page],generate:async messages=>{const pool=JSON.parse(messages.at(-1).content).evidence;return JSON.stringify({selectedIds:pool.some(item=>item.id==='W1')?['W1']:[]});},generateStream:async()=>'未审网页内容。尚无史料确证。[K1]',verifyEvidence:async()=>({supported:false,citationsSupported:false,unsupportedClaims:['未审网页内容']})},empty)(input('介绍一下溧水吧'));
  assert.equal(r.kind,'rag');assert.doesNotMatch(r.content,/没能完成|未审网页内容/);assert.match(r.content,/溧水的资料我按主题整理如下/);assert(r.sources.length);assert(r.sources.every(source=>!source.url.includes('example.org')));
 });
+test('宽泛介绍重写超时仍给可读已审摘录，不只报讲解失败',async()=>{
+ let calls=0;const timeout=Object.assign(new Error('timeout'),{name:'TimeoutError'});
+ const r=await createChat({generate:async()=>'{"selectedIds":["K1"]}',generateStream:async()=>{calls++;if(calls===1)return '天生桥有海底隧道。[K1]';throw timeout;},verifyEvidence:async()=>({supported:false,citationsSupported:false,unsupportedClaims:['海底隧道']})},empty)(input('介绍天生桥'));
+ assert.equal(calls,2);assert.equal(r.kind,'rag');assert.doesNotMatch(r.content,/没能完成|海底隧道/);assert.match(r.content,/先按已审资料把这处地方讲清楚/);
+});
 test('质量日志记录拒绝阶段，不记录原问题或网页正文',async t=>{
  const logs=[],config={...getConfig({}),llm:{key:'test'},rateLimit:100},knowledge={...empty,chunks:[],status:()=>({ready:true})};
  const providers={search:async()=>[page],generate:async()=>'{"selectedIds":["W1"]}',generateStream:async()=>page.excerpt+'[W1]',verifyEvidence:async()=>({supported:false,citationsSupported:false,unsupportedClaims:['fixture']})};
