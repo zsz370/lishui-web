@@ -1,0 +1,359 @@
+{
+  "A1": {
+    "category": "broad-evaluative",
+    "question": "溧水怎么样",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A2": {
+    "category": "broad-evaluative",
+    "question": "溧水好玩吗",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A3": {
+    "category": "broad-evaluative",
+    "question": "溧水值得去吗",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A4": {
+    "category": "broad-evaluative",
+    "question": "溧水有什么",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A5": {
+    "category": "broad-evaluative",
+    "question": "天生桥怎么样",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A6": {
+    "category": "broad-evaluative",
+    "question": "无想山好玩吗",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A7": {
+    "category": "broad-evaluative",
+    "question": "溧水好不好玩",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "A8": {
+    "category": "broad-evaluative",
+    "question": "周园好玩吗",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "B1": {
+    "category": "missing-required",
+    "question": "想订住宿",
+    "kind": "needs_input",
+    "ask": 3,
+    "primaryAsk": 3,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "stay"
+    ]
+  },
+  "B2": {
+    "category": "missing-required",
+    "question": "帮我安排行程",
+    "kind": "planning",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "medium",
+    "tasks": [
+      "knowledge",
+      "planning_summary"
+    ]
+  },
+  "B3": {
+    "category": "missing-required",
+    "question": "查天气",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "weather"
+    ]
+  },
+  "B4": {
+    "category": "missing-required",
+    "question": "怎么去最方便",
+    "kind": "needs_input",
+    "ask": 2,
+    "primaryAsk": 2,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "transport"
+    ]
+  },
+  "B5": {
+    "category": "missing-required",
+    "question": "想找住的地方",
+    "kind": "casual",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "conversation"
+    ]
+  },
+  "B6": {
+    "category": "missing-required",
+    "question": "推荐个酒店",
+    "kind": "needs_input",
+    "ask": 3,
+    "primaryAsk": 3,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "stay"
+    ]
+  },
+  "B7": {
+    "category": "missing-required",
+    "question": "帮我规划一下",
+    "kind": "planning",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "medium",
+    "tasks": [
+      "knowledge",
+      "planning_summary"
+    ]
+  },
+  "B8": {
+    "category": "missing-required",
+    "question": "想出去玩两天",
+    "kind": "planning",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "long",
+    "tasks": [
+      "knowledge",
+      "planning_summary"
+    ]
+  },
+  "C1": {
+    "category": "reference-ambiguity",
+    "question": "它门票多少钱",
+    "kind": "preset",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "short",
+    "tasks": []
+  },
+  "C2": {
+    "category": "reference-ambiguity",
+    "question": "那儿怎么去",
+    "kind": "needs_input",
+    "ask": 2,
+    "primaryAsk": 2,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "transport"
+    ]
+  },
+  "C3": {
+    "category": "reference-ambiguity",
+    "question": "这两个哪个好玩",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "C4": {
+    "category": "reference-ambiguity",
+    "question": "它有什么看点",
+    "kind": "rag",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "long",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "C5": {
+    "category": "reference-ambiguity",
+    "question": "那里值得去吗",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "C6": {
+    "category": "reference-ambiguity",
+    "question": "它们离得远吗",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "D1": {
+    "category": "no-followup",
+    "question": "周园值得去吗？",
+    "kind": "preset",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "short",
+    "tasks": []
+  },
+  "D2": {
+    "category": "no-followup",
+    "question": "天生桥是天然的还是人工的？",
+    "kind": "preset",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "tiny",
+    "tasks": []
+  },
+  "D3": {
+    "category": "no-followup",
+    "question": "你好",
+    "kind": "casual",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "conversation"
+    ]
+  },
+  "D4": {
+    "category": "no-followup",
+    "question": "无想山有什么看点",
+    "kind": "rag",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": true,
+    "length": "long",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "D5": {
+    "category": "no-followup",
+    "question": "洪蓝手抓鸡是什么",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "D6": {
+    "category": "no-followup",
+    "question": "溧水在哪里",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  },
+  "D7": {
+    "category": "no-followup",
+    "question": "谢谢",
+    "kind": "casual",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "conversation"
+    ]
+  },
+  "D8": {
+    "category": "no-followup",
+    "question": "骆山大龙是什么",
+    "kind": "unavailable",
+    "ask": 0,
+    "primaryAsk": 0,
+    "sources": false,
+    "length": "tiny",
+    "tasks": [
+      "knowledge"
+    ]
+  }
+}
