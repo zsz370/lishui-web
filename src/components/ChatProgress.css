@@ -70,15 +70,16 @@
 .guide-retry { display: flex; flex-shrink: 0; padding-top: 8px; }
 .guide-retry button { min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
 
-/* —— 输入：只有下边线 —— */
-/* 输入框吸底：长对话滚动时始终可输入 */
-.guide-composer { display: flex; align-items: flex-end; gap: 16px; flex-shrink: 0; margin-top: 16px; padding-top: 12px; border-bottom: 1px solid var(--ink); background: var(--paper); position: sticky; bottom: 0; }
-.guide-composer:focus-within { border-bottom: 2px solid var(--accent); }
-.guide-composer textarea { flex: 1; min-width: 0; min-height: 72px; padding: 12px 0; border: 0; border-radius: 0; background: transparent; font: inherit; color: inherit; resize: none; }
+/* —— 输入：常见对话框范式（表单控件，不是内容卡片） —— */
+/* 输入框吸底：长对话滚动时始终可输入；聚焦时边框加深并出现轻微阴影 */
+.guide-composer { display: flex; align-items: flex-end; gap: 12px; flex-shrink: 0; margin-top: 16px; padding: 10px 10px 10px 16px; border: 1px solid var(--line-input); border-radius: var(--radius-input); background: var(--paper); position: sticky; bottom: 0; transition: border-color .2s cubic-bezier(.16, 1, .3, 1), box-shadow .2s cubic-bezier(.16, 1, .3, 1); }
+.guide-composer:focus-within { border-color: var(--ink); box-shadow: var(--shadow-input-focus); }
+.guide-composer textarea { flex: 1; min-width: 0; min-height: 56px; padding: 6px 0; border: 0; border-radius: 0; background: transparent; font: inherit; color: inherit; resize: none; }
 .guide-composer textarea:focus-visible { outline: none; }
-.guide-composer .guide-send { flex-shrink: 0; min-width: 48px; padding: 12px 14px; }
+.guide-composer .guide-send { flex-shrink: 0; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: var(--radius-pill); }
 .guide-input-note { flex-shrink: 0; margin-top: 8px; font-size: var(--fs-small); color: var(--ink-soft); }
 .guide-input-note.is-storage-error { color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { .guide-composer { transition: none; } }
 
 @media (max-width: 767px) {
   .guide-conversation { grid-template-columns: minmax(0, 1fr); gap: 32px; align-items: start; }

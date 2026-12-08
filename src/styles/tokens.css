@@ -11,6 +11,7 @@
   --paper: #f3efe6;
   --paper-deep: #e9e3d6;
   --ink: #22201c;
+  --ink-rgb: 34 32 28;
   --ink-soft: #5f594e;
   --line: rgba(34, 32, 28, 0.14);
   --accent: #a3392b;
@@ -35,6 +36,12 @@
   --ratio-photo: 3 / 2;
   --ratio-portrait: 4 / 5;
 
+  /* 对话输入框（表单控件）：全站唯一允许圆角与聚焦轻阴影的控件，不是内容卡片 */
+  --line-input: rgb(var(--ink-rgb) / 0.38);
+  --radius-input: 14px;
+  --radius-pill: 999px;
+  --shadow-input-focus: 0 2px 12px rgb(var(--ink-rgb) / 0.12);
+
   color-scheme: light;
 }
 
@@ -54,7 +61,7 @@
   --site-line: var(--line);
   --site-line-strong: var(--line);
   --site-on-ink: var(--on-ink);
-  --site-ink-rgb: 34 32 28;
+  --site-ink-rgb: var(--ink-rgb);
   --site-focus: var(--accent);
   --site-disabled: var(--paper-deep);
   --site-photo-bg: var(--paper-deep);
