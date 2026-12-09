@@ -4,8 +4,9 @@ import './ItineraryExport.css';
 import { planStorageNote } from '../data/itinerary.js';
 
 const font = `${EXPORT_BODY_SIZE}px "Microsoft YaHei", sans-serif`;
+const serif = '"Lishui Site Serif", "Songti SC", "STSong", "SimSun", serif';
 const noPages = [];
-export default function ItineraryExport({ text, fullText = text, detailed = false, savedLocally }) {
+export default function ItineraryExport({ text, fullText = text, detailed = false, savedLocally, showTitle = true }) {
   const [prepared, setPrepared] = useState({}), [page, setPage] = useState(0), [rendered, setRendered] = useState({}), [error, setError] = useState('');
   const pages = prepared.text === text ? prepared.pages : noPages;
   const image = rendered.page === page && rendered.text === text ? rendered.src : '';
@@ -32,8 +33,8 @@ export default function ItineraryExport({ text, fullText = text, detailed = fals
       const ctx = canvas.getContext('2d');
       if (!ctx) throw new Error('CANVAS_UNAVAILABLE');
       ctx.fillStyle = '#f3efe6'; ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.fillStyle = '#5f594e'; ctx.font = '22px "Microsoft YaHei", sans-serif'; ctx.fillText('遇见美溧 / 随身行程', EXPORT_MARGIN, 58);
-      ctx.fillStyle = '#22201c'; ctx.font = 'bold 38px "Microsoft YaHei", sans-serif'; ctx.fillText('我的溧水旅程', EXPORT_MARGIN, 112);
+      ctx.fillStyle = '#5f594e'; ctx.font = `22px ${serif}`; ctx.fillText('遇见美溧 / 随身行程', EXPORT_MARGIN, 58);
+      ctx.fillStyle = '#22201c'; ctx.font = `500 38px ${serif}`; ctx.fillText('我的溧水旅程', EXPORT_MARGIN, 112);
       ctx.font = '22px "Microsoft YaHei", sans-serif'; ctx.fillText(`规划草稿 · 第${page + 1}张 / 共${pages.length}张`, EXPORT_MARGIN, 155);
       ctx.strokeStyle = '#d8d2c4'; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(EXPORT_MARGIN, 180); ctx.lineTo(EXPORT_WIDTH-EXPORT_MARGIN, 180); ctx.stroke();
@@ -49,8 +50,8 @@ export default function ItineraryExport({ text, fullText = text, detailed = fals
       setRendered({ page, text, height:canvas.height, src: canvas.toDataURL('image/png') });
     } catch { setError('此浏览器暂不能生成图片，请复制下面的完整行程文字。'); setRendered({}); }
   }, [pages, page, text]);
-  return <section className="itinerary-export" aria-labelledby="itinerary-export-title">
-    <h2 id="itinerary-export-title" tabIndex="-1">随身行程卡</h2>
+  return <section className="itinerary-export" aria-label={showTitle ? undefined : '随身行程卡'} aria-labelledby={showTitle ? 'itinerary-export-title' : undefined}>
+    {showTitle && <h2 id="itinerary-export-title" tabIndex="-1">随身行程卡</h2>}
     <p className="note">{detailed ? '详细版保留来源、导航和全部待确认项；内容较长时分页保存。' : '精简版只展示已填安排，省略空字段。关键冲突仍保留；完整核对清单与出处可在下方展开。'}</p>
     <p className="note">图片包含你填写的出行备注；请确认后再分享。{planStorageNote(savedLocally)}</p>
     <div className="itinerary-export-controls">

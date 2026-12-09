@@ -1,58 +1,97 @@
-/* 我的行程：一页式。左侧填写与条目，右侧即时预览与导出。规范见 DESIGN.md：无卡片、无渐变、无投影、无圆角。 */
-.itinerary-page { padding-bottom: var(--space-section); }
-.itinerary-head { padding-bottom: 0; }
-.itinerary-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
-.itinerary-notice { margin-top: 16px; min-height: 24px; color: var(--ink-soft); font-size: var(--fs-small); }
-.itinerary-copy-text { margin-top: 24px; max-width: 720px; }
-.itinerary-copy-text textarea { font-size: var(--fs-small); line-height: 1.8; }
+/* 我的行程：左编右览两栏；目录行骨架 + 按需展开，右栏精简总览避开右下角淮源姐，长图走弹窗导出。规范见 DESIGN.md。 */
+.itinerary-page { padding-bottom: 0; }
+.itinerary-page .page-hero { min-height: clamp(200px, 28vh, 280px); padding-block: clamp(44px, 7vh, 72px); }
+/* 工作区标题不做滚动遮罩裁剪，保证粘性总览与分段标题在任何滚动位置都可见 */
+.itinerary-page .itinerary-layout .auto-line { clip-path: none; transform: none; transition: none; }
+.itinerary-head { padding-bottom: 24px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
+.itinerary-head-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+.itinerary-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.itinerary-actions .text-link, .itinerary-head .account-plan-save > button, .itinerary-head .account-plan-save > a { min-height: 46px; }
+.itinerary-notice { margin-top: 12px; min-height: 24px; color: var(--ink-soft); font-size: var(--fs-small); }
 .itinerary-error { color: var(--accent); }
+.itinerary-danger-action { color: var(--accent); border-bottom-color: var(--accent); }
 
-/* —— 一页式两栏：左侧编辑，右侧预览 —— */
-.itinerary-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 64px; align-items: start; max-width: 1280px; margin: 72px auto 0; padding: 0 var(--gutter); }
+/* —— 两栏布局：桌面端为右下角常驻淮源姐留出右侧安全带，物理零遮挡 —— */
+.itinerary-layout { display: grid; grid-template-columns: minmax(0, 1fr) 310px; gap: 36px; align-items: start; max-width: 1280px; margin: 40px auto var(--space-section); padding: 0 var(--gutter); }
+@media (min-width: 1120px) {
+  .itinerary-layout, .itinerary-tail { padding-right: clamp(var(--gutter), calc(340px - max(0px, 100vw - 1280px) / 2), 340px); }
+}
 .itinerary-editor { display: grid; min-width: 0; }
-.itinerary-preview { position: sticky; top: 96px; display: grid; gap: 24px; min-width: 0; max-height: calc(100dvh - 120px); overflow-y: auto; }
-.itinerary-preview-head { display: grid; gap: 12px; }
-.itinerary-tail { display: grid; gap: 56px; }
+.itinerary-preview { position: sticky; top: 96px; display: grid; gap: 14px; min-width: 0; padding: 20px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+.itinerary-preview h2 { font-size: var(--fs-title); }
+.itinerary-summary-list { display: grid; margin: 0; border-top: 1px solid var(--line); }
+.itinerary-summary-list > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: var(--fs-small); }
+.itinerary-summary-list dt { color: var(--ink-soft); flex-shrink: 0; }
+.itinerary-summary-list dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.itinerary-preview-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+.itinerary-export-dialog { display: grid; gap: 16px; }
 
-/* —— 分区：只有一条细线 —— */
+/* —— 编辑区块：细线分隔 —— */
 .itinerary-block { display: grid; gap: 24px; min-width: 0; padding: 40px 0; border-top: 1px solid var(--line); }
+.itinerary-head + .itinerary-block { border-top: 0; padding-top: 0; }
 .itinerary-block-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
 .itinerary-block h2, .itinerary-block h3 { font-size: var(--fs-title); }
 .itinerary-block p { max-width: var(--measure); }
 .itinerary-block small { display: block; font-size: var(--fs-small); color: var(--ink-soft); }
 .itinerary-block summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
 
-.itinerary-drafts { display: flex; flex-wrap: wrap; gap: 8px 32px; }
-.itinerary-fields { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 32px; }
-.itinerary-endpoints { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+/* —— 草案快选 —— */
+.itinerary-drafts { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.itinerary-more-drafts summary { color: var(--ink-soft); font-size: var(--fs-small); }
+.itinerary-theme-list { display: grid; border-top: 1px solid var(--line); margin-top: 8px; }
+.itinerary-theme-list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.itinerary-theme-list strong { display: block; font-family: var(--serif); font-weight: 500; }
 
-/* —— 行程条目 —— */
-.itinerary-route-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
+/* —— 出发条件：2 列宽排，消除窄列折行 —— */
+.itinerary-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 28px; align-items: end; }
+.itinerary-endpoints { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.itinerary-extra-fields { border-top: 1px solid var(--line); padding-top: 8px; }
+.itinerary-extra-fields summary { color: var(--ink-soft); font-size: var(--fs-small); }
+.itinerary-extra-fields summary span { color: var(--ink); }
+.itinerary-extra-fields .itinerary-fields { margin-top: 16px; }
+.itinerary-extra-fields > .note { margin-top: 16px; }
+
+/* —— 时间轴：目录行骨架 + 按需展开抽屉 —— */
+.itinerary-route-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
 .itinerary-route-bar p { flex-basis: 100%; }
 .itinerary-empty { display: grid; gap: 12px; justify-items: start; }
-.itinerary-timeline { display: grid; gap: 40px; }
-.itinerary-timeline > li { display: grid; gap: 20px; min-width: 0; }
-.itinerary-day { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-.itinerary-leg { display: grid; gap: 6px; padding-left: 16px; border-left: 1px solid var(--line); color: var(--ink-soft); font-size: var(--fs-small); overflow-wrap: anywhere; }
-.itinerary-leg > div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.itinerary-timeline { display: grid; gap: 40px; border-top: 1px solid var(--line); padding-top: 24px; }
+.itinerary-timeline > li { display: grid; gap: 20px; min-width: 0; padding-bottom: 40px; border-bottom: 1px solid var(--line); }
+.itinerary-day { padding-bottom: 12px; border-bottom: 1px solid var(--line); font-size: var(--fs-title); font-family: var(--serif); }
+.itinerary-leg { display: grid; gap: 6px; padding: 4px 0 4px 20px; border-left: 2px solid var(--line); color: var(--ink-soft); font-size: var(--fs-small); overflow-wrap: anywhere; }
+.itinerary-leg-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px; }
 .itinerary-leg summary { min-height: 0; padding: 6px 0; }
 .itinerary-unknown { color: var(--ink); }
-.itinerary-stop { display: grid; gap: 20px; min-width: 0; }
-.itinerary-stop-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px 24px; align-items: start; }
-.itinerary-stop-head > div { min-width: 0; }
-.itinerary-order { font-family: var(--serif); font-size: var(--fs-title); line-height: 1.25; color: var(--ink-soft); }
-.itinerary-stop-controls { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.itinerary-stop-summary { color: var(--ink-soft); }
-.itinerary-stop-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 32px; }
-.itinerary-stop-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 32px; }
-.itinerary-stop-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; padding-top: 16px; border-top: 1px solid var(--line); }
-.itinerary-stop-footer details a { display: block; margin: 8px 0; text-decoration: underline; overflow-wrap: anywhere; }
-.itinerary-return { display: grid; gap: 12px; }
 
-/* —— 地点查询：输入只有下边线，候选为目录行 —— */
+.itinerary-stop { display: grid; gap: 24px; min-width: 0; }
+.itinerary-stop-head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px 20px; align-items: center; }
+.itinerary-stop-title { min-width: 0; display: grid; gap: 6px; }
+.itinerary-stop-title h3 { font-size: var(--fs-title); font-family: var(--serif); font-weight: 500; margin: 0; }
+.itinerary-stop-title h3 a { text-decoration: none; color: var(--ink); }
+.itinerary-stop-title h3 a:hover { color: var(--accent); }
+.itinerary-order { font-family: var(--serif); font-size: var(--fs-title); line-height: 1.25; color: var(--ink-soft); font-weight: 500; }
+.itinerary-stop-controls { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+/* 行程操作按钮：不用下划线，改为轻量文字按钮（仍保持 44px 可点区域） */
+.itinerary-stop-controls button { background: none; border: 0; padding: 8px 12px; font: inherit; font-size: var(--fs-small); color: var(--ink-soft); cursor: pointer; min-height: 44px; min-width: 44px; transition: background .15s ease, color .15s ease; }
+.itinerary-stop-controls button:hover { background: var(--paper-deep); color: var(--ink); }
+.itinerary-stop-controls button:disabled { color: var(--line); cursor: default; background: none; }
+.itinerary-stop-controls .itinerary-danger-action { color: var(--accent); }
+.itinerary-stop-controls .itinerary-danger-action:hover { background: var(--paper-deep); color: var(--accent); }
+
+.itinerary-stop-drawer { display: grid; gap: 20px; min-width: 0; padding: 12px 0 12px 24px; border-left: 2px solid var(--line); }
+.itinerary-stop-summary { color: var(--ink-soft); font-size: var(--fs-small); line-height: 1.7; }
+.itinerary-stop-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 28px; align-items: end; }
+.itinerary-stop-extra summary { color: var(--ink-soft); font-size: var(--fs-small); }
+.itinerary-stop-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 28px; margin-top: 12px; }
+.itinerary-stop-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.itinerary-stop-footer details a { display: block; margin: 8px 0; text-decoration: underline; overflow-wrap: anywhere; }
+.itinerary-return { display: grid; gap: 12px; padding-top: 8px; }
+
+/* —— 地点查询 —— */
 .itinerary-place { display: grid; gap: 12px; min-width: 0; }
-.itinerary-place-search { display: flex; align-items: end; gap: 24px; }
+.itinerary-place-search { display: flex; align-items: end; gap: 20px; }
 .itinerary-place-search input { flex: 1; min-width: 0; }
+.itinerary-place-search .text-link { min-width: 56px; justify-content: center; flex-shrink: 0; }
 .itinerary-place-region summary { min-height: 44px; padding: 10px 0; cursor: pointer; color: var(--ink-soft); font-size: var(--fs-small); overflow-wrap: anywhere; }
 .itinerary-place-confirmed { display: grid; gap: 4px; color: var(--ink); }
 .itinerary-place-confirmed small, .itinerary-place-results small { font-size: var(--fs-small); color: var(--ink-soft); }
@@ -65,39 +104,44 @@
 .itinerary-cost { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .itinerary-cost strong { font-family: var(--serif); font-size: var(--fs-title); font-weight: 500; }
 .itinerary-cost span { color: var(--ink-soft); }
-.itinerary-route-strip { display: grid; gap: 8px; padding-left: 16px; border-left: 1px solid var(--line); color: var(--ink-soft); font-size: var(--fs-small); overflow-wrap: anywhere; }
+.itinerary-route-strip { display: grid; gap: 6px; padding-left: 16px; border-left: 1px solid var(--line); color: var(--ink-soft); font-size: var(--fs-small); overflow-wrap: anywhere; }
 .itinerary-conflicts { display: grid; gap: 12px; }
 .itinerary-conflicts h3 { font-size: var(--fs-body); color: var(--accent); }
 .itinerary-conflicts ul, .itinerary-pending ul { display: grid; gap: 8px; padding-left: 20px; list-style: disc; }
 .itinerary-pending ul { margin-top: 8px; }
-.itinerary-trip-weather { display: grid; gap: 8px; }
+.itinerary-weather-box { display: grid; gap: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
 .itinerary-trip-weather ul { display: grid; gap: 4px; color: var(--ink-soft); font-size: var(--fs-small); }
 .itinerary-choice { display: flex; align-items: center; gap: 12px; min-height: 44px; }
 .itinerary-choice input { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--ink); }
-.itinerary-rain-advice { display: grid; gap: 12px; justify-items: start; padding-top: 16px; border-top: 1px solid var(--line); }
+.itinerary-rain-advice { display: grid; gap: 12px; justify-items: start; padding-top: 12px; border-top: 1px solid var(--line); }
 
-/* —— 页面内的问淮源姐、账号保存与旅途服务：统一为下划线文字链接 —— */
+/* —— 尾部淮源姐与紧凑服务条 —— */
+.itinerary-tail { display: grid; gap: 40px; }
+.itinerary-page .service-shortcuts.is-compact { display: grid; gap: 16px; padding-top: 32px; border-top: 1px solid var(--line); }
+.itinerary-page .service-shortcuts-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-start; gap: 8px 24px; }
+.itinerary-page .service-shortcuts-list { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.itinerary-page .service-shortcuts-index { font-family: var(--serif); color: var(--ink-soft); }
+
+/* —— 按钮禁用与账号保存链接样式 —— */
 .itinerary-page .text-link:disabled { color: var(--ink-soft); border-bottom-color: var(--line); cursor: default; }
-.itinerary-page :is(.account-plan-save > button, .account-plan-save > a, .account-save-form button, .travel-shortcut-links a, .travel-shortcuts .section-heading > a) { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; border-bottom: 1px solid var(--ink); }
-.itinerary-page .account-plan-save .plan-source-note { flex-basis: 100%; font-size: var(--fs-small); color: var(--ink-soft); }
-.itinerary-page .account-save-form .plan-field { display: grid; gap: 6px; }
-.itinerary-page .account-save-form .plan-field label { font-size: var(--fs-small); color: var(--ink-soft); }
-.itinerary-page .account-save-form .plan-field input { width: 100%; min-height: 48px; padding: 8px 0; background: transparent; border: 0; border-bottom: 1px solid var(--ink); font: inherit; color: inherit; }
-.itinerary-page .travel-shortcuts { display: grid; gap: 16px; }
-.itinerary-page .travel-shortcuts .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
-.itinerary-page .travel-shortcut-links { display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.itinerary-page :is(.account-plan-save > button, .account-plan-save > a, .account-save-form button) { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; border-bottom: 1px solid var(--ink); }
 
-@media (max-width: 1023px) {
-  .itinerary-layout { grid-template-columns: minmax(0, 1fr); gap: 56px; }
-  .itinerary-preview { position: static; max-height: none; overflow: visible; }
+/* —— 路线查询按钮：改为实心按钮样式，减少下划线 —— */
+.itinerary-route-bar .route-query-btn { background: var(--ink); color: var(--on-ink); border: 0; padding: 10px 20px; font: inherit; font-size: var(--fs-small); cursor: pointer; min-height: 44px; }
+.itinerary-route-bar .route-query-btn:hover { background: var(--accent); }
+.itinerary-route-bar .route-query-btn:disabled { background: var(--paper-deep); color: var(--ink-soft); cursor: default; }
+
+@media (max-width: 1119px) {
+  .itinerary-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .itinerary-preview { order: -1; position: static; }
 }
 @media (max-width: 767px) {
-  .itinerary-layout { margin-top: 56px; }
-  .itinerary-fields, .itinerary-stop-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
-  .itinerary-endpoints, .itinerary-stop-notes { grid-template-columns: minmax(0, 1fr); }
+  .itinerary-layout { margin-top: 28px; }
+  .itinerary-endpoints { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .itinerary-stop-head { grid-template-columns: auto minmax(0, 1fr); }
   .itinerary-stop-controls { grid-column: 1 / -1; }
+  .itinerary-page .page-guide { grid-template-columns: minmax(0, 1fr) 128px; gap: 20px; }
 }
 @media (max-width: 600px) {
-  .itinerary-fields .date-field, .itinerary-stop-fields .date-field { grid-column: 1 / -1; }
+  .itinerary-fields, .itinerary-stop-fields, .itinerary-stop-notes { grid-template-columns: minmax(0, 1fr); gap: 20px; }
 }

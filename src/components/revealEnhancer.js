@@ -16,7 +16,7 @@ export function enhanceReveals(root) {
   const io = ensureObserver();
   const nodes = [...root.querySelectorAll('main h1, main h2, .section-inner')];
   for (const node of nodes) {
-    if (seen.has(node) || node.closest('.reveal, .line-reveal, .auto-line')) continue;
+    if (seen.has(node) || node.closest('dialog, .reveal, .line-reveal, .auto-line')) continue;
     seen.add(node);
     node.classList.add(node.matches('h1, h2') ? 'auto-line' : 'reveal');
     io.observe(node);

@@ -134,3 +134,35 @@ test('对话内嵌住宿、地图与行程卡，且不重复时段前缀', async
   await expect(page.getByText('上午：看桥与河谷')).toHaveCount(1);
   await expect(page.getByText('上午：上午：看桥与河谷')).toHaveCount(0);
 });
+
+test('我的行程采用目录行按需编辑，右侧总览不与淮源姐遮挡，可弹窗导出长图', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto('/itinerary');
+  await page.locator('.itinerary-more-drafts summary').click();
+  await page.locator('.itinerary-theme-list li').filter({ hasText: '秦淮源头的人文一日' }).getByRole('button', { name: '载入草案' }).click();
+  await expect(page.locator('.itinerary-stop')).toHaveCount(4);
+  await expect(page.locator('#date-n_tsq')).toHaveCount(0);
+
+  await page.locator('.itinerary-layout').scrollIntoViewIfNeeded();
+  const overlaps = await page.evaluate(() => {
+    const dock = document.querySelector('.guide-dock').getBoundingClientRect();
+    const preview = document.querySelector('.itinerary-preview').getBoundingClientRect();
+    return !(dock.right <= preview.left || dock.left >= preview.right || dock.bottom <= preview.top || dock.top >= preview.bottom);
+  });
+  expect(overlaps).toBe(false);
+
+  const smallControl = await page.evaluate(() => [...document.querySelectorAll('.itinerary-stop-controls button')]
+    .some((button) => { const r = button.getBoundingClientRect(); return r.width < 44 || r.height < 44; }));
+  expect(smallControl).toBe(false);
+
+  await page.locator('.itinerary-stop-controls button', { hasText: '编辑' }).first().click();
+  await expect(page.locator('#date-n_tsq')).toBeVisible();
+  await page.locator('.itinerary-stop-controls button', { hasText: '收起' }).first().click();
+  await expect(page.locator('#date-n_tsq')).toHaveCount(0);
+
+  await page.getByRole('button', { name: '预览与导出随身长图' }).click();
+  await expect(page.getByRole('heading', { name: '随身行程卡' })).toBeVisible();
+  await expect(page.locator('.itinerary-export-figure img')).toHaveAttribute('src', /^data:image\/png/);
+  await page.getByRole('button', { name: '关闭窗口' }).click();
+  await expect(page.locator('.itinerary-export-figure')).toHaveCount(0);
+});
