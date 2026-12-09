@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "scope": "淮源姐数字人形象：静态三档与透明动图四档的生成来源、尺寸、用途与完整提示词",
-  "note": "中间产物（参考图、生成视频、抽帧序列）位于本地 output/，按规范不入库；此处记录其哈希与提示词以便复核。2026-12-06 的旧参考图（蓝灰渐变背景）与旧视频已被本轮替换，旧台账见 docs/persona-motion/素材台账_2026-12-06.json。",
+  "note": "中间产物（参考图、生成视频、抽帧序列）位于本地 output/，按规范不入库；此处记录其哈希与提示词以便复核。2026-12-06 的旧参考图（蓝灰渐变背景）与旧视频已被本轮替换，旧台账见 docs/persona-motion/素材台账_2026-12-06.json。2026-12-09 只重做了两段站立动图：源视频未变，对抽帧序列的躯干带做按行平移，把胸口起伏从 5px 压到约 1px 后重新合成；说话动图与静态三档未改动。",
   "entries": [
     {
       "id": "persona-reference",
@@ -71,12 +71,12 @@
     {
       "id": "01_huaiyuanjie-idle",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-idle.webp",
-      "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
-      "date": "2026-12-07",
+      "tool": "scripts/extract-frames.mjs + output/damp-chest.mjs（躯干带按行平移压低起伏）+ scripts/build-persona-motion.mjs",
+      "date": "2026-12-09",
       "size": "274x720，20 帧，10fps，循环",
-      "purpose": "桌面端站立动图",
-      "bytes": 397188,
-      "sha256": "c61d429568b0b04534ed365d5f5c4c298f4f1722b76cdbc82264f5a0d44141b6"
+      "purpose": "桌面端站立动图；躯干带 y=470-680 的垂直起伏由 5px 压到约 1px（保留 20%），画面清晰度不变",
+      "bytes": 396496,
+      "sha256": "e1808b5b8625567d02cfa9cee59f4ac0df59c2260b84c24fb95cd7d7e00d6c2c"
     },
     {
       "id": "01_huaiyuanjie-speaking",
@@ -91,12 +91,12 @@
     {
       "id": "01_huaiyuanjie-idle-sm",
       "file": "public/assets/personas/transparent/01_huaiyuanjie-idle-sm.webp",
-      "tool": "scripts/extract-frames.mjs + scripts/build-persona-motion.mjs",
-      "date": "2026-12-07",
+      "tool": "scripts/extract-frames.mjs + output/damp-chest.mjs（躯干带按行平移压低起伏）+ scripts/build-persona-motion.mjs",
+      "date": "2026-12-09",
       "size": "182x480，20 帧，10fps，循环",
-      "purpose": "窄屏站立动图",
-      "bytes": 232748,
-      "sha256": "b3eb94227a62bd0766411459515b90564d2eb842c23398fdbe4cb309e7ef5362"
+      "purpose": "窄屏站立动图；与桌面端同一压低处理",
+      "bytes": 233398,
+      "sha256": "1dc6e2dd5dc5baf6e7bd142be3ba4a10fe2c94bdacf128b697a0064033720013"
     },
     {
       "id": "01_huaiyuanjie-speaking-sm",

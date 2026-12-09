@@ -1,28 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:51:03.038Z",
+  "generatedAt": "2026-12-09T06:52:11.536Z",
   "clips": [
-    {
-      "name": "01_huaiyuanjie-idle",
-      "file": "01_huaiyuanjie-idle.webp",
-      "source": "output/persona-motion/idle-v2.mp4",
-      "width": 274,
-      "height": 720,
-      "frames": 20,
-      "fps": 10,
-      "bytes": 397188,
-      "quality": 78,
-      "figure": {
-        "width": 207,
-        "height": 691,
-        "left": 34,
-        "top": 15
-      },
-      "motion": {
-        "min": 1.029,
-        "max": 2.096,
-        "seam": 2.032
-      }
-    },
     {
       "name": "01_huaiyuanjie-speaking",
       "file": "01_huaiyuanjie-speaking.webp",
@@ -46,28 +24,6 @@
       }
     },
     {
-      "name": "01_huaiyuanjie-idle-sm",
-      "file": "01_huaiyuanjie-idle-sm.webp",
-      "source": "output/persona-motion/idle-v2.mp4",
-      "width": 182,
-      "height": 480,
-      "frames": 20,
-      "fps": 10,
-      "bytes": 232748,
-      "quality": 76,
-      "figure": {
-        "width": 138,
-        "height": 461,
-        "left": 22,
-        "top": 9
-      },
-      "motion": {
-        "min": 1.077,
-        "max": 2.043,
-        "seam": 2.107
-      }
-    },
-    {
       "name": "01_huaiyuanjie-speaking-sm",
       "file": "01_huaiyuanjie-speaking-sm.webp",
       "source": "output/persona-motion/speaking-v2.mp4",
@@ -87,6 +43,50 @@
         "min": 0.921,
         "max": 2.992,
         "seam": 2.185
+      }
+    },
+    {
+      "name": "01_huaiyuanjie-idle",
+      "file": "01_huaiyuanjie-idle.webp",
+      "source": "output/persona-motion/idle-v2.mp4（躯干带 y=470-680 起伏按 20% 保留）",
+      "width": 274,
+      "height": 720,
+      "frames": 20,
+      "fps": 10,
+      "bytes": 396496,
+      "quality": 78,
+      "figure": {
+        "width": 207,
+        "height": 691,
+        "left": 34,
+        "top": 15
+      },
+      "motion": {
+        "min": 1.029,
+        "max": 2.015,
+        "seam": 1.951
+      }
+    },
+    {
+      "name": "01_huaiyuanjie-idle-sm",
+      "file": "01_huaiyuanjie-idle-sm.webp",
+      "source": "output/persona-motion/idle-v2.mp4（躯干带 y=470-680 起伏按 20% 保留）",
+      "width": 182,
+      "height": 480,
+      "frames": 20,
+      "fps": 10,
+      "bytes": 233398,
+      "quality": 76,
+      "figure": {
+        "width": 138,
+        "height": 461,
+        "left": 22,
+        "top": 9
+      },
+      "motion": {
+        "min": 1.083,
+        "max": 1.948,
+        "seam": 1.998
       }
     }
   ]

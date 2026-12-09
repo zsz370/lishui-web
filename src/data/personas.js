@@ -2,7 +2,7 @@
 import { agentPersona } from './agentPersona.js';
 export const HOST_ID = '01_huaiyuanjie';
 // 形象素材文件名不带内容哈希，浏览器与 CDN 会按 immutable 缓存 30 天；换图必须改版本号，已缓存的旧图才会失效。
-export const PERSONA_ASSET_VERSION = '20261207';
+export const PERSONA_ASSET_VERSION = '20261209';
 const personaAsset = name => `/assets/personas/transparent/01_huaiyuanjie-${name}.webp?v=${PERSONA_ASSET_VERSION}`;
 export const host = {
   id: HOST_ID, name: agentPersona.name, category: 'guide', color: '#325b46',
